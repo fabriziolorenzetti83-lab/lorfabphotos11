@@ -86,6 +86,7 @@
     cardPreviewImg: document.getElementById('card-preview-img'),
     cardCloseBtn: document.getElementById('card-close-btn'),
     btnOpenGallery: document.getElementById('btn-open-gallery'),
+    cardMapsLink: document.getElementById('card-maps-link'),
 
     // Gallery View
     galleryView: document.getElementById('gallery-view'),
@@ -93,6 +94,7 @@
     galleryTitle: document.getElementById('gallery-title'),
     gallerySubtitle: document.getElementById('gallery-subtitle'),
     galleryCountBadge: document.getElementById('gallery-count-badge'),
+    galleryMapsLink: document.getElementById('gallery-maps-link'),
     galleryStoryText: document.getElementById('gallery-story-text'),
     galleryGrid: document.getElementById('gallery-grid'),
 
@@ -101,6 +103,7 @@
     lightboxBackdrop: document.getElementById('lightbox-backdrop'),
     lightboxImage: document.getElementById('lightbox-image'),
     lightboxCaption: document.getElementById('lightbox-caption'),
+    lightboxMapsLink: document.getElementById('lightbox-maps-link'),
     lightboxCounter: document.getElementById('lightbox-counter'),
     lightboxClose: document.getElementById('lightbox-close'),
     lightboxPrev: document.getElementById('lightbox-prev'),
@@ -115,6 +118,27 @@
     // Toast
     toastContainer: document.getElementById('toast-container')
   };
+
+
+  // --- Collegamento Google Maps (a livello di destinazione: le foto
+  // non hanno coordinate GPS negli EXIF) ---
+  // Città singole: nome+paese (scheda del luogo). Regioni/paesi interi
+  // o destinazioni doppie: coordinate, centro usato anche sul globo.
+  const MAPS_COORD_IDS = new Set(['uzbekistan', 'giordania', 'oman',
+    'lanzarote', 'nosybe', 'sarajevo-srebrenica', 'corfu']);
+  function mapsUrl(trip) {
+    if (!trip) return '#';
+    const query = MAPS_COORD_IDS.has(trip.id)
+      ? `${trip.lat},${trip.lng}`
+      : `${trip.titolo}, ${trip.paese || ''}`;
+    return 'https://www.google.com/maps/search/?api=1&query=' +
+      encodeURIComponent(query);
+  }
+  function setMapsLink(el, trip, label) {
+    if (!el) return;
+    el.href = mapsUrl(trip);
+    if (trip) el.setAttribute('aria-label', `${label}: ${trip.titolo} su Google Maps`);
+  }
 
   // --- Toast Notification Helper ---
   function showToast(message, duration = 4000) {
@@ -191,6 +215,7 @@
 
   // --- Initialize Application ---
   async function init() {
+    if (!DOM.globeContainer) return;
     try {
       await loadData();
       initGlobe();
@@ -316,7 +341,7 @@
     // Riprende la rotazione lenta dopo la transizione, se l'utente
     // non l'ha messa in pausa e non ha selezionato un luogo.
     state.autoRotateTimeout = setTimeout(() => {
-      if (!state.selectedTrip && !DOM.galleryView.classList.contains('active')) {
+      if (!state.selectedTrip && !(DOM.galleryView && DOM.galleryView.classList.contains('active'))) {
         setAutoRotate(true);
       }
     }, 7000);
@@ -332,7 +357,7 @@
 
   // --- 3D WebGL Globe Initialization (Globe.gl / Three.js) ---
   function initGlobe() {
-    if (!DOM.globeContainer) return;
+    if (!DOM.globeContainer || typeof Globe === 'undefined') return;
 
     // Dark Earth NASA night / dark satellite texture (Open Source / Public Domain)
     const EARTH_DARK_TEXTURE = 'https://unpkg.com/three-globe/example/img/earth-night.jpg';
@@ -425,7 +450,7 @@
       if (state.autoRotateTimeout) clearTimeout(state.autoRotateTimeout);
       // Resume slow rotation after 7 seconds of inactivity
       state.autoRotateTimeout = setTimeout(() => {
-        if (!state.isUserInteracting && !state.selectedTrip && !DOM.galleryView.classList.contains('active')) {
+        if (!state.isUserInteracting && !state.selectedTrip && !(DOM.galleryView && DOM.galleryView.classList.contains('active'))) {
           setAutoRotate(true);
         }
       }, 7000);
@@ -467,7 +492,7 @@
     marker.setAttribute('aria-label', `Seleziona viaggio in ${tripData.titolo} (${tripData.paese || ''})`);
 
     const flagHtml = tripData.codice_paese 
-      ? `<img src="https://flagcdn.com/w40/${tripData.codice_paese.toLowerCase()}.png" class="marker-flag" alt="Bandiera ${tripData.paese || ''}" loading="lazy" />` 
+      ? `<img src="flags/${tripData.codice_paese.toLowerCase()}.png" class="marker-flag" alt="Bandiera ${tripData.paese || ''}" loading="lazy" />` 
       : '';
 
     const labelText = tripData.label || tripData.titolo.toUpperCase();
@@ -559,7 +584,7 @@
 
     // Country Flag
     const flagHtml = trip.codice_paese 
-      ? `<img src="https://flagcdn.com/w40/${trip.codice_paese.toLowerCase()}.png" class="card-flag" alt="${trip.paese || ''}" />` 
+      ? `<img src="flags/${trip.codice_paese.toLowerCase()}.png" class="card-flag" alt="${trip.paese || ''}" />` 
       : '';
 
     // Populate Info Card
@@ -568,6 +593,7 @@
     DOM.cardYear.textContent = trip.anno ? trip.anno : 'ARCHIVIO';
     DOM.cardCount.textContent = photoCountText;
     DOM.cardStory.textContent = summaryStory;
+    setMapsLink(DOM.cardMapsLink, trip, 'Apri su Google Maps');
 
     if (coverPhoto) {
       DOM.cardPreviewImg.src = encodeURI(coverPhoto);
@@ -604,7 +630,7 @@
     // Resume auto-rotation after delay
     if (state.globeInstance) {
       setTimeout(() => {
-        if (!state.selectedTrip && !DOM.galleryView.classList.contains('active')) {
+        if (!state.selectedTrip && !(DOM.galleryView && DOM.galleryView.classList.contains('active'))) {
           setAutoRotate(true);
         }
       }, 3000);
@@ -628,12 +654,13 @@
     state.activeGalleryPhotos = photos;
 
     const flagHtml = trip.codice_paese 
-      ? `<img src="https://flagcdn.com/w40/${trip.codice_paese.toLowerCase()}.png" class="gallery-flag" alt="${trip.paese || ''}" />` 
+      ? `<img src="flags/${trip.codice_paese.toLowerCase()}.png" class="gallery-flag" alt="${trip.paese || ''}" />` 
       : '';
 
     DOM.galleryTitle.innerHTML = `${flagHtml}${trip.titolo}`;
     DOM.gallerySubtitle.textContent = trip.sottotitolo || '';
     DOM.galleryCountBadge.textContent = `${photos.length} FOTOGRAFIE`;
+    setMapsLink(DOM.galleryMapsLink, trip, 'Apri su Google Maps');
 
     // Render Article & Peculiarities
     const narrativeContainer = document.getElementById('gallery-intro-narrative');
@@ -755,6 +782,7 @@
     
     DOM.lightboxCounter.textContent = `${formattedIndex} / ${formattedTotal}`;
     
+    setMapsLink(DOM.lightboxMapsLink, state.selectedTrip, 'Luogo su Maps');
     if (state.selectedTrip) {
       DOM.lightboxCaption.textContent = `${state.selectedTrip.titolo} — ${formattedIndex}`;
     } else {
@@ -817,7 +845,7 @@
     // Elenco destinazioni e pausa rotazione
     if (DOM.btnDestinations) {
       DOM.btnDestinations.addEventListener('click', () => {
-        toggleDestinations(!DOM.destinationsPanel.classList.contains('active'));
+        if (DOM.destinationsPanel) toggleDestinations(!DOM.destinationsPanel.classList.contains('active'));
       });
     }
     if (DOM.destinationsClose) {
@@ -852,18 +880,18 @@
       const trip = tripFromHash();
       if (trip) {
         openGallery(trip, { fromHash: true });
-      } else if (DOM.galleryView.classList.contains('active')) {
+      } else if (DOM.galleryView && DOM.galleryView.classList.contains('active')) {
         closeGallery({ fromHash: true });
       }
     });
 
     // Keyboard Navigation
     window.addEventListener('keydown', (e) => {
-      if (DOM.lightbox.classList.contains('active')) {
+      if (DOM.lightbox && DOM.lightbox.classList.contains('active')) {
         if (e.key === 'Escape') closeLightbox();
         if (e.key === 'ArrowRight') nextPhoto();
         if (e.key === 'ArrowLeft') prevPhoto();
-      } else if (DOM.galleryView.classList.contains('active')) {
+      } else if (DOM.galleryView && DOM.galleryView.classList.contains('active')) {
         if (e.key === 'Escape') closeGallery();
       } else if (DOM.destinationsPanel && DOM.destinationsPanel.classList.contains('active')) {
         if (e.key === 'Escape') toggleDestinations(false);
@@ -876,11 +904,11 @@
     let touchStartX = 0;
     let touchEndX = 0;
 
-    DOM.lightbox.addEventListener('touchstart', (e) => {
+    if (DOM.lightbox) DOM.lightbox.addEventListener('touchstart', (e) => {
       touchStartX = e.changedTouches[0].screenX;
     }, { passive: true });
 
-    DOM.lightbox.addEventListener('touchend', (e) => {
+    if (DOM.lightbox) DOM.lightbox.addEventListener('touchend', (e) => {
       touchEndX = e.changedTouches[0].screenX;
       handleSwipe();
     }, { passive: true });
