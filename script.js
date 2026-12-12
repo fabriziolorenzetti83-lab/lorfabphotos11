@@ -16,7 +16,9 @@
     globeInstance: null,
     autoRotateTimeout: null,
     isUserInteracting: false,
-    lastMarkerClickTime: 0
+    lastMarkerClickTime: 0,
+    rotationPausedByUser: false,
+    suppressHashChange: false
   };
 
   // --- DOM Elements ---
@@ -58,6 +60,11 @@
     lightboxPrev: document.getElementById('lightbox-prev'),
     lightboxNext: document.getElementById('lightbox-next'),
 
+    destinationsPanel: document.getElementById('destinations-panel'),
+    btnDestinations: document.getElementById('btn-destinations'),
+    destinationsClose: document.getElementById('destinations-close'),
+    btnGlobePause: document.getElementById('btn-globe-pause'),
+
     // Toast
     toastContainer: document.getElementById('toast-container')
   };
@@ -78,6 +85,56 @@
     }, duration);
   }
 
+
+  // --- SEO / condivisione: titolo e meta per destinazione ---
+  const HOME_TITLE = document.title;
+  const metaDescription = document.querySelector('meta[name="description"]');
+  const HOME_DESCRIPTION = metaDescription ? metaDescription.getAttribute('content') : '';
+
+  function setPageMeta(title, description) {
+    document.title = title;
+    if (metaDescription && description) metaDescription.setAttribute('content', description);
+  }
+
+  function tripMeta(trip) {
+    const photos = state.manifest[trip.id] || [];
+    return {
+      title: `Fotografie di ${trip.titolo} (${trip.paese || ''}) — LORFAB | Fabrizio Lorenzetti`,
+      description: `${photos.length} fotografie di ${trip.titolo}, ${trip.paese || ''} (${trip.anno || ''}): ${trip.sottotitolo || 'viaggio e architettura'} — archivio fotografico di Fabrizio Lorenzetti.`
+    };
+  }
+
+  function setHash(id) {
+    state.suppressHashChange = true;
+    const url = id ? `#${id}` : window.location.pathname + window.location.search;
+    history.pushState(null, '', url);
+    setTimeout(() => { state.suppressHashChange = false; }, 0);
+  }
+
+  function tripFromHash() {
+    const id = decodeURIComponent(window.location.hash.replace('#', '')).trim();
+    return state.viaggi.find(v => v.id === id) || null;
+  }
+
+  function openFromHash() {
+    const trip = tripFromHash();
+    if (trip) openGallery(trip, { fromHash: true });
+  }
+
+  function setAutoRotate(on) {
+    if (!state.globeInstance) return;
+    state.globeInstance.controls().autoRotate = !!on && !state.rotationPausedByUser;
+  }
+
+  // --- Elenco destinazioni (alternativa al globo) ---
+  function toggleDestinations(open) {
+    if (!DOM.destinationsPanel) return;
+    DOM.destinationsPanel.classList.toggle('active', open);
+    DOM.destinationsPanel.setAttribute('aria-hidden', String(!open));
+    if (DOM.btnDestinations) DOM.btnDestinations.setAttribute('aria-expanded', String(open));
+    if (open) setAutoRotate(false);
+  }
+
   // --- Initialize Application ---
   async function init() {
     try {
@@ -85,6 +142,7 @@
       initGlobe();
       setupEventListeners();
       updateGlobalStats();
+      openFromHash();
     } catch (error) {
       console.error('Inizializzazione fallita:', error);
       showToast('Errore nel caricamento dell\'archivio fotografico.');
@@ -157,7 +215,7 @@
     }
 
     if (DOM.archiveStat) {
-      DOM.archiveStat.textContent = `${tripCount} VIAGGI — ${photoCount} FOTOGRAFIE`;
+      DOM.archiveStat.textContent = `${tripCount} DESTINAZIONI · ${photoCount.toLocaleString('it-IT')} FOTO`;
     }
   }
 
@@ -221,7 +279,7 @@
     const controls = state.globeInstance.controls();
     controls.enableDamping = true;
     controls.dampingFactor = 0.08;
-    controls.autoRotate = true;
+    controls.autoRotate = !state.rotationPausedByUser;
     controls.autoRotateSpeed = 0.4;
     controls.minDistance = 150;
     controls.maxDistance = 600;
@@ -243,7 +301,7 @@
       // Resume slow rotation after 7 seconds of inactivity
       state.autoRotateTimeout = setTimeout(() => {
         if (!state.isUserInteracting && !state.selectedTrip && !DOM.galleryView.classList.contains('active')) {
-          controls.autoRotate = true;
+          setAutoRotate(true);
         }
       }, 7000);
     };
@@ -279,7 +337,7 @@
     marker.setAttribute('aria-label', `Seleziona viaggio in ${tripData.titolo} (${tripData.paese || ''})`);
 
     const flagHtml = tripData.codice_paese 
-      ? `<img src="https://flagcdn.com/w40/${tripData.codice_paese.toLowerCase()}.png" class="marker-flag" alt="${tripData.paese || ''}" loading="lazy" />` 
+      ? `<img src="https://flagcdn.com/w40/${tripData.codice_paese.toLowerCase()}.png" class="marker-flag" alt="Bandiera ${tripData.paese || ''}" loading="lazy" />` 
       : '';
 
     const labelText = tripData.label || tripData.titolo.toUpperCase();
@@ -287,7 +345,7 @@
     marker.innerHTML = `
       <div class="marker-label">
         ${flagHtml}
-        <span>${labelText}</span>
+        <span class="marker-label-text">${labelText}</span>
       </div>
       <div class="marker-stem"></div>
       <div class="marker-beacon">
@@ -380,7 +438,7 @@
 
     if (coverPhoto) {
       DOM.cardPreviewImg.src = encodeURI(coverPhoto);
-      DOM.cardPreviewImg.alt = trip.titolo;
+      DOM.cardPreviewImg.alt = `Fotografia di ${trip.titolo}, ${trip.paese || ''} — ${trip.sottotitolo || ''}`;
       DOM.cardPreviewContainer.style.display = 'block';
     } else {
       DOM.cardPreviewContainer.style.display = 'none';
@@ -413,17 +471,23 @@
     if (state.globeInstance) {
       setTimeout(() => {
         if (!state.selectedTrip && !DOM.galleryView.classList.contains('active')) {
-          state.globeInstance.controls().autoRotate = true;
+          setAutoRotate(true);
         }
       }, 3000);
     }
   }
 
   // --- Open Editorial Gallery ---
-  function openGallery(trip) {
+  function openGallery(trip, options = {}) {
     if (!trip) return;
 
     closeTripCard();
+    state.selectedTrip = trip;
+    toggleDestinations(false);
+    setAutoRotate(false);
+    if (!options.fromHash) setHash(trip.id);
+    const meta = tripMeta(trip);
+    setPageMeta(meta.title, meta.description);
     DOM.body.classList.remove('globe-active');
 
     const photos = state.manifest[trip.id] || [];
@@ -494,7 +558,7 @@
         const formattedTotal = String(photos.length).padStart(2, '0');
 
         item.innerHTML = `
-          <img class="gallery-img" src="${encodeURI(photoPath)}" alt="${trip.titolo} — ${formattedIndex}" loading="lazy" />
+          <img class="gallery-img" src="${encodeURI(photoPath)}" alt="Fotografia ${index + 1} di ${photos.length}: ${trip.titolo}, ${trip.paese || ''}, ${trip.anno || ''}" loading="lazy" decoding="async" />
           <div class="gallery-item-overlay">
             <span class="item-index">${formattedIndex} / ${formattedTotal}</span>
           </div>
@@ -518,13 +582,16 @@
   }
 
   // --- Close Editorial Gallery ---
-  function closeGallery() {
+  function closeGallery(options = {}) {
     DOM.galleryView.classList.remove('active');
+    state.selectedTrip = null;
+    if (!options.fromHash) setHash(null);
+    setPageMeta(HOME_TITLE, HOME_DESCRIPTION);
     DOM.galleryView.setAttribute('aria-hidden', 'true');
     DOM.body.classList.add('globe-active');
 
     if (state.globeInstance) {
-      state.globeInstance.controls().autoRotate = true;
+      setAutoRotate(true);
     }
   }
 
@@ -546,6 +613,9 @@
     if (!currentPhoto) return;
 
     DOM.lightboxImage.src = encodeURI(currentPhoto);
+    if (state.selectedTrip) {
+      DOM.lightboxImage.alt = `Fotografia ${state.lightboxIndex + 1} di ${photos.length}: ${state.selectedTrip.titolo}, ${state.selectedTrip.paese || ''}, ${state.selectedTrip.anno || ''}`;
+    }
     const formattedIndex = String(state.lightboxIndex + 1).padStart(2, '0');
     const formattedTotal = String(photos.length).padStart(2, '0');
     
@@ -610,6 +680,44 @@
     if (DOM.lightboxNext) DOM.lightboxNext.addEventListener('click', (e) => { e.stopPropagation(); nextPhoto(); });
     if (DOM.lightboxPrev) DOM.lightboxPrev.addEventListener('click', (e) => { e.stopPropagation(); prevPhoto(); });
 
+    // Elenco destinazioni e pausa rotazione
+    if (DOM.btnDestinations) {
+      DOM.btnDestinations.addEventListener('click', () => {
+        toggleDestinations(!DOM.destinationsPanel.classList.contains('active'));
+      });
+    }
+    if (DOM.destinationsClose) {
+      DOM.destinationsClose.addEventListener('click', () => toggleDestinations(false));
+    }
+    if (DOM.destinationsPanel) {
+      DOM.destinationsPanel.querySelectorAll('a[data-destination]').forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const trip = state.viaggi.find(v => v.id === link.getAttribute('data-destination'));
+          if (trip) openGallery(trip);
+        });
+      });
+    }
+    if (DOM.btnGlobePause) {
+      DOM.btnGlobePause.addEventListener('click', () => {
+        state.rotationPausedByUser = !state.rotationPausedByUser;
+        DOM.btnGlobePause.setAttribute('aria-pressed', String(state.rotationPausedByUser));
+        DOM.btnGlobePause.setAttribute('aria-label', state.rotationPausedByUser
+          ? 'Riprendi la rotazione del globo' : 'Metti in pausa la rotazione del globo');
+        DOM.btnGlobePause.textContent = state.rotationPausedByUser ? '▶' : '❚❚';
+        setAutoRotate(!state.rotationPausedByUser && !state.selectedTrip);
+      });
+    }
+    window.addEventListener('hashchange', () => {
+      if (state.suppressHashChange) return;
+      const trip = tripFromHash();
+      if (trip) {
+        openGallery(trip, { fromHash: true });
+      } else if (DOM.galleryView.classList.contains('active')) {
+        closeGallery({ fromHash: true });
+      }
+    });
+
     // Keyboard Navigation
     window.addEventListener('keydown', (e) => {
       if (DOM.lightbox.classList.contains('active')) {
@@ -618,6 +726,8 @@
         if (e.key === 'ArrowLeft') prevPhoto();
       } else if (DOM.galleryView.classList.contains('active')) {
         if (e.key === 'Escape') closeGallery();
+      } else if (DOM.destinationsPanel && DOM.destinationsPanel.classList.contains('active')) {
+        if (e.key === 'Escape') toggleDestinations(false);
       } else if (state.selectedTrip) {
         if (e.key === 'Escape') closeTripCard();
       }
