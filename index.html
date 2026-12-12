@@ -13,14 +13,14 @@
   <meta property="og:description" content="18 destinazioni, 14 paesi, 1.102 fotografie. Esplora il mondo attraverso gli occhi di Fabrizio Lorenzetti.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lorfabphotos.com/">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/uzbekistan/_LFB3718-HDR.jpg">
-  <meta property="og:image:alt" content="Cupole turchesi in Uzbekistan, fotografia di Fabrizio Lorenzetti">
+  <meta property="og:image" content="https://lorfabphotos.com/hero/petra.jpg">
+  <meta property="og:image:alt" content="Il Tesoro di Petra in Giordania, fotografia di Fabrizio Lorenzetti">
   <meta property="og:locale" content="it_IT">
   <meta property="og:site_name" content="LORFAB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="LORFAB — Fotografia di viaggio e architettura">
   <meta name="twitter:description" content="18 destinazioni, 14 paesi, 1.102 fotografie di viaggio e architettura di Fabrizio Lorenzetti.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/uzbekistan/_LFB3718-HDR.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/hero/petra.jpg">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -76,8 +76,9 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="hero/petra.jpg" fetchpriority="high">
   
   <!-- Globe.gl WebGL Library (Open Source, MIT) -->
   <script src="https://unpkg.com/globe.gl@2.32.1/dist/globe.gl.min.js"></script>
@@ -105,9 +106,85 @@
     </nav>
   </header>
 
+  <!-- Hero fotografica: le icone dell'archivio, poi il globo -->
+  <section class="hero" id="hero" aria-label="Fotografie iconiche di Fabrizio Lorenzetti">
+    <div class="hero-slides" aria-hidden="false">
+      <figure class="hero-slide is-active">
+        <img src="hero/petra.jpg" alt="Il Tesoro di Petra, facciata scolpita nella roccia rosa, Giordania" fetchpriority="high" decoding="async">
+        <figcaption><a href="giordania.html">Petra · Giordania</a></figcaption>
+      </figure>
+      <figure class="hero-slide">
+        <img src="hero/samarcanda.jpg" alt="La piazza del Registan a Samarcanda con le sue madrase, Uzbekistan" loading="lazy" decoding="async">
+        <figcaption><a href="uzbekistan.html">Registan, Samarcanda · Uzbekistan</a></figcaption>
+      </figure>
+      <figure class="hero-slide">
+        <img src="hero/istanbul.jpg" alt="Cupole e minareti di Istanbul sotto un cielo azzurro, Turchia" loading="lazy" decoding="async">
+        <figcaption><a href="istanbul.html">Istanbul · Turchia</a></figcaption>
+      </figure>
+      <figure class="hero-slide">
+        <img src="hero/atene.jpg" alt="Il Partenone sull'Acropoli di Atene sotto nuvole drammatiche, Grecia" loading="lazy" decoding="async">
+        <figcaption><a href="atene.html">Partenone, Atene · Grecia</a></figcaption>
+      </figure>
+      <figure class="hero-slide">
+        <img src="hero/siviglia.jpg" alt="Ponte e canale di Piazza di Spagna a Siviglia, Spagna" loading="lazy" decoding="async">
+        <figcaption><a href="siviglia.html">Piazza di Spagna, Siviglia · Spagna</a></figcaption>
+      </figure>
+    </div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-content">
+      <h1 class="hero-signature">Fabrizio Lorenzetti</h1>
+      <p class="hero-sub">Fotografia di viaggio e architettura · 18 destinazioni, 14 paesi, 1.102 fotografie</p>
+      <a class="hero-cta" href="#globe-view">Esplora il mondo <span aria-hidden="true">↓</span></a>
+    </div>
+    <a class="hero-scroll" href="#globe-view" aria-label="Scorri al mappamondo"><span></span></a>
+  </section>
+
+  <!-- Tre tipologie di luoghi: sezioni immersive a tutto schermo -->
+  <div class="tipologie">
+    <section class="tipologia tipologia--icone" id="sez-icone" aria-label="Le icone">
+      <div class="luoghi luoghi--icone">
+        <figure class="luogo"><a href="giordania.html"><img src="hero/petra.jpg" alt="Il Tesoro di Petra, facciata scolpita nella roccia rosa, Giordania" loading="lazy" decoding="async"><figcaption><span class="luogo-num">01</span><strong>Petra</strong><span class="luogo-sub">Giordania</span></figcaption></a></figure>
+        <figure class="luogo"><a href="uzbekistan.html"><img src="hero/samarcanda.jpg" alt="La piazza del Registan a Samarcanda con le sue madrase, Uzbekistan" loading="lazy" decoding="async"><figcaption><span class="luogo-num">02</span><strong>Samarcanda</strong><span class="luogo-sub">Uzbekistan</span></figcaption></a></figure>
+        <figure class="luogo"><a href="istanbul.html"><img src="hero/istanbul.jpg" alt="Cupole e minareti di Istanbul sotto un cielo azzurro, Turchia" loading="lazy" decoding="async"><figcaption><span class="luogo-num">03</span><strong>Istanbul</strong><span class="luogo-sub">Turchia</span></figcaption></a></figure>
+        <figure class="luogo"><a href="atene.html"><img src="hero/atene.jpg" alt="Il Partenone sull'Acropoli di Atene sotto nuvole drammatiche, Grecia" loading="lazy" decoding="async"><figcaption><span class="luogo-num">04</span><strong>Atene</strong><span class="luogo-sub">Grecia</span></figcaption></a></figure>
+        <figure class="luogo"><a href="siviglia.html"><img src="hero/siviglia.jpg" alt="Ponte e canale di Piazza di Spagna a Siviglia, Spagna" loading="lazy" decoding="async"><figcaption><span class="luogo-num">05</span><strong>Siviglia</strong><span class="luogo-sub">Spagna</span></figcaption></a></figure>
+      </div>
+      <header class="tipologia-head">
+        <span class="tipologia-kicker">Capitolo 01</span>
+        <h2>Le icone</h2>
+        <p>I luoghi che tutti sognano di vedere, raccontati da vicino: da Petra al Registan.</p>
+      </header>
+    </section>
+    <section class="tipologia tipologia--memoria" id="sez-memoria" aria-label="Luoghi della memoria">
+      <div class="luoghi luoghi--memoria">
+        <figure class="luogo"><a href="sarajevo-srebrenica.html"><img src="hero/srebrenica.jpg" alt="Le lapidi bianche del memoriale di Srebrenica, Bosnia ed Erzegovina" loading="lazy" decoding="async"><figcaption><span class="luogo-num">01</span><strong>Srebrenica</strong><span class="luogo-sub">Bosnia ed Erzegovina</span></figcaption></a></figure>
+        <figure class="luogo"><a href="berlino.html"><img src="hero/berlino-memoriale.jpg" style="object-position:0% center" alt="I blocchi di cemento del Memoriale dell'Olocausto a Berlino visti dal basso" loading="lazy" decoding="async"><figcaption><span class="luogo-num">02</span><strong>Berlino</strong><span class="luogo-sub">Memoriale dell'Olocausto</span></figcaption></a></figure>
+        <figure class="luogo"><a href="cracovia.html"><img src="hero/auschwitz.jpg" alt="Il cancello di Auschwitz con la scritta Arbeit macht frei, in bianco e nero" loading="lazy" decoding="async"><figcaption><span class="luogo-num">03</span><strong>Auschwitz</strong><span class="luogo-sub">Polonia</span></figcaption></a></figure>
+        <figure class="luogo"><a href="cracovia.html"><img src="hero/birkenau.jpg" alt="I binari di Birkenau che entrano nel campo, in bianco e nero" loading="lazy" decoding="async"><figcaption><span class="luogo-num">04</span><strong>Birkenau</strong><span class="luogo-sub">Polonia</span></figcaption></a></figure>
+      </div>
+      <header class="tipologia-head">
+        <span class="tipologia-kicker">Capitolo 02</span>
+        <h2>Luoghi della memoria</h2>
+        <p>Dove la storia pesa ancora: memoriali, muri e silenzi che chiedono di essere guardati.</p>
+      </header>
+    </section>
+    <section class="tipologia tipologia--decadentismo" id="sez-decadentismo" aria-label="Decadentismo">
+      <div class="luoghi luoghi--decadentismo">
+        <figure class="luogo"><a href="uzbekistan.html"><img src="hero/tashkent.jpg" alt="La facciata brutalista dell'Hotel Uzbekistan a Tashkent, in bianco e nero" loading="lazy" decoding="async"><figcaption><span class="luogo-num">01</span><strong>Tashkent</strong><span class="luogo-sub">Uzbekistan</span></figcaption></a></figure>
+        <figure class="luogo"><a href="yerevan.html"><img src="hero/yerevan.jpg" alt="Facciata di un palazzo sovietico con balconi decadenti a Yerevan, Armenia" loading="lazy" decoding="async"><figcaption><span class="luogo-num">02</span><strong>Yerevan</strong><span class="luogo-sub">Armenia</span></figcaption></a></figure>
+        <figure class="luogo"><a href="pristina.html"><img src="hero/pristina.jpg" alt="La Biblioteca Nazionale brutalista di Pristina, Kosovo" loading="lazy" decoding="async"><figcaption><span class="luogo-num">03</span><strong>Pristina</strong><span class="luogo-sub">Kosovo</span></figcaption></a></figure>
+      </div>
+      <header class="tipologia-head">
+        <span class="tipologia-kicker">Capitolo 03</span>
+        <h2>Decadentismo</h2>
+        <p>Cemento e brutalismo tra Tashkent, Yerevan e Pristina: la bellezza ruvida di un mondo scomparso.</p>
+      </header>
+    </section>
+  </div>
+
   <!-- 3D WebGL Globe Container -->
   <main id="globe-view">
-    <h1 class="sr-only">LORFAB — archivio fotografico di viaggio e architettura di Fabrizio Lorenzetti: 18 destinazioni, 14 paesi, 1.102 fotografie</h1>
+    <h2 class="sr-only">LORFAB — archivio fotografico di viaggio e architettura di Fabrizio Lorenzetti: 18 destinazioni, 14 paesi, 1.102 fotografie</h2>
     <div id="globe-container"></div>
     
     <!-- Controls Hint Overlay (Fades out on interaction) -->
@@ -175,6 +252,7 @@
         <polyline points="12 5 19 12 12 19"></polyline>
       </svg>
     </button>
+    <a class="maps-link maps-link--card" id="card-maps-link" href="#" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a>
   </aside>
 
   <!-- Fullscreen Dynamic Editorial Gallery -->
@@ -193,6 +271,7 @@
       </div>
       <div class="gallery-header-meta">
         <span class="gallery-count-badge" id="gallery-count-badge">0 FOTOGRAFIE</span>
+        <a class="maps-link maps-link--gallery" id="gallery-maps-link" href="#" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a>
       </div>
     </div>
 
@@ -225,6 +304,7 @@
     <div class="lightbox-stage" id="lightbox-stage">
       <img class="lightbox-image" id="lightbox-image" src="" alt="Fotografia di viaggio di Fabrizio Lorenzetti" />
       <div class="lightbox-caption" id="lightbox-caption"></div>
+      <a class="maps-link maps-link--lightbox" id="lightbox-maps-link" href="#" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Luogo su Maps</span></a>
     </div>
 
     <button class="lightbox-btn lightbox-next" id="lightbox-next" aria-label="Fotografia successiva">
@@ -239,5 +319,25 @@
 
   <!-- Main JavaScript Application -->
   <script src="script.js"></script>
+  <script>
+    // Slideshow hero: dissolvenza lenta, fermo con prefers-reduced-motion
+    (function () {
+      var slides = document.querySelectorAll('.hero-slide');
+      if (slides.length < 2) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var i = 0, timer = null;
+      function next() {
+        slides[i].classList.remove('is-active');
+        i = (i + 1) % slides.length;
+        slides[i].classList.add('is-active');
+      }
+      function start() { if (!timer) timer = setInterval(next, 6000); }
+      function stop() { clearInterval(timer); timer = null; }
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) stop(); else start();
+      });
+      start();
+    })();
+  </script>
 </body>
 </html>
