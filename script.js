@@ -179,7 +179,14 @@
     DOM.destinationsPanel.classList.toggle('active', open);
     DOM.destinationsPanel.setAttribute('aria-hidden', String(!open));
     if (DOM.btnDestinations) DOM.btnDestinations.setAttribute('aria-expanded', String(open));
-    if (open) setAutoRotate(false);
+    if (open) {
+      setAutoRotate(false);
+      // Copertine caricate solo alla prima apertura del pannello (lazy)
+      DOM.destinationsPanel.querySelectorAll('img[data-src]').forEach(img => {
+        img.src = img.getAttribute('data-src');
+        img.removeAttribute('data-src');
+      });
+    }
   }
 
   // --- Initialize Application ---
