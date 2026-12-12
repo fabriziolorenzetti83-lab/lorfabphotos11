@@ -55,7 +55,8 @@
   const GLOBE_VIEWS = {
     mondo:  { lat: 30,   lng: 24, alt: 2.35 },
     europa: { lat: 43.5, lng: 11, alt: 1.08 },
-    asia:   { lat: 34,   lng: 53, alt: 1.45 }
+    asia:   { lat: 34,   lng: 53, alt: 1.45 },
+    africa: { lat: -8,   lng: 38, alt: 1.5 }
   };
 
   // Rotte sottili tra destinazioni (archi decorativi, discreti)
