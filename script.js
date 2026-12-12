@@ -21,6 +21,51 @@
     suppressHashChange: false
   };
 
+  // --- Layout etichette: offset orizzontale (dx, px) e altezza stem per
+  // destinazione, per separare i cluster che si sovrappongono (Spagna,
+  // Europa centrale, Balcani). Le nuove destinazioni senza voce qui
+  // usano dx 0 e lo stem_height di viaggi.json. ---
+  const LABEL_LAYOUT = {
+    // Spagna: Siviglia a sinistra in alto, Malaga centrale bassa,
+    // Granada a destra in alto, Lanzarote isolata a sud-ovest
+    siviglia:  { dx: -52, stem: 68 },
+    malaga:    { dx: -10, stem: 26 },
+    granada:   { dx: 48,  stem: 56 },
+    lanzarote: { dx: -36, stem: 34 },
+    // Europa centrale/occidentale
+    londra:    { dx: -34, stem: 48 },
+    berlino:   { dx: 14,  stem: 68 },
+    praga:     { dx: -46, stem: 30 },
+    cracovia:  { dx: 50,  stem: 46 },
+    // Balcani e Mediterraneo orientale
+    'sarajevo-srebrenica': { dx: -54, stem: 70 },
+    pristina:  { dx: 38,  stem: 30 },
+    corfu:     { dx: -44, stem: 28 },
+    atene:     { dx: 42,  stem: 50 },
+    istanbul:  { dx: 54,  stem: 66 },
+    // Caucaso, Medio Oriente, Asia, Africa
+    yerevan:   { dx: 46,  stem: 48 },
+    giordania: { dx: 34,  stem: 32 },
+    uzbekistan:{ dx: 0,   stem: 40 },
+    oman:      { dx: 30,  stem: 30 },
+    nosybe:    { dx: 34,  stem: 32 }
+  };
+
+  // Viste rapide (fly-to)
+  const GLOBE_VIEWS = {
+    mondo:  { lat: 30,   lng: 24, alt: 2.35 },
+    europa: { lat: 43.5, lng: 11, alt: 1.08 },
+    asia:   { lat: 34,   lng: 53, alt: 1.45 }
+  };
+
+  // Rotte sottili tra destinazioni (archi decorativi, discreti)
+  const ROUTE_PAIRS = [
+    ['londra', 'berlino'], ['berlino', 'cracovia'], ['cracovia', 'sarajevo-srebrenica'],
+    ['lanzarote', 'siviglia'], ['granada', 'istanbul'], ['atene', 'istanbul'],
+    ['istanbul', 'yerevan'], ['yerevan', 'uzbekistan'], ['giordania', 'oman'],
+    ['oman', 'nosybe'], ['londra', 'siviglia']
+  ];
+
   // --- DOM Elements ---
   const DOM = {
     body: document.body,
@@ -64,6 +109,7 @@
     btnDestinations: document.getElementById('btn-destinations'),
     destinationsClose: document.getElementById('destinations-close'),
     btnGlobePause: document.getElementById('btn-globe-pause'),
+    globeViews: document.getElementById('globe-views'),
 
     // Toast
     toastContainer: document.getElementById('toast-container')
@@ -219,6 +265,63 @@
     }
   }
 
+  function buildRouteArcs(markerData) {
+    const byId = {};
+    markerData.forEach(d => { byId[d.id] = d; });
+    return ROUTE_PAIRS
+      .filter(([a, b]) => byId[a] && byId[b])
+      .map(([a, b]) => ({
+        startLat: byId[a].lat, startLng: byId[a].lng,
+        endLat: byId[b].lat, endLng: byId[b].lng
+      }));
+  }
+
+  // Decluttering in base allo zoom: da lontano etichette più piccole e
+  // offset amplificati (più separazione), da vicino etichette piene e
+  // offset ridotti (i punti si allontanano da soli). Nome+bandiera
+  // restano sempre visibili. Il livello è un data-attribute sul
+  // contenitore, lo stile è in CSS (--label-scale, --dx-mult).
+  function updateZoomTier() {
+    if (!state.globeInstance || !DOM.globeContainer) return;
+    const alt = state.globeInstance.pointOfView().altitude;
+    const tier = alt > 1.85 ? 'far' : (alt > 1.2 ? 'mid' : 'near');
+    if (DOM.globeContainer.dataset.zoomTier !== tier) {
+      DOM.globeContainer.dataset.zoomTier = tier;
+    }
+  }
+
+  function flyToView(name) {
+    const view = GLOBE_VIEWS[name];
+    if (!view || !state.globeInstance) return;
+    closeTripCard();
+    if (state.autoRotateTimeout) clearTimeout(state.autoRotateTimeout);
+    state.globeInstance.controls().autoRotate = false;
+    state.globeInstance.pointOfView(
+      { lat: view.lat, lng: view.lng, altitude: view.alt }, 1500);
+    if (DOM.globeViews) {
+      DOM.globeViews.querySelectorAll('button[data-view]').forEach(btn => {
+        const active = btn.getAttribute('data-view') === name;
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-pressed', String(active));
+      });
+    }
+    // Riprende la rotazione lenta dopo la transizione, se l'utente
+    // non l'ha messa in pausa e non ha selezionato un luogo.
+    state.autoRotateTimeout = setTimeout(() => {
+      if (!state.selectedTrip && !DOM.galleryView.classList.contains('active')) {
+        setAutoRotate(true);
+      }
+    }, 7000);
+  }
+
+  function clearActiveView() {
+    if (!DOM.globeViews) return;
+    DOM.globeViews.querySelectorAll('button[data-view]').forEach(btn => {
+      btn.classList.remove('active');
+      btn.setAttribute('aria-pressed', 'false');
+    });
+  }
+
   // --- 3D WebGL Globe Initialization (Globe.gl / Three.js) ---
   function initGlobe() {
     if (!DOM.globeContainer) return;
@@ -243,16 +346,29 @@
     state.globeInstance = Globe()(DOM.globeContainer)
       .globeImageUrl(EARTH_DARK_TEXTURE)
       .bumpImageUrl(EARTH_BUMP_TEXTURE)
-      .backgroundColor('#0a0a0a')
+      .backgroundColor('rgba(0, 0, 0, 0)')
       .showAtmosphere(true)
-      .atmosphereColor('#ffffff')
-      .atmosphereAltitude(0.12)
+      .atmosphereColor('#a8c4e4')
+      .atmosphereAltitude(0.18)
       // Custom HTML Marker Layer
       .htmlElementsData(markerData)
       .htmlLat(d => d.lat)
       .htmlLng(d => d.lng)
       .htmlAltitude(0.015)
       .htmlElement(d => createMarkerElement(d))
+      // Archi/rotte sottili tra destinazioni (decorativi, molto discreti)
+      .arcsData(buildRouteArcs(markerData))
+      .arcStartLat(d => d.startLat)
+      .arcStartLng(d => d.startLng)
+      .arcEndLat(d => d.endLat)
+      .arcEndLng(d => d.endLng)
+      .arcColor(() => ['rgba(255,255,255,0.02)', 'rgba(255,255,255,0.22)', 'rgba(255,255,255,0.02)'])
+      .arcAltitudeAutoScale(0.28)
+      .arcStroke(0.35)
+      .arcDashLength(0.45)
+      .arcDashGap(1.4)
+      .arcDashInitialGap(() => Math.random() * 2)
+      .arcDashAnimateTime(window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 12000)
       // Rings for glowing pulsing beacon with click handler
       .ringsData(markerData)
       .ringLat(d => d.lat)
@@ -282,7 +398,7 @@
     controls.autoRotate = !state.rotationPausedByUser;
     controls.autoRotateSpeed = 0.4;
     controls.minDistance = 150;
-    controls.maxDistance = 600;
+    controls.maxDistance = 460;
 
     // Focus camera initially over Europe / Mediterranean
     state.globeInstance.pointOfView({ lat: 42.0, lng: 30.0, altitude: 2.2 }, 1000);
@@ -290,6 +406,7 @@
     // Setup Auto-Rotation Pause/Resume on User Interaction
     const handleUserInteractionStart = () => {
       controls.autoRotate = false;
+      clearActiveView();
       state.isUserInteracting = true;
       if (DOM.globeHint) DOM.globeHint.classList.add('hidden');
       if (state.autoRotateTimeout) clearTimeout(state.autoRotateTimeout);
@@ -308,6 +425,8 @@
 
     controls.addEventListener('start', handleUserInteractionStart);
     controls.addEventListener('end', handleUserInteractionEnd);
+    controls.addEventListener('change', updateZoomTier);
+    updateZoomTier();
 
     // Click on empty globe closes open cards (with debounce protection against marker clicks)
     state.globeInstance.onGlobeClick(() => {
@@ -328,9 +447,12 @@
   // --- Create Custom Marker DOM Element ---
   function createMarkerElement(tripData) {
     const marker = document.createElement('div');
-    const stemHeight = typeof tripData.stem_height === 'number' ? tripData.stem_height : 28;
+    const layout = LABEL_LAYOUT[tripData.id] || {};
+    const stemHeight = typeof layout.stem === 'number' ? layout.stem
+      : (typeof tripData.stem_height === 'number' ? tripData.stem_height : 28);
     marker.className = 'globe-marker-node';
     marker.style.setProperty('--stem-height', `${stemHeight}px`);
+    marker.style.setProperty('--label-dx', `${layout.dx || 0}px`);
     marker.setAttribute('data-id', tripData.id);
     marker.setAttribute('role', 'button');
     marker.setAttribute('tabindex', '0');
@@ -397,13 +519,16 @@
   function selectTrip(trip) {
     state.selectedTrip = trip;
     state.lastMarkerClickTime = Date.now();
+    clearActiveView();
+    DOM.body.classList.add('trip-selected');
 
-    // Fly camera smoothly to the selected coordinates
+    // Centra e zooma dolcemente sulla destinazione, poi la scheda
     if (state.globeInstance) {
+      if (state.autoRotateTimeout) clearTimeout(state.autoRotateTimeout);
       state.globeInstance.controls().autoRotate = false;
       state.globeInstance.pointOfView(
-        { lat: trip.lat, lng: trip.lng, altitude: 1.5 },
-        1200
+        { lat: trip.lat, lng: trip.lng, altitude: 1.12 },
+        1400
       );
     }
 
@@ -456,6 +581,7 @@
   // --- Close Trip Card ---
   function closeTripCard() {
     state.selectedTrip = null;
+    DOM.body.classList.remove('trip-selected');
     DOM.tripCard.classList.remove('active');
     DOM.tripCard.setAttribute('aria-hidden', 'true');
 
@@ -694,8 +820,13 @@
         link.addEventListener('click', (e) => {
           e.preventDefault();
           const trip = state.viaggi.find(v => v.id === link.getAttribute('data-destination'));
-          if (trip) openGallery(trip);
+          if (trip) { toggleDestinations(false); selectTrip(trip); }
         });
+      });
+    }
+    if (DOM.globeViews) {
+      DOM.globeViews.querySelectorAll('button[data-view]').forEach(btn => {
+        btn.addEventListener('click', () => flyToView(btn.getAttribute('data-view')));
       });
     }
     if (DOM.btnGlobePause) {
