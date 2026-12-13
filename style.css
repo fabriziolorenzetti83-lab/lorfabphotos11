@@ -1982,3 +1982,14 @@ body.plb-open{overflow:hidden}
 .lodi-vuota p{margin:0 auto;color:#a49d90;font-size:14.5px;line-height:1.65;max-width:52ch}
 .lodi-vuota code{color:#d8b36a;font-size:.92em}
 .lodi-home{scroll-margin-top:96px}
+
+/* ===== Lodi sul mappamondo (casa) v19 ===== */
+.marker-stemma{width:13px;height:18px;object-fit:contain;flex-shrink:0;display:inline-block;filter:drop-shadow(0 1px 3px rgba(0,0,0,.65))}
+.globe-marker-casa .marker-label{border-color:rgba(255,213,79,.55);background:rgba(24,18,8,.94)}
+.globe-marker-casa .marker-core{background:#ffd54f;box-shadow:0 0 10px rgba(255,213,79,.95),0 0 22px rgba(255,213,79,.45)}
+.globe-marker-casa .marker-ring{border-color:rgba(255,213,79,.75)}
+.card-stemma{width:18px;height:25px;object-fit:contain;border-radius:0;box-shadow:none}
+.destination-card-casa{border-color:rgba(255,213,79,.38)}
+.destination-stemma{width:20px;height:27px;object-fit:contain;border-radius:0;outline:none;filter:drop-shadow(0 1px 5px rgba(0,0,0,.65))}
+@media (max-width:640px){.marker-stemma{width:10px;height:14px}.globe-marker-node.selected .marker-stemma{width:12px;height:16px}}
+@media (max-width:768px){.destination-stemma{width:16px;height:22px}}

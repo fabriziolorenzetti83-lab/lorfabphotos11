@@ -9,6 +9,7 @@
   // --- State Management ---
   const state = {
     viaggi: [],
+    places: [],
     manifest: {},
     selectedTrip: null,
     activeGalleryPhotos: [],
@@ -48,8 +49,51 @@
     giordania: { dx: 34,  stem: 32 },
     uzbekistan:{ dx: 0,   stem: 40 },
     oman:      { dx: 30,  stem: 30 },
-    nosybe:    { dx: 34,  stem: 32 }
+    nosybe:    { dx: 34,  stem: 32 },
+    // Lodi (casa): etichetta spostata a destra e più in alto per non
+    // coprire il cluster europeo; lo stemma la distingue dai viaggi.
+    lodi:      { dx: 58,  stem: 82 }
   };
+
+  // Lodi non è una destinazione di viaggio e non sta in viaggi.json:
+  // è casa. Il mappamondo la mostra comunque, con stemma cittadino,
+  // senza farla entrare nei conteggi (18 destinazioni / 14 paesi).
+  // Copertina e numero foto arrivano da manifest.json quando lo
+  // strumento lo rigenera; prima di allora li legge dalla scheda
+  // statica in mondo.html (data-cover / data-photo-count).
+  const LODI_CASA = {
+    id: 'lodi',
+    titolo: 'Lodi',
+    label: 'LODI · CASA',
+    paese: 'Italia',
+    codice_paese: 'it',
+    casa: true,
+    href: 'lodi.html',
+    icona: 'assets/stemma-lodi.png',
+    lat: 45.3099,
+    lng: 9.5009,
+    anno: 'CASA',
+    sottotitolo: 'La città in cui vivo, fotografata quando tutti dormono',
+    storia: 'Viaggio in tutto il mondo, ma è qui che torno. Lodi non è una destinazione: è casa, la città che attraverso ogni giorno e che fotografo soprattutto di notte, tra luce, geometrie e strade vuote.'
+  };
+
+  function lodiPlace() {
+    const photos = state.manifest.lodi || [];
+    const card = document.querySelector('a[data-destination="lodi"]');
+    const fallbackCover = card ? (card.getAttribute('data-cover') || '') : '';
+    const fallbackCount = card
+      ? parseInt(card.getAttribute('data-photo-count') || '0', 10) : 0;
+    return {
+      ...LODI_CASA,
+      photoCount: photos.length || fallbackCount || 0,
+      coverPhoto: photos[0] || fallbackCover || LODI_CASA.icona
+    };
+  }
+
+  function refreshPlaces() {
+    state.places = [...state.viaggi, lodiPlace()];
+    return state.places;
+  }
 
   // Viste rapide (fly-to)
   const GLOBE_VIEWS = {
@@ -168,6 +212,12 @@
   }
 
   function tripMeta(trip) {
+    if (trip.casa) {
+      return {
+        title: 'Lodi — la città in cui vivo | LORFAB',
+        description: 'Fotografie di Lodi di Fabrizio Lorenzetti: la città in cui vive, fotografata soprattutto di notte. Non una destinazione di viaggio: casa.'
+      };
+    }
     const photos = state.manifest[trip.id] || [];
     return {
       title: `Fotografie di ${trip.titolo} (${trip.paese || ''}) — LORFAB | Fabrizio Lorenzetti`,
@@ -184,7 +234,7 @@
 
   function tripFromHash() {
     const id = decodeURIComponent(window.location.hash.replace('#', '')).trim();
-    return state.viaggi.find(v => v.id === id) || null;
+    return state.places.find(v => v.id === id) || null;
   }
 
   function openFromHash() {
@@ -241,6 +291,7 @@
 
       state.viaggi = await resViaggi.json();
       state.manifest = await resManifest.json();
+      refreshPlaces();
     } catch (err) {
       console.warn('Avviso: impossibile caricare i dati via fetch (possibile visualizzazione da file:// locale):', err);
       showToast('Modalità fallback attiva. Per la migliore esperienza, esegui tramite server web.');
@@ -280,6 +331,7 @@
         bosnia: ["viaggi/bosnia/001.jpg", "viaggi/bosnia/002.jpg"],
         armenia: ["viaggi/armenia/001.jpg"]
       };
+      refreshPlaces();
     }
   }
 
@@ -364,14 +416,14 @@
     const EARTH_BUMP_TEXTURE = 'https://unpkg.com/three-globe/example/img/earth-topology.png';
 
     // Prepare HTML Elements Data for custom typographic and glowing markers
-    const markerData = state.viaggi
+    const markerData = state.places
       .filter(trip => typeof trip.lat === 'number' && typeof trip.lng === 'number')
       .map(trip => {
         const photos = state.manifest[trip.id] || [];
         return {
           ...trip,
-          photoCount: photos.length,
-          coverPhoto: photos[0] || ''
+          photoCount: photos.length || trip.photoCount || 0,
+          coverPhoto: photos[0] || trip.coverPhoto || ''
         };
       });
 
@@ -483,17 +535,21 @@
     const layout = LABEL_LAYOUT[tripData.id] || {};
     const stemHeight = typeof layout.stem === 'number' ? layout.stem
       : (typeof tripData.stem_height === 'number' ? tripData.stem_height : 28);
-    marker.className = 'globe-marker-node';
+    marker.className = 'globe-marker-node' + (tripData.casa ? ' globe-marker-casa' : '');
     marker.style.setProperty('--stem-height', `${stemHeight}px`);
     marker.style.setProperty('--label-dx', `${layout.dx || 0}px`);
     marker.setAttribute('data-id', tripData.id);
     marker.setAttribute('role', 'button');
     marker.setAttribute('tabindex', '0');
-    marker.setAttribute('aria-label', `Seleziona viaggio in ${tripData.titolo} (${tripData.paese || ''})`);
+    marker.setAttribute('aria-label', tripData.casa
+      ? 'Seleziona Lodi, la città in cui vive Fabrizio (casa)'
+      : `Seleziona viaggio in ${tripData.titolo} (${tripData.paese || ''})`);
 
-    const flagHtml = tripData.codice_paese 
-      ? `<img src="flags/${tripData.codice_paese.toLowerCase()}.png" class="marker-flag" alt="Bandiera ${tripData.paese || ''}" loading="lazy" />` 
-      : '';
+    const flagHtml = tripData.casa
+      ? `<img src="${tripData.icona}" class="marker-stemma" alt="Stemma cittadino di Lodi" loading="lazy" />`
+      : (tripData.codice_paese
+        ? `<img src="flags/${tripData.codice_paese.toLowerCase()}.png" class="marker-flag" alt="Bandiera ${tripData.paese || ''}" loading="lazy" />`
+        : '');
 
     const labelText = tripData.label || tripData.titolo.toUpperCase();
 
@@ -574,18 +630,21 @@
       }
     });
 
-    // Read photo data from manifest
+    // Read photo data from manifest (Lodi: fallback dalla scheda statica)
     const photos = state.manifest[trip.id] || [];
-    const photoCountText = `${photos.length} FOTOGRAFIE`;
-    const coverPhoto = photos[0] || '';
+    const photoCount = photos.length || trip.photoCount || 0;
+    const photoCountText = `${photoCount} FOTOGRAFIE`;
+    const coverPhoto = photos[0] || trip.coverPhoto || '';
 
     // Summary story for the preview card
     const summaryStory = trip.storia || (Array.isArray(trip.articolo) ? trip.articolo[0] : trip.articolo) || '';
 
-    // Country Flag
-    const flagHtml = trip.codice_paese 
-      ? `<img src="flags/${trip.codice_paese.toLowerCase()}.png" class="card-flag" alt="${trip.paese || ''}" />` 
-      : '';
+    // Country Flag (per Lodi, casa, lo stemma cittadino)
+    const flagHtml = trip.casa
+      ? `<img src="${trip.icona}" class="card-flag card-stemma" alt="Stemma cittadino di Lodi" />`
+      : (trip.codice_paese
+        ? `<img src="flags/${trip.codice_paese.toLowerCase()}.png" class="card-flag" alt="${trip.paese || ''}" />`
+        : '');
 
     // Populate Info Card
     DOM.cardTitle.innerHTML = `${flagHtml}${trip.titolo}`;
@@ -593,6 +652,10 @@
     DOM.cardYear.textContent = trip.anno ? trip.anno : 'ARCHIVIO';
     DOM.cardCount.textContent = photoCountText;
     DOM.cardStory.textContent = summaryStory;
+    if (DOM.btnOpenGallery) {
+      const label = DOM.btnOpenGallery.querySelector('span');
+      if (label) label.textContent = trip.casa ? 'APRI LA SEZIONE LODI' : 'VEDI FOTOGRAFIE';
+    }
     setMapsLink(DOM.cardMapsLink, trip, 'Apri su Google Maps');
 
     if (coverPhoto) {
@@ -640,6 +703,13 @@
   // --- Open Editorial Gallery ---
   function openGallery(trip, options = {}) {
     if (!trip) return;
+
+    // Lodi ha la sua pagina dedicata: dal mappamondo si va lì,
+    // non nella galleria dinamica dei viaggi.
+    if (trip.casa) {
+      window.location.href = trip.href || 'lodi.html';
+      return;
+    }
 
     closeTripCard();
     state.selectedTrip = trip;
@@ -855,7 +925,7 @@
       DOM.destinationsPanel.querySelectorAll('a[data-destination]').forEach(link => {
         link.addEventListener('click', (e) => {
           e.preventDefault();
-          const trip = state.viaggi.find(v => v.id === link.getAttribute('data-destination'));
+          const trip = state.places.find(v => v.id === link.getAttribute('data-destination'));
           if (trip) { toggleDestinations(false); selectTrip(trip); }
         });
       });

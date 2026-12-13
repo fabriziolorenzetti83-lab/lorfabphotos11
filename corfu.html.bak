@@ -105,7 +105,7 @@
     <h1 class="static-title">Corfù</h1>
     <p class="static-subtitle">Eredità veneziana, scogliere ioniche e la luce d&#x27;oro dell&#x27;Eptaneso</p>
     <p class="static-meta">60 fotografie · Fabrizio Lorenzetti</p>
-    <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=39.6243%2C19.9217" target="_blank" rel="noopener" aria-label="Apri Corfù su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
+    <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Corf%C3%B9%2C%20Grecia" target="_blank" rel="noopener" aria-label="Apri Corfù su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
     <img class="static-hero" src="viaggi/corfu/_LFB4298-HDR.jpg" alt="Fotografia di Corfù, Grecia, 2026" loading="eager" decoding="async">
     <section class="static-story">
       <p>Un itinerario fotografico nell&#x27;isola dello Ionio: la densità urbana e fortificata della Old Town veneziana, le coste scolpite di Paleokastritsa e i riflessi radenti sul mare.</p>
@@ -201,10 +201,14 @@
         <li><a href="oman.html">Oman <span>Oman · 2019</span></a></li>
         <li><a href="granada.html">Granada <span>Spagna · 2018</span></a></li>
         <li><a href="nosybe.html">Nosy Be <span>Madagascar · 2018</span></a></li>
+        <li><a href="brescia.html">Brescia <span>Italia · 2022</span></a></li>
+        <li><a href="crespi.html">Crespi <span>Italia · 2024</span></a></li>
+        <li><a href="pizzighettone.html">Pizzighettone <span>Italia · 2023</span></a></li>
       </ul>
     </section>
     <footer class="static-footer">
       <a href="index.html">← Torna alla home</a>
+      <a href="mondo.html">Mappamondo</a>
       <a href="bio.html">Chi sono</a>
       <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener">Instagram @lorfab_photos</a>
     </footer>

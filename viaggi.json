@@ -239,7 +239,7 @@
       "Orizzonte e Profilo del Monte Ararat",
       "Piazza della Repubblica & Monumenti Sovietici"
     ]
-  },  
+  },
   {
     "id": "lanzarote",
     "titolo": "Lanzarote",
@@ -248,8 +248,8 @@
     "paese": "Spagna",
     "codice_paese": "es",
     "stem_height": 24,
-    "lat": 29.0350,
-    "lng": -13.6330,
+    "lat": 29.035,
+    "lng": -13.633,
     "anno": 2025,
     "storia": "Un'esplorazione visiva tra la materia lavica del Timanfaya, i contrasti cromatici della Geria e l'integrazione armonica tra architettura e natura firmata da César Manrique.",
     "articolo": [
@@ -344,8 +344,8 @@
     "paese": "Germania",
     "codice_paese": "de",
     "stem_height": 20,
-    "lat": 52.5200,
-    "lng": 13.4050,
+    "lat": 52.52,
+    "lng": 13.405,
     "anno": 2022,
     "storia": "Una metropoli segnata dalle cicatrici del Novecento: il neoclassicismo dell'Isola dei Musei, le geometrie del modernismo tedesco e gli ampi vuoti urbani lungo il corso della Sprea.",
     "articolo": [
@@ -368,7 +368,7 @@
     "paese": "Oman",
     "codice_paese": "om",
     "stem_height": 20,
-    "lat": 23.5880,
+    "lat": 23.588,
     "lng": 58.3829,
     "anno": 2019,
     "storia": "Crocevia millenario tra deserto e oceano: i forti in fango essiccato dell'entroterra, la sobrietà bianca dell'architettura islamica contemporanea e i paesaggi aridi dei monti Hajar.",
@@ -430,6 +430,100 @@
       "Lingua di Sabbia di Nosy Iranja",
       "Foresta Primaria di Lokobe",
       "Luce Equatoriale & Orizzonti dell'Oceano Indiano"
+    ]
+  },
+  {
+    "id": "brescia",
+    "titolo": "Brescia",
+    "label": "BRESCIA",
+    "sottotitolo": "Tra le tracce antiche e le geometrie di Brescia",
+    "paese": "Italia",
+    "codice_paese": "it",
+    "stem_height": 20,
+    "lat": 45.7796,
+    "lng": 10.4259,
+    "anno": 2022,
+    "storia": "Bresciaʃːa/ , localmente , Brèsa o Bressa in dialetto bresciano, pronuncia /ˈbrɛsa/, localmente o ) è un comune italiano di 202 000 abitanti, capoluogo dell'omonima provincia in Lombardia. La lettura fotografica di Brescia passa per le tracce antiche incastonate nella città di oggi, cercando geometrie, luce e dettagli che raccontano il luogo.",
+    "articolo": [
+      "È il secondo centro più popoloso della regione dopo Milano. Antica città le cui origini risalgono a oltre 3 200 anni fa, Brescia possiede un cospicuo patrimonio artistico e architettonico: i suoi monumenti d'epoca romana e longobarda sono stati dichiarati dall'UNESCO Patrimonio dell'umanità.",
+      "La lettura fotografica di Brescia passa per le tracce antiche incastonate nella città di oggi, cercando geometrie, luce e dettagli che raccontano il luogo.",
+      "Le immagini raccolte in questa pagina compongono un ritratto di Brescia e del suo contesto in Italia: non una cartolina, ma una sequenza di dettagli, prospettive e luce."
+    ],
+    "peculiarita": [
+      "Tracce antiche e archeologia",
+      "Brescia, Lombardia, Italia",
+      "Geometrie urbane e dettagli",
+      "Luce e prospettive"
+    ]
+  },
+  {
+    "id": "crespi",
+    "titolo": "Crespi",
+    "label": "CRESPI",
+    "sottotitolo": "Geometrie, luce e storia a Crespi",
+    "paese": "Italia",
+    "codice_paese": "it",
+    "stem_height": 20,
+    "lat": 45.5963,
+    "lng": 9.5357,
+    "anno": 2024,
+    "storia": "Crespi d'Adda è una frazione del comune italiano di Capriate San Gervasio, in provincia di Bergamo, che in passato faceva parte del comune di Canonica d'Adda, al quale apparteneva in quanto a sud del Fosso bergamasco. La lettura fotografica di Crespi cerca geometrie, luce e dettagli: facciate, prospettive e tracce di storia.",
+    "articolo": [
+      "Crespi d'Adda è una frazione del comune italiano di Capriate San Gervasio, in provincia di Bergamo, che in passato faceva parte del comune di Canonica d'Adda, al quale apparteneva in quanto a sud del Fosso bergamasco. Consiste in un villaggio operaio per ospitare le maestranze operanti nel settore tessile cotoniero, sorto a opera di Cristoforo Benigno Crespi a partire dal 1877 e passato poi nelle mani del figlio Silvio.",
+      "La lettura fotografica di Crespi cerca geometrie, luce e dettagli: facciate, prospettive e tracce di storia.",
+      "Le immagini raccolte in questa pagina compongono un ritratto di Crespi e del suo contesto in Italia: non una cartolina, ma una sequenza di dettagli, prospettive e luce."
+    ],
+    "peculiarita": [
+      "Crespi, Lombardia, Italia",
+      "Geometrie urbane e dettagli",
+      "Luce e prospettive"
+    ]
+  },
+  {
+    "id": "pizzighettone",
+    "titolo": "Pizzighettone",
+    "label": "PIZZIGHETTONE",
+    "sottotitolo": "Geometrie, luce e storia a Pizzighettone",
+    "paese": "Italia",
+    "codice_paese": "it",
+    "stem_height": 20,
+    "lat": 45.1913,
+    "lng": 9.802,
+    "anno": 2023,
+    "storia": "Pizzighettone (Pisighitòn in dialetto pizzighettonese) è un comune italiano di 6 217 abitanti della provincia di Cremona in Lombardia. La lettura fotografica di Pizzighettone cerca geometrie, luce e dettagli: facciate, prospettive e tracce di storia.",
+    "articolo": [
+      "Pizzighettone (Pisighitòn in dialetto pizzighettonese) è un comune italiano di 6 217 abitanti della provincia di Cremona in Lombardia.",
+      "La lettura fotografica di Pizzighettone cerca geometrie, luce e dettagli: facciate, prospettive e tracce di storia.",
+      "Le immagini raccolte in questa pagina compongono un ritratto di Pizzighettone e del suo contesto in Italia: non una cartolina, ma una sequenza di dettagli, prospettive e luce."
+    ],
+    "peculiarita": [
+      "Pizzighettone, Lombardia, Italia",
+      "Geometrie urbane e dettagli",
+      "Luce e prospettive"
+    ]
+  },
+  {
+    "id": "milano",
+    "titolo": "Milano",
+    "label": "MILANO",
+    "sottotitolo": "Tra la luce sul mare e le tracce antiche",
+    "paese": "Italia",
+    "codice_paese": "it",
+    "stem_height": 20,
+    "lat": 45.4642,
+    "lng": 9.1896,
+    "anno": 2022,
+    "storia": "Milano è un comune italiano di 1 364 144 abitanti, capoluogo della regione Lombardia e dell'omonima città metropolitana. La lettura fotografica di Milano passa per la luce radente sul mare e le geometrie del porto, cercando geometrie, luce e dettagli che raccontano il luogo.",
+    "articolo": [
+      "Centro di una delle più popolose aree metropolitane d'Europa, è il secondo comune più popoloso d'Italia, dopo Roma. Il mito vuole che sia stata fondata intorno al 590 a.C. da una tribù celtica facente parte del gruppo degli Insubri e appartenente alla cultura di Golasecca.",
+      "La lettura fotografica di Milano passa per la luce radente sul mare e le geometrie del porto, cercando geometrie, luce e dettagli che raccontano il luogo.",
+      "Le immagini raccolte in questa pagina compongono un ritratto di Milano e del suo contesto in Italia: non una cartolina, ma una sequenza di dettagli, prospettive e luce."
+    ],
+    "peculiarita": [
+      "Porto e orizzonti marini",
+      "Tracce antiche e archeologia",
+      "Milano, Lombardia, Italia",
+      "Geometrie urbane e dettagli"
     ]
   }
 ]

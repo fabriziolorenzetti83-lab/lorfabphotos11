@@ -189,10 +189,14 @@
         <li><a href="oman.html">Oman <span>Oman · 2019</span></a></li>
         <li><a href="granada.html">Granada <span>Spagna · 2018</span></a></li>
         <li><a href="nosybe.html">Nosy Be <span>Madagascar · 2018</span></a></li>
+        <li><a href="brescia.html">Brescia <span>Italia · 2022</span></a></li>
+        <li><a href="crespi.html">Crespi <span>Italia · 2024</span></a></li>
+        <li><a href="pizzighettone.html">Pizzighettone <span>Italia · 2023</span></a></li>
       </ul>
     </section>
     <footer class="static-footer">
       <a href="index.html">← Torna alla home</a>
+      <a href="mondo.html">Mappamondo</a>
       <a href="bio.html">Chi sono</a>
       <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener">Instagram @lorfab_photos</a>
     </footer>

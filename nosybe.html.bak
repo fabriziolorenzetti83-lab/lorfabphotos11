@@ -105,7 +105,7 @@
     <h1 class="static-title">Nosy Be</h1>
     <p class="static-subtitle">Dalle distese di ylang-ylang ai profili vulcanici sull&#x27;Oceano Indiano</p>
     <p class="static-meta">21 fotografie · Fabrizio Lorenzetti</p>
-    <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=-13.3117%2C48.2592" target="_blank" rel="noopener" aria-label="Apri Nosy Be su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
+    <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Nosy%20Be%2C%20Madagascar" target="_blank" rel="noopener" aria-label="Apri Nosy Be su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
     <img class="static-hero" src="viaggi/nosybe/IMG_0101.jpg" alt="Fotografia di Nosy Be, Madagascar, 2018" loading="eager" decoding="async">
     <section class="static-story">
       <p>L&#x27;isola dei profumi nel canale del Mozambico: i laghi craterici dell&#x27;entroterra, le piantagioni tropicali e gli orizzonti liquidi incorniciati dalle sagome degli arcipelaghi circostanti.</p>
@@ -162,10 +162,14 @@
         <li><a href="berlino.html">Berlino <span>Germania · 2022</span></a></li>
         <li><a href="oman.html">Oman <span>Oman · 2019</span></a></li>
         <li><a href="granada.html">Granada <span>Spagna · 2018</span></a></li>
+        <li><a href="brescia.html">Brescia <span>Italia · 2022</span></a></li>
+        <li><a href="crespi.html">Crespi <span>Italia · 2024</span></a></li>
+        <li><a href="pizzighettone.html">Pizzighettone <span>Italia · 2023</span></a></li>
       </ul>
     </section>
     <footer class="static-footer">
       <a href="index.html">← Torna alla home</a>
+      <a href="mondo.html">Mappamondo</a>
       <a href="bio.html">Chi sono</a>
       <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener">Instagram @lorfab_photos</a>
     </footer>
