@@ -1,133 +1,165 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Home, mappamondo, bio e una pagina statica indicizzabile per ciascuna delle 22 destinazioni, più Lodi (casa). -->
+<!-- Home, mappamondo, bio e una pagina statica indicizzabile per ciascuna delle 23 destinazioni, più Lodi (casa). -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://lorfabphotos.com/</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/mondo.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/bio.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/lodi.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/atene.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/cracovia.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/giordania.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/istanbul.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/praga.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/pristina.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/sarajevo-srebrenica.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/siviglia.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/uzbekistan.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/yerevan.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/lanzarote.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/corfu.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/malaga.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/londra.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/berlino.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/oman.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/granada.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/nosybe.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/brescia.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/crespi.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/pizzighettone.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/milano.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/bozzola.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>

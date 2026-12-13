@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>LORFAB — Fotografia di viaggio e architettura | Fabrizio Lorenzetti</title>
-  <meta name="description" content="Archivio fotografico di Fabrizio Lorenzetti, fotografo di viaggio: 1.242 fotografie di architettura, città storiche e paesaggi in 22 destinazioni e 15 paesi, da esplorare per capitoli, destinazioni o sul mappamondo interattivo.">
+  <meta name="description" content="Archivio fotografico di Fabrizio Lorenzetti, fotografo di viaggio: 1.256 fotografie di architettura, città storiche e paesaggi in 23 destinazioni e 15 paesi, da esplorare per capitoli, destinazioni o sul mappamondo interattivo.">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Fabrizio Lorenzetti">
   <meta name="theme-color" content="#0a0a0a">
   <link rel="canonical" href="https://lorfabphotos.com/">
   <meta property="og:title" content="LORFAB — Fotografia di viaggio e architettura">
-  <meta property="og:description" content="22 destinazioni, 15 paesi, 1.242 fotografie. Esplora il mondo attraverso gli occhi di Fabrizio Lorenzetti.">
+  <meta property="og:description" content="23 destinazioni, 15 paesi, 1.256 fotografie. Esplora il mondo attraverso gli occhi di Fabrizio Lorenzetti.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lorfabphotos.com/">
   <meta property="og:image" content="https://lorfabphotos.com/hero/petra.jpg">
@@ -19,7 +19,7 @@
   <meta property="og:site_name" content="LORFAB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="LORFAB — Fotografia di viaggio e architettura">
-  <meta name="twitter:description" content="22 destinazioni, 15 paesi, 1.242 fotografie di viaggio e architettura di Fabrizio Lorenzetti.">
+  <meta name="twitter:description" content="23 destinazioni, 15 paesi, 1.256 fotografie di viaggio e architettura di Fabrizio Lorenzetti.">
   <meta name="twitter:image" content="https://lorfabphotos.com/hero/petra.jpg">
   <script type="application/ld+json">
   {
@@ -46,7 +46,7 @@
         "@type": "ImageGallery",
         "@id": "https://lorfabphotos.com/#archivio",
         "name": "Archivio fotografico LORFAB",
-        "description": "1.242 fotografie di viaggio e architettura in 22 destinazioni e 15 paesi.",
+        "description": "1.256 fotografie di viaggio e architettura in 23 destinazioni e 15 paesi.",
         "url": "https://lorfabphotos.com/",
         "inLanguage": "it-IT",
         "author": { "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti" },
@@ -73,6 +73,7 @@
         {"@type":"ImageGallery","name":"Fotografie di Crespi","url":"https://lorfabphotos.com/crespi.html"},
         {"@type":"ImageGallery","name":"Fotografie di Pizzighettone","url":"https://lorfabphotos.com/pizzighettone.html"},
         {"@type":"ImageGallery","name":"Fotografie di Milano","url":"https://lorfabphotos.com/milano.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Bozzola","url":"https://lorfabphotos.com/bozzola.html"},
         {"@type":"ImageGallery","name":"Fotografie di Lodi","url":"https://lorfabphotos.com/lodi.html"}
         ]
       }
@@ -105,13 +106,13 @@
 
   <section class="v7-hero" aria-label="I tre scatti più belli di Fabrizio Lorenzetti">
     <div class="v7-frames">
-      <figure class="v7-frame"><a href="giordania.html"><span class="v7-photo"><img src="hero/petra.jpg" alt="Il Tesoro di Petra, facciata scolpita nella roccia rosa, Giordania" fetchpriority="high"></span><figcaption><strong>Petra</strong><span>Giordania</span></figcaption></a></figure>
-      <figure class="v7-frame"><a href="uzbekistan.html"><span class="v7-photo"><img src="hero/samarcanda.jpg" alt="La piazza del Registan a Samarcanda, Uzbekistan" fetchpriority="high"></span><figcaption><strong>Samarcanda</strong><span>Uzbekistan</span></figcaption></a></figure>
-      <figure class="v7-frame"><a href="nosybe.html"><span class="v7-photo"><img src="hero/nosybe.jpg" alt="Lemure che mangia una banana aggrappato a un albero a Nosy Be, Madagascar" fetchpriority="high"></span><figcaption><strong>Nosy Be</strong><span>Madagascar</span></figcaption></a></figure>
+      <figure class="v7-frame"><a href="giordania.html"><span class="v7-photo"><img src="hero/petra.jpg" alt="Tesoro di Petra scavato nella roccia rosa, colpito da un raggio di luce nel canyon" fetchpriority="high"></span><figcaption><strong>Petra</strong><span>Giordania</span></figcaption></a></figure>
+      <figure class="v7-frame"><a href="uzbekistan.html"><span class="v7-photo"><img src="hero/samarcanda.jpg" alt="Piazza del Registan a Samarcanda con madrasse turchesi e visitatori al tramonto" fetchpriority="high"></span><figcaption><strong>Samarcanda</strong><span>Uzbekistan</span></figcaption></a></figure>
+      <figure class="v7-frame"><a href="nosybe.html"><span class="v7-photo"><img src="hero/nosybe.jpg" alt="Lemure aggrappato a un tronco a Nosy Be mentre mangia, tra foglie illuminate dal sole" fetchpriority="high"></span><figcaption><strong>Nosy Be</strong><span>Madagascar</span></figcaption></a></figure>
     </div>
     <div class="v7-hero-foot">
       <h1 class="hero-signature">Fabrizio Lorenzetti</h1>
-      <p>Fotografia di viaggio e architettura · 22 destinazioni, 15 paesi, 1.242 fotografie</p>
+      <p>Fotografia di viaggio e architettura · 23 destinazioni, 15 paesi, 1.256 fotografie</p>
     </div>
   </section>
 
@@ -119,28 +120,28 @@
     <section class="v7-cat" aria-label="Le icone">
       <header><h2>Le icone</h2><p>Una selezione dall'archivio.</p></header>
       <div class="v7-thumbs">
-        <figure><a href="giordania.html"><img src="hero/petra.jpg" alt="Petra, Giordania" loading="lazy"><figcaption>Petra</figcaption></a></figure>
-        <figure><a href="uzbekistan.html"><img src="hero/samarcanda.jpg" alt="Samarcanda, Uzbekistan" loading="lazy"><figcaption>Samarcanda</figcaption></a></figure>
-        <figure><a href="istanbul.html"><img src="hero/istanbul.jpg" alt="Istanbul, Turchia" loading="lazy"><figcaption>Istanbul</figcaption></a></figure>
-        <figure><a href="atene.html"><img src="hero/atene.jpg" alt="Atene, Grecia" loading="lazy"><figcaption>Atene</figcaption></a></figure>
-        <figure><a href="siviglia.html"><img src="hero/siviglia.jpg" alt="Siviglia, Spagna" loading="lazy"><figcaption>Siviglia</figcaption></a></figure>
+        <figure><a href="giordania.html"><img src="hero/petra.jpg" alt="Tesoro di Petra scavato nella roccia rosa, colpito da un raggio di luce nel canyon" loading="lazy"><figcaption>Petra</figcaption></a></figure>
+        <figure><a href="uzbekistan.html"><img src="hero/samarcanda.jpg" alt="Piazza del Registan a Samarcanda con madrasse turchesi e visitatori al tramonto" loading="lazy"><figcaption>Samarcanda</figcaption></a></figure>
+        <figure><a href="istanbul.html"><img src="hero/istanbul.jpg" alt="Grande moschea ottomana a Istanbul con cupola e due minareti sotto un cielo azzurro" loading="lazy"><figcaption>Istanbul</figcaption></a></figure>
+        <figure><a href="atene.html"><img src="hero/atene.jpg" alt="Partenone sull&#x27;Acropoli di Atene, con le colonne dorate sotto un cielo carico di nuvole" loading="lazy"><figcaption>Atene</figcaption></a></figure>
+        <figure><a href="siviglia.html"><img src="hero/siviglia.jpg" alt="Ponte decorato sul canale di Plaza de España a Siviglia sotto un cielo azzurro intenso" loading="lazy"><figcaption>Siviglia</figcaption></a></figure>
       </div>
     </section>
     <section class="v7-cat" aria-label="Luoghi della memoria">
       <header><h2>Luoghi della memoria</h2><p>Una selezione dall'archivio.</p></header>
       <div class="v7-thumbs v7-thumbs--bw">
-        <figure><a href="sarajevo-srebrenica.html"><img src="hero/srebrenica.jpg" alt="Srebrenica" loading="lazy"><figcaption>Srebrenica</figcaption></a></figure>
-        <figure><a href="berlino.html"><img src="hero/berlino-memoriale.jpg" alt="Berlino, Memoriale dell'Olocausto" loading="lazy"><figcaption>Berlino</figcaption></a></figure>
-        <figure><a href="cracovia.html"><img src="hero/auschwitz.jpg" alt="Auschwitz" loading="lazy"><figcaption>Auschwitz</figcaption></a></figure>
-        <figure><a href="cracovia.html"><img src="hero/birkenau.jpg" alt="Birkenau" loading="lazy"><figcaption>Birkenau</figcaption></a></figure>
+        <figure><a href="sarajevo-srebrenica.html"><img src="hero/srebrenica.jpg" alt="Lapidi bianche allineate sulla collina del memoriale di Srebrenica, in bianco e nero" loading="lazy"><figcaption>Srebrenica</figcaption></a></figure>
+        <figure><a href="berlino.html"><img src="hero/berlino-memoriale.jpg" alt="Stele scure del Memoriale dell&#x27;Olocausto a Berlino viste dal basso contro il cielo nuvoloso" loading="lazy"><figcaption>Berlino</figcaption></a></figure>
+        <figure><a href="cracovia.html"><img src="hero/auschwitz.jpg" alt="Cancello di Auschwitz con la scritta Arbeit macht frei, in bianco e nero sotto le nuvole" loading="lazy"><figcaption>Auschwitz</figcaption></a></figure>
+        <figure><a href="cracovia.html"><img src="hero/birkenau.jpg" alt="Binari che conducono all&#x27;ingresso di Birkenau in bianco e nero, sotto un cielo nuvoloso" loading="lazy"><figcaption>Birkenau</figcaption></a></figure>
       </div>
     </section>
     <section class="v7-cat" aria-label="Decadentismo">
       <header><h2>Decadentismo</h2><p>Cemento e brutalismo. Una selezione dall'archivio.</p></header>
       <div class="v7-thumbs">
-        <figure><a href="uzbekistan.html"><img src="hero/tashkent.jpg" alt="Tashkent, Uzbekistan" loading="lazy"><figcaption>Tashkent</figcaption></a></figure>
-        <figure><a href="yerevan.html"><img src="hero/yerevan.jpg" alt="Yerevan, Armenia" loading="lazy"><figcaption>Yerevan</figcaption></a></figure>
-        <figure><a href="pristina.html"><img src="hero/pristina.jpg" alt="Pristina, Kosovo" loading="lazy"><figcaption>Pristina</figcaption></a></figure>
+        <figure><a href="uzbekistan.html"><img src="hero/tashkent.jpg" alt="Hotel Uzbekistan a Tashkent in bianco e nero, con la facciata sovietica a griglia curva" loading="lazy"><figcaption>Tashkent</figcaption></a></figure>
+        <figure><a href="yerevan.html"><img src="hero/yerevan.jpg" alt="Facciata residenziale a Yerevan con balconi irregolari e pannelli colorati sotto il cielo blu" loading="lazy"><figcaption>Yerevan</figcaption></a></figure>
+        <figure><a href="pristina.html"><img src="hero/pristina.jpg" alt="Biblioteca Nazionale del Kosovo a Pristina, con cupole e griglie metalliche sotto le nuvole" loading="lazy"><figcaption>Pristina</figcaption></a></figure>
       </div>
     </section>
 
@@ -154,9 +155,9 @@
     </section>
 
     <section class="v7-flags" id="destinazioni" aria-label="Destinazioni">
-      <header><h2>Destinazioni</h2><p>22 destinazioni, 15 paesi, 1.242 fotografie. Tocca una città per aprire la galleria, o il globo in alto per il mappamondo.</p></header>
+      <header><h2>Destinazioni</h2><p>23 destinazioni, 15 paesi, 1.256 fotografie. Tocca una città per aprire la galleria, o il globo in alto per il mappamondo.</p></header>
       <ul class="destinations-list flags-gallery">
-        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/it.png" alt="Bandiera Italia nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Italia</span><span class="flag-links"><a href="lodi.html">Lodi</a><a href="brescia.html">Brescia</a><a href="crespi.html">Crespi</a><a href="pizzighettone.html">Pizzighettone</a><a href="milano.html">Milano</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/it.png" alt="Bandiera Italia nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Italia</span><span class="flag-links"><a href="lodi.html">Lodi</a><a href="brescia.html">Brescia</a><a href="crespi.html">Crespi</a><a href="pizzighettone.html">Pizzighettone</a><a href="milano.html">Milano</a><a href="bozzola.html">Bozzola</a></span></li>
         <li class="flag-card"><span class="flag-frame"><img src="flags-forma/es.png" alt="Bandiera Spagna nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Spagna</span><span class="flag-links"><a href="siviglia.html">Siviglia</a><a href="malaga.html">Malaga</a><a href="granada.html">Granada</a><a href="lanzarote.html">Lanzarote</a></span></li>
         <li class="flag-card"><span class="flag-frame"><img src="flags-forma/gr.png" alt="Bandiera Grecia nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Grecia</span><span class="flag-links"><a href="atene.html">Atene</a><a href="corfu.html">Corfù</a></span></li>
         <li class="flag-card"><span class="flag-frame"><img src="flags-forma/jo.png" alt="Bandiera Giordania nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Giordania</span><span class="flag-links"><a href="giordania.html">Petra e Giordania</a></span></li>
@@ -181,7 +182,7 @@
       <a href="mondo.html">Mappamondo</a><a href="#destinazioni">Destinazioni</a><a href="lodi.html">Lodi</a><a href="bio.html">Bio</a>
       <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener">Instagram</a>
     </nav>
-    <span class="footer-stat">22 DESTINAZIONI · 1.242 FOTO</span>
+    <span class="footer-stat">23 DESTINAZIONI · 1.256 FOTO</span>
   </footer>
 </body>
 </html>
