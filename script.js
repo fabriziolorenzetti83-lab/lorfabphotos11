@@ -19,7 +19,9 @@
     isUserInteracting: false,
     lastMarkerClickTime: 0,
     rotationPausedByUser: false,
-    suppressHashChange: false
+    suppressHashChange: false,
+    clustersExpanded: false,
+    openCluster: null
   };
 
   // --- Layout etichette: offset orizzontale (dx, px) e altezza stem per
@@ -63,7 +65,8 @@
     // SARAJEVO/PRISTINA; nella vista ITALIA ravvicinata (override
     // `italia`, applicato da updateZoomTier) tornano nel ventaglio.
     lodi:          { dx: 70,   stem: 8, italia: { dx: 48,  stem: 42 } },
-    pizzighettone: { dx: 190,  stem: 52, italia: { dx: 148, stem: 8 } }
+    pizzighettone: { dx: 190,  stem: 52, italia: { dx: 148, stem: 8 } },
+    bozzola:       { dx: -98,  stem: 12, italia: { dx: -98, stem: 12 } }
   };
 
   // Lodi non è una destinazione di viaggio e non sta in viaggi.json:
@@ -105,6 +108,160 @@
   function refreshPlaces() {
     state.places = [...state.viaggi, lodiPlace()];
     return state.places;
+  }
+
+  // --- Pin cluster per stato (v24) ---
+  // Quando i luoghi dello stesso stato sono più di due, sul globo
+  // compare un solo pin con il nome dello stato e il conteggio
+  // (Italia: Lodi, Brescia, Crespi, Pizzighettone, Milano, Bozzola;
+  // Spagna: Siviglia, Lanzarote, Malaga, Granada). Toccarlo apre
+  // l'elenco delle città; zoomando molto (vista ITALIA o zoom
+  // manuale ravvicinato) i pin singoli tornano, declutterati.
+  const CLUSTER_MIN = 3;
+  const CLUSTER_EXPAND_ALT = 0.9;
+
+  function median(values) {
+    const sorted = [...values].sort((a, b) => a - b);
+    const mid = Math.floor(sorted.length / 2);
+    return sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
+  }
+
+  // Oggetti marker stabili tra un refresh e l'altro: Globe.gl
+  // riusa gli elementi HTML esistenti invece di duplicarli quando
+  // si passa da pin cluster a pin singoli e viceversa.
+  const enrichedCache = new Map();
+  function enrichPlace(trip) {
+    if (!enrichedCache.has(trip.id)) {
+      const photos = state.manifest[trip.id] || [];
+      enrichedCache.set(trip.id, {
+        ...trip,
+        photoCount: photos.length || trip.photoCount || 0,
+        coverPhoto: photos[0] || trip.coverPhoto || ''
+      });
+    }
+    return enrichedCache.get(trip.id);
+  }
+
+  let clustersCache = null;
+  function buildClusters() {
+    if (clustersCache) return clustersCache;
+    const byCountry = new Map();
+    state.places
+      .filter(t => typeof t.lat === 'number' && typeof t.lng === 'number' && t.paese)
+      .forEach(t => {
+        if (!byCountry.has(t.paese)) byCountry.set(t.paese, []);
+        byCountry.get(t.paese).push(t);
+      });
+    const clusters = [];
+    byCountry.forEach((places, paese) => {
+      if (places.length < CLUSTER_MIN) return;
+      const ordered = [...places].sort((a, b) => (b.casa ? 1 : 0) - (a.casa ? 1 : 0));
+      clusters.push({
+        cluster: true,
+        id: `cluster-${(ordered[0].codice_paese || paese).toLowerCase()}`,
+        titolo: paese,
+        paese,
+        codice_paese: ordered[0].codice_paese,
+        places: ordered.map(enrichPlace),
+        lat: median(ordered.map(p => p.lat)),
+        lng: median(ordered.map(p => p.lng))
+      });
+    });
+    clustersCache = clusters;
+    return clusters;
+  }
+
+  function clusteredPlaceIds() {
+    const ids = new Set();
+    buildClusters().forEach(c => c.places.forEach(p => ids.add(p.id)));
+    return ids;
+  }
+
+  // Tutti i marker HTML (singoli + cluster) restano sempre nel DOM:
+  // è il CSS, in base a data-clusters sul contenitore, a mostrare
+  // gli uni o gli altri. Cambiare htmlElementsData a ogni zoom
+  // lasciava elementi orfani duplicati sul globo.
+  function allMarkerData() {
+    const singles = state.places
+      .filter(t => typeof t.lat === 'number' && typeof t.lng === 'number')
+      .map(enrichPlace);
+    return [...singles, ...buildClusters()];
+  }
+
+  function visibleMarkerData() {
+    const clusteredIds = clusteredPlaceIds();
+    return allMarkerData().filter(d => state.clustersExpanded
+      ? !d.cluster
+      : (d.cluster || !clusteredIds.has(d.id)));
+  }
+
+  function refreshMarkerLayer() {
+    if (DOM.globeContainer) {
+      DOM.globeContainer.dataset.clusters =
+        state.clustersExpanded ? 'expanded' : 'clustered';
+    }
+    if (!state.globeInstance) return;
+    const data = visibleMarkerData();
+    state.globeInstance.ringsData(data).pointsData(data);
+  }
+
+  function openClusterPanel(cluster) {
+    state.openCluster = cluster;
+    state.lastMarkerClickTime = Date.now();
+    closeTripCard();
+    if (state.globeInstance) {
+      if (state.autoRotateTimeout) clearTimeout(state.autoRotateTimeout);
+      state.globeInstance.controls().autoRotate = false;
+      state.globeInstance.pointOfView(
+        { lat: cluster.lat, lng: cluster.lng, altitude: 1.05 }, 1200);
+    }
+    document.querySelectorAll('.globe-marker-node').forEach(node => {
+      node.classList.toggle('selected', node.getAttribute('data-id') === cluster.id);
+    });
+    if (!DOM.clusterPanel) return;
+    const code = (cluster.codice_paese || '').toLowerCase();
+    DOM.clusterTitle.innerHTML =
+      (code ? `<img src="flags-forma/${code}.png" class="cluster-flag-forma" alt="Bandiera ${cluster.paese} nella forma del paese" />` : '')
+      + cluster.paese;
+    const totalPhotos = cluster.places.reduce((sum, p) => sum + (p.photoCount || 0), 0);
+    DOM.clusterSubtitle.textContent =
+      `${cluster.places.length} luoghi · ${totalPhotos} fotografie — tocca una città`;
+    DOM.clusterList.innerHTML = cluster.places.map(place => {
+      const meta = place.casa
+        ? `Casa · ${place.photoCount} foto`
+        : `${place.anno || ''} · ${place.photoCount} foto`;
+      const badge = place.casa
+        ? '<img class="cluster-place-stemma" src="assets/stemma-lodi.png" alt="Stemma di Lodi" width="20" height="27" loading="lazy" decoding="async" />'
+        : (code ? `<img class="cluster-place-flag" src="flags/${code}.png" alt="" loading="lazy" decoding="async" />` : '');
+      return `<li><button type="button" class="cluster-place" data-place="${place.id}" aria-label="Apri la scheda di ${place.titolo}">`
+        + `<span class="cluster-place-thumb">${place.coverPhoto ? `<img src="${encodeURI(place.coverPhoto)}" alt="" loading="lazy" decoding="async" />` : ''}${badge}</span>`
+        + `<span class="cluster-place-info"><span class="cluster-place-name">${place.casa ? 'Lodi · casa' : place.titolo}</span>`
+        + `<span class="cluster-place-meta">${meta}</span></span>`
+        + '<span class="cluster-place-chevron" aria-hidden="true">›</span></button></li>';
+    }).join('');
+    DOM.clusterList.querySelectorAll('button[data-place]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const place = cluster.places.find(p => p.id === btn.getAttribute('data-place'));
+        closeClusterPanel();
+        if (place) selectTrip(place);
+      });
+    });
+    DOM.clusterPanel.classList.add('active');
+    DOM.clusterPanel.setAttribute('aria-hidden', 'false');
+    if (DOM.statusLabel) {
+      DOM.statusLabel.textContent = `${cluster.paese.toUpperCase()}: ${cluster.places.length} LUOGHI`;
+    }
+  }
+
+  function closeClusterPanel() {
+    state.openCluster = null;
+    if (DOM.clusterPanel) {
+      DOM.clusterPanel.classList.remove('active');
+      DOM.clusterPanel.setAttribute('aria-hidden', 'true');
+    }
+    document.querySelectorAll('.globe-marker-node.cluster').forEach(node => {
+      node.classList.remove('selected');
+    });
   }
 
   // Viste rapide (fly-to)
@@ -166,6 +323,12 @@
     lightboxPrev: document.getElementById('lightbox-prev'),
     lightboxNext: document.getElementById('lightbox-next'),
 
+    clusterPanel: document.getElementById('cluster-panel'),
+    clusterTitle: document.getElementById('cluster-title'),
+    clusterSubtitle: document.getElementById('cluster-subtitle'),
+    clusterList: document.getElementById('cluster-list'),
+    clusterCloseBtn: document.getElementById('cluster-close-btn'),
+    clusterZoomBtn: document.getElementById('cluster-zoom-btn'),
     destinationsPanel: document.getElementById('destinations-panel'),
     btnDestinations: document.getElementById('btn-destinations'),
     destinationsClose: document.getElementById('destinations-close'),
@@ -383,6 +546,11 @@
     if (!state.globeInstance || !DOM.globeContainer) return;
     const alt = state.globeInstance.pointOfView().altitude;
     const tier = alt > 1.85 ? 'far' : (alt > 1.2 ? 'mid' : (alt > 0.9 ? 'near' : 'italia'));
+    const expanded = alt <= CLUSTER_EXPAND_ALT;
+    if (expanded !== state.clustersExpanded) {
+      state.clustersExpanded = expanded;
+      refreshMarkerLayer();
+    }
     if (DOM.globeContainer.dataset.zoomTier !== tier) {
       DOM.globeContainer.dataset.zoomTier = tier;
       // Offset per zoom: alcune etichette (cluster Italia) hanno una
@@ -403,6 +571,7 @@
     const view = GLOBE_VIEWS[name];
     if (!view || !state.globeInstance) return;
     closeTripCard();
+    closeClusterPanel();
     if (state.autoRotateTimeout) clearTimeout(state.autoRotateTimeout);
     state.globeInstance.controls().autoRotate = false;
     // Su telefono la vista Italia è più larga e centrata più a est,
@@ -445,16 +614,9 @@
     const EARTH_BUMP_TEXTURE = 'https://unpkg.com/three-globe/example/img/earth-topology.png';
 
     // Prepare HTML Elements Data for custom typographic and glowing markers
-    const markerData = state.places
-      .filter(trip => typeof trip.lat === 'number' && typeof trip.lng === 'number')
-      .map(trip => {
-        const photos = state.manifest[trip.id] || [];
-        return {
-          ...trip,
-          photoCount: photos.length || trip.photoCount || 0,
-          coverPhoto: photos[0] || trip.coverPhoto || ''
-        };
-      });
+    const markerData = allMarkerData();
+
+    DOM.globeContainer.dataset.clusters = 'clustered';
 
     // Create Globe.gl instance
     state.globeInstance = Globe()(DOM.globeContainer)
@@ -471,7 +633,7 @@
       .htmlAltitude(0.015)
       .htmlElement(d => createMarkerElement(d))
       // Archi/rotte sottili tra destinazioni (decorativi, molto discreti)
-      .arcsData(buildRouteArcs(markerData))
+      .arcsData(buildRouteArcs(state.places.filter(t => typeof t.lat === 'number')))
       .arcStartLat(d => d.startLat)
       .arcStartLng(d => d.startLng)
       .arcEndLat(d => d.endLat)
@@ -484,7 +646,7 @@
       .arcDashInitialGap(() => Math.random() * 2)
       .arcDashAnimateTime(window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 12000)
       // Rings for glowing pulsing beacon with click handler
-      .ringsData(markerData)
+      .ringsData(visibleMarkerData())
       .ringLat(d => d.lat)
       .ringLng(d => d.lng)
       .ringAltitude(0.01)
@@ -493,7 +655,7 @@
       .ringPropagationSpeed(1.2)
       .ringRepeatPeriod(2400)
       // 3D Raycasting hit-target layer around each marker
-      .pointsData(markerData)
+      .pointsData(visibleMarkerData())
       .pointLat(d => d.lat)
       .pointLng(d => d.lng)
       .pointAltitude(0.015)
@@ -502,7 +664,12 @@
       .onPointClick((d, event) => {
         if (event) event.stopPropagation?.();
         state.lastMarkerClickTime = Date.now();
-        selectTrip(d);
+        if (d.cluster) openClusterPanel(d);
+        else if (!state.clustersExpanded && clusteredPlaceIds().has(d.id)) {
+          const cluster = buildClusters().find(c =>
+            c.places.some(p => p.id === d.id));
+          if (cluster) openClusterPanel(cluster);
+        } else selectTrip(d);
       });
 
     // Initial camera position & controls configuration
@@ -546,6 +713,7 @@
     state.globeInstance.onGlobeClick(() => {
       if (Date.now() - state.lastMarkerClickTime < 600) return;
       closeTripCard();
+      closeClusterPanel();
     });
 
     // Handle Window Resize
@@ -567,15 +735,20 @@
     const isItalia = tripData.casa || (tripData.codice_paese || '').toLowerCase() === 'it';
     marker.className = 'globe-marker-node'
       + (tripData.casa ? ' globe-marker-casa' : '')
-      + (isItalia ? ' globe-marker-italia' : '');
+      + (tripData.cluster ? ' globe-marker-cluster cluster' : '')
+      + (!tripData.cluster && clusteredPlaceIds().has(tripData.id)
+        ? ' globe-marker-clustered' : '')
+      + (isItalia && !tripData.cluster ? ' globe-marker-italia' : '');
     marker.style.setProperty('--stem-height', `${stemHeight}px`);
     marker.style.setProperty('--label-dx', `${layout.dx || 0}px`);
     marker.setAttribute('data-id', tripData.id);
     marker.setAttribute('role', 'button');
     marker.setAttribute('tabindex', '0');
-    marker.setAttribute('aria-label', tripData.casa
-      ? 'Seleziona Lodi, la città in cui vive Fabrizio (casa)'
-      : `Seleziona viaggio in ${tripData.titolo} (${tripData.paese || ''})`);
+    marker.setAttribute('aria-label', tripData.cluster
+      ? `Apri l'elenco dei ${tripData.places.length} luoghi in ${tripData.paese}`
+      : (tripData.casa
+        ? 'Seleziona Lodi, la città in cui vive Fabrizio (casa)'
+        : `Seleziona viaggio in ${tripData.titolo} (${tripData.paese || ''})`));
 
     const flagHtml = tripData.casa
       ? `<img src="assets/stemma-lodi.png" class="marker-stemma" alt="Stemma di Lodi" width="16" height="22" loading="lazy" decoding="async" />`
@@ -583,12 +756,16 @@
         ? `<img src="flags/${tripData.codice_paese.toLowerCase()}.png" class="marker-flag" alt="Bandiera ${tripData.paese || ''}" loading="lazy" />`
         : '');
 
-    const labelText = tripData.label || tripData.titolo.toUpperCase();
+    const labelText = tripData.cluster
+      ? tripData.paese.toUpperCase()
+      : (tripData.label || tripData.titolo.toUpperCase());
+    const countHtml = tripData.cluster
+      ? `<span class="marker-count" aria-hidden="true">${tripData.places.length}</span>` : '';
 
     marker.innerHTML = `
       <div class="marker-label">
         ${flagHtml}
-        <span class="marker-label-text">${labelText}</span>
+        <span class="marker-label-text">${labelText}</span>${countHtml}
       </div>
       <div class="marker-stem"></div>
       <div class="marker-beacon">
@@ -616,7 +793,7 @@
         }
       }
       state.lastMarkerClickTime = Date.now();
-      selectTrip(tripData);
+      if (tripData.cluster) openClusterPanel(tripData); else selectTrip(tripData);
     };
 
     marker.addEventListener('click', handleTrigger);
@@ -638,6 +815,7 @@
 
   // --- Trip Selection & Fly-to Animation ---
   function selectTrip(trip) {
+    closeClusterPanel();
     state.selectedTrip = trip;
     state.lastMarkerClickTime = Date.now();
     clearActiveView();
@@ -655,12 +833,10 @@
     }
 
     // Highlight marker in DOM
+    const clusterId = `cluster-${(trip.codice_paese || '').toLowerCase()}`;
     document.querySelectorAll('.globe-marker-node').forEach(node => {
-      if (node.getAttribute('data-id') === trip.id) {
-        node.classList.add('selected');
-      } else {
-        node.classList.remove('selected');
-      }
+      const nodeId = node.getAttribute('data-id');
+      node.classList.toggle('selected', nodeId === trip.id || nodeId === clusterId);
     });
 
     // Read photo data from manifest (Lodi: fallback dalla scheda statica)
@@ -945,6 +1121,25 @@
     if (DOM.lightboxNext) DOM.lightboxNext.addEventListener('click', (e) => { e.stopPropagation(); nextPhoto(); });
     if (DOM.lightboxPrev) DOM.lightboxPrev.addEventListener('click', (e) => { e.stopPropagation(); prevPhoto(); });
 
+    if (DOM.clusterCloseBtn) {
+      DOM.clusterCloseBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        closeClusterPanel();
+      });
+    }
+    if (DOM.clusterZoomBtn) {
+      DOM.clusterZoomBtn.addEventListener('click', () => {
+        const cluster = state.openCluster;
+        closeClusterPanel();
+        if (cluster && state.globeInstance) {
+          if (state.autoRotateTimeout) clearTimeout(state.autoRotateTimeout);
+          state.globeInstance.controls().autoRotate = false;
+          state.globeInstance.pointOfView(
+            { lat: cluster.lat, lng: cluster.lng, altitude: 0.66 }, 1400);
+        }
+      });
+    }
+
     // Elenco destinazioni e pausa rotazione
     if (DOM.btnDestinations) {
       DOM.btnDestinations.addEventListener('click', () => {
@@ -996,6 +1191,8 @@
         if (e.key === 'ArrowLeft') prevPhoto();
       } else if (DOM.galleryView && DOM.galleryView.classList.contains('active')) {
         if (e.key === 'Escape') closeGallery();
+      } else if (DOM.clusterPanel && DOM.clusterPanel.classList.contains('active')) {
+        if (e.key === 'Escape') closeClusterPanel();
       } else if (DOM.destinationsPanel && DOM.destinationsPanel.classList.contains('active')) {
         if (e.key === 'Escape') toggleDestinations(false);
       } else if (state.selectedTrip) {

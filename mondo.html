@@ -120,7 +120,7 @@
     
     <!-- Controls Hint Overlay (Fades out on interaction) -->
     <div class="globe-hint" id="globe-hint">
-      <span>RUOTA IL MONDO E TOCCA UN LUOGO, O APRI L'ELENCO DESTINAZIONI</span>
+      <span>RUOTA IL MONDO E TOCCA UN LUOGO O UNO STATO, O APRI L'ELENCO DESTINAZIONI</span>
     </div>
       <nav class="globe-views" id="globe-views" aria-label="Viste rapide del globo">
         <button type="button" data-view="mondo" aria-pressed="false">MONDO</button>
@@ -191,6 +191,16 @@
       </svg>
     </button>
     <a class="maps-link maps-link--card" id="card-maps-link" href="#" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a>
+  </aside>
+
+  <!-- Pannello cluster per stato: pin unico quando i luoghi nello
+       stesso stato sono più di due, elenco città al click (v24) -->
+  <aside class="cluster-panel" id="cluster-panel" aria-hidden="true" aria-label="Elenco dei luoghi nello stato selezionato">
+    <button type="button" class="card-close-btn" id="cluster-close-btn" aria-label="Chiudi elenco luoghi">✕</button>
+    <h2 class="cluster-title" id="cluster-title">Italia</h2>
+    <p class="cluster-subtitle" id="cluster-subtitle"></p>
+    <ul class="cluster-list" id="cluster-list"></ul>
+    <button type="button" class="cluster-zoom-btn" id="cluster-zoom-btn">VEDI I PIN SUL GLOBO</button>
   </aside>
 
   <!-- Fullscreen Dynamic Editorial Gallery -->

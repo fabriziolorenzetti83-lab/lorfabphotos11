@@ -2053,3 +2053,48 @@ body.plb-open{overflow:hidden}
 
 .globe-marker-node.selected .marker-stemma{width:18px;height:25px}
 @media (max-width:640px){.globe-marker-node.selected .marker-stemma{width:14px;height:19px}}
+
+/* ==========================================================================
+   PIN CLUSTER PER STATO v24 — più di due luoghi nello stesso stato:
+   un solo pin con nome stato e conteggio, click = elenco città.
+   Zoom ravvicinato (vista ITALIA) = pin singoli declutterati.
+   ========================================================================== */
+.globe-marker-cluster{z-index:16}
+.globe-marker-cluster .marker-label{gap:7px;padding:5px 9px;border-color:rgba(255,255,255,.65);background:rgba(10,12,20,.95);font-size:11px}
+.globe-marker-cluster .marker-count{display:inline-flex;align-items:center;justify-content:center;min-width:19px;height:19px;padding:0 5px;border-radius:999px;background:#fff;color:#0a0a0a;font-size:11px;font-weight:800;letter-spacing:0}
+.globe-marker-cluster .marker-core{width:11px;height:11px}
+.globe-marker-cluster .marker-ring{border-width:2px}
+.cluster-panel{position:fixed;right:32px;bottom:32px;width:400px;max-width:calc(100vw - 64px);max-height:calc(100dvh - 120px);display:flex;flex-direction:column;background:var(--surface-glass);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px;z-index:55;box-shadow:0 20px 40px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.05);opacity:0;transform:translateY(20px) scale(.97);pointer-events:none;transition:opacity var(--transition-smooth),transform var(--transition-smooth)}
+.cluster-panel.active{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}
+.cluster-title{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-size:26px;font-weight:700;letter-spacing:.04em;line-height:1.15;padding-right:40px}
+.cluster-flag-forma{width:38px;height:26px;object-fit:contain;filter:drop-shadow(0 1px 4px rgba(0,0,0,.7))}
+.cluster-subtitle{font-size:13px;color:var(--text-secondary);margin:5px 0 16px}
+.cluster-list{list-style:none;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding-right:2px}
+.cluster-place{width:100%;display:flex;align-items:center;gap:12px;min-height:60px;padding:7px 10px 7px 7px;border:1px solid var(--border-subtle);border-radius:var(--radius-md);background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));color:var(--text-primary);font-family:inherit;text-align:left;cursor:pointer;transition:border-color var(--transition-fast),transform var(--transition-fast),background var(--transition-fast)}
+.cluster-place:hover,.cluster-place:focus-visible{border-color:rgba(255,255,255,.6);transform:translateY(-1px)}
+.cluster-place:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.cluster-place-thumb{position:relative;flex:0 0 72px;width:72px;height:48px;border-radius:8px;overflow:hidden;background:#171a22}
+.cluster-place-thumb>img:first-child{width:100%;height:100%;display:block;object-fit:cover}
+.cluster-place-flag{position:absolute;left:5px;bottom:5px;width:18px;height:12px;object-fit:cover;border-radius:2px;box-shadow:0 1px 5px rgba(0,0,0,.6);outline:1px solid rgba(255,255,255,.35)}
+.cluster-place-stemma{position:absolute;right:4px;bottom:3px;width:17px;height:23px;object-fit:contain;filter:drop-shadow(0 1px 4px rgba(0,0,0,.75))}
+.cluster-place-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.cluster-place-name{font-family:var(--font-display);font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cluster-place-meta{font-size:12px;color:var(--text-secondary)}
+.cluster-place-chevron{font-size:24px;line-height:1;color:var(--text-muted)}
+.cluster-zoom-btn{margin-top:14px;width:100%;min-height:46px;border:1px solid rgba(255,255,255,.4);border-radius:var(--radius-md);background:rgba(255,255,255,.07);color:var(--text-primary);font-family:inherit;font-size:12px;font-weight:700;letter-spacing:.12em;cursor:pointer}
+.cluster-zoom-btn:hover{background:rgba(255,255,255,.14)}
+@media (max-width:640px){
+  .globe-marker-cluster .marker-label{font-size:9.5px;padding:4px 7px;gap:5px}
+  .globe-marker-cluster .marker-count{min-width:17px;height:17px;font-size:10px}
+  .cluster-panel{left:12px;right:12px;bottom:12px;width:auto;max-width:none;max-height:72dvh;padding:18px 16px 16px}
+  .cluster-title{font-size:22px}
+  .cluster-place{min-height:64px}
+  .cluster-place-thumb{flex-basis:64px;width:64px;height:46px}
+  .globe-marker-italia[data-id="bozzola"]{--label-dx:-150px!important;--stem-height:18px!important}
+}
+#globe-container[data-clusters="clustered"] .globe-marker-clustered{display:none!important}
+#globe-container[data-clusters="expanded"] .globe-marker-cluster{display:none!important}
+@media (max-width:640px){
+  .globe-marker-italia[data-id="lodi"]{--label-dx:-95px!important;--stem-height:82px!important}
+  .globe-marker-italia[data-id="pizzighettone"]{--label-dx:185px!important;--stem-height:20px!important}
+}
