@@ -1237,6 +1237,7 @@ button {
 .destination-thumb{grid-area:thumb;position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#171a22}
 .destination-thumb>img:first-child{width:100%;height:100%;display:block;object-fit:cover;transition:transform .6s cubic-bezier(.16,1,.3,1)}
 .destination-thumb::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,rgba(5,6,10,.55));pointer-events:none}
+.destination-flag-forma{width:30px!important;height:19px!important;object-fit:contain!important;outline:none!important;border-radius:0!important;filter:drop-shadow(0 1px 4px rgba(0,0,0,.7))}
 .destination-flag{position:absolute;left:10px;bottom:10px;z-index:1;width:22px;height:15px;object-fit:cover;border-radius:2px;box-shadow:0 1px 6px rgba(0,0,0,.55);outline:1px solid rgba(255,255,255,.35)}
 .destination-info{grid-area:info;display:flex;flex-direction:column;gap:1px;padding:12px 6px 14px 14px;min-width:0}
 .destination-name{font-family:var(--font-display);font-size:16px;font-weight:700;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -1875,8 +1876,8 @@ html { scroll-behavior: smooth; }
 .v7-flags header h2{letter-spacing:.14em;text-transform:uppercase}
 .v7-flags header p{max-width:560px}
 .destinations-list.flags-gallery{
-  max-width:1120px;margin:0 auto;padding:0;list-style:none;
-  display:grid;grid-template-columns:repeat(7,1fr);
+  max-width:980px;margin:0 auto;padding:0;list-style:none;
+  display:grid;grid-template-columns:repeat(5,1fr);
   column-gap:clamp(14px,2.2vw,30px);row-gap:38px;align-items:start;
 }
 .flag-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:0}
@@ -1993,3 +1994,59 @@ body.plb-open{overflow:hidden}
 .destination-stemma{width:20px;height:27px;object-fit:contain;border-radius:0;outline:none;filter:drop-shadow(0 1px 5px rgba(0,0,0,.65))}
 @media (max-width:640px){.marker-stemma{width:10px;height:14px}.globe-marker-node.selected .marker-stemma{width:12px;height:16px}}
 @media (max-width:768px){.destination-stemma{width:16px;height:22px}}
+
+.marker-flag,.card-flag,.gallery-flag{object-fit:contain}
+
+/* ===== Cluster Italia sul mappamondo v23 =====
+   Lodi, Brescia, Crespi, Pizzighettone, Milano sono a pochi km:
+   etichette a ventaglio (offset in LABEL_LAYOUT, script.js) con stem
+   inclinati come linee guida. A differenza degli altri cluster, gli
+   offset italiani NON si riducono zoomando (--it-mult resta >= 1),
+   così le cinque etichette restano separate a ogni zoom; da lontano
+   si allargano di più. Vista rapida ITALIA ravvicinata (alt 0.66). */
+#globe-container{--it-mult:1.08}
+#globe-container[data-zoom-tier="far"]{--it-mult:1.28}
+#globe-container[data-zoom-tier="mid"]{--it-mult:1.14}
+#globe-container[data-zoom-tier="near"]{--it-mult:1.04}
+#globe-container[data-zoom-tier="italia"]{--label-scale:1.02;--dx-mult:.7;--it-mult:1}
+.globe-marker-italia{z-index:14}
+.globe-marker-italia .marker-label{
+  transform:translateX(calc(var(--label-dx,0px) * var(--it-mult,1))) scale(var(--label-scale,.92));
+}
+.globe-marker-italia:hover .marker-label,
+.globe-marker-italia.selected .marker-label{
+  transform:translateX(calc(var(--label-dx,0px) * var(--it-mult,1))) translateY(-2px) scale(calc(var(--label-scale,.92) * 1.12));
+}
+.globe-marker-italia .marker-stem{
+  height:calc(hypot(var(--stem-height,28px), calc(var(--label-dx,0px) * var(--it-mult,1))));
+  transform:rotate(atan2(calc(var(--label-dx,0px) * var(--it-mult,1)), var(--stem-height,28px)));
+  background:linear-gradient(180deg,rgba(255,255,255,.85) 0%,rgba(168,196,228,.35) 70%,rgba(168,196,228,.06) 100%);
+}
+/* Cinque viste rapide: su telefono pulsanti più compatti, senza uscire */
+.globe-views{flex-wrap:wrap;max-width:calc(100vw - 32px)}
+@media (max-width:640px){
+  .globe-views button{padding:10px 9px;font-size:9.5px;letter-spacing:.07em}
+  /* Ventaglio italiano proporzionalmente ridotto ma non schiacciato:
+     stem al 62% e offset al 40%, etichette leggibili e separate */
+  .globe-marker-italia{height:calc(var(--stem-height,28px)*0.62 + 34px)}
+  .globe-marker-italia .marker-label{
+    transform:translateX(calc(var(--label-dx,0px) * var(--it-mult,1) * 0.4)) scale(var(--label-scale,.92));
+  }
+  .globe-marker-italia:hover .marker-label,
+  .globe-marker-italia.selected .marker-label{
+    transform:translateX(calc(var(--label-dx,0px) * var(--it-mult,1) * 0.4)) translateY(-2px) scale(calc(var(--label-scale,.92) * 1.12));
+  }
+  .globe-marker-italia .marker-stem{
+    height:calc(hypot(calc(var(--stem-height,28px)*0.62), calc(var(--label-dx,0px) * var(--it-mult,1) * 0.4)));
+    transform:rotate(atan2(calc(var(--label-dx,0px) * var(--it-mult,1) * 0.4), calc(var(--stem-height,28px)*0.62)));
+  }
+}
+@media (max-width:640px){
+  /* Ventaglio italiano su telefono: offset dedicati per città
+     (il fattore 0.4 li riduce a schermo), sfalsati in verticale */
+  .globe-marker-italia[data-id="milano"]{--label-dx:-212px!important;--stem-height:90px!important}
+  .globe-marker-italia[data-id="crespi"]{--label-dx:-75px!important;--stem-height:130px!important}
+  .globe-marker-italia[data-id="brescia"]{--label-dx:125px!important;--stem-height:105px!important}
+  .globe-marker-italia[data-id="lodi"]{--label-dx:-50px!important;--stem-height:55px!important}
+  .globe-marker-italia[data-id="pizzighettone"]{--label-dx:150px!important;--stem-height:25px!important}
+}

@@ -39,7 +39,7 @@
     praga:     { dx: -46, stem: 30 },
     cracovia:  { dx: 50,  stem: 46 },
     // Balcani e Mediterraneo orientale
-    'sarajevo-srebrenica': { dx: -54, stem: 70 },
+    'sarajevo-srebrenica': { dx: -54, stem: 70, italia: { dx: -95, stem: 18 } },
     pristina:  { dx: 38,  stem: 30 },
     corfu:     { dx: -44, stem: 28 },
     atene:     { dx: 42,  stem: 50 },
@@ -50,13 +50,25 @@
     uzbekistan:{ dx: 0,   stem: 40 },
     oman:      { dx: 30,  stem: 30 },
     nosybe:    { dx: 34,  stem: 32 },
-    // Lodi (casa): etichetta spostata a destra e più in alto per non
-    // coprire il cluster europeo; lo stemma la distingue dai viaggi.
-    lodi:      { dx: 58,  stem: 82 }
+    // Cluster Italia (Lombardia): cinque città a pochi pixel l'una
+    // dall'altra sul globo. Etichette a ventaglio con stem inclinati
+    // (linee guida verso il punto): Milano a sinistra, Crespi in alto,
+    // Brescia a destra in alto, Pizzighettone a destra,
+    // Lodi a destra in basso. Gli offset italiani NON si riducono zoomando (vedi
+    // --it-mult in style.css), così restano separati anche da vicino.
+    milano:        { dx: -112, stem: 70 },
+    crespi:        { dx: -30,  stem: 122 },
+    brescia:       { dx: 78,   stem: 96 },
+    // Da lontano Lodi/Pizzighettone si spostano per non finire dietro
+    // SARAJEVO/PRISTINA; nella vista ITALIA ravvicinata (override
+    // `italia`, applicato da updateZoomTier) tornano nel ventaglio.
+    lodi:          { dx: 70,   stem: 8, italia: { dx: 48,  stem: 42 } },
+    pizzighettone: { dx: 190,  stem: 52, italia: { dx: 148, stem: 8 } }
   };
 
   // Lodi non è una destinazione di viaggio e non sta in viaggi.json:
-  // è casa. Il mappamondo la mostra comunque, con stemma cittadino,
+  // è casa. Il mappamondo la mostra comunque, con bandiera italiana
+  // come le altre città (stemma nella sezione dedicata),
   // senza farla entrare nei conteggi (18 destinazioni / 14 paesi).
   // Copertina e numero foto arrivano da manifest.json quando lo
   // strumento lo rigenera; prima di allora li legge dalla scheda
@@ -97,10 +109,11 @@
 
   // Viste rapide (fly-to)
   const GLOBE_VIEWS = {
-    mondo:  { lat: 30,   lng: 24, alt: 2.35 },
-    europa: { lat: 43.5, lng: 11, alt: 1.08 },
-    asia:   { lat: 34,   lng: 53, alt: 1.45 },
-    africa: { lat: -8,   lng: 38, alt: 1.5 }
+    mondo:  { lat: 30,    lng: 24,   alt: 2.35 },
+    europa: { lat: 43.5,  lng: 11,   alt: 1.0 },
+    italia: { lat: 45.48, lng: 9.72, alt: 0.66 },
+    asia:   { lat: 34,    lng: 53,   alt: 1.45 },
+    africa: { lat: -8,    lng: 38,   alt: 1.5 }
   };
 
   // Rotte sottili tra destinazioni (archi decorativi, discreti)
@@ -369,9 +382,20 @@
   function updateZoomTier() {
     if (!state.globeInstance || !DOM.globeContainer) return;
     const alt = state.globeInstance.pointOfView().altitude;
-    const tier = alt > 1.85 ? 'far' : (alt > 1.2 ? 'mid' : 'near');
+    const tier = alt > 1.85 ? 'far' : (alt > 1.2 ? 'mid' : (alt > 0.9 ? 'near' : 'italia'));
     if (DOM.globeContainer.dataset.zoomTier !== tier) {
       DOM.globeContainer.dataset.zoomTier = tier;
+      // Offset per zoom: alcune etichette (cluster Italia) hanno una
+      // posizione dedicata per la vista ravvicinata.
+      document.querySelectorAll('.globe-marker-node').forEach(node => {
+        const layout = LABEL_LAYOUT[node.getAttribute('data-id')];
+        if (!layout) return;
+        const pos = (tier === 'italia' && layout.italia) ? layout.italia : layout;
+        node.style.setProperty('--label-dx', `${pos.dx || 0}px`);
+        if (typeof pos.stem === 'number') {
+          node.style.setProperty('--stem-height', `${pos.stem}px`);
+        }
+      });
     }
   }
 
@@ -381,8 +405,13 @@
     closeTripCard();
     if (state.autoRotateTimeout) clearTimeout(state.autoRotateTimeout);
     state.globeInstance.controls().autoRotate = false;
-    state.globeInstance.pointOfView(
-      { lat: view.lat, lng: view.lng, altitude: view.alt }, 1500);
+    // Su telefono la vista Italia è più larga e centrata più a est,
+    // così il ventaglio di etichette resta dentro lo schermo.
+    const isMobile = window.innerWidth < 640;
+    const pov = (name === 'italia' && isMobile)
+      ? { lat: 45.2, lng: 12.4, altitude: 0.88 }
+      : { lat: view.lat, lng: view.lng, altitude: view.alt };
+    state.globeInstance.pointOfView(pov, 1500);
     if (DOM.globeViews) {
       DOM.globeViews.querySelectorAll('button[data-view]').forEach(btn => {
         const active = btn.getAttribute('data-view') === name;
@@ -535,7 +564,10 @@
     const layout = LABEL_LAYOUT[tripData.id] || {};
     const stemHeight = typeof layout.stem === 'number' ? layout.stem
       : (typeof tripData.stem_height === 'number' ? tripData.stem_height : 28);
-    marker.className = 'globe-marker-node' + (tripData.casa ? ' globe-marker-casa' : '');
+    const isItalia = tripData.casa || (tripData.codice_paese || '').toLowerCase() === 'it';
+    marker.className = 'globe-marker-node'
+      + (tripData.casa ? ' globe-marker-casa' : '')
+      + (isItalia ? ' globe-marker-italia' : '');
     marker.style.setProperty('--stem-height', `${stemHeight}px`);
     marker.style.setProperty('--label-dx', `${layout.dx || 0}px`);
     marker.setAttribute('data-id', tripData.id);
@@ -546,7 +578,7 @@
       : `Seleziona viaggio in ${tripData.titolo} (${tripData.paese || ''})`);
 
     const flagHtml = tripData.casa
-      ? `<img src="${tripData.icona}" class="marker-stemma" alt="Stemma cittadino di Lodi" loading="lazy" />`
+      ? `<img src="flags-forma/it.png" class="marker-flag" alt="Bandiera Italia" loading="lazy" />`
       : (tripData.codice_paese
         ? `<img src="flags/${tripData.codice_paese.toLowerCase()}.png" class="marker-flag" alt="Bandiera ${tripData.paese || ''}" loading="lazy" />`
         : '');
@@ -615,8 +647,9 @@
     if (state.globeInstance) {
       if (state.autoRotateTimeout) clearTimeout(state.autoRotateTimeout);
       state.globeInstance.controls().autoRotate = false;
+      const isItalia = trip.casa || (trip.codice_paese || '').toLowerCase() === 'it';
       state.globeInstance.pointOfView(
-        { lat: trip.lat, lng: trip.lng, altitude: 1.12 },
+        { lat: trip.lat, lng: trip.lng, altitude: isItalia ? 0.7 : 1.12 },
         1400
       );
     }
@@ -641,7 +674,7 @@
 
     // Country Flag (per Lodi, casa, lo stemma cittadino)
     const flagHtml = trip.casa
-      ? `<img src="${trip.icona}" class="card-flag card-stemma" alt="Stemma cittadino di Lodi" />`
+      ? `<img src="flags-forma/it.png" class="card-flag" alt="Bandiera Italia" />`
       : (trip.codice_paese
         ? `<img src="flags/${trip.codice_paese.toLowerCase()}.png" class="card-flag" alt="${trip.paese || ''}" />`
         : '');
