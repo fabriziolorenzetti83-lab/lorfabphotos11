@@ -11,6 +11,7 @@
     viaggi: [],
     places: [],
     manifest: {},
+    descrizioni: {},
     selectedTrip: null,
     activeGalleryPhotos: [],
     lightboxIndex: 0,
@@ -92,6 +93,17 @@
     storia: 'Viaggio in tutto il mondo, ma è qui che torno. Lodi non è una destinazione: è casa, la città che attraverso ogni giorno e che fotografo soprattutto di notte, tra luce, geometrie e strade vuote.'
   };
 
+  // Descrizioni specifiche delle foto migliori (descrizioni-foto.json
+  // per Lodi/hero; viaggi.json descrizioni_foto per le destinazioni).
+  function altFoto(trip, photoPath) {
+    if (!trip || !photoPath) return '';
+    const chiave = photoPath.replace(`viaggi/${trip.id}/`, '');
+    return (trip.descrizioni_foto && trip.descrizioni_foto[chiave])
+      || (state.descrizioni[trip.id] && state.descrizioni[trip.id][chiave])
+      || '';
+  }
+  function escAlt(s) { return String(s || '').replace(/"/g, '&quot;'); }
+
   function lodiPlace() {
     const photos = state.manifest.lodi || [];
     const card = document.querySelector('a[data-destination="lodi"]');
@@ -101,6 +113,8 @@
     return {
       ...LODI_CASA,
       photoCount: photos.length || fallbackCount || 0,
+      descrizioni_foto: state.descrizioni.lodi || {},
+      alt_copertina: altFoto({ id: 'lodi' }, photos[0] || fallbackCover),
       coverPhoto: photos[0] || fallbackCover || LODI_CASA.icona
     };
   }
@@ -234,7 +248,7 @@
         ? '<img class="cluster-place-stemma" src="assets/stemma-lodi.png" alt="Stemma di Lodi" width="20" height="27" loading="lazy" decoding="async" />'
         : (code ? `<img class="cluster-place-flag" src="flags/${code}.png" alt="" loading="lazy" decoding="async" />` : '');
       return `<li><button type="button" class="cluster-place" data-place="${place.id}" aria-label="Apri la scheda di ${place.titolo}">`
-        + `<span class="cluster-place-thumb">${place.coverPhoto ? `<img src="${encodeURI(place.coverPhoto)}" alt="" loading="lazy" decoding="async" />` : ''}${badge}</span>`
+        + `<span class="cluster-place-thumb">${place.coverPhoto ? `<img src="${encodeURI(place.coverPhoto)}" alt="${escAlt(place.alt_copertina || altFoto(place, place.coverPhoto))}" loading="lazy" decoding="async" />` : ''}${badge}</span>`
         + `<span class="cluster-place-info"><span class="cluster-place-name">${place.casa ? 'Lodi · casa' : place.titolo}</span>`
         + `<span class="cluster-place-meta">${meta}</span></span>`
         + '<span class="cluster-place-chevron" aria-hidden="true">›</span></button></li>';
@@ -467,6 +481,10 @@
 
       state.viaggi = await resViaggi.json();
       state.manifest = await resManifest.json();
+      try {
+        const resDesc = await fetch('./descrizioni-foto.json');
+        if (resDesc.ok) state.descrizioni = await resDesc.json();
+      } catch (e) { /* descrizioni opzionali */ }
       refreshPlaces();
     } catch (err) {
       console.warn('Avviso: impossibile caricare i dati via fetch (possibile visualizzazione da file:// locale):', err);
@@ -997,13 +1015,13 @@
         const formattedIndex = String(index + 1).padStart(2, '0');
         const formattedTotal = String(photos.length).padStart(2, '0');
 
-        const temaAlt = (trip.temi_alt && trip.temi_alt.length)
+        const temaAlt = altFoto(trip, photoPath) || ((trip.temi_alt && trip.temi_alt.length)
           ? `${trip.temi_alt[index % trip.temi_alt.length]} — fotografia ${index + 1} di ${photos.length} di ${trip.titolo}, ${trip.paese || ''}`
-          : `Fotografia ${index + 1} di ${photos.length}: ${trip.titolo}, ${trip.paese || ''}, ${trip.anno || ''}`;
+          : `Fotografia ${index + 1} di ${photos.length}: ${trip.titolo}, ${trip.paese || ''}, ${trip.anno || ''}`);
         const webpThumb = photoPath.replace(/^(viaggi\/[^/]+)\/(.+\/)?([^/]+)\.[^.]+$/,
           (m, base, sub, nome) => `${base}/webp/${sub || ''}${nome}-800.webp`);
         item.innerHTML = `
-          <img class="gallery-img" src="${encodeURI(webpThumb)}" data-full="${encodeURI(photoPath)}" onerror="this.onerror=null;this.src=this.dataset.full" alt="${temaAlt}" loading="lazy" decoding="async" />
+          <img class="gallery-img" src="${encodeURI(webpThumb)}" data-full="${encodeURI(photoPath)}" onerror="this.onerror=null;this.src=this.dataset.full" alt="${escAlt(temaAlt)}" loading="lazy" decoding="async" />
           <div class="gallery-item-overlay">
             <span class="item-index">${formattedIndex} / ${formattedTotal}</span>
           </div>
@@ -1059,7 +1077,8 @@
 
     DOM.lightboxImage.src = encodeURI(currentPhoto);
     if (state.selectedTrip) {
-      DOM.lightboxImage.alt = `Fotografia ${state.lightboxIndex + 1} di ${photos.length}: ${state.selectedTrip.titolo}, ${state.selectedTrip.paese || ''}, ${state.selectedTrip.anno || ''}`;
+      DOM.lightboxImage.alt = altFoto(state.selectedTrip, currentPhoto)
+        || `Fotografia ${state.lightboxIndex + 1} di ${photos.length}: ${state.selectedTrip.titolo}, ${state.selectedTrip.paese || ''}, ${state.selectedTrip.anno || ''}`;
     }
     const formattedIndex = String(state.lightboxIndex + 1).padStart(2, '0');
     const formattedTotal = String(photos.length).padStart(2, '0');
@@ -1068,7 +1087,8 @@
     
     setMapsLink(DOM.lightboxMapsLink, state.selectedTrip, 'Luogo su Maps');
     if (state.selectedTrip) {
-      DOM.lightboxCaption.textContent = `${state.selectedTrip.titolo} — ${formattedIndex}`;
+      DOM.lightboxCaption.textContent = altFoto(state.selectedTrip, currentPhoto)
+        || `${state.selectedTrip.titolo} — ${formattedIndex}`;
     } else {
       DOM.lightboxCaption.textContent = `Fotografia ${formattedIndex}`;
     }

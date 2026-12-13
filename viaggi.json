@@ -1,1029 +1,1213 @@
 [
-  {
-    "id": "atene",
-    "titolo": "Atene",
-    "label": "ATENE",
-    "sottotitolo": "Dall'Acropoli classica alle geometrie razionaliste dell'Attica",
-    "paese": "Grecia",
-    "codice_paese": "gr",
-    "stem_height": 20,
-    "lat": 37.9838,
-    "lng": 23.7275,
-    "anno": 2024,
-    "storia": "La culla del pensiero occidentale: il candore del marmo pentelico dell'Acropoli, le stratificazioni urbane di Plaka e Monastiraki e la luce abbagliante dell'Egeo.",
-    "articolo": [
-      "Atene è una metropoli di contrasti abbaglianti, in cui il silenzio monumentale dell'antichità si staglia sopra una città moderna densa, caotica e vitale. Fotografare la capitale greca significa misurarsi con una luce mediterranea purissima e implacabile, che scolpisce ogni scanalatura delle colonne del Partenone e rivela la matericità del marmo pentelico consumato dai millenni.",
-      "Dalle pendici dell'Acropoli alle geometrie popolari di Anafiotika e ai quartieri modernisti e razionalisti, la città offre prospettive aperte verso le colline del Licabetto e scorci urbani in cui antico e contemporaneo convivono gomito a gomito. Il bianco delle pietre storiche dialoga con le ombre nette proiettate dal sole allo zenit.",
-      "Ogni inquadratura ricerca la sintesi tra equilibrio classico e dinamismo urbano, catturando l'anima di un luogo che continua a ridefinire la propria identità tra memoria e presente."
-    ],
-    "peculiarita": [
-      "Acropoli & Marmo Pentelico",
-      "Quartiere di Anafiotika & Plaka",
-      "Luce Mediterranea dell'Egeo",
-      "Modernismo Ateniese & Vista sul Licabetto"
-    ],
-    "titolo_seo": "Atene: Acropoli, Partenone e Plaka in foto | LORFAB",
-    "descrizione_seo": "Fotografie di Atene tra Acropoli, Partenone, Plaka, Anafiotika e Monastiraki: marmo pentelico, geometrie antiche e luce mediterranea sul Licabetto.",
-    "luoghi": [
-      "Acropoli di Atene",
-      "Partenone",
-      "Tempio di Efesto",
-      "Plaka",
-      "Anafiotika",
-      "Monastiraki",
-      "Collina del Licabetto",
-      "Teatro di Dioniso"
-    ],
-    "paragrafo_extra": "Atene va letta per stratificazioni, non per un solo monumento. L'Acropoli e il Partenone dominano la scena, ma il racconto si completa scendendo verso Plaka, Anafiotika e Monastiraki, dove case basse, vicoli e insegne convivono con la pietra antica. Il marmo pentelico cambia colore con l'ora e chiede attenzione alle ombre: a mezzogiorno le colonne diventano quasi grafiche, mentre la luce radente restituisce scanalature e consumi. Per fotografarla conviene alternare vedute ampie dal Licabetto a dettagli ravvicinati, cercando allineamenti tra tetti, colonne e colline, senza ridurre la città a una cartolina classica.",
-    "alt_copertina": "Fotografia di copertina di Atene, Grecia: Dall'Acropoli classica alle geometrie razionaliste dell'Attica",
-    "temi_alt": [
-      "geometrie e architettura a Atene",
-      "dettagli e luce a Atene, Grecia",
-      "scorcio urbano di Atene",
-      "storia e pietra a Atene, Grecia",
-      "luce e ombre a Atene"
-    ]
-  },
-  {
-    "id": "cracovia",
-    "titolo": "Cracovia",
-    "label": "CRACOVIA",
-    "sottotitolo": "Pietra medievale, geometrie del silenzio e memorie di Kazimierz",
-    "paese": "Polonia",
-    "codice_paese": "pl",
-    "stem_height": 20,
-    "lat": 50.0647,
-    "lng": 19.945,
-    "anno": 2023,
-    "storia": "Un percorso fotografico nel cuore storico della Polonia, tra le architetture severe del centro, le strade dense di storia di Kazimierz e la luce malinconica dell'Europa Centrale.",
-    "articolo": [
-      "Cracovia è una città in cui la storia europea non si è semplicemente depositata, ma ha scolpito ogni singolo mattone, pietra e cortile. Esplorarla attraverso l'obiettivo significa entrare in sintonia con una monumentalità intima e austera, dove il gotico e il rinascimento della piazza del Mercato (Rynek Główny) e del complesso del Wawel convivono con le tracce vive del Novecento.",
-      "Nel quartiere ebraico di Kazimierz, le facciate segnate dal tempo e i cortili interni offrono una luce soffusa e riflessi profondi, perfetti per una fotografia contemplativa e rigorosa. L'atmosfera si fa densa, quasi sospesa, invitando a rallentare il passo per cogliere i dettagli materiali degli edifici e le ombre lunghe che tagliano le vie lastricate.",
-      "Ogni scatto è un tentativo di restituire la dignità silenziosa di una città che ha saputo custodire la propria anima intatta, trasformando la memoria in uno spazio visivo contemporaneo."
-    ],
-    "peculiarita": [
-      "Quartiere Ebraico di Kazimierz",
-      "Castello e Cattedrale del Wawel",
-      "Architettura Gotica & Rinascimentale",
-      "Luce Malinconica dell'Est Europa"
-    ],
-    "titolo_seo": "Cracovia: Wawel, Kazimierz e Rynek in foto | LORFAB",
-    "descrizione_seo": "Fotografie di Cracovia tra Castello del Wawel, Rynek Główny, Kazimierz e Basilica di Santa Maria: pietra gotica, cortili e luce dell'Europa centrale.",
-    "luoghi": [
-      "Castello del Wawel",
-      "Cattedrale del Wawel",
-      "Rynek Główny",
-      "Basilica di Santa Maria",
-      "Kazimierz",
-      "Vecchia Sinagoga",
-      "Barbacane di Cracovia",
-      "Fiume Vistola"
-    ],
-    "paragrafo_extra": "Cracovia premia chi rallenta. La Rynek Główny e la Basilica di Santa Maria offrono la scena più nota, ma è nei cortili, nelle facciate di Kazimierz e lungo le mura del Wawel che la città mostra la sua densità storica. Pietra, mattoni e intonaci consumati reagiscono bene a una luce morbida, capace di separare i piani senza appiattirli. Fotograficamente conviene lavorare su soglie e passaggi: archi, portoni, finestre e riflessi sulla Vistola diventano cornici naturali. Alternare la monumentalità del centro ai dettagli silenziosi del quartiere ebraico aiuta a raccontare memoria e presente senza enfasi.",
-    "alt_copertina": "Fotografia di copertina di Cracovia, Polonia: Pietra medievale, geometrie del silenzio e memorie di Kazimierz",
-    "temi_alt": [
-      "geometrie e architettura a Cracovia",
-      "dettagli e luce a Cracovia, Polonia",
-      "scorcio urbano di Cracovia",
-      "storia e pietra a Cracovia, Polonia",
-      "luce e ombre a Cracovia"
-    ]
-  },
-  {
-    "id": "giordania",
-    "titolo": "Giordania",
-    "label": "GIORDANIA",
-    "sottotitolo": "Dalla pietra scolpita di Petra alle sabbie rosse del Wadi Rum",
-    "paese": "Giordania",
-    "codice_paese": "jo",
-    "stem_height": 24,
-    "lat": 31.9539,
-    "lng": 35.9106,
-    "anno": 2024,
-    "storia": "Un viaggio tra le meraviglie nabatee scavate nell'arenaria rosa, le distese marziane del Wadi Rum e la pietra bianca della cittadella di Amman.",
-    "articolo": [
-      "La Giordania è una terra in cui la geologia e l'ingegno umano hanno dato vita a paesaggi visivi senza eguali. L'esperienza di Petra, accessibile attraverso la stretta gola del Siq che culmina nella visione improvvisa e vertiginosa del Tesoro (Al-Khazneh), rappresenta una delle massime vette dell'architettura rupestre mondiale.",
-      "Nel deserto del Wadi Rum, il paesaggio si trasforma in una superficie quasi marziana: pareti di roccia arenaria e granito emergono da dune di sabbia rossa e ocra, creando scale monumentali in cui la figura umana scompare e il silenzio si fa assoluto. La luce all'alba e al tramonto accende la pietra di tonalità calde e drammatiche.",
-      "Completano il percorso i mosaici bizantini di Madaba e i contrasti topografici di Amman, componendo un racconto visivo dove il tempo sembra essersi fermato tra roccia e vento."
-    ],
-    "peculiarita": [
-      "Petra & Architettura Nabatea Rupestre",
-      "Deserto e Canyon del Wadi Rum",
-      "Arenaria Rosa e Sabbia Rossa",
-      "Cittadella di Amman & Madaba"
-    ],
-    "titolo_seo": "Giordania: Petra, Tesoro e Wadi Rum in foto | LORFAB",
-    "descrizione_seo": "Fotografie della Giordania tra Petra, il Tesoro, il Siq, il Wadi Rum, Amman e Madaba: arenaria rosa, deserti rossi e architettura nabatea scolpita.",
-    "luoghi": [
-      "Petra",
-      "Al-Khazneh, il Tesoro",
-      "Gola del Siq",
-      "Monastero di Petra (Ad Deir)",
-      "Wadi Rum",
-      "Cittadella di Amman",
-      "Madaba",
-      "Teatro romano di Amman"
-    ],
-    "paragrafo_extra": "In Giordania la forma nasce dalla roccia. A Petra il Siq stringe lo sguardo prima di aprirlo sul Tesoro, e questa sequenza è già una lezione di composizione: linee convergenti, ombra, poi la facciata scolpita nell'arenaria rosa. Nel Wadi Rum cambia la scala, con pareti di granito e dune rosse che chiedono figure piccole o assenti per restituire il vuoto. Amman e Madaba aggiungono pietra bianca, mosaici e stratificazioni urbane. Per fotografare conviene sfruttare luce radente e contrasti di colore, evitando di saturare il deserto: bastano geometria, distanza e silenzio.",
-    "alt_copertina": "Fotografia di copertina di Giordania, Giordania: Dalla pietra scolpita di Petra alle sabbie rosse del Wadi Rum",
-    "temi_alt": [
-      "geometrie e architettura a Giordania",
-      "dettagli e luce a Giordania, Giordania",
-      "scorcio urbano di Giordania",
-      "storia e pietra a Giordania, Giordania",
-      "luce e ombre a Giordania"
-    ]
-  },
-  {
-    "id": "istanbul",
-    "titolo": "Istanbul",
-    "label": "ISTANBUL",
-    "sottotitolo": "Sulle rive del Bosforo: cupole bizantine, minareti e orizzonti tra due continenti",
-    "paese": "Turchia",
-    "codice_paese": "tr",
-    "stem_height": 52,
-    "lat": 41.0082,
-    "lng": 28.9784,
-    "anno": 2026,
-    "storia": "La megalopoli sospesa tra Oriente e Occidente: le sagome monumentali delle moschee ottomane, i riflessi del Corno d'Oro e l'incessante respiro delle sue vie storiche.",
-    "articolo": [
-      "Istanbul è uno straordinario palinsesto visivo, una città-mondo in cui la grandiosità dell'Impero Bizantino e dell'Impero Ottomano si riflette continuamente nelle acque dello stretto del Bosforo e del Corno d'Oro. Fotografare Istanbul è un'esperienza sensoriale e geometrica potente, guidata dal ritmo serrato delle cupole che si susseguono all'orizzonte e dai minareti che tagliano il cielo.",
-      "Dalle geometrie solenni di Santa Sofia e della Moschea di Solimano ai vicoli vibranti di Balat e Fener, la luce di Istanbul muta continuamente: limpida e abbagliante a mezzogiorno, dorata e densa di salsedine all'imbrunire, quando il profilo dei traghetti si trasforma in pura silhouette contro l'acqua.",
-      "L'obiettivo cerca di isolare il silenzio e la purezza architettonica all'interno del continuo fermento urbano, cercando quel punto di equilibrio eterno in cui l'Asia e l'Europa si incontrano."
-    ],
-    "peculiarita": [
-      "Cupole & Minareti Ottomani",
-      "Riflessi del Bosforo & Corno d'Oro",
-      "Stratificazione Bizantina",
-      "Luce Dorata al Tramonto"
-    ],
-    "titolo_seo": "Istanbul: Santa Sofia, Bosforo e Balat | LORFAB",
-    "descrizione_seo": "Fotografie di Istanbul tra Santa Sofia, Moschea Blu, Bosforo, Corno d'Oro, Balat e Fener: cupole, minareti e luce dorata tra Europa e Asia in un unico sguardo.",
-    "luoghi": [
-      "Santa Sofia",
-      "Moschea Blu",
-      "Moschea di Solimano",
-      "Palazzo Topkapi",
-      "Bosforo",
-      "Corno d'Oro",
-      "Balat",
-      "Torre di Galata"
-    ],
-    "paragrafo_extra": "Istanbul si fotografa per ritmi: cupole che si ripetono, minareti che tagliano il cielo, traghetti che attraversano il Bosforo e il Corno d'Oro. Santa Sofia e la Moschea Blu sono i riferimenti più noti, ma Balat e Fener spostano lo sguardo su facciate colorate, salite ripide e dettagli quotidiani. La luce cambia in fretta e trasforma le silhouette in grafica, soprattutto quando l'acqua riflette il profilo della città. Conviene cercare allineamenti tra cupole e minareti, poi scendere nei vicoli per isolare texture e ombre, tenendo insieme monumentalità e vita urbana.",
-    "alt_copertina": "Fotografia di copertina di Istanbul, Turchia: Sulle rive del Bosforo: cupole bizantine, minareti e orizzonti tra due continenti",
-    "temi_alt": [
-      "geometrie e architettura a Istanbul",
-      "dettagli e luce a Istanbul, Turchia",
-      "scorcio urbano di Istanbul",
-      "storia e pietra a Istanbul, Turchia",
-      "luce e ombre a Istanbul"
-    ]
-  },
-  {
-    "id": "praga",
-    "titolo": "Praga",
-    "label": "PRAGA",
-    "sottotitolo": "Torri gotiche, ponti di pietra e le prospettive barocche della Boemia",
-    "paese": "Repubblica Ceca",
-    "codice_paese": "cz",
-    "stem_height": 52,
-    "lat": 50.0755,
-    "lng": 14.4378,
-    "anno": 2025,
-    "storia": "La città delle cento torri: le sculture del Ponte Carlo, le geometrie del Castello di Praga e la densità architettonica di Malá Strana e Staré Město.",
-    "articolo": [
-      "Praga possiede un'aura architettonica tra le più scenografiche d'Europa. Attraversata dal corso serpeggiante della Moldava, la capitale boema è un teatro di pietra in cui il gotico più acuminato incontra il barocco più opulento e le raffinatezze moderniste del primo Novecento.",
-      "Il Ponte Carlo, con le sue severe statue barocche che emergono dalla nebbia mattutina, e la salita monumentale verso la Cattedrale di San Vito offrono prospettive prospettiche e scorci geometrici perfetti per una ricerca visiva basata su linee verticali, simmetrie e contrasti chiaroscurali.",
-      "Tra i vicoli di Malá Strana e le geometrie dell'orologio astronomico nella piazza della Città Vecchia, ogni inquadratura celebra l'eleganza senza tempo di una città misteriosa e magnetica."
-    ],
-    "peculiarita": [
-      "Ponte Carlo & Sculture Barocche",
-      "Cattedrale di San Vito & Castello",
-      "Torri Gotiche & Tetti di Malá Strana",
-      "Riflessi sulla Moldava"
-    ],
-    "titolo_seo": "Praga: Ponte Carlo, Castello e Malá Strana | LORFAB",
-    "descrizione_seo": "Fotografie di Praga tra Ponte Carlo, Castello, Cattedrale di San Vito, Malá Strana e Orologio Astronomico: torri gotiche e riflessi sulla Moldava.",
-    "luoghi": [
-      "Ponte Carlo",
-      "Castello di Praga",
-      "Cattedrale di San Vito",
-      "Malá Strana",
-      "Piazza della Città Vecchia",
-      "Orologio Astronomico",
-      "Casa Danzante",
-      "Fiume Moldava"
-    ],
-    "paragrafo_extra": "Praga è una città di verticali. Torri gotiche, guglie di San Vito e tetti di Malá Strana compongono uno skyline riconoscibile, ma il Ponte Carlo e le rive della Moldava permettono di lavorare anche su riflessi, nebbia e simmetrie. Le statue barocche diventano sagome scure contro il fiume, mentre nei vicoli contano portali, insegne e tagli di luce tra le facciate. Per evitare la cartolina conviene cambiare quota: dal basso le torri dominano, dall'alto emerge la geometria dei tetti. La Casa Danzante ricorda poi che Praga non è solo passato.",
-    "alt_copertina": "Fotografia di copertina di Praga, Repubblica Ceca: Torri gotiche, ponti di pietra e le prospettive barocche della Boemia",
-    "temi_alt": [
-      "geometrie e architettura a Praga",
-      "dettagli e luce a Praga, Repubblica Ceca",
-      "scorcio urbano di Praga",
-      "storia e pietra a Praga, Repubblica Ceca",
-      "luce e ombre a Praga"
-    ]
-  },
-  {
-    "id": "pristina",
-    "titolo": "Pristina",
-    "label": "PRISTINA",
-    "sottotitolo": "Geometrie brutaliste, memoria post-bellica e l'energia dei Balcani",
-    "paese": "Kosovo",
-    "codice_paese": "xk",
-    "stem_height": 20,
-    "lat": 42.6629,
-    "lng": 21.1655,
-    "anno": 2026,
-    "storia": "La capitale più giovane d'Europa: un'indagine visiva sulle architetture brutaliste jugoslave, sui vuoti urbani in trasformazione e sui segni indelebili della storia balcanica recente.",
-    "articolo": [
-      "Pristina è una città fuori dagli schemi convenzionali del turismo, un luogo autentico e spigoloso in cui l'energia della capitale più giovane d'Europa si scontra quotidianamente con le cicatrici della storia recente. Per la fotografia d'architettura e di ricerca urbana, è uno scenario di straordinario interesse visivo.",
-      "Il fulcro visivo della città è senza dubbio la Biblioteca Nazionale del Kosovo, capolavoro dell'architetto Andrija Mutnjaković: una struttura monumentale e visionaria avvolta da una griglia metallica a nido d'ape e sormontata da 73 cupole bianche in plexiglas. Fotografarla da ogni angolazione significa esplorare il confine tra monumentalità brutalista jugoslava e identità regionale.",
-      "Accanto al cemento e ai monumenti simbolo come il Newborn, Pristina rivela una vivacità sociale e una spontaneità urbana che rendono ogni inquadratura un frammento di memoria contemporanea in continua evoluzione."
-    ],
-    "peculiarita": [
-      "Biblioteca Nazionale (Brutalismo)",
-      "Monumento Newborn",
-      "Architettura Jugoslava in Cemento",
-      "Spazi Urbani in Transizione"
-    ],
-    "titolo_seo": "Pristina brutalista: Biblioteca e Newborn | LORFAB",
-    "descrizione_seo": "Fotografie di Pristina tra Biblioteca Nazionale, monumento Newborn, Cattedrale Madre Teresa e architettura jugoslava: brutalismo e Balcani contemporanei.",
-    "luoghi": [
-      "Biblioteca Nazionale del Kosovo",
-      "Monumento Newborn",
-      "Cattedrale Madre Teresa",
-      "Palazzo della Gioventù e dello Sport",
-      "Bulevardi Nënë Tereza",
-      "Moschea Imperiale",
-      "Museo del Kosovo",
-      "Grand Hotel Pristina"
-    ],
-    "paragrafo_extra": "Pristina interessa proprio perché non cerca di piacere subito. La Biblioteca Nazionale, con la griglia metallica e le cupole bianche, è un oggetto architettonico da girare intorno: da vicino diventa pattern, da lontano si confronta con il Palazzo della Gioventù e con i palazzi jugoslavi. Il monumento Newborn e il Bulevardi Nënë Tereza aggiungono il segno di una capitale giovane, tra memoria recente e trasformazione urbana. Fotograficamente conviene lavorare su cemento, ripetizioni e vuoti, usando la luce laterale per far emergere texture e spigoli, senza addolcire una città volutamente spigolosa.",
-    "alt_copertina": "Fotografia di copertina di Pristina, Kosovo: Geometrie brutaliste, memoria post-bellica e l'energia dei Balcani",
-    "temi_alt": [
-      "geometrie e architettura a Pristina",
-      "dettagli e luce a Pristina, Kosovo",
-      "scorcio urbano di Pristina",
-      "storia e pietra a Pristina, Kosovo",
-      "luce e ombre a Pristina"
-    ]
-  },
-  {
-    "id": "sarajevo-srebrenica",
-    "titolo": "Sarajevo e Srebrenica",
-    "label": "SARAJEVO",
-    "sottotitolo": "Tracce indelebili, silenzi della memoria e contrasti balcanici",
-    "paese": "Bosnia ed Erzegovina",
-    "codice_paese": "ba",
-    "stem_height": 58,
-    "lat": 43.8563,
-    "lng": 18.4131,
-    "anno": 2024,
-    "storia": "Un reportage profondo e contemplativo tra le vie ottomane e austro-ungariche di Sarajevo, il Memoriale di Srebrenica e il Tunnel della Speranza.",
-    "articolo": [
-      "Questo reportage attraverso la Bosnia ed Erzegovina rappresenta un viaggio nella memoria viva e nell'anima resiliente dei Balcani. A Sarajevo, la coesistenza tra i minareti della Baščaršija, le facciate asburgiche e i palazzi segnati dall'assedio testimonia una complessità umana e storica senza pari.",
-      "Il percorso tocca i luoghi simbolo della resistenza e della tragedia: il Tunnel di Sarajevo (Tunnel Spasa), via di salvezza sotterranea durante l'assedio, e il Memoriale di Potočari a Srebrenica, dove le migliaia di stele bianche allineate nel silenzio assoluto impongono un rigore fotografico fatto di rispetto, contemplazione e distanza etica.",
-      "La fotografia si fa qui testimonianza e custode del ricordo, ricercando la dignità della luce e della forma per non dimenticare."
-    ],
-    "peculiarita": [
-      "Memoriale di Potočari a Srebrenica",
-      "Tunnel della Speranza (Sarajevo)",
-      "Baščaršija & Architettura Asburgica",
-      "Pista da Bob del Trebević & Memoria"
-    ],
-    "titolo_seo": "Sarajevo e Srebrenica: memoria in foto | LORFAB",
-    "descrizione_seo": "Fotografie di Sarajevo e Srebrenica tra Baščaršija, Tunnel della Speranza, Memoriale di Potočari e Trebević: luoghi della memoria nei Balcani.",
-    "luoghi": [
-      "Baščaršija",
-      "Tunnel della Speranza",
-      "Memoriale di Potočari a Srebrenica",
-      "Biblioteca Nazionale Vijećnica",
-      "Ponte Latino",
-      "Pista da bob del Trebević",
-      "Moschea Gazi Husrev-beg",
-      "Fiume Miljacka"
-    ],
-    "paragrafo_extra": "Sarajevo e Srebrenica chiedono un passo diverso. Nella Baščaršija, tra minareti, botteghe e facciate asburgiche, la città mostra la sua stratificazione ottomana e mitteleuropea; al Tunnel della Speranza e al Memoriale di Potočari il tema diventa la memoria, e la fotografia deve farsi sobria. Le stele bianche allineate, i vuoti e le ripetizioni non vanno spettacolarizzati: meglio distanza, luce pulita e composizioni essenziali. Anche la pista da bob del Trebević, invasa dalla vegetazione, racconta un prima e un dopo. Qui la geometria serve a tenere insieme rispetto, silenzio e testimonianza.",
-    "alt_copertina": "Fotografia di copertina di Sarajevo e Srebrenica, Bosnia ed Erzegovina: Tracce indelebili, silenzi della memoria e contrasti balcanici",
-    "temi_alt": [
-      "geometrie e architettura a Sarajevo e Srebrenica",
-      "dettagli e luce a Sarajevo e Srebrenica, Bosnia ed Erzegovina",
-      "scorcio urbano di Sarajevo e Srebrenica",
-      "storia e pietra a Sarajevo e Srebrenica, Bosnia ed Erzegovina",
-      "luce e ombre a Sarajevo e Srebrenica"
-    ]
-  },
-  {
-    "id": "siviglia",
-    "titolo": "Siviglia",
-    "label": "SIVIGLIA",
-    "sottotitolo": "Architettura mudéjar, azulejos e le avanguardie del Metropol Parasol",
-    "paese": "Spagna",
-    "codice_paese": "es",
-    "stem_height": 24,
-    "lat": 37.3891,
-    "lng": -5.9845,
-    "anno": 2023,
-    "storia": "Un percorso articolato attraverso i capolavori della capitale andalusa: dal Real Alcázar a Plaza de España, dalla Cattedrale al Metropol Parasol, fino ai giardini e palazzi storici.",
-    "articolo": [
-      "Siviglia è una sinfonia visiva di luce andalusa, geometria islamica e monumentalità rinascimentale e barocca. L'archivio documenta in modo capillare le diverse anime architettoniche della città, a partire dall'intreccio sublime del Real Alcázar, con i suoi cortili mudéjar, stucchi arabeggianti e giardini lussureggianti in cui l'acqua riflette archi policromi.",
-      "La maestosità della Cattedrale con la torre della Giralda e l'abbraccio semicircolare monumentale di Plaza de España, con i suoi ponti e azulejos ceramici, dialogano con la sperimentazione contemporanea del Metropol Parasol (le celebri Setas de Sevilla di Jürgen Mayer), la più grande struttura in legno del mondo che ridisegna il cielo del centro storico.",
-      "Completano il racconto fotografico il Palacio de San Telmo, la storica Plaza de Toros della Real Maestranza e l'intimità raccolta di Plaza del Cabildo, offrendo una visione completa e sfaccettata dell'eccellenza architettonica sivigliana."
-    ],
-    "peculiarita": [
-      "Real Alcázar & Arte Mudéjar",
-      "Plaza de España & Azulejos",
-      "Cattedrale e Torre della Giralda",
-      "Metropol Parasol (Setas de Sevilla)",
-      "Palacio de San Telmo & Plaza de Toros"
-    ],
-    "titolo_seo": "Siviglia: Alcázar, Plaza de España, Setas | LORFAB",
-    "descrizione_seo": "Fotografie di Siviglia tra Real Alcázar, Plaza de España, Giralda, Cattedrale e Metropol Parasol: azulejos, arte mudéjar e luce andalusa intensa e ombre nette.",
-    "luoghi": [
-      "Real Alcázar",
-      "Plaza de España",
-      "Cattedrale di Siviglia",
-      "Giralda",
-      "Metropol Parasol (Setas de Sevilla)",
-      "Palacio de San Telmo",
-      "Plaza de Toros della Real Maestranza",
-      "Plaza del Cabildo"
-    ],
-    "paragrafo_extra": "Siviglia è geometria e colore, ma va fotografata con misura. Nel Real Alcázar gli archi mudéjar, gli stucchi e l'acqua dei cortili creano simmetrie quasi matematiche; a Plaza de España gli azulejos e il semicerchio monumentale chiedono vedute ampie e dettagli ravvicinati delle ceramiche. La Giralda e la Cattedrale riportano alla verticalità, mentre le Setas del Metropol Parasol introducono una griglia contemporanea in legno sopra il centro. La luce andalusa è intensa: conviene cercare ombre nette, riflessi e contrasti tra bianco, ocra e blu, senza perdere la trama dei materiali.",
-    "alt_copertina": "Fotografia di copertina di Siviglia, Spagna: Architettura mudéjar, azulejos e le avanguardie del Metropol Parasol",
-    "temi_alt": [
-      "geometrie e architettura a Siviglia",
-      "dettagli e luce a Siviglia, Spagna",
-      "scorcio urbano di Siviglia",
-      "storia e pietra a Siviglia, Spagna",
-      "luce e ombre a Siviglia"
-    ]
-  },
-  {
-    "id": "uzbekistan",
-    "titolo": "Uzbekistan",
-    "label": "UZBEKISTAN",
-    "sottotitolo": "Dalla Via della Seta al post-brutalismo sovietico",
-    "paese": "Uzbekistan",
-    "codice_paese": "uz",
-    "stem_height": 28,
-    "lat": 39.6542,
-    "lng": 66.9597,
-    "anno": 2026,
-    "storia": "Un percorso attraverso città, architetture e paesaggi dell'Asia Centrale. Dai mosaici turchesi di Samarcanda e Bukhara alle geometrie monumentali di Tashkent.",
-    "articolo": [
-      "L’Uzbekistan è una terra di contrasti monumentali, dove la perfezione matematica delle maioliche della Via della Seta incontra le audaci sperimentazioni strutturali del modernismo sovietico. Viaggiare attraverso Tashkent, Samarcanda, Bukhara e Khiva offre a chi fotografa una sequenza continua di geometrie assolute e silenzi millenari.",
-      "A Tashkent, la ricostruzione post-terremoto del 1966 ha prodotto alcuni dei più straordinari esempi di architettura sovietica dell'Asia Centrale, come l'iconico Hotel Uzbekistan e le stazioni decorate della metropolitana. A Samarcanda (con il Registan e Shah-i Zinda) e Bukhara, l'architettura islamica si manifesta con una policromia abbacinante, dove l'azzurro e il turchese risaltano contro la terra ocra del deserto.",
-      "La luce tersa e radente dell'Asia Centrale scolpisce ogni rilievo e ogni intaglio, rendendo ogni fotografia un tributo alla forma, alla geometria e all'incontro millenario tra civiltà."
-    ],
-    "peculiarita": [
-      "Registan & Mosaici di Samarcanda",
-      "Minareti & Madrase di Bukhara",
-      "Modernismo Sovietico a Tashkent",
-      "Luce Dorata dell'Asia Centrale"
-    ],
-    "titolo_seo": "Uzbekistan in foto: Samarcanda, Bukhara e Tashkent",
-    "descrizione_seo": "Fotografie dell'Uzbekistan tra il Registan di Samarcanda, le madrase di Bukhara, Khiva e il modernismo sovietico di Tashkent: maioliche e luce.",
-    "luoghi": [
-      "Registan di Samarcanda",
-      "Necropoli Shah-i-Zinda",
-      "Mausoleo Gur-e Amir",
-      "Minareto Kalon a Bukhara",
-      "Madrasa Mir-i Arab",
-      "Itchan Kala a Khiva",
-      "Hotel Uzbekistan a Tashkent",
-      "Metropolitana di Tashkent"
-    ],
-    "paragrafo_extra": "In Uzbekistan cerco soprattutto il punto in cui la geometria diventa racconto: le maioliche del Registan, le cupole di Shah-i-Zinda, il minareto Kalon che taglia il cielo di Bukhara e, a Tashkent, le facciate moderniste dell'Hotel Uzbekistan. Non mi interessa la cartolina perfetta, ma il dettaglio che tiene insieme epoche diverse: una griglia di piastrelle turchesi, un'ombra radente su un muro di terra, una stazione della metropolitana decorata come un palazzo. La luce dell'Asia Centrale è netta e può appiattire tutto a mezzogiorno; meglio cercarla bassa, quando i rilievi delle madrase e le trame dei mosaici tornano a emergere con profondità.",
-    "alt_copertina": "Fotografia di copertina di Uzbekistan, Uzbekistan: Dalla Via della Seta al post-brutalismo sovietico",
-    "temi_alt": [
-      "geometrie e architettura a Uzbekistan",
-      "dettagli e luce a Uzbekistan, Uzbekistan",
-      "scorcio urbano di Uzbekistan",
-      "storia e pietra a Uzbekistan, Uzbekistan",
-      "luce e ombre a Uzbekistan"
-    ]
-  },
-  {
-    "id": "yerevan",
-    "titolo": "Yerevan",
-    "label": "YEREVAN",
-    "sottotitolo": "La città del tufo rosa, la monumentale Cascata e la memoria del Caucaso",
-    "paese": "Armenia",
-    "codice_paese": "am",
-    "stem_height": 28,
-    "lat": 40.1792,
-    "lng": 44.4991,
-    "anno": 2023,
-    "storia": "La capitale armena dominata dal profilo del Monte Ararat: il tufo vulcanico neoclassico e sovietico, la scalinata monumentale della Cascata e i monasteri del Caucaso.",
-    "articolo": [
-      "Yerevan possiede una cifra cromatica e materica unica al mondo: costruita in gran parte in tufo vulcanico rosa e ocra, la capitale dell'Armenia unisce l'urbanistica circolare pianificata da Alexander Tamanian con la severa monumentalità dell'architettura di epoca sovietica.",
-      "L'opera più iconica e visivamente sorprendente è la Cascata (Kaskad): una mastodontica scalinata monumentale in pietra calcarea che risale la collina urbana, arricchita da sculture contemporanee, fontane geometriche e una terrazza panoramica che nelle giornate limpide offre una vista mozzafiato sul maestoso profilo innevato del Monte Ararat.",
-      "La luce limpida di montagna esalta la texture porosa del tufo e scolpisce i volumi delle piazze monumentali, offrendo una narrazione visiva che fonde geologia, arte pubblica e identità caucasica."
-    ],
-    "peculiarita": [
-      "Il Complesso Monumentale della Cascata",
-      "Architettura in Tufo Vulcanico Rosa",
-      "Orizzonte e Profilo del Monte Ararat",
-      "Piazza della Repubblica & Monumenti Sovietici"
-    ],
-    "titolo_seo": "Yerevan in foto: Cascata, tufo rosa e Monte Ararat",
-    "descrizione_seo": "Fotografie di Yerevan tra la Cascata, Piazza della Repubblica, il tufo rosa, il Matenadaran e il profilo del Monte Ararat all'orizzonte caucasico.",
-    "luoghi": [
-      "Complesso della Cascata",
-      "Piazza della Repubblica",
-      "Matenadaran",
-      "Cattedrale di San Gregorio Illuminatore",
-      "Monumento Madre Armenia",
-      "Teatro dell'Opera di Yerevan",
-      "Moschea Blu",
-      "Quartiere Kond"
-    ],
-    "paragrafo_extra": "Yerevan si legge per materiali prima che per monumenti: il tufo rosa e ocra delle facciate, la pietra chiara della Cascata, le superfici scure che assorbono la luce di montagna. Dalla scalinata monumentale lo sguardo cerca naturalmente l'Ararat, ma le immagini più interessanti stanno spesso un passo prima, nelle fontane geometriche, nelle sculture e nelle terrazze che tagliano la collina. In Piazza della Repubblica e davanti al Matenadaran la città mostra la sua misura sovietica e neoclassica insieme. Il consiglio è semplice: aspettare l'ora in cui il sole è basso, perché il tufo cambia colore e le texture, altrimenti piatte, cominciano a raccontare.",
-    "alt_copertina": "Fotografia di copertina di Yerevan, Armenia: La città del tufo rosa, la monumentale Cascata e la memoria del Caucaso",
-    "temi_alt": [
-      "geometrie e architettura a Yerevan",
-      "dettagli e luce a Yerevan, Armenia",
-      "scorcio urbano di Yerevan",
-      "storia e pietra a Yerevan, Armenia",
-      "luce e ombre a Yerevan"
-    ]
-  },
-  {
-    "id": "lanzarote",
-    "titolo": "Lanzarote",
-    "label": "LANZAROTE",
-    "sottotitolo": "Geometrie vulcaniche, terre scure e le visioni organiche di Manrique",
-    "paese": "Spagna",
-    "codice_paese": "es",
-    "stem_height": 24,
-    "lat": 29.035,
-    "lng": -13.633,
-    "anno": 2025,
-    "storia": "Un'esplorazione visiva tra la materia lavica del Timanfaya, i contrasti cromatici della Geria e l'integrazione armonica tra architettura e natura firmata da César Manrique.",
-    "articolo": [
-      "Lanzarote si presenta come un laboratorio minerario a cielo aperto, dove la forza primordiale dei vulcani incontra la trasparenza dell'oceano e il rigore dell'intervento umano. Fotografare l'isola significa lavorare con una tavolozza essenziale ed estrema: il nero assoluto del basalto, il bianco candido dell'architettura tradizionale e l'azzurro profondo del cielo e del mare.",
-      "Tra i crateri e le distese di cenere del Parco Nazionale Timanfaya, il paesaggio acquisisce una dimensione quasi lunare, in cui le geometrie delle colate laviche creano ombre nette e rilievi materici ad alto contrasto. Nella regione vitivinicola de La Geria, l'ingegno contadino dialoga con la terra attraverso emicicli di pietra scura scavati nella cenere vulcanica, componendo un pattern visivo ipnotico e rigoroso.",
-      "L'opera di César Manrique – dai Jameos del Agua al Mirador del Río – offre infine una sintesi sublime tra spazio naturale e design concettuale, guidando la lente fotografica verso una continua ricerca di equilibrio tra forma, luce e materia."
-    ],
-    "peculiarita": [
-      "Paesaggi Vulcanici del Timanfaya",
-      "Geometrie Vitivinicole de La Geria",
-      "Architettura Organica di César Manrique",
-      "Contrasti tra Basalto Nero e Architettura Bianca"
-    ],
-    "titolo_seo": "Lanzarote in foto: Timanfaya, La Geria e Manrique",
-    "descrizione_seo": "Fotografie di Lanzarote tra i vulcani del Timanfaya, i vigneti de La Geria, i Jameos del Agua e le architetture di César Manrique sull'Atlantico.",
-    "luoghi": [
-      "Parco Nazionale Timanfaya",
-      "Vigneti de La Geria",
-      "Jameos del Agua",
-      "Mirador del Río",
-      "Fundación César Manrique",
-      "Jardín de Cactus",
-      "Los Hervideros",
-      "Lago Verde a El Golfo"
-    ],
-    "paragrafo_extra": "A Lanzarote la fotografia comincia dai contrasti: basalto nero, calce bianca, cenere vulcanica e oceano. Nel Timanfaya cerco le linee delle colate e i crateri ridotti a forme essenziali; a La Geria, invece, mi fermo sul ritmo ripetuto degli emicicli di pietra che proteggono le viti, una geometria agricola che sembra disegnata dall'alto. Le opere di César Manrique, dai Jameos del Agua al Mirador del Río, aggiungono il terzo livello: l'architettura che non copre il paesaggio ma lo incornicia. Con una luce così forte conviene lavorare presto o tardi, quando le ombre danno volume alla lava e il nero smette di essere solo sfondo.",
-    "alt_copertina": "Fotografia di copertina di Lanzarote, Spagna: Geometrie vulcaniche, terre scure e le visioni organiche di Manrique",
-    "temi_alt": [
-      "geometrie e architettura a Lanzarote",
-      "dettagli e luce a Lanzarote, Spagna",
-      "scorcio urbano di Lanzarote",
-      "storia e pietra a Lanzarote, Spagna",
-      "luce e ombre a Lanzarote"
-    ]
-  },
-  {
-    "id": "corfu",
-    "titolo": "Corfù",
-    "label": "CORFÙ",
-    "sottotitolo": "Eredità veneziana, scogliere ioniche e la luce d'oro dell'Eptaneso",
-    "paese": "Grecia",
-    "codice_paese": "gr",
-    "stem_height": 20,
-    "lat": 39.6243,
-    "lng": 19.9217,
-    "anno": 2026,
-    "storia": "Un itinerario fotografico nell'isola dello Ionio: la densità urbana e fortificata della Old Town veneziana, le coste scolpite di Paleokastritsa e i riflessi radenti sul mare.",
-    "articolo": [
-      "Corfù rappresenta una declinazione singolare della luce greca, dove l'impronta classica ed egea si fonde con l'eleganza neoclassica e le severe strutture difensive della Repubblica di Venezia. Il centro storico della città di Corfù, protetto dalla Fortezza Vecchia e dalla Fortezza Nuova, offre una fitta rete di vicoli lastricati (kantounia) e facciate dai toni ocra e terracotta che catturano la luce calda del pomeriggio.",
-      "Allontanandosi dall'ambiente urbano, il paesaggio dell'isola rivela un profilo topografico variegato e drammatico: le scogliere calcaree di Paleokastritsa e le formazioni rocciose di Sidari modellate dal vento e dal mare creano severe linee di fuga e forti contrasti cromatici con le sfumature turchesi e blu cobalto dello Ionio.",
-      "La narrazione visiva esplora la continuità tra la pietra logorata dal tempo, la vegetazione secolare e il ritmo tranquillo della costa, costruendo un racconto rigoroso di un'isola cerniera tra Occidente e Levante."
-    ],
-    "peculiarita": [
-      "Centro Storico Veneziano & Fortezze",
-      "Scogliere Calcaree di Paleokastritsa",
-      "Toni Ocra e Terracotta dell'Architettura",
-      "Luce Radente sullo Ionio"
-    ],
-    "titolo_seo": "Corfù in foto: Old Town veneziana e Paleokastritsa",
-    "descrizione_seo": "Fotografie di Corfù tra la Old Town veneziana, le Fortezze Vecchia e Nuova, il Liston, Paleokastritsa e le scogliere dello Ionio, tra storia e mare.",
-    "luoghi": [
-      "Fortezza Vecchia di Corfù",
-      "Fortezza Nuova",
-      "Liston e Spianada",
-      "Centro storico veneziano",
-      "Paleokastritsa",
-      "Canal d'Amour a Sidari",
-      "Monastero di Vlacherna e Pontikonisi",
-      "Palazzo Achilleion"
-    ],
-    "paragrafo_extra": "Corfù non è solo mare: è una città fortificata affacciata sullo Ionio, dove la pietra veneziana delle due fortezze dialoga con le facciate ocra del centro storico e i portici del Liston. Cerco questo passaggio continuo tra difesa e vita quotidiana, tra i vicoli stretti dei kantounia e gli spazi aperti della Spianada. Fuori dalla città, Paleokastritsa e Sidari cambiano registro: scogliere calcaree, acqua turchese e linee di costa che chiedono inquadrature più pulite. Il momento migliore resta il pomeriggio inoltrato, quando la luce calda accende terracotta e intonaci e le ombre nei vicoli danno profondità senza bisogno di effetti.",
-    "alt_copertina": "Fotografia di copertina di Corfù, Grecia: Eredità veneziana, scogliere ioniche e la luce d'oro dell'Eptaneso",
-    "temi_alt": [
-      "geometrie e architettura a Corfù",
-      "dettagli e luce a Corfù, Grecia",
-      "scorcio urbano di Corfù",
-      "storia e pietra a Corfù, Grecia",
-      "luce e ombre a Corfù"
-    ]
-  },
-  {
-    "id": "malaga",
-    "titolo": "Malaga",
-    "label": "MALAGA",
-    "sottotitolo": "Tra la monumentalità moresca e il fermento della Costa del Sol",
-    "paese": "Spagna",
-    "codice_paese": "es",
-    "stem_height": 20,
-    "lat": 36.7213,
-    "lng": -4.4214,
-    "anno": 2026,
-    "storia": "La perla luminosa dell'Andalusia marittima: il rosso mattone dell'Alcazaba, le suggestioni romane del Teatro e il bianco abbagliante della luce andalusa riflessa sul Mediterraneo.",
-    "articolo": [
-      "Malaga è una vibrante metropoli di mare che unisce secoli di stratificazione fenicia, romana e moresca a una modernità culturale effervescente. Fotografare la città andalusa significa catturare la luce dorata del Mediterraneo che si riflette sulle facciate storiche e scolpisce i volumi imponenti della Gibralfaro e dell'Alcazaba.",
-      "Dal dedalo di vicoli del centro storico alle geometrie contemporanee del Muelle Uno e del Centre Pompidou, la città offre un dialogo continuo tra il calore della tradizione e l'avanguardia artistica. Il verde dei giardini mediterranei e il bianco calce dei muri creano contrasti cromatici netti e carichi di energia visiva.",
-      "Ogni inquadratura ricerca l'essenza di un luogo accogliente e fiero, capace di fondere la quiete dei suoi panorami marittimi con il battito pulsante della vita andalusa."
-    ],
-    "peculiarita": [
-      "Alcazaba & Castello di Gibralfaro",
-      "Centro Storico & Calle Larios",
-      "Luce Dorata del Mediterraneo",
-      "Muelle Uno & Avanguardia Culturale"
-    ],
-    "titolo_seo": "Malaga in foto: Alcazaba, Gibralfaro e Muelle Uno",
-    "descrizione_seo": "Fotografie di Malaga tra l'Alcazaba, il Castello di Gibralfaro, la Cattedrale, il Teatro Romano, Calle Larios e il porto Muelle Uno sul Mediterraneo.",
-    "luoghi": [
-      "Alcazaba di Malaga",
-      "Castello di Gibralfaro",
-      "Cattedrale di Malaga",
-      "Teatro Romano",
-      "Calle Larios",
-      "Muelle Uno",
-      "Mercato di Atarazanas",
-      "Centre Pompidou Málaga"
-    ],
-    "paragrafo_extra": "Malaga va fotografata tenendo insieme due altezze: quella difensiva dell'Alcazaba e del Gibralfaro, con mura, torri e cortili che guardano il Mediterraneo, e quella quotidiana del centro, tra Calle Larios, il Teatro Romano e la Cattedrale incompiuta che tutti chiamano La Manquita. Mi interessano le soglie: un arco moresco che incornicia il porto, una facciata bianca tagliata dall'ombra, il cubo colorato del Centre Pompidou al Muelle Uno che rompe la linea del lungomare. La luce andalusa è generosa ma dura; nelle prime ore e verso sera i volumi si modellano meglio e la pietra calda smette di bruciare nelle alte luci.",
-    "alt_copertina": "Fotografia di copertina di Malaga, Spagna: Tra la monumentalità moresca e il fermento della Costa del Sol",
-    "temi_alt": [
-      "geometrie e architettura a Malaga",
-      "dettagli e luce a Malaga, Spagna",
-      "scorcio urbano di Malaga",
-      "storia e pietra a Malaga, Spagna",
-      "luce e ombre a Malaga"
-    ]
-  },
-  {
-    "id": "londra",
-    "titolo": "Londra",
-    "label": "LONDRA",
-    "sottotitolo": "Dal mattone vittoriano alle vertigini di vetro sulla riva del Tamigi",
-    "paese": "Regno Unito",
-    "codice_paese": "gb",
-    "stem_height": 20,
-    "lat": 51.5072,
-    "lng": -0.1276,
-    "anno": 2022,
-    "storia": "Una capitale globale in perenne metamorfosi: l'imponenza neogotica di Westminster, le architetture industriali in mattone rosso lungo il Tamigi e le linee audaci dello skyline della City.",
-    "articolo": [
-      "Londra è un laboratorio architettonico a cielo aperto, dove la solennità delle istituzioni storiche dialoga senza sosta con la sperimentazione contemporanea. Fotografare la capitale britannica significa cogliere il contrasto tra la matericità del mattone vittoriano, la pietra di Portland e le superfici riflettenti dei grattacieli che ridisegnano l'orizzonte.",
-      "Dalle anse del Tamigi ai vicoli della City, fino alle grandi rigenerazioni post-industriali come King's Cross e Southbank, la città si svela attraverso una luce mutevole, spesso filtrata dalle nuvole, che esalta i toni freddi del metallo e i contrasti cromatici degli spazi urbani.",
-      "Ogni inquadratura ricerca l'equilibrio tra memoria imperiale e slancio futuristico, raccontando il ritmo incessante di una metropoli capace di reinventarsi a ogni angolo di strada."
-    ],
-    "peculiarita": [
-      "Skyline della City & Architettura Contemporanea",
-      "Tamigi, Ponti & Southbank",
-      "Mattone Vittoriano & Pietra di Portland",
-      "Luce Atlantica & Rigenerazione Urbana"
-    ],
-    "titolo_seo": "Londra in foto: Westminster, Tamigi e skyline City",
-    "descrizione_seo": "Fotografie di Londra tra Westminster, Tower Bridge, St Paul's, la Southbank, il Barbican e i grattacieli della City sul Tamigi, nella luce atlantica.",
-    "luoghi": [
-      "Palazzo di Westminster e Big Ben",
-      "Tower Bridge",
-      "Cattedrale di St Paul's",
-      "Millennium Bridge e Tate Modern",
-      "Southbank del Tamigi",
-      "Barbican Centre",
-      "King's Cross e Coal Drops Yard",
-      "Skyline della City"
-    ],
-    "paragrafo_extra": "A Londra cerco il confronto tra pesi diversi: la pietra neogotica di Westminster, le cupole e i campanili che resistono tra i grattacieli, il vetro della City che riflette un cielo quasi sempre in movimento. Il Tamigi tiene insieme tutto, ma le immagini che preferisco nascono spesso dai ponti e dalle rive secondarie, dove Tower Bridge, St Paul's o la Tate Modern entrano in relazione con gru, mattoni vittoriani e nuove torri. Al Barbican e a King's Cross la città mostra un'altra geometria, più interna e brutalista o industriale. Con la luce atlantica conviene non aspettare il sole perfetto: nuvole basse e riflessi bagnati danno spesso più carattere.",
-    "alt_copertina": "Fotografia di copertina di Londra, Regno Unito: Dal mattone vittoriano alle vertigini di vetro sulla riva del Tamigi",
-    "temi_alt": [
-      "geometrie e architettura a Londra",
-      "dettagli e luce a Londra, Regno Unito",
-      "scorcio urbano di Londra",
-      "storia e pietra a Londra, Regno Unito",
-      "luce e ombre a Londra"
-    ]
-  },
-  {
-    "id": "berlino",
-    "titolo": "Berlino",
-    "label": "BERLINO",
-    "sottotitolo": "Dal rigore prussiano al brutalismo della ricostruzione contemporanea",
-    "paese": "Germania",
-    "codice_paese": "de",
-    "stem_height": 20,
-    "lat": 52.52,
-    "lng": 13.405,
-    "anno": 2022,
-    "storia": "Una metropoli segnata dalle cicatrici del Novecento: il neoclassicismo dell'Isola dei Musei, le geometrie del modernismo tedesco e gli ampi vuoti urbani lungo il corso della Sprea.",
-    "articolo": [
-      "Berlino è una città che ha fatto della stratificazione storica la propria cifra estetica, dove i vuoti lasciati dal passato diventano spazi di sperimentazione architettonica. Fotografare la capitale tedesca significa confrontarsi con ampie prospettive orizzontali, volumi massicci in cemento a vista e superfici vetrate che riflettono il cielo del Nord.",
-      "Dalle architetture monumentali di Mitte e Alexanderplatz fino agli ex spazi industriali di Kreuzberg e alle geometrie essenziali di Potsdamer Platz, la luce radente e spesso diffusa esalta la severità delle linee e la trama ruvida dei materiali.",
-      "Ogni inquadratura esplora il dialogo continuo tra memoria e rinascita, restituendo l'immagine di una capitale austera, libera e in costante ridefinizione."
-    ],
-    "peculiarita": [
-      "Brutalismo & Architettura Post-Bellica",
-      "Isola dei Musei & Neoclassicismo Prussiano",
-      "Ampi Vuoti Urbani & Corso della Sprea",
-      "Rigenerazione Post-Industriale & Luce Nordica"
-    ],
-    "titolo_seo": "Berlino in foto: Isola dei Musei, Muro e Alexanderplatz",
-    "descrizione_seo": "Fotografie di Berlino tra la Porta di Brandeburgo, l'Isola dei Musei, Alexanderplatz, l'East Side Gallery e le architetture della Sprea e i vuoti urbani.",
-    "luoghi": [
-      "Porta di Brandeburgo",
-      "Isola dei Musei e Duomo di Berlino",
-      "Alexanderplatz e Fernsehturm",
-      "East Side Gallery",
-      "Memoriale per gli Ebrei assassinati d'Europa",
-      "Cupola del Reichstag",
-      "Potsdamer Platz",
-      "Karl-Marx-Allee"
-    ],
-    "paragrafo_extra": "Berlino si fotografa per vuoti e stratificazioni: la Porta di Brandeburgo e l'Isola dei Musei raccontano la città monumentale, Alexanderplatz e Karl-Marx-Allee quella socialista, l'East Side Gallery e il Memoriale per gli Ebrei assassinati d'Europa impongono invece un passo più lento. Cerco le linee lunghe, i volumi in cemento, le superfici vetrate di Potsdamer Platz e il modo in cui la Sprea apre prospettive improvvise tra edifici severi. Non serve cercare l'angolo più famoso: spesso basta spostarsi di pochi metri perché una facciata, un vuoto urbano e un riflesso dicano più della cartolina. La luce nordica, diffusa o radente, premia chi aspetta.",
-    "alt_copertina": "Fotografia di copertina di Berlino, Germania: Dal rigore prussiano al brutalismo della ricostruzione contemporanea",
-    "temi_alt": [
-      "geometrie e architettura a Berlino",
-      "dettagli e luce a Berlino, Germania",
-      "scorcio urbano di Berlino",
-      "storia e pietra a Berlino, Germania",
-      "luce e ombre a Berlino"
-    ]
-  },
-  {
-    "id": "oman",
-    "titolo": "Oman",
-    "label": "OMAN",
-    "sottotitolo": "Dalle fortezze di terra cruda alle geometrie monumentali di Mascate",
-    "paese": "Oman",
-    "codice_paese": "om",
-    "stem_height": 20,
-    "lat": 23.588,
-    "lng": 58.3829,
-    "anno": 2019,
-    "storia": "Crocevia millenario tra deserto e oceano: i forti in fango essiccato dell'entroterra, la sobrietà bianca dell'architettura islamica contemporanea e i paesaggi aridi dei monti Hajar.",
-    "articolo": [
-      "L'Oman offre un paesaggio visivo dominato dal dialogo silenzioso tra l'architettura tradizionale e una natura monumentale. Fotografare il Sultanato significa confrontarsi con una luce desertica intensa e avvolgente, che scolpisce le superfici porose dei forti storici in terra cruda e accende il candore abbacinante dei marmi della Grande Moschea del Sultano Qaboos.",
-      "Dalle geometrie essenziali di Mascate alle oasi fortificate di Nizwa e Bahla, fino alle distese sabbiose di Wahiba Sands e ai canyon rocciosi del Jebel Akhdar, ogni luogo rivela un equilibrio rigoroso tra tradizione e modernità misurata, priva di eccessi verticali.",
-      "Ogni inquadratura ricerca l'armonia tra il silenzio degli spazi aperti e la pulizia delle forme architettoniche, restituendo l'essenza austera e luminosa della penisola arabica."
-    ],
-    "peculiarita": [
-      "Fortezze in Terra Cruda & Oasi di Nizwa",
-      "Architettura Islamica Contemporanea di Mascate",
-      "Dune di Wahiba Sands & Monti Hajar",
-      "Luce Desertica & Orizzonti Aperti"
-    ],
-    "titolo_seo": "Oman in foto: Mascate, Nizwa, Wahiba Sands e Hajar",
-    "descrizione_seo": "Fotografie dell'Oman tra la Grande Moschea di Mascate, Mutrah, i forti di Nizwa e Bahla, le dune di Wahiba Sands e i monti Hajar, tra deserto e oceano.",
-    "luoghi": [
-      "Grande Moschea del Sultano Qaboos a Mascate",
-      "Corniche e Souq di Mutrah",
-      "Forte di Nizwa",
-      "Forte di Bahla",
-      "Dune di Wahiba Sands",
-      "Monti Hajar e Jebel Akhdar",
-      "Wadi Shab",
-      "Royal Opera House Muscat"
-    ],
-    "paragrafo_extra": "In Oman la forma è quasi sempre essenziale: il bianco della Grande Moschea del Sultano Qaboos, le torri in terra cruda di Nizwa e Bahla, le case basse di Mutrah affacciate sulla baia. Cerco il rapporto tra questa architettura misurata e un paesaggio che non concede distrazioni, dalle dune di Wahiba Sands ai profili rocciosi dei monti Hajar e alle gole di Wadi Shab. È un luogo dove il dettaglio conta: una porta intagliata, una griglia che filtra la luce, l'ombra netta di un bastione sulla sabbia. Fotograficamente conviene lavorare ai margini della giornata, quando la luce desertica diventa radente e i volumi acquistano rilievo.",
-    "alt_copertina": "Fotografia di copertina di Oman, Oman: Dalle fortezze di terra cruda alle geometrie monumentali di Mascate",
-    "temi_alt": [
-      "geometrie e architettura a Oman",
-      "dettagli e luce a Oman, Oman",
-      "scorcio urbano di Oman",
-      "storia e pietra a Oman, Oman",
-      "luce e ombre a Oman"
-    ]
-  },
-  {
-    "id": "granada",
-    "titolo": "Granada",
-    "label": "GRANADA",
-    "sottotitolo": "Dai merletti nasridi dell'Alhambra ai vicoli bianchi dell'Albaicín",
-    "paese": "Spagna",
-    "codice_paese": "es",
-    "stem_height": 20,
-    "lat": 37.1773,
-    "lng": -3.5986,
-    "anno": 2018,
-    "storia": "L'ultimo baluardo di Al-Andalus ai piedi della Sierra Nevada: gli intarsi geometrici dell'Alhambra, il dedalo bianco dell'Albaicín e i riflessi dell'acqua tra cortili e giardini.",
-    "articolo": [
-      "Granada è un luogo sospeso tra epoche e culture, dove l'eredità islamica dialoga con la solennità rinascimentale sullo sfondo maestoso della Sierra Nevada. Fotografare la città andalusa significa confrontarsi con una luce limpida e calda, che accende i toni ocra e rossastri delle mura dell'Alhambra e disegna trame d'ombra attraverso gli stucchi traforati dei palazzi nasridi.",
-      "Dai cortili silenziosi del Generalife alle salite lastricate dell'Albaicín e del Sacromonte, ogni scorcio offre prospettive stratificate in cui l'acqua delle vasche moltiplica le architetture e il bianco della calce contrasta con il cielo terso d'Andalusia.",
-      "Ogni inquadratura ricerca la sintesi tra il rigore matematico delle geometrie moresche e la spontaneità organica del tessuto urbano, catturando l'anima intima e luminosa della città."
-    ],
-    "peculiarita": [
-      "Alhambra & Geometrie Nasridi",
-      "Quartiere dell'Albaicín & Mirador de San Nicolás",
-      "Giardini del Generalife & Giochi d'Acqua",
-      "Luce Andalusa & Sfondo della Sierra Nevada"
-    ],
-    "titolo_seo": "Granada in foto: Alhambra, Albaicín e Generalife | LORFAB",
-    "descrizione_seo": "Fotografie di Granada di Fabrizio Lorenzetti: Alhambra e palazzi nasridi, giardini del Generalife, vicoli bianchi dell'Albaicín e luce andalusa.",
-    "luoghi": [
-      "Alhambra",
-      "Palazzi Nasridi e Patio dei Leoni",
-      "Giardini del Generalife",
-      "Quartiere dell'Albaicín",
-      "Mirador de San Nicolás",
-      "Sacromonte",
-      "Carrera del Darro",
-      "Cattedrale e Cappella Reale"
-    ],
-    "paragrafo_extra": "A Granada la geometria non è un ornamento: è il modo in cui la città si lascia leggere. Nei palazzi nasridi dell'Alhambra gli stucchi, gli archi e le vasche costruiscono una griglia precisa, dove l'acqua raddoppia le forme e la luce andalusa taglia le superfici in ombre nette. Fuori, l'Albaicín rovescia la prospettiva: vicoli bianchi, salite lastricate e, dal Mirador de San Nicolás, l'Alhambra inquadrata di fronte, con la Sierra Nevada alle spalle. Per fotografarla conviene cercare i contrasti tra interno ed esterno, tra dettaglio e veduta, lasciando che siano le linee — non gli effetti — a tenere insieme l'immagine.",
-    "alt_copertina": "Fotografia di copertina di Granada, Spagna: Dai merletti nasridi dell'Alhambra ai vicoli bianchi dell'Albaicín",
-    "temi_alt": [
-      "geometrie e architettura a Granada",
-      "dettagli e luce a Granada, Spagna",
-      "scorcio urbano di Granada",
-      "storia e pietra a Granada, Spagna",
-      "luce e ombre a Granada"
-    ]
-  },
-  {
-    "id": "nosybe",
-    "titolo": "Nosy Be",
-    "label": "NOSY BE",
-    "sottotitolo": "Dalle distese di ylang-ylang ai profili vulcanici sull'Oceano Indiano",
-    "paese": "Madagascar",
-    "codice_paese": "mg",
-    "stem_height": 20,
-    "lat": -13.3117,
-    "lng": 48.2592,
-    "anno": 2018,
-    "storia": "L'isola dei profumi nel canale del Mozambico: i laghi craterici dell'entroterra, le piantagioni tropicali e gli orizzonti liquidi incorniciati dalle sagome degli arcipelaghi circostanti.",
-    "articolo": [
-      "Nosy Be è un microcosmo tropicale in cui la forza primordiale del paesaggio vulcanico incontra la quiete trasparente dell'Oceano Indiano. Fotografare l'isola malgascia significa confrontarsi con una luce equatoriale intensa e avvolgente, che satura il verde profondo della foresta di Lokobe e accende i contrasti cromatici tra la terra rossa e le sfumature turchesi delle lagune.",
-      "Dai punti panoramici del Mont Passot, da cui lo sguardo abbraccia i laghi vulcanici e le isole satellite di Nosy Komba e Nosy Tanikely, fino alle lingue di sabbia bianca di Nosy Iranja, ogni luogo offre geometrie naturali ampie e minimaliste scandite dal ritmo delle maree.",
-      "Ogni inquadratura ricerca la purezza delle linee d'orizzonte e la ricchezza materica degli elementi naturali, restituendo l'atmosfera sospesa e incontaminata dell'isola."
-    ],
-    "peculiarita": [
-      "Mont Passot & Laghi Craterici",
-      "Lingua di Sabbia di Nosy Iranja",
-      "Foresta Primaria di Lokobe",
-      "Luce Equatoriale & Orizzonti dell'Oceano Indiano"
-    ],
-    "titolo_seo": "Nosy Be in foto: Mont Passot, Lokobe e Nosy Iranja | LORFAB",
-    "descrizione_seo": "Fotografie di Nosy Be, Madagascar: laghi craterici dal Mont Passot, foresta di Lokobe, Nosy Iranja, Nosy Komba e orizzonti dell'Oceano Indiano.",
-    "luoghi": [
-      "Mont Passot e laghi craterici",
-      "Riserva di Lokobe",
-      "Nosy Iranja",
-      "Nosy Komba",
-      "Nosy Tanikely",
-      "Hell-Ville (Andoany)",
-      "Piantagioni di ylang-ylang",
-      "Spiagge e lagune dell'Oceano Indiano"
-    ],
-    "paragrafo_extra": "Nosy Be si fotografa per orizzonti e per contrasti di colore: il verde denso della foresta di Lokobe, la terra rossa dell'entroterra, il turchese delle lagune. Dal Mont Passot lo sguardo si allarga sui laghi craterici e sulle isole vicine, Nosy Komba e Nosy Tanikely, e la composizione diventa quasi una questione di linee: la costa, il mare, il cielo. A Nosy Iranja è la marea a disegnare la scena, con la lingua di sabbia che cambia forma nel corso della giornata. In una luce equatoriale così intensa conviene semplificare: pochi elementi, geometrie pulite e il tempo di aspettare che le nuvole ammorbidiscano i contrasti.",
-    "alt_copertina": "Fotografia di copertina di Nosy Be, Madagascar: Dalle distese di ylang-ylang ai profili vulcanici sull'Oceano Indiano",
-    "temi_alt": [
-      "geometrie e architettura a Nosy Be",
-      "dettagli e luce a Nosy Be, Madagascar",
-      "scorcio urbano di Nosy Be",
-      "storia e pietra a Nosy Be, Madagascar",
-      "luce e ombre a Nosy Be"
-    ]
-  },
-  {
-    "id": "brescia",
-    "titolo": "Brescia",
-    "label": "BRESCIA",
-    "sottotitolo": "Tremila anni incastonati nella pietra",
-    "paese": "Italia",
-    "codice_paese": "it",
-    "stem_height": 20,
-    "lat": 45.7796,
-    "lng": 10.4259,
-    "anno": 2022,
-    "storia": "Brescia, l'antica Brixia, conserva nel centro storico le tracce di oltre tremila anni di storia. La lettura fotografica passa per le pietre romane e longobarde incastonate nella città di oggi, tra piazze, portici e prospettive raccolte.",
-    "articolo": [
-      "L'area monumentale del Foro romano e il complesso di San Salvatore-Santa Giulia, patrimonio UNESCO, raccontano una città cresciuta per stratificazioni: templi e teatri antichi, monasteri longobardi, palazzi rinascimentali e piazze razionaliste convivono a pochi passi l'uno dall'altro.",
-      "Le immagini raccolte in questa pagina seguono queste stratificazioni: dettagli di pietra, geometrie delle piazze e la luce che si ferma sulle facciate del centro storico."
-    ],
-    "peculiarita": [
-      "Brescia, Lombardia, Italia",
-      "Tracce romane e longobarde",
-      "Centro storico e piazze",
-      "Pietra antica e geometrie"
-    ],
-    "titolo_seo": "Brescia in foto: Foro romano, Santa Giulia e piazze | LORFAB",
-    "descrizione_seo": "Fotografie di Brescia di Fabrizio Lorenzetti: Capitolium e Foro romano, Santa Giulia, Piazza della Loggia, Duomo e stratificazioni di pietra antica.",
-    "luoghi": [
-      "Capitolium e Foro romano",
-      "Museo di Santa Giulia",
-      "Chiesa di San Salvatore",
-      "Piazza della Loggia",
-      "Piazza Paolo VI e Duomo",
-      "Broletto",
-      "Castello di Brescia",
-      "Via Musei"
-    ],
-    "paragrafo_extra": "Brescia è una città che si legge per stratificazioni, e la fotografia qui è soprattutto una questione di pietra e di luce. In via Musei, il Capitolium e il Foro romano stanno a pochi passi dal complesso di San Salvatore-Santa Giulia: Roma, i Longobardi e i secoli successivi convivono nella stessa inquadratura, senza bisogno di forzare il racconto. Le piazze — la Loggia, Paolo VI con il Duomo — offrono invece geometrie aperte, portici e facciate su cui la luce si ferma in modo diverso a ogni ora. Il consiglio è camminare lentamente nel centro storico e fotografare i dettagli: capitelli, soglie, ombre sui muri raccontano tremila anni meglio di una veduta d'insieme.",
-    "alt_copertina": "Fotografia di copertina di Brescia, Italia: Tremila anni incastonati nella pietra",
-    "temi_alt": [
-      "geometrie e architettura a Brescia",
-      "dettagli e luce a Brescia, Italia",
-      "scorcio urbano di Brescia",
-      "storia e pietra a Brescia, Italia",
-      "luce e ombre a Brescia"
-    ]
-  },
-  {
-    "id": "crespi",
-    "titolo": "Crespi",
-    "label": "CRESPI",
-    "sottotitolo": "Il villaggio operaio disegnato come una geometria",
-    "paese": "Italia",
-    "codice_paese": "it",
-    "stem_height": 20,
-    "lat": 45.5963,
-    "lng": 9.5357,
-    "anno": 2024,
-    "storia": "Crespi d'Adda è il villaggio operaio sorto dal 1877 accanto al cotonificio della famiglia Crespi, tra l'Adda e il Brembo. La lettura fotografica segue l'ordine delle case, le strade parallele e la memoria industriale che ancora disegna il paese.",
-    "articolo": [
-      "Case per gli operai, chiesa, scuola, teatro e servizi: Crespi d'Adda fu pensato come una città completa attorno alla fabbrica, ed è oggi patrimonio UNESCO come esempio di villaggio operaio tra Ottocento e Novecento. La sua pianta regolare si legge ancora camminando tra le vie alberate e le facciate allineate.",
-      "Le immagini raccolte in questa pagina compongono un ritratto di Crespi fatto di simmetrie, mattoni e silenzio: la geometria di un'utopia industriale rimasta intatta."
-    ],
-    "peculiarita": [
-      "Crespi d'Adda, Lombardia, Italia",
-      "Villaggio operaio UNESCO",
-      "Memoria industriale",
-      "Case allineate e strade parallele"
-    ],
-    "titolo_seo": "Crespi d'Adda in foto: villaggio operaio UNESCO | LORFAB",
-    "descrizione_seo": "Fotografie di Crespi d'Adda, villaggio operaio UNESCO tra Adda e Brembo: cotonificio, case operaie allineate, chiesa, scuola e geometrie industriali.",
-    "luoghi": [
-      "Cotonificio Crespi",
-      "Case operaie e vie alberate",
-      "Villa Crespi",
-      "Chiesa del villaggio",
-      "Scuola e servizi del villaggio",
-      "Cimitero monumentale",
-      "Fiume Adda",
-      "Confluenza tra Adda e Brembo"
-    ],
-    "paragrafo_extra": "Crespi d'Adda è disegnato come una geometria, e fotografarlo significa prima di tutto rispettare quell'ordine. Le case operaie allineate lungo le vie alberate, il cotonificio, la chiesa e la scuola compongono un villaggio pensato come una città completa attorno alla fabbrica, oggi patrimonio UNESCO. Qui le simmetrie non vanno cercate: sono già nella pianta del paese, nelle facciate ripetute e nelle strade parallele tra l'Adda e il Brembo. Per raccontarlo conviene lavorare sulle prospettive lunghe e sui dettagli in mattone, con una luce radente che modelli i volumi senza rompere il silenzio ordinato del luogo.",
-    "alt_copertina": "Fotografia di copertina di Crespi, Italia: Il villaggio operaio disegnato come una geometria",
-    "temi_alt": [
-      "geometrie e architettura a Crespi",
-      "dettagli e luce a Crespi, Italia",
-      "scorcio urbano di Crespi",
-      "storia e pietra a Crespi, Italia",
-      "luce e ombre a Crespi"
-    ]
-  },
-  {
-    "id": "pizzighettone",
-    "titolo": "Pizzighettone",
-    "label": "PIZZIGHETTONE",
-    "sottotitolo": "Mura e bastioni sulle rive dell'Adda",
-    "paese": "Italia",
-    "codice_paese": "it",
-    "stem_height": 20,
-    "lat": 45.1913,
-    "lng": 9.802,
-    "anno": 2023,
-    "storia": "Pizzighettone è un borgo fortificato della provincia di Cremona, cresciuto sulle due rive dell'Adda. La lettura fotografica passa per la cerchia muraria, i bastioni e la luce del fiume che divide e unisce le due sponde.",
-    "articolo": [
-      "Fondato dai cremonesi nel 1133 e conteso per secoli tra Milano e Cremona, Pizzighettone conserva una possente cinta muraria e un sistema di difese bastionate sulle due rive dell'Adda: un insediamento fortificato attraversato dal fiume, raro in Lombardia.",
-      "Le immagini raccolte in questa pagina seguono le mura, le torri e le prospettive sull'acqua: geometrie difensive e luce di pianura, senza cercare la cartolina."
-    ],
-    "peculiarita": [
-      "Pizzighettone, Lombardia, Italia",
-      "Mura e bastioni",
-      "Rive dell'Adda",
-      "Geometrie difensive"
-    ],
-    "titolo_seo": "Pizzighettone in foto: mura, bastioni e Adda | LORFAB",
-    "descrizione_seo": "Fotografie di Pizzighettone, borgo fortificato sull'Adda in provincia di Cremona: mura, bastioni, Torre del Guado, casematte e luce di pianura.",
-    "luoghi": [
-      "Cerchia muraria",
-      "Bastioni e casematte",
-      "Torre del Guado",
-      "Ponte e rive dell'Adda",
-      "Chiesa di San Bassiano",
-      "Borgo di Gera",
-      "Centro storico fortificato"
-    ],
-    "paragrafo_extra": "Pizzighettone è un borgo fortificato cresciuto sulle due rive dell'Adda, e le sue fotografie nascono dall'incontro tra geometria difensiva e luce di pianura. La cerchia muraria, i bastioni e le casematte disegnano linee severe, pensate per la guerra e oggi attraversate dal silenzio; la Torre del Guado e il ponte tengono insieme le due sponde, con Gera dall'altra parte del fiume. Qui conviene fotografare seguendo le mura e cercando le prospettive sull'acqua, soprattutto quando la luce bassa allunga le ombre dei bastioni e il fiume riflette il cielo. Niente cartolina: solo pietra, erba e la storia di un confine conteso tra Milano e Cremona.",
-    "alt_copertina": "Fotografia di copertina di Pizzighettone, Italia: Mura e bastioni sulle rive dell'Adda",
-    "temi_alt": [
-      "geometrie e architettura a Pizzighettone",
-      "dettagli e luce a Pizzighettone, Italia",
-      "scorcio urbano di Pizzighettone",
-      "storia e pietra a Pizzighettone, Italia",
-      "luce e ombre a Pizzighettone"
-    ]
-  },
-  {
-    "id": "milano",
-    "titolo": "Milano",
-    "label": "MILANO",
-    "sottotitolo": "Pietra, vetro e prospettive verticali",
-    "paese": "Italia",
-    "codice_paese": "it",
-    "stem_height": 20,
-    "lat": 45.4642,
-    "lng": 9.1896,
-    "anno": 2022,
-    "storia": "Milano è il capoluogo della Lombardia, una città che cambia pelle senza cancellare le sue stratificazioni. La lettura fotografica cerca il contrasto tra la pietra storica, il vetro contemporaneo e le geometrie che si alzano sopra le strade.",
-    "articolo": [
-      "Dalle guglie del Duomo alle superfici dei nuovi quartieri, Milano si racconta per contrasti: edifici storici e torri contemporanee, cortili nascosti e prospettive aperte, la luce che taglia le facciate e si riflette sul vetro.",
-      "Le immagini raccolte in questa pagina compongono un ritratto di Milano fatto di dettagli e verticali: non la cartolina, ma le geometrie di una città che continua a trasformarsi."
-    ],
-    "peculiarita": [
-      "Milano, Lombardia, Italia",
-      "Pietra storica e vetro contemporaneo",
-      "Geometrie verticali",
-      "Luce e prospettive"
-    ],
-    "titolo_seo": "Milano in foto: Duomo, Navigli e Porta Nuova | LORFAB",
-    "descrizione_seo": "Fotografie di Milano di Fabrizio Lorenzetti: guglie del Duomo, Galleria, Castello Sforzesco, Navigli, Porta Nuova e geometrie tra pietra e vetro.",
-    "luoghi": [
-      "Duomo e guglie",
-      "Galleria Vittorio Emanuele II",
-      "Castello Sforzesco",
-      "Navigli e Darsena",
-      "Porta Nuova e Bosco Verticale",
-      "CityLife",
-      "Stazione Centrale",
-      "Quartiere di Brera"
-    ],
-    "paragrafo_extra": "Milano si fotografa per contrasti: la pietra del Duomo e le sue guglie contro il vetro di Porta Nuova e del Bosco Verticale, i cortili nascosti di Brera contro le prospettive verticali di CityLife. È una città che cambia pelle senza cancellare le stratificazioni, e l'obiettivo può seguirne le linee — le verticali delle torri, le fughe della Galleria Vittorio Emanuele II, i riflessi dei Navigli alla Darsena. Il consiglio è alternare i luoghi simbolo ai dettagli: una facciata tagliata dalla luce, un'ombra sul cemento, una geometria che si ripete. Così Milano smette di essere una cartolina e diventa una mappa di forme in trasformazione.",
-    "alt_copertina": "Fotografia di copertina di Milano, Italia: Pietra, vetro e prospettive verticali",
-    "temi_alt": [
-      "geometrie e architettura a Milano",
-      "dettagli e luce a Milano, Italia",
-      "scorcio urbano di Milano",
-      "storia e pietra a Milano, Italia",
-      "luce e ombre a Milano"
-    ]
-  },
-  {
-    "id": "bozzola",
-    "titolo": "Bozzola",
-    "label": "BOZZOLA",
-    "sottotitolo": "Una frazione dell'Oltrepò, tra colline e silenzi",
-    "paese": "Italia",
-    "codice_paese": "it",
-    "stem_height": 20,
-    "lat": 44.8566,
-    "lng": 9.2316,
-    "anno": 2023,
-    "storia": "Bozzola è una frazione di Valverde, nel comune di Colli Verdi, in provincia di Pavia. Siamo nell'Oltrepò Pavese, nella zona di transizione tra la collina e la montagna, tra le valli del Tidone e del Nizza: un pugno di case, strade che salgono e il paesaggio che si allarga a ogni curva.",
-    "articolo": [
-      "I luoghi così piccoli si fotografano senza fretta: non c'è un monumento da inquadrare, ma una somma di dettagli — i muri, i tetti, le geometrie delle case appoggiate alla collina e la luce che cambia con l'ora e con le stagioni. È lo stesso sguardo che attraversa tutto l'archivio, applicato a un borgo che quasi nessuno conosce.",
-      "Le immagini raccolte in questa pagina compongono un ritratto di Bozzola fatto di scorci e di silenzi: la frazione di una frazione, e proprio per questo un luogo da guardare da vicino."
-    ],
-    "peculiarita": [
-      "Bozzola, frazione di Valverde · Colli Verdi, Pavia",
-      "Oltrepò Pavese, tra collina e montagna",
-      "Valli del Tidone e del Nizza",
-      "Case, geometrie e silenzi"
-    ],
-    "titolo_seo": "Bozzola in foto: frazione di Colli Verdi, Oltrepò | LORFAB",
-    "descrizione_seo": "Fotografie di Bozzola, frazione di Valverde nel comune di Colli Verdi, Oltrepò Pavese: poche case tra colline e silenzi, tra le valli del Tidone e del Nizza.",
-    "luoghi": [
-      "Case della frazione di Bozzola",
-      "Strade in salita del borgo",
-      "Colline dell'Oltrepò Pavese",
-      "Valle del Tidone",
-      "Valle del Nizza"
-    ],
-    "paragrafo_extra": "Bozzola è una frazione di Valverde, nel comune di Colli Verdi, nell'Oltrepò Pavese: un pugno di case tra la collina e la montagna, tra le valli del Tidone e del Nizza. Qui non c'è un monumento da inquadrare, e proprio per questo la fotografia deve rallentare: contano i muri, i tetti, le geometrie delle case appoggiate al pendio e il paesaggio che si allarga a ogni curva della strada. È lo stesso sguardo che attraversa tutto l'archivio — luce, linee, storia — applicato a un luogo che quasi nessuno conosce. Il consiglio è semplice: camminare senza fretta e lasciare che siano i dettagli, non le vedute, a raccontare il borgo.",
-    "alt_copertina": "Fotografia di copertina di Bozzola, Italia: Una frazione dell'Oltrepò, tra colline e silenzi",
-    "temi_alt": [
-      "geometrie e architettura a Bozzola",
-      "dettagli e luce a Bozzola, Italia",
-      "scorcio urbano di Bozzola",
-      "storia e pietra a Bozzola, Italia",
-      "luce e ombre a Bozzola"
-    ]
+ {
+  "id": "atene",
+  "titolo": "Atene",
+  "label": "ATENE",
+  "sottotitolo": "Dall'Acropoli classica alle geometrie razionaliste dell'Attica",
+  "paese": "Grecia",
+  "codice_paese": "gr",
+  "stem_height": 20,
+  "lat": 37.9838,
+  "lng": 23.7275,
+  "anno": 2024,
+  "storia": "La culla del pensiero occidentale: il candore del marmo pentelico dell'Acropoli, le stratificazioni urbane di Plaka e Monastiraki e la luce abbagliante dell'Egeo.",
+  "articolo": [
+   "Atene è una metropoli di contrasti abbaglianti, in cui il silenzio monumentale dell'antichità si staglia sopra una città moderna densa, caotica e vitale. Fotografare la capitale greca significa misurarsi con una luce mediterranea purissima e implacabile, che scolpisce ogni scanalatura delle colonne del Partenone e rivela la matericità del marmo pentelico consumato dai millenni.",
+   "Dalle pendici dell'Acropoli alle geometrie popolari di Anafiotika e ai quartieri modernisti e razionalisti, la città offre prospettive aperte verso le colline del Licabetto e scorci urbani in cui antico e contemporaneo convivono gomito a gomito. Il bianco delle pietre storiche dialoga con le ombre nette proiettate dal sole allo zenit.",
+   "Ogni inquadratura ricerca la sintesi tra equilibrio classico e dinamismo urbano, catturando l'anima di un luogo che continua a ridefinire la propria identità tra memoria e presente."
+  ],
+  "peculiarita": [
+   "Acropoli & Marmo Pentelico",
+   "Quartiere di Anafiotika & Plaka",
+   "Luce Mediterranea dell'Egeo",
+   "Modernismo Ateniese & Vista sul Licabetto"
+  ],
+  "titolo_seo": "Atene: Acropoli, Partenone e Plaka in foto | LORFAB",
+  "descrizione_seo": "Fotografie di Atene tra Acropoli, Partenone, Plaka, Anafiotika e Monastiraki: marmo pentelico, geometrie antiche e luce mediterranea sul Licabetto.",
+  "luoghi": [
+   "Acropoli di Atene",
+   "Partenone",
+   "Tempio di Efesto",
+   "Plaka",
+   "Anafiotika",
+   "Monastiraki",
+   "Collina del Licabetto",
+   "Teatro di Dioniso"
+  ],
+  "paragrafo_extra": "Atene va letta per stratificazioni, non per un solo monumento. L'Acropoli e il Partenone dominano la scena, ma il racconto si completa scendendo verso Plaka, Anafiotika e Monastiraki, dove case basse, vicoli e insegne convivono con la pietra antica. Il marmo pentelico cambia colore con l'ora e chiede attenzione alle ombre: a mezzogiorno le colonne diventano quasi grafiche, mentre la luce radente restituisce scanalature e consumi. Per fotografarla conviene alternare vedute ampie dal Licabetto a dettagli ravvicinati, cercando allineamenti tra tetti, colonne e colline, senza ridurre la città a una cartolina classica.",
+  "alt_copertina": "Arco di Adriano ad Atene tra traffico, moto e auto, sotto cavi elettrici e cielo grigio percorso da nuvole",
+  "temi_alt": [
+   "geometrie e architettura a Atene",
+   "dettagli e luce a Atene, Grecia",
+   "scorcio urbano di Atene",
+   "storia e pietra a Atene, Grecia",
+   "luce e ombre a Atene"
+  ],
+  "descrizioni_foto": {
+   "_LFB2467.jpg": "Arco di Adriano ad Atene tra traffico, moto e auto, sotto cavi elettrici e cielo grigio percorso da nuvole",
+   "_LFB2502.jpg": "Colonne doriche del Partenone sull'Acropoli di Atene sotto un cielo di nuvole scure, visitatori tra le rovine",
+   "_LFB2553-HDR.jpg": "Edificio con cupola e portico ad archi sopra le bancarelle del mercato, Acropoli sullo sfondo a destra",
+   "_LFB2571-Modifica.jpg": "Facciata del Parlamento ellenico a Syntagma, Atene, con scalinata, bandiera greca e cielo azzurro a nuvole",
+   "_LFB2585.jpg": "Sedili marmorei scolpiti con zampe leonine sulle gradinate dello Stadio Panatenaico di Atene, in luce piena",
+   "_LFB2490.jpg": "Vista di Atene incorniciata da una stretta apertura in un muro di pietra, con tetti lontani e cielo nuvoloso"
   }
+ },
+ {
+  "id": "cracovia",
+  "titolo": "Cracovia",
+  "label": "CRACOVIA",
+  "sottotitolo": "Pietra medievale, geometrie del silenzio e memorie di Kazimierz",
+  "paese": "Polonia",
+  "codice_paese": "pl",
+  "stem_height": 20,
+  "lat": 50.0647,
+  "lng": 19.945,
+  "anno": 2023,
+  "storia": "Un percorso fotografico nel cuore storico della Polonia, tra le architetture severe del centro, le strade dense di storia di Kazimierz e la luce malinconica dell'Europa Centrale.",
+  "articolo": [
+   "Cracovia è una città in cui la storia europea non si è semplicemente depositata, ma ha scolpito ogni singolo mattone, pietra e cortile. Esplorarla attraverso l'obiettivo significa entrare in sintonia con una monumentalità intima e austera, dove il gotico e il rinascimento della piazza del Mercato (Rynek Główny) e del complesso del Wawel convivono con le tracce vive del Novecento.",
+   "Nel quartiere ebraico di Kazimierz, le facciate segnate dal tempo e i cortili interni offrono una luce soffusa e riflessi profondi, perfetti per una fotografia contemplativa e rigorosa. L'atmosfera si fa densa, quasi sospesa, invitando a rallentare il passo per cogliere i dettagli materiali degli edifici e le ombre lunghe che tagliano le vie lastricate.",
+   "Ogni scatto è un tentativo di restituire la dignità silenziosa di una città che ha saputo custodire la propria anima intatta, trasformando la memoria in uno spazio visivo contemporaneo."
+  ],
+  "peculiarita": [
+   "Quartiere Ebraico di Kazimierz",
+   "Castello e Cattedrale del Wawel",
+   "Architettura Gotica & Rinascimentale",
+   "Luce Malinconica dell'Est Europa"
+  ],
+  "titolo_seo": "Cracovia: Wawel, Kazimierz e Rynek in foto | LORFAB",
+  "descrizione_seo": "Fotografie di Cracovia tra Castello del Wawel, Rynek Główny, Kazimierz e Basilica di Santa Maria: pietra gotica, cortili e luce dell'Europa centrale.",
+  "luoghi": [
+   "Castello del Wawel",
+   "Cattedrale del Wawel",
+   "Rynek Główny",
+   "Basilica di Santa Maria",
+   "Kazimierz",
+   "Vecchia Sinagoga",
+   "Barbacane di Cracovia",
+   "Fiume Vistola"
+  ],
+  "paragrafo_extra": "Cracovia premia chi rallenta. La Rynek Główny e la Basilica di Santa Maria offrono la scena più nota, ma è nei cortili, nelle facciate di Kazimierz e lungo le mura del Wawel che la città mostra la sua densità storica. Pietra, mattoni e intonaci consumati reagiscono bene a una luce morbida, capace di separare i piani senza appiattirli. Fotograficamente conviene lavorare su soglie e passaggi: archi, portoni, finestre e riflessi sulla Vistola diventano cornici naturali. Alternare la monumentalità del centro ai dettagli silenziosi del quartiere ebraico aiuta a raccontare memoria e presente senza enfasi.",
+  "alt_copertina": "Monumento con statue bronzee in primo piano e torri in mattoni della Basilica di Santa Maria a Cracovia",
+  "temi_alt": [
+   "geometrie e architettura a Cracovia",
+   "dettagli e luce a Cracovia, Polonia",
+   "scorcio urbano di Cracovia",
+   "storia e pietra a Cracovia, Polonia",
+   "luce e ombre a Cracovia"
+  ],
+  "descrizioni_foto": {
+   "_LFB1061.jpg": "Monumento con statue bronzee in primo piano e torri in mattoni della Basilica di Santa Maria a Cracovia",
+   "_LFB1159.jpg": "Basilica di Santa Maria a Cracovia inquadrata da un arco in ombra, sole a stella tra le due torri gotiche",
+   "_LFB1129.jpg": "Cancello di Auschwitz con la scritta Arbeit macht frei, in bianco e nero sotto nuvole mosse e luce radente",
+   "_LFB1117.jpg": "Muro di mattoni ad Auschwitz con fiori deposti alla base, tra edifici rossi, alberi e cielo azzurro intenso",
+   "_LFB1088.jpg": "Lapidi ebraiche incise e inclinate tra erba alta e alberi verdi in un cimitero di Cracovia, luce diurna",
+   "_LFB1146.jpg": "Corridoio buio in bianco e nero tra pareti di mattoni e cuccette, con una sola finestra luminosa in fondo"
+  }
+ },
+ {
+  "id": "giordania",
+  "titolo": "Giordania",
+  "label": "GIORDANIA",
+  "sottotitolo": "Dalla pietra scolpita di Petra alle sabbie rosse del Wadi Rum",
+  "paese": "Giordania",
+  "codice_paese": "jo",
+  "stem_height": 24,
+  "lat": 31.9539,
+  "lng": 35.9106,
+  "anno": 2024,
+  "storia": "Un viaggio tra le meraviglie nabatee scavate nell'arenaria rosa, le distese marziane del Wadi Rum e la pietra bianca della cittadella di Amman.",
+  "articolo": [
+   "La Giordania è una terra in cui la geologia e l'ingegno umano hanno dato vita a paesaggi visivi senza eguali. L'esperienza di Petra, accessibile attraverso la stretta gola del Siq che culmina nella visione improvvisa e vertiginosa del Tesoro (Al-Khazneh), rappresenta una delle massime vette dell'architettura rupestre mondiale.",
+   "Nel deserto del Wadi Rum, il paesaggio si trasforma in una superficie quasi marziana: pareti di roccia arenaria e granito emergono da dune di sabbia rossa e ocra, creando scale monumentali in cui la figura umana scompare e il silenzio si fa assoluto. La luce all'alba e al tramonto accende la pietra di tonalità calde e drammatiche.",
+   "Completano il percorso i mosaici bizantini di Madaba e i contrasti topografici di Amman, componendo un racconto visivo dove il tempo sembra essersi fermato tra roccia e vento."
+  ],
+  "peculiarita": [
+   "Petra & Architettura Nabatea Rupestre",
+   "Deserto e Canyon del Wadi Rum",
+   "Arenaria Rosa e Sabbia Rossa",
+   "Cittadella di Amman & Madaba"
+  ],
+  "titolo_seo": "Giordania: Petra, Tesoro e Wadi Rum in foto | LORFAB",
+  "descrizione_seo": "Fotografie della Giordania tra Petra, il Tesoro, il Siq, il Wadi Rum, Amman e Madaba: arenaria rosa, deserti rossi e architettura nabatea scolpita.",
+  "luoghi": [
+   "Petra",
+   "Al-Khazneh, il Tesoro",
+   "Gola del Siq",
+   "Monastero di Petra (Ad Deir)",
+   "Wadi Rum",
+   "Cittadella di Amman",
+   "Madaba",
+   "Teatro romano di Amman"
+  ],
+  "paragrafo_extra": "In Giordania la forma nasce dalla roccia. A Petra il Siq stringe lo sguardo prima di aprirlo sul Tesoro, e questa sequenza è già una lezione di composizione: linee convergenti, ombra, poi la facciata scolpita nell'arenaria rosa. Nel Wadi Rum cambia la scala, con pareti di granito e dune rosse che chiedono figure piccole o assenti per restituire il vuoto. Amman e Madaba aggiungono pietra bianca, mosaici e stratificazioni urbane. Per fotografare conviene sfruttare luce radente e contrasti di colore, evitando di saturare il deserto: bastano geometria, distanza e silenzio.",
+  "alt_copertina": "Colline di Amman in bianco e nero, case fitte e teatro romano incastonato tra gli edifici sotto nuvole bianche",
+  "temi_alt": [
+   "geometrie e architettura a Giordania",
+   "dettagli e luce a Giordania, Giordania",
+   "scorcio urbano di Giordania",
+   "storia e pietra a Giordania, Giordania",
+   "luce e ombre a Giordania"
+  ],
+  "descrizioni_foto": {
+   "_LFB1985.jpg": "Colline di Amman in bianco e nero, case fitte e teatro romano incastonato tra gli edifici sotto nuvole bianche",
+   "_LFB2092-Modifica.jpg": "Facciate rupestri di Petra scavate nella roccia rosata, con via lastricata e colonna antica in primo piano",
+   "_LFB2130-Pano.jpg": "Distesa di sabbia chiara nel deserto del Wadi Rum, tra massicci di arenaria sotto un cielo azzurro limpido",
+   "_LFB2232.jpg": "Via Lattea sopra una parete rocciosa stratificata e tende del campo nel deserto giordano, di notte",
+   "_LFB2259-HDR.jpg": "Riva chiara e salina del Mar Morto con acqua turchese, colline aride e cielo azzurro senza nuvole in Giordania",
+   "_LFB2196-HDR.jpg": "Tramonto arancione sul deserto giordano, sole basso tra profili scuri di montagne e pianura in ombra"
+  }
+ },
+ {
+  "id": "istanbul",
+  "titolo": "Istanbul",
+  "label": "ISTANBUL",
+  "sottotitolo": "Sulle rive del Bosforo: cupole bizantine, minareti e orizzonti tra due continenti",
+  "paese": "Turchia",
+  "codice_paese": "tr",
+  "stem_height": 52,
+  "lat": 41.0082,
+  "lng": 28.9784,
+  "anno": 2026,
+  "storia": "La megalopoli sospesa tra Oriente e Occidente: le sagome monumentali delle moschee ottomane, i riflessi del Corno d'Oro e l'incessante respiro delle sue vie storiche.",
+  "articolo": [
+   "Istanbul è uno straordinario palinsesto visivo, una città-mondo in cui la grandiosità dell'Impero Bizantino e dell'Impero Ottomano si riflette continuamente nelle acque dello stretto del Bosforo e del Corno d'Oro. Fotografare Istanbul è un'esperienza sensoriale e geometrica potente, guidata dal ritmo serrato delle cupole che si susseguono all'orizzonte e dai minareti che tagliano il cielo.",
+   "Dalle geometrie solenni di Santa Sofia e della Moschea di Solimano ai vicoli vibranti di Balat e Fener, la luce di Istanbul muta continuamente: limpida e abbagliante a mezzogiorno, dorata e densa di salsedine all'imbrunire, quando il profilo dei traghetti si trasforma in pura silhouette contro l'acqua.",
+   "L'obiettivo cerca di isolare il silenzio e la purezza architettonica all'interno del continuo fermento urbano, cercando quel punto di equilibrio eterno in cui l'Asia e l'Europa si incontrano."
+  ],
+  "peculiarita": [
+   "Cupole & Minareti Ottomani",
+   "Riflessi del Bosforo & Corno d'Oro",
+   "Stratificazione Bizantina",
+   "Luce Dorata al Tramonto"
+  ],
+  "titolo_seo": "Istanbul: Santa Sofia, Bosforo e Balat | LORFAB",
+  "descrizione_seo": "Fotografie di Istanbul tra Santa Sofia, Moschea Blu, Bosforo, Corno d'Oro, Balat e Fener: cupole, minareti e luce dorata tra Europa e Asia in un unico sguardo.",
+  "luoghi": [
+   "Santa Sofia",
+   "Moschea Blu",
+   "Moschea di Solimano",
+   "Palazzo Topkapi",
+   "Bosforo",
+   "Corno d'Oro",
+   "Balat",
+   "Torre di Galata"
+  ],
+  "paragrafo_extra": "Istanbul si fotografa per ritmi: cupole che si ripetono, minareti che tagliano il cielo, traghetti che attraversano il Bosforo e il Corno d'Oro. Santa Sofia e la Moschea Blu sono i riferimenti più noti, ma Balat e Fener spostano lo sguardo su facciate colorate, salite ripide e dettagli quotidiani. La luce cambia in fretta e trasforma le silhouette in grafica, soprattutto quando l'acqua riflette il profilo della città. Conviene cercare allineamenti tra cupole e minareti, poi scendere nei vicoli per isolare texture e ombre, tenendo insieme monumentalità e vita urbana.",
+  "alt_copertina": "Portale monumentale dell'Università di Istanbul tra bandiere turche, alberi e piazza vuota in luce mattutina",
+  "temi_alt": [
+   "geometrie e architettura a Istanbul",
+   "dettagli e luce a Istanbul, Turchia",
+   "scorcio urbano di Istanbul",
+   "storia e pietra a Istanbul, Turchia",
+   "luce e ombre a Istanbul"
+  ],
+  "descrizioni_foto": {
+   "Istanbul (1).jpg": "Portale monumentale dell'Università di Istanbul tra bandiere turche, alberi e piazza vuota in luce mattutina",
+   "Istanbul (34).jpg": "Moschea di Istanbul con grande cupola, semicupole e due minareti, ripresa dal basso contro cielo azzurro",
+   "Istanbul (29).jpg": "Moschea Blu di Istanbul con cupole e minareti sottili oltre alberi spogli, pini e piazza lastricata in ombra",
+   "Istanbul (12).jpg": "Colonne della Cisterna Basilica di Istanbul riflesse nell'acqua, illuminate da luce calda tra volte sotterranee",
+   "Istanbul (40).jpg": "Moschea in controluce a Istanbul, cupola e minareti in silhouette con sole basso che filtra tra rami spogli",
+   "Istanbul (7).jpg": "Barca bianca con bandiera turca ormeggiata su acque calme a Istanbul, colline lontane sotto cielo velato"
+  }
+ },
+ {
+  "id": "praga",
+  "titolo": "Praga",
+  "label": "PRAGA",
+  "sottotitolo": "Torri gotiche, ponti di pietra e le prospettive barocche della Boemia",
+  "paese": "Repubblica Ceca",
+  "codice_paese": "cz",
+  "stem_height": 52,
+  "lat": 50.0755,
+  "lng": 14.4378,
+  "anno": 2025,
+  "storia": "La città delle cento torri: le sculture del Ponte Carlo, le geometrie del Castello di Praga e la densità architettonica di Malá Strana e Staré Město.",
+  "articolo": [
+   "Praga possiede un'aura architettonica tra le più scenografiche d'Europa. Attraversata dal corso serpeggiante della Moldava, la capitale boema è un teatro di pietra in cui il gotico più acuminato incontra il barocco più opulento e le raffinatezze moderniste del primo Novecento.",
+   "Il Ponte Carlo, con le sue severe statue barocche che emergono dalla nebbia mattutina, e la salita monumentale verso la Cattedrale di San Vito offrono prospettive prospettiche e scorci geometrici perfetti per una ricerca visiva basata su linee verticali, simmetrie e contrasti chiaroscurali.",
+   "Tra i vicoli di Malá Strana e le geometrie dell'orologio astronomico nella piazza della Città Vecchia, ogni inquadratura celebra l'eleganza senza tempo di una città misteriosa e magnetica."
+  ],
+  "peculiarita": [
+   "Ponte Carlo & Sculture Barocche",
+   "Cattedrale di San Vito & Castello",
+   "Torri Gotiche & Tetti di Malá Strana",
+   "Riflessi sulla Moldava"
+  ],
+  "titolo_seo": "Praga: Ponte Carlo, Castello e Malá Strana | LORFAB",
+  "descrizione_seo": "Fotografie di Praga tra Ponte Carlo, Castello, Cattedrale di San Vito, Malá Strana e Orologio Astronomico: torri gotiche e riflessi sulla Moldava.",
+  "luoghi": [
+   "Ponte Carlo",
+   "Castello di Praga",
+   "Cattedrale di San Vito",
+   "Malá Strana",
+   "Piazza della Città Vecchia",
+   "Orologio Astronomico",
+   "Casa Danzante",
+   "Fiume Moldava"
+  ],
+  "paragrafo_extra": "Praga è una città di verticali. Torri gotiche, guglie di San Vito e tetti di Malá Strana compongono uno skyline riconoscibile, ma il Ponte Carlo e le rive della Moldava permettono di lavorare anche su riflessi, nebbia e simmetrie. Le statue barocche diventano sagome scure contro il fiume, mentre nei vicoli contano portali, insegne e tagli di luce tra le facciate. Per evitare la cartolina conviene cambiare quota: dal basso le torri dominano, dall'alto emerge la geometria dei tetti. La Casa Danzante ricorda poi che Praga non è solo passato.",
+  "alt_copertina": "Castello di Praga e cattedrale di San Vito sopra la Moldava, tra tetti rossi, alberi verdi e cielo coperto",
+  "temi_alt": [
+   "geometrie e architettura a Praga",
+   "dettagli e luce a Praga, Repubblica Ceca",
+   "scorcio urbano di Praga",
+   "storia e pietra a Praga, Repubblica Ceca",
+   "luce e ombre a Praga"
+  ],
+  "descrizioni_foto": {
+   "_LFB3333.jpg": "Castello di Praga e cattedrale di San Vito sopra la Moldava, tra tetti rossi, alberi verdi e cielo coperto",
+   "citta (35).jpg": "Ponte Carlo a Praga all'alba, selciato vuoto tra statue barocche, torri e cupole verso l'orizzonte dorato",
+   "castello (13).jpg": "Vetrata gotica multicolore in un interno del Castello di Praga, incorniciata da archi e pietra in ombra",
+   "citta (49).jpg": "Casa Danzante di Praga con torre di vetro curva accanto a edifici storici, sotto nuvole bianche e cielo azzurro",
+   "citta (8).jpg": "Torre del Ponte Carlo a Praga illuminata di notte, con statua dorata in primo piano contro il cielo nero",
+   "ebraico (20).jpg": "Facciata a timpano di una sinagoga del quartiere ebraico di Praga, con stella di David e tetto di tegole"
+  }
+ },
+ {
+  "id": "pristina",
+  "titolo": "Pristina",
+  "label": "PRISTINA",
+  "sottotitolo": "Geometrie brutaliste, memoria post-bellica e l'energia dei Balcani",
+  "paese": "Kosovo",
+  "codice_paese": "xk",
+  "stem_height": 20,
+  "lat": 42.6629,
+  "lng": 21.1655,
+  "anno": 2026,
+  "storia": "La capitale più giovane d'Europa: un'indagine visiva sulle architetture brutaliste jugoslave, sui vuoti urbani in trasformazione e sui segni indelebili della storia balcanica recente.",
+  "articolo": [
+   "Pristina è una città fuori dagli schemi convenzionali del turismo, un luogo autentico e spigoloso in cui l'energia della capitale più giovane d'Europa si scontra quotidianamente con le cicatrici della storia recente. Per la fotografia d'architettura e di ricerca urbana, è uno scenario di straordinario interesse visivo.",
+   "Il fulcro visivo della città è senza dubbio la Biblioteca Nazionale del Kosovo, capolavoro dell'architetto Andrija Mutnjaković: una struttura monumentale e visionaria avvolta da una griglia metallica a nido d'ape e sormontata da 73 cupole bianche in plexiglas. Fotografarla da ogni angolazione significa esplorare il confine tra monumentalità brutalista jugoslava e identità regionale.",
+   "Accanto al cemento e ai monumenti simbolo come il Newborn, Pristina rivela una vivacità sociale e una spontaneità urbana che rendono ogni inquadratura un frammento di memoria contemporanea in continua evoluzione."
+  ],
+  "peculiarita": [
+   "Biblioteca Nazionale (Brutalismo)",
+   "Monumento Newborn",
+   "Architettura Jugoslava in Cemento",
+   "Spazi Urbani in Transizione"
+  ],
+  "titolo_seo": "Pristina brutalista: Biblioteca e Newborn | LORFAB",
+  "descrizione_seo": "Fotografie di Pristina tra Biblioteca Nazionale, monumento Newborn, Cattedrale Madre Teresa e architettura jugoslava: brutalismo e Balcani contemporanei.",
+  "luoghi": [
+   "Biblioteca Nazionale del Kosovo",
+   "Monumento Newborn",
+   "Cattedrale Madre Teresa",
+   "Palazzo della Gioventù e dello Sport",
+   "Bulevardi Nënë Tereza",
+   "Moschea Imperiale",
+   "Museo del Kosovo",
+   "Grand Hotel Pristina"
+  ],
+  "paragrafo_extra": "Pristina interessa proprio perché non cerca di piacere subito. La Biblioteca Nazionale, con la griglia metallica e le cupole bianche, è un oggetto architettonico da girare intorno: da vicino diventa pattern, da lontano si confronta con il Palazzo della Gioventù e con i palazzi jugoslavi. Il monumento Newborn e il Bulevardi Nënë Tereza aggiungono il segno di una capitale giovane, tra memoria recente e trasformazione urbana. Fotograficamente conviene lavorare su cemento, ripetizioni e vuoti, usando la luce laterale per far emergere texture e spigoli, senza addolcire una città volutamente spigolosa.",
+  "alt_copertina": "Monumento con grande profilo femminile in rilievo a Pristina, tra alberi, prati e palazzi sotto cielo coperto",
+  "temi_alt": [
+   "geometrie e architettura a Pristina",
+   "dettagli e luce a Pristina, Kosovo",
+   "scorcio urbano di Pristina",
+   "storia e pietra a Pristina, Kosovo",
+   "luce e ombre a Pristina"
+  ],
+  "descrizioni_foto": {
+   "_LFB4187.jpg": "Monumento con grande profilo femminile in rilievo a Pristina, tra alberi, prati e palazzi sotto cielo coperto",
+   "_LFB4281.jpg": "Biblioteca Nazionale di Pristina, edificio brutalista con cupole e griglie metalliche sotto cielo grigio",
+   "_LFB4196-HDR.jpg": "Statua di Bill Clinton a Pristina con braccio alzato, bandiera americana e palazzi colorati sullo sfondo",
+   "_LFB4235-HDR.jpg": "Chiesa ortodossa incompiuta a Pristina, cupola in mattoni, campanile grezzo e croce dorata tra nuvole scure",
+   "_LFB4250.jpg": "Statua equestre di Skanderbeg a Pristina, cavallo impennato e cavaliere in bronzo contro cielo nuvoloso",
+   "_LFB4266.jpg": "Scale usurate verso un monumento in cemento curvo con graffiti a Pristina, erba incolta e cielo grigio"
+  }
+ },
+ {
+  "id": "sarajevo-srebrenica",
+  "titolo": "Sarajevo e Srebrenica",
+  "label": "SARAJEVO",
+  "sottotitolo": "Tracce indelebili, silenzi della memoria e contrasti balcanici",
+  "paese": "Bosnia ed Erzegovina",
+  "codice_paese": "ba",
+  "stem_height": 58,
+  "lat": 43.8563,
+  "lng": 18.4131,
+  "anno": 2024,
+  "storia": "Un reportage profondo e contemplativo tra le vie ottomane e austro-ungariche di Sarajevo, il Memoriale di Srebrenica e il Tunnel della Speranza.",
+  "articolo": [
+   "Questo reportage attraverso la Bosnia ed Erzegovina rappresenta un viaggio nella memoria viva e nell'anima resiliente dei Balcani. A Sarajevo, la coesistenza tra i minareti della Baščaršija, le facciate asburgiche e i palazzi segnati dall'assedio testimonia una complessità umana e storica senza pari.",
+   "Il percorso tocca i luoghi simbolo della resistenza e della tragedia: il Tunnel di Sarajevo (Tunnel Spasa), via di salvezza sotterranea durante l'assedio, e il Memoriale di Potočari a Srebrenica, dove le migliaia di stele bianche allineate nel silenzio assoluto impongono un rigore fotografico fatto di rispetto, contemplazione e distanza etica.",
+   "La fotografia si fa qui testimonianza e custode del ricordo, ricercando la dignità della luce e della forma per non dimenticare."
+  ],
+  "peculiarita": [
+   "Memoriale di Potočari a Srebrenica",
+   "Tunnel della Speranza (Sarajevo)",
+   "Baščaršija & Architettura Asburgica",
+   "Pista da Bob del Trebević & Memoria"
+  ],
+  "titolo_seo": "Sarajevo e Srebrenica: memoria in foto | LORFAB",
+  "descrizione_seo": "Fotografie di Sarajevo e Srebrenica tra Baščaršija, Tunnel della Speranza, Memoriale di Potočari e Trebević: luoghi della memoria nei Balcani.",
+  "luoghi": [
+   "Baščaršija",
+   "Tunnel della Speranza",
+   "Memoriale di Potočari a Srebrenica",
+   "Biblioteca Nazionale Vijećnica",
+   "Ponte Latino",
+   "Pista da bob del Trebević",
+   "Moschea Gazi Husrev-beg",
+   "Fiume Miljacka"
+  ],
+  "paragrafo_extra": "Sarajevo e Srebrenica chiedono un passo diverso. Nella Baščaršija, tra minareti, botteghe e facciate asburgiche, la città mostra la sua stratificazione ottomana e mitteleuropea; al Tunnel della Speranza e al Memoriale di Potočari il tema diventa la memoria, e la fotografia deve farsi sobria. Le stele bianche allineate, i vuoti e le ripetizioni non vanno spettacolarizzati: meglio distanza, luce pulita e composizioni essenziali. Anche la pista da bob del Trebević, invasa dalla vegetazione, racconta un prima e un dopo. Qui la geometria serve a tenere insieme rispetto, silenzio e testimonianza.",
+  "alt_copertina": "Targa con fiori sul ponte a Sarajevo in memoria di Suada Dilberović e Olga Sučić, fiume sullo sfondo",
+  "temi_alt": [
+   "geometrie e architettura a Sarajevo e Srebrenica",
+   "dettagli e luce a Sarajevo e Srebrenica, Bosnia ed Erzegovina",
+   "scorcio urbano di Sarajevo e Srebrenica",
+   "storia e pietra a Sarajevo e Srebrenica, Bosnia ed Erzegovina",
+   "luce e ombre a Sarajevo e Srebrenica"
+  ],
+  "descrizioni_foto": {
+   "20241006_100515.jpg": "Targa con fiori sul ponte a Sarajevo in memoria di Suada Dilberović e Olga Sučić, fiume sullo sfondo",
+   "Srebrenica (20).jpg": "File di lapidi bianche al Memoriale di Srebrenica, bandiera bosniaca a colori sotto un cielo grigio",
+   "Olimpiadi (19).jpg": "Podio delle Olimpiadi invernali di Sarajevo 1984 tra prati e boschi, sotto nuvole in movimento",
+   "Sarajevo (3).jpg": "Fontana in pietra nel cortile porticato di una moschea di Sarajevo, dietro una cancellata decorata",
+   "Srebrenica (6).jpg": "Camion bianco dell'ONU conservato in un capannone a Srebrenica, in luce bassa e silenziosa",
+   "Tunnel (11).jpg": "Bandiere della Bosnia-Erzegovina tra i pini al Museo del Tunnel di Sarajevo, sotto cielo coperto"
+  }
+ },
+ {
+  "id": "siviglia",
+  "titolo": "Siviglia",
+  "label": "SIVIGLIA",
+  "sottotitolo": "Architettura mudéjar, azulejos e le avanguardie del Metropol Parasol",
+  "paese": "Spagna",
+  "codice_paese": "es",
+  "stem_height": 24,
+  "lat": 37.3891,
+  "lng": -5.9845,
+  "anno": 2023,
+  "storia": "Un percorso articolato attraverso i capolavori della capitale andalusa: dal Real Alcázar a Plaza de España, dalla Cattedrale al Metropol Parasol, fino ai giardini e palazzi storici.",
+  "articolo": [
+   "Siviglia è una sinfonia visiva di luce andalusa, geometria islamica e monumentalità rinascimentale e barocca. L'archivio documenta in modo capillare le diverse anime architettoniche della città, a partire dall'intreccio sublime del Real Alcázar, con i suoi cortili mudéjar, stucchi arabeggianti e giardini lussureggianti in cui l'acqua riflette archi policromi.",
+   "La maestosità della Cattedrale con la torre della Giralda e l'abbraccio semicircolare monumentale di Plaza de España, con i suoi ponti e azulejos ceramici, dialogano con la sperimentazione contemporanea del Metropol Parasol (le celebri Setas de Sevilla di Jürgen Mayer), la più grande struttura in legno del mondo che ridisegna il cielo del centro storico.",
+   "Completano il racconto fotografico il Palacio de San Telmo, la storica Plaza de Toros della Real Maestranza e l'intimità raccolta di Plaza del Cabildo, offrendo una visione completa e sfaccettata dell'eccellenza architettonica sivigliana."
+  ],
+  "peculiarita": [
+   "Real Alcázar & Arte Mudéjar",
+   "Plaza de España & Azulejos",
+   "Cattedrale e Torre della Giralda",
+   "Metropol Parasol (Setas de Sevilla)",
+   "Palacio de San Telmo & Plaza de Toros"
+  ],
+  "titolo_seo": "Siviglia: Alcázar, Plaza de España, Setas | LORFAB",
+  "descrizione_seo": "Fotografie di Siviglia tra Real Alcázar, Plaza de España, Giralda, Cattedrale e Metropol Parasol: azulejos, arte mudéjar e luce andalusa intensa e ombre nette.",
+  "luoghi": [
+   "Real Alcázar",
+   "Plaza de España",
+   "Cattedrale di Siviglia",
+   "Giralda",
+   "Metropol Parasol (Setas de Sevilla)",
+   "Palacio de San Telmo",
+   "Plaza de Toros della Real Maestranza",
+   "Plaza del Cabildo"
+  ],
+  "paragrafo_extra": "Siviglia è geometria e colore, ma va fotografata con misura. Nel Real Alcázar gli archi mudéjar, gli stucchi e l'acqua dei cortili creano simmetrie quasi matematiche; a Plaza de España gli azulejos e il semicerchio monumentale chiedono vedute ampie e dettagli ravvicinati delle ceramiche. La Giralda e la Cattedrale riportano alla verticalità, mentre le Setas del Metropol Parasol introducono una griglia contemporanea in legno sopra il centro. La luce andalusa è intensa: conviene cercare ombre nette, riflessi e contrasti tra bianco, ocra e blu, senza perdere la trama dei materiali.",
+  "alt_copertina": "Torre campanaria oltre le mura merlate dell'Alcázar di Siviglia, aranci e facciate bianche in primo piano",
+  "temi_alt": [
+   "geometrie e architettura a Siviglia",
+   "dettagli e luce a Siviglia, Spagna",
+   "scorcio urbano di Siviglia",
+   "storia e pietra a Siviglia, Spagna",
+   "luce e ombre a Siviglia"
+  ],
+  "descrizioni_foto": {
+   "Alcazar/Alcazar (1).jpg": "Torre campanaria oltre le mura merlate dell'Alcázar di Siviglia, aranci e facciate bianche in primo piano",
+   "Piazza di Spagna/PiazzaSpagna (2).jpg": "Balaustre in ceramica blu e bianca sul canale di Plaza de España a Siviglia, torre sullo sfondo",
+   "Alcazar/Alcazar (18).jpg": "Cupola dorata dell'Alcázar di Siviglia vista dal basso, geometrie mudéjar nella penombra calda",
+   "Alcazar/Alcazar (35).jpg": "Volte a crociera ocra e lampade sospese in un corridoio dell'Alcázar di Siviglia, in prospettiva",
+   "Cattedrale/Cattedrale (32).jpg": "Portale gotico della Cattedrale di Siviglia in bianco e nero, archi scolpiti ripresi dal basso",
+   "Piazza di Spagna/PiazzaSpagna (20).jpg": "Colonnato curvo di Plaza de España a Siviglia in bianco e nero, ombre lunghe sul pavimento lucido"
+  }
+ },
+ {
+  "id": "uzbekistan",
+  "titolo": "Uzbekistan",
+  "label": "UZBEKISTAN",
+  "sottotitolo": "Dalla Via della Seta al post-brutalismo sovietico",
+  "paese": "Uzbekistan",
+  "codice_paese": "uz",
+  "stem_height": 28,
+  "lat": 39.6542,
+  "lng": 66.9597,
+  "anno": 2026,
+  "storia": "Un percorso attraverso città, architetture e paesaggi dell'Asia Centrale. Dai mosaici turchesi di Samarcanda e Bukhara alle geometrie monumentali di Tashkent.",
+  "articolo": [
+   "L’Uzbekistan è una terra di contrasti monumentali, dove la perfezione matematica delle maioliche della Via della Seta incontra le audaci sperimentazioni strutturali del modernismo sovietico. Viaggiare attraverso Tashkent, Samarcanda, Bukhara e Khiva offre a chi fotografa una sequenza continua di geometrie assolute e silenzi millenari.",
+   "A Tashkent, la ricostruzione post-terremoto del 1966 ha prodotto alcuni dei più straordinari esempi di architettura sovietica dell'Asia Centrale, come l'iconico Hotel Uzbekistan e le stazioni decorate della metropolitana. A Samarcanda (con il Registan e Shah-i Zinda) e Bukhara, l'architettura islamica si manifesta con una policromia abbacinante, dove l'azzurro e il turchese risaltano contro la terra ocra del deserto.",
+   "La luce tersa e radente dell'Asia Centrale scolpisce ogni rilievo e ogni intaglio, rendendo ogni fotografia un tributo alla forma, alla geometria e all'incontro millenario tra civiltà."
+  ],
+  "peculiarita": [
+   "Registan & Mosaici di Samarcanda",
+   "Minareti & Madrase di Bukhara",
+   "Modernismo Sovietico a Tashkent",
+   "Luce Dorata dell'Asia Centrale"
+  ],
+  "titolo_seo": "Uzbekistan in foto: Samarcanda, Bukhara e Tashkent",
+  "descrizione_seo": "Fotografie dell'Uzbekistan tra il Registan di Samarcanda, le madrase di Bukhara, Khiva e il modernismo sovietico di Tashkent: maioliche e luce.",
+  "luoghi": [
+   "Registan di Samarcanda",
+   "Necropoli Shah-i-Zinda",
+   "Mausoleo Gur-e Amir",
+   "Minareto Kalon a Bukhara",
+   "Madrasa Mir-i Arab",
+   "Itchan Kala a Khiva",
+   "Hotel Uzbekistan a Tashkent",
+   "Metropolitana di Tashkent"
+  ],
+  "paragrafo_extra": "In Uzbekistan cerco soprattutto il punto in cui la geometria diventa racconto: le maioliche del Registan, le cupole di Shah-i-Zinda, il minareto Kalon che taglia il cielo di Bukhara e, a Tashkent, le facciate moderniste dell'Hotel Uzbekistan. Non mi interessa la cartolina perfetta, ma il dettaglio che tiene insieme epoche diverse: una griglia di piastrelle turchesi, un'ombra radente su un muro di terra, una stazione della metropolitana decorata come un palazzo. La luce dell'Asia Centrale è netta e può appiattire tutto a mezzogiorno; meglio cercarla bassa, quando i rilievi delle madrase e le trame dei mosaici tornano a emergere con profondità.",
+  "alt_copertina": "Minareto in mattoni e archi maiolicati in Uzbekistan sotto cielo blu, visitatori nel cortile assolato",
+  "temi_alt": [
+   "geometrie e architettura a Uzbekistan",
+   "dettagli e luce a Uzbekistan, Uzbekistan",
+   "scorcio urbano di Uzbekistan",
+   "storia e pietra a Uzbekistan, Uzbekistan",
+   "luce e ombre a Uzbekistan"
+  ],
+  "descrizioni_foto": {
+   "_LFB3718-HDR.jpg": "Minareto in mattoni e archi maiolicati in Uzbekistan sotto cielo blu, visitatori nel cortile assolato",
+   "Bukhara (26).jpg": "Colonne di legno di una moschea di Bukhara riprese dal basso, minareto e nuvole sullo sfondo",
+   "Khiva (35).jpg": "Minareto a strisce turchesi e ocra di Khiva tra edifici in mattoni, cielo plumbeo sopra la città vecchia",
+   "Samarcanda (7).jpg": "Interno maiolicato a Samarcanda con cupola turchese, lampadario e geometrie blu e verdi",
+   "Samarcanda (56).jpg": "Cupola costolata turchese e due minareti a Samarcanda sotto un cielo mosso da nuvole bianche",
+   "Tashkent (22).jpg": "Parete blu della metropolitana di Tashkent con medaglione decorato, binari in prospettiva laterale"
+  }
+ },
+ {
+  "id": "yerevan",
+  "titolo": "Yerevan",
+  "label": "YEREVAN",
+  "sottotitolo": "La città del tufo rosa, la monumentale Cascata e la memoria del Caucaso",
+  "paese": "Armenia",
+  "codice_paese": "am",
+  "stem_height": 28,
+  "lat": 40.1792,
+  "lng": 44.4991,
+  "anno": 2023,
+  "storia": "La capitale armena dominata dal profilo del Monte Ararat: il tufo vulcanico neoclassico e sovietico, la scalinata monumentale della Cascata e i monasteri del Caucaso.",
+  "articolo": [
+   "Yerevan possiede una cifra cromatica e materica unica al mondo: costruita in gran parte in tufo vulcanico rosa e ocra, la capitale dell'Armenia unisce l'urbanistica circolare pianificata da Alexander Tamanian con la severa monumentalità dell'architettura di epoca sovietica.",
+   "L'opera più iconica e visivamente sorprendente è la Cascata (Kaskad): una mastodontica scalinata monumentale in pietra calcarea che risale la collina urbana, arricchita da sculture contemporanee, fontane geometriche e una terrazza panoramica che nelle giornate limpide offre una vista mozzafiato sul maestoso profilo innevato del Monte Ararat.",
+   "La luce limpida di montagna esalta la texture porosa del tufo e scolpisce i volumi delle piazze monumentali, offrendo una narrazione visiva che fonde geologia, arte pubblica e identità caucasica."
+  ],
+  "peculiarita": [
+   "Il Complesso Monumentale della Cascata",
+   "Architettura in Tufo Vulcanico Rosa",
+   "Orizzonte e Profilo del Monte Ararat",
+   "Piazza della Repubblica & Monumenti Sovietici"
+  ],
+  "titolo_seo": "Yerevan in foto: Cascata, tufo rosa e Monte Ararat",
+  "descrizione_seo": "Fotografie di Yerevan tra la Cascata, Piazza della Repubblica, il tufo rosa, il Matenadaran e il profilo del Monte Ararat all'orizzonte caucasico.",
+  "luoghi": [
+   "Complesso della Cascata",
+   "Piazza della Repubblica",
+   "Matenadaran",
+   "Cattedrale di San Gregorio Illuminatore",
+   "Monumento Madre Armenia",
+   "Teatro dell'Opera di Yerevan",
+   "Moschea Blu",
+   "Quartiere Kond"
+  ],
+  "paragrafo_extra": "Yerevan si legge per materiali prima che per monumenti: il tufo rosa e ocra delle facciate, la pietra chiara della Cascata, le superfici scure che assorbono la luce di montagna. Dalla scalinata monumentale lo sguardo cerca naturalmente l'Ararat, ma le immagini più interessanti stanno spesso un passo prima, nelle fontane geometriche, nelle sculture e nelle terrazze che tagliano la collina. In Piazza della Repubblica e davanti al Matenadaran la città mostra la sua misura sovietica e neoclassica insieme. Il consiglio è semplice: aspettare l'ora in cui il sole è basso, perché il tufo cambia colore e le texture, altrimenti piatte, cominciano a raccontare.",
+  "alt_copertina": "Yerevan di notte con edifici illuminati in collina e scie di luce delle auto sulla strada in basso",
+  "temi_alt": [
+   "geometrie e architettura a Yerevan",
+   "dettagli e luce a Yerevan, Armenia",
+   "scorcio urbano di Yerevan",
+   "storia e pietra a Yerevan, Armenia",
+   "luce e ombre a Yerevan"
+  ],
+  "descrizioni_foto": {
+   "_LFB1584.jpg": "Yerevan di notte con edifici illuminati in collina e scie di luce delle auto sulla strada in basso",
+   "_LFB1605.jpg": "Cascata monumentale di Yerevan con fontana e scultura in primo piano, gradinate sotto cielo terso",
+   "_LFB1619.jpg": "Statua della Madre Armenia a Yerevan sul suo alto basamento, piazzale vuoto e cielo azzurro intenso",
+   "_LFB1629.jpg": "Stadio di Yerevan con tribune e torri faro, colline verdi sullo sfondo in piena luce diurna",
+   "_LFB1660.jpg": "Fiamma perenne nel memoriale di Yerevan, circondata da fiori e tagliata da un'ombra diagonale",
+   "_LFB1642.jpg": "Folla e agenti con scudi davanti a un palazzo in pietra di Yerevan, in bianco e nero contrastato"
+  }
+ },
+ {
+  "id": "lanzarote",
+  "titolo": "Lanzarote",
+  "label": "LANZAROTE",
+  "sottotitolo": "Geometrie vulcaniche, terre scure e le visioni organiche di Manrique",
+  "paese": "Spagna",
+  "codice_paese": "es",
+  "stem_height": 24,
+  "lat": 29.035,
+  "lng": -13.633,
+  "anno": 2025,
+  "storia": "Un'esplorazione visiva tra la materia lavica del Timanfaya, i contrasti cromatici della Geria e l'integrazione armonica tra architettura e natura firmata da César Manrique.",
+  "articolo": [
+   "Lanzarote si presenta come un laboratorio minerario a cielo aperto, dove la forza primordiale dei vulcani incontra la trasparenza dell'oceano e il rigore dell'intervento umano. Fotografare l'isola significa lavorare con una tavolozza essenziale ed estrema: il nero assoluto del basalto, il bianco candido dell'architettura tradizionale e l'azzurro profondo del cielo e del mare.",
+   "Tra i crateri e le distese di cenere del Parco Nazionale Timanfaya, il paesaggio acquisisce una dimensione quasi lunare, in cui le geometrie delle colate laviche creano ombre nette e rilievi materici ad alto contrasto. Nella regione vitivinicola de La Geria, l'ingegno contadino dialoga con la terra attraverso emicicli di pietra scura scavati nella cenere vulcanica, componendo un pattern visivo ipnotico e rigoroso.",
+   "L'opera di César Manrique – dai Jameos del Agua al Mirador del Río – offre infine una sintesi sublime tra spazio naturale e design concettuale, guidando la lente fotografica verso una continua ricerca di equilibrio tra forma, luce e materia."
+  ],
+  "peculiarita": [
+   "Paesaggi Vulcanici del Timanfaya",
+   "Geometrie Vitivinicole de La Geria",
+   "Architettura Organica di César Manrique",
+   "Contrasti tra Basalto Nero e Architettura Bianca"
+  ],
+  "titolo_seo": "Lanzarote in foto: Timanfaya, La Geria e Manrique",
+  "descrizione_seo": "Fotografie di Lanzarote tra i vulcani del Timanfaya, i vigneti de La Geria, i Jameos del Agua e le architetture di César Manrique sull'Atlantico.",
+  "luoghi": [
+   "Parco Nazionale Timanfaya",
+   "Vigneti de La Geria",
+   "Jameos del Agua",
+   "Mirador del Río",
+   "Fundación César Manrique",
+   "Jardín de Cactus",
+   "Los Hervideros",
+   "Lago Verde a El Golfo"
+  ],
+  "paragrafo_extra": "A Lanzarote la fotografia comincia dai contrasti: basalto nero, calce bianca, cenere vulcanica e oceano. Nel Timanfaya cerco le linee delle colate e i crateri ridotti a forme essenziali; a La Geria, invece, mi fermo sul ritmo ripetuto degli emicicli di pietra che proteggono le viti, una geometria agricola che sembra disegnata dall'alto. Le opere di César Manrique, dai Jameos del Agua al Mirador del Río, aggiungono il terzo livello: l'architettura che non copre il paesaggio ma lo incornicia. Con una luce così forte conviene lavorare presto o tardi, quando le ombre danno volume alla lava e il nero smette di essere solo sfondo.",
+  "alt_copertina": "Salvagente su palo rosso in un campo di lava nera a Lanzarote, sabbia chiara e nuvole sopra l'oceano",
+  "temi_alt": [
+   "geometrie e architettura a Lanzarote",
+   "dettagli e luce a Lanzarote, Spagna",
+   "scorcio urbano di Lanzarote",
+   "storia e pietra a Lanzarote, Spagna",
+   "luce e ombre a Lanzarote"
+  ],
+  "descrizioni_foto": {
+   "_LFB3039.jpg": "Salvagente su palo rosso in un campo di lava nera a Lanzarote, sabbia chiara e nuvole sopra l'oceano",
+   "_LFB3088.jpg": "Giardino di cactus e rocce vulcaniche a Lanzarote, cono brullo e villaggio bianco sullo sfondo",
+   "_LFB3119.jpg": "Dune di sabbia chiara con arbusti bassi a Lanzarote, montagne velate dalla foschia in lontananza",
+   "_LFB3169.jpg": "Onde che si ritirano sulla sabbia bagnata di una spiaggia di Lanzarote sotto cielo grigio uniforme",
+   "_LFB3193.jpg": "Costa rocciosa lavica di Lanzarote battuta dalle onde, pozze tra le pietre nere sotto nuvole chiare",
+   "_LFB3222.jpg": "Strada asfaltata che sale tra colline aride di Lanzarote, cartelli ai lati e nuvole in movimento"
+  }
+ },
+ {
+  "id": "corfu",
+  "titolo": "Corfù",
+  "label": "CORFÙ",
+  "sottotitolo": "Eredità veneziana, scogliere ioniche e la luce d'oro dell'Eptaneso",
+  "paese": "Grecia",
+  "codice_paese": "gr",
+  "stem_height": 20,
+  "lat": 39.6243,
+  "lng": 19.9217,
+  "anno": 2026,
+  "storia": "Un itinerario fotografico nell'isola dello Ionio: la densità urbana e fortificata della Old Town veneziana, le coste scolpite di Paleokastritsa e i riflessi radenti sul mare.",
+  "articolo": [
+   "Corfù rappresenta una declinazione singolare della luce greca, dove l'impronta classica ed egea si fonde con l'eleganza neoclassica e le severe strutture difensive della Repubblica di Venezia. Il centro storico della città di Corfù, protetto dalla Fortezza Vecchia e dalla Fortezza Nuova, offre una fitta rete di vicoli lastricati (kantounia) e facciate dai toni ocra e terracotta che catturano la luce calda del pomeriggio.",
+   "Allontanandosi dall'ambiente urbano, il paesaggio dell'isola rivela un profilo topografico variegato e drammatico: le scogliere calcaree di Paleokastritsa e le formazioni rocciose di Sidari modellate dal vento e dal mare creano severe linee di fuga e forti contrasti cromatici con le sfumature turchesi e blu cobalto dello Ionio.",
+   "La narrazione visiva esplora la continuità tra la pietra logorata dal tempo, la vegetazione secolare e il ritmo tranquillo della costa, costruendo un racconto rigoroso di un'isola cerniera tra Occidente e Levante."
+  ],
+  "peculiarita": [
+   "Centro Storico Veneziano & Fortezze",
+   "Scogliere Calcaree di Paleokastritsa",
+   "Toni Ocra e Terracotta dell'Architettura",
+   "Luce Radente sullo Ionio"
+  ],
+  "titolo_seo": "Corfù in foto: Old Town veneziana e Paleokastritsa",
+  "descrizione_seo": "Fotografie di Corfù tra la Old Town veneziana, le Fortezze Vecchia e Nuova, il Liston, Paleokastritsa e le scogliere dello Ionio, tra storia e mare.",
+  "luoghi": [
+   "Fortezza Vecchia di Corfù",
+   "Fortezza Nuova",
+   "Liston e Spianada",
+   "Centro storico veneziano",
+   "Paleokastritsa",
+   "Canal d'Amour a Sidari",
+   "Monastero di Vlacherna e Pontikonisi",
+   "Palazzo Achilleion"
+  ],
+  "paragrafo_extra": "Corfù non è solo mare: è una città fortificata affacciata sullo Ionio, dove la pietra veneziana delle due fortezze dialoga con le facciate ocra del centro storico e i portici del Liston. Cerco questo passaggio continuo tra difesa e vita quotidiana, tra i vicoli stretti dei kantounia e gli spazi aperti della Spianada. Fuori dalla città, Paleokastritsa e Sidari cambiano registro: scogliere calcaree, acqua turchese e linee di costa che chiedono inquadrature più pulite. Il momento migliore resta il pomeriggio inoltrato, quando la luce calda accende terracotta e intonaci e le ombre nei vicoli danno profondità senza bisogno di effetti.",
+  "alt_copertina": "Mare calmo a Corfù al tramonto, barca a vela lontana e profili di montagne sull'orizzonte rosato",
+  "temi_alt": [
+   "geometrie e architettura a Corfù",
+   "dettagli e luce a Corfù, Grecia",
+   "scorcio urbano di Corfù",
+   "storia e pietra a Corfù, Grecia",
+   "luce e ombre a Corfù"
+  ],
+  "descrizioni_foto": {
+   "_LFB4298-HDR.jpg": "Mare calmo a Corfù al tramonto, barca a vela lontana e profili di montagne sull'orizzonte rosato",
+   "_LFB4330.jpg": "Riflesso del sole al tramonto nei vetri consumati di una porta a Corfù, mare intravisto oltre",
+   "_LFB4368.jpg": "Statua di Achille con lancia e scudo tra alberi verdi a Corfù, cielo azzurro senza nuvole",
+   "_LFB4380.jpg": "Aereo in atterraggio sopra la baia di Corfù, case tra il verde e colline sullo sfondo assolato",
+   "_LFB4422.jpg": "Vicolo lastricato del centro storico di Corfù tra facciate ocra, balconi fioriti e luce del mattino",
+   "_LFB4441.jpg": "Luna piena sopra il lungomare di Corfù di notte, riflessi sull'acqua scura e palme in controluce"
+  }
+ },
+ {
+  "id": "malaga",
+  "titolo": "Malaga",
+  "label": "MALAGA",
+  "sottotitolo": "Tra la monumentalità moresca e il fermento della Costa del Sol",
+  "paese": "Spagna",
+  "codice_paese": "es",
+  "stem_height": 20,
+  "lat": 36.7213,
+  "lng": -4.4214,
+  "anno": 2026,
+  "storia": "La perla luminosa dell'Andalusia marittima: il rosso mattone dell'Alcazaba, le suggestioni romane del Teatro e il bianco abbagliante della luce andalusa riflessa sul Mediterraneo.",
+  "articolo": [
+   "Malaga è una vibrante metropoli di mare che unisce secoli di stratificazione fenicia, romana e moresca a una modernità culturale effervescente. Fotografare la città andalusa significa catturare la luce dorata del Mediterraneo che si riflette sulle facciate storiche e scolpisce i volumi imponenti della Gibralfaro e dell'Alcazaba.",
+   "Dal dedalo di vicoli del centro storico alle geometrie contemporanee del Muelle Uno e del Centre Pompidou, la città offre un dialogo continuo tra il calore della tradizione e l'avanguardia artistica. Il verde dei giardini mediterranei e il bianco calce dei muri creano contrasti cromatici netti e carichi di energia visiva.",
+   "Ogni inquadratura ricerca l'essenza di un luogo accogliente e fiero, capace di fondere la quiete dei suoi panorami marittimi con il battito pulsante della vita andalusa."
+  ],
+  "peculiarita": [
+   "Alcazaba & Castello di Gibralfaro",
+   "Centro Storico & Calle Larios",
+   "Luce Dorata del Mediterraneo",
+   "Muelle Uno & Avanguardia Culturale"
+  ],
+  "titolo_seo": "Malaga in foto: Alcazaba, Gibralfaro e Muelle Uno",
+  "descrizione_seo": "Fotografie di Malaga tra l'Alcazaba, il Castello di Gibralfaro, la Cattedrale, il Teatro Romano, Calle Larios e il porto Muelle Uno sul Mediterraneo.",
+  "luoghi": [
+   "Alcazaba di Malaga",
+   "Castello di Gibralfaro",
+   "Cattedrale di Malaga",
+   "Teatro Romano",
+   "Calle Larios",
+   "Muelle Uno",
+   "Mercato di Atarazanas",
+   "Centre Pompidou Málaga"
+  ],
+  "paragrafo_extra": "Malaga va fotografata tenendo insieme due altezze: quella difensiva dell'Alcazaba e del Gibralfaro, con mura, torri e cortili che guardano il Mediterraneo, e quella quotidiana del centro, tra Calle Larios, il Teatro Romano e la Cattedrale incompiuta che tutti chiamano La Manquita. Mi interessano le soglie: un arco moresco che incornicia il porto, una facciata bianca tagliata dall'ombra, il cubo colorato del Centre Pompidou al Muelle Uno che rompe la linea del lungomare. La luce andalusa è generosa ma dura; nelle prime ore e verso sera i volumi si modellano meglio e la pietra calda smette di bruciare nelle alte luci.",
+  "alt_copertina": "Grande vetrata colorata del mercato centrale di Malaga, tra facciate in mattoni e cielo azzurro",
+  "temi_alt": [
+   "geometrie e architettura a Malaga",
+   "dettagli e luce a Malaga, Spagna",
+   "scorcio urbano di Malaga",
+   "storia e pietra a Malaga, Spagna",
+   "luce e ombre a Malaga"
+  ],
+  "descrizioni_foto": {
+   "_LFB4467.jpg": "Grande vetrata colorata del mercato centrale di Malaga, tra facciate in mattoni e cielo azzurro",
+   "_LFB4494.jpg": "Archi a ferro di cavallo dell'Alcazaba di Malaga aperti su cortile, giardini e luce del pomeriggio",
+   "_LFB4481.jpg": "Leone in pietra chiara davanti alla facciata scolpita di una chiesa di Malaga in piena luce",
+   "_LFB4520.jpg": "Volta a rosetta in pietra con nervature radiali, ripresa dal basso nella penombra di una chiesa",
+   "_LFB4544.jpg": "Gatto tigrato accanto a una lapide inglese tra foglie secche, catene e macchie di sole a Malaga",
+   "_LFB4562-HDR.jpg": "Bandiera spagnola sopra una piazza di Malaga con palme, palazzo chiaro e cielo limpido"
+  }
+ },
+ {
+  "id": "londra",
+  "titolo": "Londra",
+  "label": "LONDRA",
+  "sottotitolo": "Dal mattone vittoriano alle vertigini di vetro sulla riva del Tamigi",
+  "paese": "Regno Unito",
+  "codice_paese": "gb",
+  "stem_height": 20,
+  "lat": 51.5072,
+  "lng": -0.1276,
+  "anno": 2022,
+  "storia": "Una capitale globale in perenne metamorfosi: l'imponenza neogotica di Westminster, le architetture industriali in mattone rosso lungo il Tamigi e le linee audaci dello skyline della City.",
+  "articolo": [
+   "Londra è un laboratorio architettonico a cielo aperto, dove la solennità delle istituzioni storiche dialoga senza sosta con la sperimentazione contemporanea. Fotografare la capitale britannica significa cogliere il contrasto tra la matericità del mattone vittoriano, la pietra di Portland e le superfici riflettenti dei grattacieli che ridisegnano l'orizzonte.",
+   "Dalle anse del Tamigi ai vicoli della City, fino alle grandi rigenerazioni post-industriali come King's Cross e Southbank, la città si svela attraverso una luce mutevole, spesso filtrata dalle nuvole, che esalta i toni freddi del metallo e i contrasti cromatici degli spazi urbani.",
+   "Ogni inquadratura ricerca l'equilibrio tra memoria imperiale e slancio futuristico, raccontando il ritmo incessante di una metropoli capace di reinventarsi a ogni angolo di strada."
+  ],
+  "peculiarita": [
+   "Skyline della City & Architettura Contemporanea",
+   "Tamigi, Ponti & Southbank",
+   "Mattone Vittoriano & Pietra di Portland",
+   "Luce Atlantica & Rigenerazione Urbana"
+  ],
+  "titolo_seo": "Londra in foto: Westminster, Tamigi e skyline City",
+  "descrizione_seo": "Fotografie di Londra tra Westminster, Tower Bridge, St Paul's, la Southbank, il Barbican e i grattacieli della City sul Tamigi, nella luce atlantica.",
+  "luoghi": [
+   "Palazzo di Westminster e Big Ben",
+   "Tower Bridge",
+   "Cattedrale di St Paul's",
+   "Millennium Bridge e Tate Modern",
+   "Southbank del Tamigi",
+   "Barbican Centre",
+   "King's Cross e Coal Drops Yard",
+   "Skyline della City"
+  ],
+  "paragrafo_extra": "A Londra cerco il confronto tra pesi diversi: la pietra neogotica di Westminster, le cupole e i campanili che resistono tra i grattacieli, il vetro della City che riflette un cielo quasi sempre in movimento. Il Tamigi tiene insieme tutto, ma le immagini che preferisco nascono spesso dai ponti e dalle rive secondarie, dove Tower Bridge, St Paul's o la Tate Modern entrano in relazione con gru, mattoni vittoriani e nuove torri. Al Barbican e a King's Cross la città mostra un'altra geometria, più interna e brutalista o industriale. Con la luce atlantica conviene non aspettare il sole perfetto: nuvole basse e riflessi bagnati danno spesso più carattere.",
+  "alt_copertina": "Cabina telefonica e cassetta postale rosse a Londra, sole note di colore su pavé e facciata bianca",
+  "temi_alt": [
+   "geometrie e architettura a Londra",
+   "dettagli e luce a Londra, Regno Unito",
+   "scorcio urbano di Londra",
+   "storia e pietra a Londra, Regno Unito",
+   "luce e ombre a Londra"
+  ],
+  "descrizioni_foto": {
+   "IMG_4001.jpg": "Cabina telefonica e cassetta postale rosse a Londra, sole note di colore su pavé e facciata bianca",
+   "IMG_4152.jpg": "Cupola di St Paul's oltre il Millennium Bridge affollato, sotto nuvole scure e squarci azzurri",
+   "IMG_4036.jpg": "Insegna luminosa di Carnaby Street con Union Jack blu e rossa sospesa tra i palazzi di Londra",
+   "IMG_4060.jpg": "Finestra murata in mattoni a Londra in bianco e nero, con piccioni allineati sul davanzale",
+   "IMG_4065.jpg": "Elizabeth Tower e orologio del Big Ben in bianco e nero contro nuvole drammatiche a Londra",
+   "IMG_4185-Migliorato-NR.jpg": "Tower Bridge illuminato di notte sul Tamigi, con riflessi scuri e lampioni lungo la riva"
+  }
+ },
+ {
+  "id": "berlino",
+  "titolo": "Berlino",
+  "label": "BERLINO",
+  "sottotitolo": "Dal rigore prussiano al brutalismo della ricostruzione contemporanea",
+  "paese": "Germania",
+  "codice_paese": "de",
+  "stem_height": 20,
+  "lat": 52.52,
+  "lng": 13.405,
+  "anno": 2022,
+  "storia": "Una metropoli segnata dalle cicatrici del Novecento: il neoclassicismo dell'Isola dei Musei, le geometrie del modernismo tedesco e gli ampi vuoti urbani lungo il corso della Sprea.",
+  "articolo": [
+   "Berlino è una città che ha fatto della stratificazione storica la propria cifra estetica, dove i vuoti lasciati dal passato diventano spazi di sperimentazione architettonica. Fotografare la capitale tedesca significa confrontarsi con ampie prospettive orizzontali, volumi massicci in cemento a vista e superfici vetrate che riflettono il cielo del Nord.",
+   "Dalle architetture monumentali di Mitte e Alexanderplatz fino agli ex spazi industriali di Kreuzberg e alle geometrie essenziali di Potsdamer Platz, la luce radente e spesso diffusa esalta la severità delle linee e la trama ruvida dei materiali.",
+   "Ogni inquadratura esplora il dialogo continuo tra memoria e rinascita, restituendo l'immagine di una capitale austera, libera e in costante ridefinizione."
+  ],
+  "peculiarita": [
+   "Brutalismo & Architettura Post-Bellica",
+   "Isola dei Musei & Neoclassicismo Prussiano",
+   "Ampi Vuoti Urbani & Corso della Sprea",
+   "Rigenerazione Post-Industriale & Luce Nordica"
+  ],
+  "titolo_seo": "Berlino in foto: Isola dei Musei, Muro e Alexanderplatz",
+  "descrizione_seo": "Fotografie di Berlino tra la Porta di Brandeburgo, l'Isola dei Musei, Alexanderplatz, l'East Side Gallery e le architetture della Sprea e i vuoti urbani.",
+  "luoghi": [
+   "Porta di Brandeburgo",
+   "Isola dei Musei e Duomo di Berlino",
+   "Alexanderplatz e Fernsehturm",
+   "East Side Gallery",
+   "Memoriale per gli Ebrei assassinati d'Europa",
+   "Cupola del Reichstag",
+   "Potsdamer Platz",
+   "Karl-Marx-Allee"
+  ],
+  "paragrafo_extra": "Berlino si fotografa per vuoti e stratificazioni: la Porta di Brandeburgo e l'Isola dei Musei raccontano la città monumentale, Alexanderplatz e Karl-Marx-Allee quella socialista, l'East Side Gallery e il Memoriale per gli Ebrei assassinati d'Europa impongono invece un passo più lento. Cerco le linee lunghe, i volumi in cemento, le superfici vetrate di Potsdamer Platz e il modo in cui la Sprea apre prospettive improvvise tra edifici severi. Non serve cercare l'angolo più famoso: spesso basta spostarsi di pochi metri perché una facciata, un vuoto urbano e un riflesso dicano più della cartolina. La luce nordica, diffusa o radente, premia chi aspetta.",
+  "alt_copertina": "Facciata del Duomo di Berlino con colonne, mosaico dorato e statue verdi sotto luce diffusa",
+  "temi_alt": [
+   "geometrie e architettura a Berlino",
+   "dettagli e luce a Berlino, Germania",
+   "scorcio urbano di Berlino",
+   "storia e pietra a Berlino, Germania",
+   "luce e ombre a Berlino"
+  ],
+  "descrizioni_foto": {
+   "IMG_4281.jpg": "Facciata del Duomo di Berlino con colonne, mosaico dorato e statue verdi sotto luce diffusa",
+   "IMG_4301.jpg": "Scritta rossa STOP WARS sulla facciata di un grande edificio berlinese sotto cielo nuvoloso",
+   "IMG_4323.jpg": "Murale con figure velate in bianco su fondo scuro e fascia blu, su un tratto del Muro di Berlino",
+   "IMG_4380.jpg": "Corridoio stretto tra le alte stele scure del Memoriale dell'Olocausto di Berlino al tramonto",
+   "IMG_4408.jpg": "Torre campanaria spezzata della Kaiser-Wilhelm-Gedächtniskirche ripresa dal basso a Berlino",
+   "IMG_4358.jpg": "Statua in bronzo e cupola di una chiesa di Berlino contro un cielo grigio e minaccioso"
+  }
+ },
+ {
+  "id": "oman",
+  "titolo": "Oman",
+  "label": "OMAN",
+  "sottotitolo": "Dalle fortezze di terra cruda alle geometrie monumentali di Mascate",
+  "paese": "Oman",
+  "codice_paese": "om",
+  "stem_height": 20,
+  "lat": 23.588,
+  "lng": 58.3829,
+  "anno": 2019,
+  "storia": "Crocevia millenario tra deserto e oceano: i forti in fango essiccato dell'entroterra, la sobrietà bianca dell'architettura islamica contemporanea e i paesaggi aridi dei monti Hajar.",
+  "articolo": [
+   "L'Oman offre un paesaggio visivo dominato dal dialogo silenzioso tra l'architettura tradizionale e una natura monumentale. Fotografare il Sultanato significa confrontarsi con una luce desertica intensa e avvolgente, che scolpisce le superfici porose dei forti storici in terra cruda e accende il candore abbacinante dei marmi della Grande Moschea del Sultano Qaboos.",
+   "Dalle geometrie essenziali di Mascate alle oasi fortificate di Nizwa e Bahla, fino alle distese sabbiose di Wahiba Sands e ai canyon rocciosi del Jebel Akhdar, ogni luogo rivela un equilibrio rigoroso tra tradizione e modernità misurata, priva di eccessi verticali.",
+   "Ogni inquadratura ricerca l'armonia tra il silenzio degli spazi aperti e la pulizia delle forme architettoniche, restituendo l'essenza austera e luminosa della penisola arabica."
+  ],
+  "peculiarita": [
+   "Fortezze in Terra Cruda & Oasi di Nizwa",
+   "Architettura Islamica Contemporanea di Mascate",
+   "Dune di Wahiba Sands & Monti Hajar",
+   "Luce Desertica & Orizzonti Aperti"
+  ],
+  "titolo_seo": "Oman in foto: Mascate, Nizwa, Wahiba Sands e Hajar",
+  "descrizione_seo": "Fotografie dell'Oman tra la Grande Moschea di Mascate, Mutrah, i forti di Nizwa e Bahla, le dune di Wahiba Sands e i monti Hajar, tra deserto e oceano.",
+  "luoghi": [
+   "Grande Moschea del Sultano Qaboos a Mascate",
+   "Corniche e Souq di Mutrah",
+   "Forte di Nizwa",
+   "Forte di Bahla",
+   "Dune di Wahiba Sands",
+   "Monti Hajar e Jebel Akhdar",
+   "Wadi Shab",
+   "Royal Opera House Muscat"
+  ],
+  "paragrafo_extra": "In Oman la forma è quasi sempre essenziale: il bianco della Grande Moschea del Sultano Qaboos, le torri in terra cruda di Nizwa e Bahla, le case basse di Mutrah affacciate sulla baia. Cerco il rapporto tra questa architettura misurata e un paesaggio che non concede distrazioni, dalle dune di Wahiba Sands ai profili rocciosi dei monti Hajar e alle gole di Wadi Shab. È un luogo dove il dettaglio conta: una porta intagliata, una griglia che filtra la luce, l'ombra netta di un bastione sulla sabbia. Fotograficamente conviene lavorare ai margini della giornata, quando la luce desertica diventa radente e i volumi acquistano rilievo.",
+  "alt_copertina": "Gatto tigrato seduto accanto a un'auto con targa gialla omanita, tra polvere e paglia",
+  "temi_alt": [
+   "geometrie e architettura a Oman",
+   "dettagli e luce a Oman, Oman",
+   "scorcio urbano di Oman",
+   "storia e pietra a Oman, Oman",
+   "luce e ombre a Oman"
+  ],
+  "descrizioni_foto": {
+   "00001408.jpg": "Gatto tigrato seduto accanto a un'auto con targa gialla omanita, tra polvere e paglia",
+   "00001554.jpg": "Dune ondulate del deserto omanita con sabbia increspata e creste dorate sotto cielo azzurro",
+   "00001493.jpg": "Corridoio ad archi in Oman con lanterne appese, pavimento lucido e luce laterale calda",
+   "00001541.jpg": "Fuoristrada che solleva polvere su una pista desertica in Oman, visto dall'interno di un'auto",
+   "00001582.jpg": "Tenda nel deserto omanita di notte, con tessuto rosso illuminato e sabbia in primo piano",
+   "00001590.jpg": "Dromedario solo su una pianura pietrosa dell'Oman, sotto luce chiara e orizzonte lontano"
+  }
+ },
+ {
+  "id": "granada",
+  "titolo": "Granada",
+  "label": "GRANADA",
+  "sottotitolo": "Dai merletti nasridi dell'Alhambra ai vicoli bianchi dell'Albaicín",
+  "paese": "Spagna",
+  "codice_paese": "es",
+  "stem_height": 20,
+  "lat": 37.1773,
+  "lng": -3.5986,
+  "anno": 2018,
+  "storia": "L'ultimo baluardo di Al-Andalus ai piedi della Sierra Nevada: gli intarsi geometrici dell'Alhambra, il dedalo bianco dell'Albaicín e i riflessi dell'acqua tra cortili e giardini.",
+  "articolo": [
+   "Granada è un luogo sospeso tra epoche e culture, dove l'eredità islamica dialoga con la solennità rinascimentale sullo sfondo maestoso della Sierra Nevada. Fotografare la città andalusa significa confrontarsi con una luce limpida e calda, che accende i toni ocra e rossastri delle mura dell'Alhambra e disegna trame d'ombra attraverso gli stucchi traforati dei palazzi nasridi.",
+   "Dai cortili silenziosi del Generalife alle salite lastricate dell'Albaicín e del Sacromonte, ogni scorcio offre prospettive stratificate in cui l'acqua delle vasche moltiplica le architetture e il bianco della calce contrasta con il cielo terso d'Andalusia.",
+   "Ogni inquadratura ricerca la sintesi tra il rigore matematico delle geometrie moresche e la spontaneità organica del tessuto urbano, catturando l'anima intima e luminosa della città."
+  ],
+  "peculiarita": [
+   "Alhambra & Geometrie Nasridi",
+   "Quartiere dell'Albaicín & Mirador de San Nicolás",
+   "Giardini del Generalife & Giochi d'Acqua",
+   "Luce Andalusa & Sfondo della Sierra Nevada"
+  ],
+  "titolo_seo": "Granada in foto: Alhambra, Albaicín e Generalife | LORFAB",
+  "descrizione_seo": "Fotografie di Granada di Fabrizio Lorenzetti: Alhambra e palazzi nasridi, giardini del Generalife, vicoli bianchi dell'Albaicín e luce andalusa.",
+  "luoghi": [
+   "Alhambra",
+   "Palazzi Nasridi e Patio dei Leoni",
+   "Giardini del Generalife",
+   "Quartiere dell'Albaicín",
+   "Mirador de San Nicolás",
+   "Sacromonte",
+   "Carrera del Darro",
+   "Cattedrale e Cappella Reale"
+  ],
+  "paragrafo_extra": "A Granada la geometria non è un ornamento: è il modo in cui la città si lascia leggere. Nei palazzi nasridi dell'Alhambra gli stucchi, gli archi e le vasche costruiscono una griglia precisa, dove l'acqua raddoppia le forme e la luce andalusa taglia le superfici in ombre nette. Fuori, l'Albaicín rovescia la prospettiva: vicoli bianchi, salite lastricate e, dal Mirador de San Nicolás, l'Alhambra inquadrata di fronte, con la Sierra Nevada alle spalle. Per fotografarla conviene cercare i contrasti tra interno ed esterno, tra dettaglio e veduta, lasciando che siano le linee — non gli effetti — a tenere insieme l'immagine.",
+  "alt_copertina": "Tre archi decorati dell'Alhambra aperti su giardini, cipressi e palazzi di Granada in lontananza",
+  "temi_alt": [
+   "geometrie e architettura a Granada",
+   "dettagli e luce a Granada, Spagna",
+   "scorcio urbano di Granada",
+   "storia e pietra a Granada, Spagna",
+   "luce e ombre a Granada"
+  ],
+  "descrizioni_foto": {
+   "IMG_1000.jpg": "Tre archi decorati dell'Alhambra aperti su giardini, cipressi e palazzi di Granada in lontananza",
+   "IMG_1477.jpg": "Alhambra sulla collina tra cipressi e alberi autunnali, sotto nuvole scure sopra Granada",
+   "IMG_1512.jpg": "Cortile circolare a due ordini di colonne del Palazzo di Carlo V all'Alhambra di Granada",
+   "IMG_1574.jpg": "Dettaglio di stucchi islamici scolpiti all'Alhambra, con arabeschi in luce radente e sfondo morbido",
+   "IMG_1507.jpg": "Battente bronzeo ad anello su porta in pietra bugnata a Granada, con patina scura e riflessi blu",
+   "IMG_1636.jpg": "Case bianche e tetti di Granada tra cipressi, sotto nuvole chiare e luce del pomeriggio"
+  }
+ },
+ {
+  "id": "nosybe",
+  "titolo": "Nosy Be",
+  "label": "NOSY BE",
+  "sottotitolo": "Dalle distese di ylang-ylang ai profili vulcanici sull'Oceano Indiano",
+  "paese": "Madagascar",
+  "codice_paese": "mg",
+  "stem_height": 20,
+  "lat": -13.3117,
+  "lng": 48.2592,
+  "anno": 2018,
+  "storia": "L'isola dei profumi nel canale del Mozambico: i laghi craterici dell'entroterra, le piantagioni tropicali e gli orizzonti liquidi incorniciati dalle sagome degli arcipelaghi circostanti.",
+  "articolo": [
+   "Nosy Be è un microcosmo tropicale in cui la forza primordiale del paesaggio vulcanico incontra la quiete trasparente dell'Oceano Indiano. Fotografare l'isola malgascia significa confrontarsi con una luce equatoriale intensa e avvolgente, che satura il verde profondo della foresta di Lokobe e accende i contrasti cromatici tra la terra rossa e le sfumature turchesi delle lagune.",
+   "Dai punti panoramici del Mont Passot, da cui lo sguardo abbraccia i laghi vulcanici e le isole satellite di Nosy Komba e Nosy Tanikely, fino alle lingue di sabbia bianca di Nosy Iranja, ogni luogo offre geometrie naturali ampie e minimaliste scandite dal ritmo delle maree.",
+   "Ogni inquadratura ricerca la purezza delle linee d'orizzonte e la ricchezza materica degli elementi naturali, restituendo l'atmosfera sospesa e incontaminata dell'isola."
+  ],
+  "peculiarita": [
+   "Mont Passot & Laghi Craterici",
+   "Lingua di Sabbia di Nosy Iranja",
+   "Foresta Primaria di Lokobe",
+   "Luce Equatoriale & Orizzonti dell'Oceano Indiano"
+  ],
+  "titolo_seo": "Nosy Be in foto: Mont Passot, Lokobe e Nosy Iranja | LORFAB",
+  "descrizione_seo": "Fotografie di Nosy Be, Madagascar: laghi craterici dal Mont Passot, foresta di Lokobe, Nosy Iranja, Nosy Komba e orizzonti dell'Oceano Indiano.",
+  "luoghi": [
+   "Mont Passot e laghi craterici",
+   "Riserva di Lokobe",
+   "Nosy Iranja",
+   "Nosy Komba",
+   "Nosy Tanikely",
+   "Hell-Ville (Andoany)",
+   "Piantagioni di ylang-ylang",
+   "Spiagge e lagune dell'Oceano Indiano"
+  ],
+  "paragrafo_extra": "Nosy Be si fotografa per orizzonti e per contrasti di colore: il verde denso della foresta di Lokobe, la terra rossa dell'entroterra, il turchese delle lagune. Dal Mont Passot lo sguardo si allarga sui laghi craterici e sulle isole vicine, Nosy Komba e Nosy Tanikely, e la composizione diventa quasi una questione di linee: la costa, il mare, il cielo. A Nosy Iranja è la marea a disegnare la scena, con la lingua di sabbia che cambia forma nel corso della giornata. In una luce equatoriale così intensa conviene semplificare: pochi elementi, geometrie pulite e il tempo di aspettare che le nuvole ammorbidiscano i contrasti.",
+  "alt_copertina": "Lemure aggrappato a un tronco a Nosy Be mentre mangia, tra foglie verdi e luce filtrata",
+  "temi_alt": [
+   "geometrie e architettura a Nosy Be",
+   "dettagli e luce a Nosy Be, Madagascar",
+   "scorcio urbano di Nosy Be",
+   "storia e pietra a Nosy Be, Madagascar",
+   "luce e ombre a Nosy Be"
+  ],
+  "descrizioni_foto": {
+   "IMG_0101.jpg": "Lemure aggrappato a un tronco a Nosy Be mentre mangia, tra foglie verdi e luce filtrata",
+   "IMG_0535.jpg": "Lingua di sabbia bianca tra mare turchese e palme a Nosy Be, vista dall'alto tra gli alberi",
+   "IMG_0582.jpg": "Camaleonte arancione mimetizzato tra foglie gialle e verdi in piena luce a Nosy Be",
+   "IMG_0589.jpg": "Barca di legno sulla spiaggia di Nosy Be con bassa marea, capanna di paglia e cielo azzurro",
+   "IMG_0817.jpg": "Grande conchiglia chiara sulla sabbia di Nosy Be, con mare azzurro e collina verde dietro",
+   "IMG_0307.jpg": "Tramonto arancione sul mare di Nosy Be, con tetto di paglia in silhouette sulla sinistra"
+  }
+ },
+ {
+  "id": "brescia",
+  "titolo": "Brescia",
+  "label": "BRESCIA",
+  "sottotitolo": "Tremila anni incastonati nella pietra",
+  "paese": "Italia",
+  "codice_paese": "it",
+  "stem_height": 20,
+  "lat": 45.7796,
+  "lng": 10.4259,
+  "anno": 2022,
+  "storia": "Brescia, l'antica Brixia, conserva nel centro storico le tracce di oltre tremila anni di storia. La lettura fotografica passa per le pietre romane e longobarde incastonate nella città di oggi, tra piazze, portici e prospettive raccolte.",
+  "articolo": [
+   "L'area monumentale del Foro romano e il complesso di San Salvatore-Santa Giulia, patrimonio UNESCO, raccontano una città cresciuta per stratificazioni: templi e teatri antichi, monasteri longobardi, palazzi rinascimentali e piazze razionaliste convivono a pochi passi l'uno dall'altro.",
+   "Le immagini raccolte in questa pagina seguono queste stratificazioni: dettagli di pietra, geometrie delle piazze e la luce che si ferma sulle facciate del centro storico."
+  ],
+  "peculiarita": [
+   "Brescia, Lombardia, Italia",
+   "Tracce romane e longobarde",
+   "Centro storico e piazze",
+   "Pietra antica e geometrie"
+  ],
+  "titolo_seo": "Brescia in foto: Foro romano, Santa Giulia e piazze | LORFAB",
+  "descrizione_seo": "Fotografie di Brescia di Fabrizio Lorenzetti: Capitolium e Foro romano, Santa Giulia, Piazza della Loggia, Duomo e stratificazioni di pietra antica.",
+  "luoghi": [
+   "Capitolium e Foro romano",
+   "Museo di Santa Giulia",
+   "Chiesa di San Salvatore",
+   "Piazza della Loggia",
+   "Piazza Paolo VI e Duomo",
+   "Broletto",
+   "Castello di Brescia",
+   "Via Musei"
+  ],
+  "paragrafo_extra": "Brescia è una città che si legge per stratificazioni, e la fotografia qui è soprattutto una questione di pietra e di luce. In via Musei, il Capitolium e il Foro romano stanno a pochi passi dal complesso di San Salvatore-Santa Giulia: Roma, i Longobardi e i secoli successivi convivono nella stessa inquadratura, senza bisogno di forzare il racconto. Le piazze — la Loggia, Paolo VI con il Duomo — offrono invece geometrie aperte, portici e facciate su cui la luce si ferma in modo diverso a ogni ora. Il consiglio è camminare lentamente nel centro storico e fotografare i dettagli: capitelli, soglie, ombre sui muri raccontano tremila anni meglio di una veduta d'insieme.",
+  "alt_copertina": "Torre dell'Orologio e portici in Piazza della Loggia a Brescia sotto un cielo azzurro",
+  "temi_alt": [
+   "geometrie e architettura a Brescia",
+   "dettagli e luce a Brescia, Italia",
+   "scorcio urbano di Brescia",
+   "storia e pietra a Brescia, Italia",
+   "luce e ombre a Brescia"
+  ],
+  "descrizioni_foto": {
+   "IMG_3896.jpg": "Torre dell'Orologio e portici in Piazza della Loggia a Brescia sotto un cielo azzurro",
+   "IMG_3929.jpg": "Cabina elettrica dipinta con fulmine giallo e colori vivaci tra alberi spogli a Brescia",
+   "IMG_3936.jpg": "Pala d'altare con angelo in una chiesa buia di Brescia, illuminata da una candela accesa",
+   "IMG_3946.jpg": "Statua femminile drappeggiata in bianco e nero, volto rivolto verso l'alto in penombra",
+   "IMG_3963.jpg": "Ingresso colonnato in bianco e nero tra cipressi, con un monumento in fondo a Brescia",
+   "IMG_3978.jpg": "Cannocchiale panoramico in controluce davanti al sole che tramonta su un lago tranquillo"
+  }
+ },
+ {
+  "id": "crespi",
+  "titolo": "Crespi",
+  "label": "CRESPI",
+  "sottotitolo": "Il villaggio operaio disegnato come una geometria",
+  "paese": "Italia",
+  "codice_paese": "it",
+  "stem_height": 20,
+  "lat": 45.5963,
+  "lng": 9.5357,
+  "anno": 2024,
+  "storia": "Crespi d'Adda è il villaggio operaio sorto dal 1877 accanto al cotonificio della famiglia Crespi, tra l'Adda e il Brembo. La lettura fotografica segue l'ordine delle case, le strade parallele e la memoria industriale che ancora disegna il paese.",
+  "articolo": [
+   "Case per gli operai, chiesa, scuola, teatro e servizi: Crespi d'Adda fu pensato come una città completa attorno alla fabbrica, ed è oggi patrimonio UNESCO come esempio di villaggio operaio tra Ottocento e Novecento. La sua pianta regolare si legge ancora camminando tra le vie alberate e le facciate allineate.",
+   "Le immagini raccolte in questa pagina compongono un ritratto di Crespi fatto di simmetrie, mattoni e silenzio: la geometria di un'utopia industriale rimasta intatta."
+  ],
+  "peculiarita": [
+   "Crespi d'Adda, Lombardia, Italia",
+   "Villaggio operaio UNESCO",
+   "Memoria industriale",
+   "Case allineate e strade parallele"
+  ],
+  "titolo_seo": "Crespi d'Adda in foto: villaggio operaio UNESCO | LORFAB",
+  "descrizione_seo": "Fotografie di Crespi d'Adda, villaggio operaio UNESCO tra Adda e Brembo: cotonificio, case operaie allineate, chiesa, scuola e geometrie industriali.",
+  "luoghi": [
+   "Cotonificio Crespi",
+   "Case operaie e vie alberate",
+   "Villa Crespi",
+   "Chiesa del villaggio",
+   "Scuola e servizi del villaggio",
+   "Cimitero monumentale",
+   "Fiume Adda",
+   "Confluenza tra Adda e Brembo"
+  ],
+  "paragrafo_extra": "Crespi d'Adda è disegnato come una geometria, e fotografarlo significa prima di tutto rispettare quell'ordine. Le case operaie allineate lungo le vie alberate, il cotonificio, la chiesa e la scuola compongono un villaggio pensato come una città completa attorno alla fabbrica, oggi patrimonio UNESCO. Qui le simmetrie non vanno cercate: sono già nella pianta del paese, nelle facciate ripetute e nelle strade parallele tra l'Adda e il Brembo. Per raccontarlo conviene lavorare sulle prospettive lunghe e sui dettagli in mattone, con una luce radente che modelli i volumi senza rompere il silenzio ordinato del luogo.",
+  "alt_copertina": "Ponte ad arco sul fiume a Crespi d'Adda, tra rapide, rocce e alberi invernali spogli",
+  "temi_alt": [
+   "geometrie e architettura a Crespi",
+   "dettagli e luce a Crespi, Italia",
+   "scorcio urbano di Crespi",
+   "storia e pietra a Crespi, Italia",
+   "luce e ombre a Crespi"
+  ],
+  "descrizioni_foto": {
+   "_LFB1947.jpg": "Ponte ad arco sul fiume a Crespi d'Adda, tra rapide, rocce e alberi invernali spogli",
+   "_LFB1954-Modifica.jpg": "Viale in ombra tra file di alberi scuri a Crespi d'Adda, con un edificio in lontananza",
+   "_LFB1963.jpg": "Facciata bianca e rossa di un edificio industriale a Crespi d'Adda sotto nuvole drammatiche",
+   "_LFB1965.jpg": "Struttura industriale circolare in bianco e nero a Crespi d'Adda sotto un cielo tempestoso",
+   "_LFB1972.jpg": "Tre barche ormeggiate sull'acqua calma a Crespi d'Adda, con nuvole riflesse nel fiume",
+   "_LFB1977.jpg": "Borgo e campanile sulla collina a Crespi d'Adda riflessi nell'acqua sotto un cielo azzurro"
+  }
+ },
+ {
+  "id": "pizzighettone",
+  "titolo": "Pizzighettone",
+  "label": "PIZZIGHETTONE",
+  "sottotitolo": "Mura e bastioni sulle rive dell'Adda",
+  "paese": "Italia",
+  "codice_paese": "it",
+  "stem_height": 20,
+  "lat": 45.1913,
+  "lng": 9.802,
+  "anno": 2023,
+  "storia": "Pizzighettone è un borgo fortificato della provincia di Cremona, cresciuto sulle due rive dell'Adda. La lettura fotografica passa per la cerchia muraria, i bastioni e la luce del fiume che divide e unisce le due sponde.",
+  "articolo": [
+   "Fondato dai cremonesi nel 1133 e conteso per secoli tra Milano e Cremona, Pizzighettone conserva una possente cinta muraria e un sistema di difese bastionate sulle due rive dell'Adda: un insediamento fortificato attraversato dal fiume, raro in Lombardia.",
+   "Le immagini raccolte in questa pagina seguono le mura, le torri e le prospettive sull'acqua: geometrie difensive e luce di pianura, senza cercare la cartolina."
+  ],
+  "peculiarita": [
+   "Pizzighettone, Lombardia, Italia",
+   "Mura e bastioni",
+   "Rive dell'Adda",
+   "Geometrie difensive"
+  ],
+  "titolo_seo": "Pizzighettone in foto: mura, bastioni e Adda | LORFAB",
+  "descrizione_seo": "Fotografie di Pizzighettone, borgo fortificato sull'Adda in provincia di Cremona: mura, bastioni, Torre del Guado, casematte e luce di pianura.",
+  "luoghi": [
+   "Cerchia muraria",
+   "Bastioni e casematte",
+   "Torre del Guado",
+   "Ponte e rive dell'Adda",
+   "Chiesa di San Bassiano",
+   "Borgo di Gera",
+   "Centro storico fortificato"
+  ],
+  "paragrafo_extra": "Pizzighettone è un borgo fortificato cresciuto sulle due rive dell'Adda, e le sue fotografie nascono dall'incontro tra geometria difensiva e luce di pianura. La cerchia muraria, i bastioni e le casematte disegnano linee severe, pensate per la guerra e oggi attraversate dal silenzio; la Torre del Guado e il ponte tengono insieme le due sponde, con Gera dall'altra parte del fiume. Qui conviene fotografare seguendo le mura e cercando le prospettive sull'acqua, soprattutto quando la luce bassa allunga le ombre dei bastioni e il fiume riflette il cielo. Niente cartolina: solo pietra, erba e la storia di un confine conteso tra Milano e Cremona.",
+  "alt_copertina": "Papavero rosso in primo piano su una pietra ruvida a Pizzighettone, nella luce del sole",
+  "temi_alt": [
+   "geometrie e architettura a Pizzighettone",
+   "dettagli e luce a Pizzighettone, Italia",
+   "scorcio urbano di Pizzighettone",
+   "storia e pietra a Pizzighettone, Italia",
+   "luce e ombre a Pizzighettone"
+  ],
+  "descrizioni_foto": {
+   "IMG_6047.jpg": "Papavero rosso in primo piano su una pietra ruvida a Pizzighettone, nella luce del sole",
+   "_LFB0962.jpg": "Passaggio voltato in mattoni a Pizzighettone, tra ombra profonda e luce dagli archi lontani",
+   "_LFB0971.jpg": "Affresco della Crocifissione sotto una volta decorata in una chiesa di Pizzighettone",
+   "_LFB0995.jpg": "Galleria voltata in pietra e mattoni a Pizzighettone aperta sul verde in fondo",
+   "_LFB1007.jpg": "Ponte ferroviario in ferro arrugginito sul fiume a Pizzighettone sotto un cielo azzurro",
+   "_LFB1023.jpg": "Vecchia chiatta arrugginita ormeggiata sull'acqua calma a Pizzighettone in una giornata serena"
+  }
+ },
+ {
+  "id": "milano",
+  "titolo": "Milano",
+  "label": "MILANO",
+  "sottotitolo": "Pietra, vetro e prospettive verticali",
+  "paese": "Italia",
+  "codice_paese": "it",
+  "stem_height": 20,
+  "lat": 45.4642,
+  "lng": 9.1896,
+  "anno": 2022,
+  "storia": "Milano è il capoluogo della Lombardia, una città che cambia pelle senza cancellare le sue stratificazioni. La lettura fotografica cerca il contrasto tra la pietra storica, il vetro contemporaneo e le geometrie che si alzano sopra le strade.",
+  "articolo": [
+   "Dalle guglie del Duomo alle superfici dei nuovi quartieri, Milano si racconta per contrasti: edifici storici e torri contemporanee, cortili nascosti e prospettive aperte, la luce che taglia le facciate e si riflette sul vetro.",
+   "Le immagini raccolte in questa pagina compongono un ritratto di Milano fatto di dettagli e verticali: non la cartolina, ma le geometrie di una città che continua a trasformarsi."
+  ],
+  "peculiarita": [
+   "Milano, Lombardia, Italia",
+   "Pietra storica e vetro contemporaneo",
+   "Geometrie verticali",
+   "Luce e prospettive"
+  ],
+  "titolo_seo": "Milano in foto: Duomo, Navigli e Porta Nuova | LORFAB",
+  "descrizione_seo": "Fotografie di Milano di Fabrizio Lorenzetti: guglie del Duomo, Galleria, Castello Sforzesco, Navigli, Porta Nuova e geometrie tra pietra e vetro.",
+  "luoghi": [
+   "Duomo e guglie",
+   "Galleria Vittorio Emanuele II",
+   "Castello Sforzesco",
+   "Navigli e Darsena",
+   "Porta Nuova e Bosco Verticale",
+   "CityLife",
+   "Stazione Centrale",
+   "Quartiere di Brera"
+  ],
+  "paragrafo_extra": "Milano si fotografa per contrasti: la pietra del Duomo e le sue guglie contro il vetro di Porta Nuova e del Bosco Verticale, i cortili nascosti di Brera contro le prospettive verticali di CityLife. È una città che cambia pelle senza cancellare le stratificazioni, e l'obiettivo può seguirne le linee — le verticali delle torri, le fughe della Galleria Vittorio Emanuele II, i riflessi dei Navigli alla Darsena. Il consiglio è alternare i luoghi simbolo ai dettagli: una facciata tagliata dalla luce, un'ombra sul cemento, una geometria che si ripete. Così Milano smette di essere una cartolina e diventa una mappa di forme in trasformazione.",
+  "alt_copertina": "Murale colorato con due ragazzi sulle facciate di Milano e la scritta Open your future",
+  "temi_alt": [
+   "geometrie e architettura a Milano",
+   "dettagli e luce a Milano, Italia",
+   "scorcio urbano di Milano",
+   "storia e pietra a Milano, Italia",
+   "luce e ombre a Milano"
+  ],
+  "descrizioni_foto": {
+   "IMG_3773.jpg": "Murale colorato con due ragazzi sulle facciate di Milano e la scritta Open your future",
+   "IMG_5162.jpg": "Ingresso illuminato della Galleria Vittorio Emanuele a Milano di notte, in bianco e nero",
+   "_LFB0660.jpg": "Muro milanese coperto di manifesti e scritte in penombra, accanto a un passaggio pedonale",
+   "_LFB0942.jpg": "Monumento equestre in Piazza del Duomo a Milano, con leone dorato nella luce del tramonto",
+   "_LFB1323.jpg": "Dettaglio delle sculture in marmo sulla facciata del Duomo di Milano tra luce e ombra",
+   "_LFB3021.jpg": "Viale tra tombe monumentali in bianco e nero in un cimitero storico di Milano"
+  }
+ },
+ {
+  "id": "bozzola",
+  "titolo": "Bozzola",
+  "label": "BOZZOLA",
+  "sottotitolo": "Una frazione dell'Oltrepò, tra colline e silenzi",
+  "paese": "Italia",
+  "codice_paese": "it",
+  "stem_height": 20,
+  "lat": 44.8566,
+  "lng": 9.2316,
+  "anno": 2023,
+  "storia": "Bozzola è una frazione di Valverde, nel comune di Colli Verdi, in provincia di Pavia. Siamo nell'Oltrepò Pavese, nella zona di transizione tra la collina e la montagna, tra le valli del Tidone e del Nizza: un pugno di case, strade che salgono e il paesaggio che si allarga a ogni curva.",
+  "articolo": [
+   "I luoghi così piccoli si fotografano senza fretta: non c'è un monumento da inquadrare, ma una somma di dettagli — i muri, i tetti, le geometrie delle case appoggiate alla collina e la luce che cambia con l'ora e con le stagioni. È lo stesso sguardo che attraversa tutto l'archivio, applicato a un borgo che quasi nessuno conosce.",
+   "Le immagini raccolte in questa pagina compongono un ritratto di Bozzola fatto di scorci e di silenzi: la frazione di una frazione, e proprio per questo un luogo da guardare da vicino."
+  ],
+  "peculiarita": [
+   "Bozzola, frazione di Valverde · Colli Verdi, Pavia",
+   "Oltrepò Pavese, tra collina e montagna",
+   "Valli del Tidone e del Nizza",
+   "Case, geometrie e silenzi"
+  ],
+  "titolo_seo": "Bozzola in foto: frazione di Colli Verdi, Oltrepò | LORFAB",
+  "descrizione_seo": "Fotografie di Bozzola, frazione di Valverde nel comune di Colli Verdi, Oltrepò Pavese: poche case tra colline e silenzi, tra le valli del Tidone e del Nizza.",
+  "luoghi": [
+   "Case della frazione di Bozzola",
+   "Strade in salita del borgo",
+   "Colline dell'Oltrepò Pavese",
+   "Valle del Tidone",
+   "Valle del Nizza"
+  ],
+  "paragrafo_extra": "Bozzola è una frazione di Valverde, nel comune di Colli Verdi, nell'Oltrepò Pavese: un pugno di case tra la collina e la montagna, tra le valli del Tidone e del Nizza. Qui non c'è un monumento da inquadrare, e proprio per questo la fotografia deve rallentare: contano i muri, i tetti, le geometrie delle case appoggiate al pendio e il paesaggio che si allarga a ogni curva della strada. È lo stesso sguardo che attraversa tutto l'archivio — luce, linee, storia — applicato a un luogo che quasi nessuno conosce. Il consiglio è semplice: camminare senza fretta e lasciare che siano i dettagli, non le vedute, a raccontare il borgo.",
+  "alt_copertina": "Finestra aperta sulle colline verdi dell'Oltrepò Pavese viste da Bozzola, frazione di Valverde",
+  "temi_alt": [
+   "geometrie e architettura a Bozzola",
+   "dettagli e luce a Bozzola, Italia",
+   "scorcio urbano di Bozzola",
+   "storia e pietra a Bozzola, Italia",
+   "luce e ombre a Bozzola"
+  ],
+  "descrizioni_foto": {
+   "IMG_4736.jpg": "Finestra aperta sulle colline verdi dell'Oltrepò Pavese viste da Bozzola, frazione di Valverde",
+   "_LFB1347.jpg": "Campo dorato appena mietuto sulle colline di Bozzola, a Colli Verdi, sotto nuvole bianche",
+   "_LFB1357.jpg": "Nuvole notturne illuminate sopra una collina scura di Bozzola, nell'Oltrepò Pavese",
+   "_LFB2429-HDR.jpg": "Tramonto arancione dietro le colline dell'Oltrepò Pavese, con una casa isolata a Bozzola",
+   "_LFB3232.jpg": "Strada tortuosa tra campi e boschi verso le case di Bozzola, frazione di Valverde",
+   "_LFB3241.jpg": "Cartello stradale per Bozzola davanti a colline verdi e cielo azzurro nell'Oltrepò Pavese"
+  }
+ }
 ]
