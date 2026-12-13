@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lodi — la città in cui vivo | LORFAB</title>
+  <meta name="description" content="Fotografie di Lodi di Fabrizio Lorenzetti: la città in cui vive, fotografata soprattutto di notte, tra luce, geometrie e strade vuote. Non una destinazione di viaggio: casa.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Fabrizio Lorenzetti">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="canonical" href="https://lorfabphotos.com/lodi.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="LORFAB — Photography &amp; World Archive">
+  <meta property="og:title" content="Lodi — la città in cui vivo | LORFAB">
+  <meta property="og:description" content="La città in cui vivo, fotografata soprattutto di notte: luce, geometrie e strade vuote. Non una destinazione di viaggio: casa.">
+  <meta property="og:url" content="https://lorfabphotos.com/lodi.html">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/lodi/IMG_3191.jpg">
+  <meta property="og:image:alt" content="Stemma cittadino di Lodi: croce rossa in campo d'oro">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Lodi — la città in cui vivo | LORFAB">
+  <meta name="twitter:description" content="La città in cui vivo, fotografata soprattutto di notte: luce, geometrie e strade vuote.">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/lodi/IMG_3191.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ImageGallery",
+      "@id": "https://lorfabphotos.com/lodi.html#galleria",
+      "name": "Fotografie di Lodi",
+      "url": "https://lorfabphotos.com/lodi.html",
+      "description": "Fotografie di Lodi, la città in cui vive Fabrizio Lorenzetti, soprattutto scatti notturni tra luce e geometrie urbane.",
+      "inLanguage": "it",
+      "author": { "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti" },
+      "about": {
+        "@type": "Place",
+        "name": "Lodi, Italia",
+        "geo": { "@type": "GeoCoordinates", "latitude": 45.3142, "longitude": 9.5037 }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "LORFAB", "item": "https://lorfabphotos.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Lodi", "item": "https://lorfabphotos.com/lodi.html" }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="static-page">
+  <header class="site-header">
+    <div class="header-left">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-title">LORFAB</span>
+        <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
+      </a>
+    </div>
+    <nav class="header-right">
+      <a href="index.html" class="nav-link">HOME</a>
+      <a href="mondo.html" class="nav-link">MAPPAMONDO</a>
+      <a href="https://www.instagram.com/lorfab_photos" class="nav-link" target="_blank" rel="noopener">INSTAGRAM</a>
+      <a href="bio.html" class="nav-link">BIO</a>
+    </nav>
+  </header>
+
+  <main class="static-main">
+    <nav class="static-breadcrumb" aria-label="Percorso">
+      <a href="index.html">LORFAB</a> · <span>Lodi</span>
+    </nav>
+    <div class="lodi-head">
+      <img class="lodi-stemma" src="assets/stemma-lodi.png" alt="Stemma cittadino di Lodi: croce rossa in campo d'oro, con corona di città e fronde di alloro e quercia" width="500" height="683" decoding="async">
+      <div>
+        <p class="static-kicker">Casa · Lombardia, Italia</p>
+        <h1 class="static-title">Lodi</h1>
+        <p class="static-subtitle">La città in cui vivo, fotografata quando tutti dormono</p>
+        <!-- LODI-META-START -->
+        <p class="static-meta">23 fotografie · Fabrizio Lorenzetti</p>
+        <!-- LODI-META-END -->
+      </div>
+    </div>
+    <section class="static-story">
+      <p>Viaggio in tutto il mondo, ma è qui che torno. Lodi non è una destinazione: è la città in cui vivo, quella che attraverso ogni giorno senza guardarla davvero. Fotografarla è il modo per guardarla di nuovo.</p>
+      <p>La cerco soprattutto di notte, quando le strade si svuotano, le vetrine si spengono e la luce resta accesa solo per chi passa. È la stessa luce che cerco in viaggio, ma qui ha un altro sapore: non è scoperta, è casa. Le geometrie sono quelle di sempre — una facciata, un portico, una crepa nel cemento — ma raccontano il posto da cui parto e a cui ritorno.</p>
+      <p>Questa sezione crescerà col tempo, una foto alla volta, senza fretta: come si fotografa un luogo che non si finisce mai di conoscere.</p>
+    </section>
+    <ul class="static-highlights">
+      <li>Luce di casa, di notte</li>
+      <li>Geometrie urbane</li>
+      <li>Strade vuote</li>
+    </ul>
+    <!-- LODI-GALLERY-START -->
+    <section class="static-gallery" aria-label="Galleria fotografica di Lodi">
+      <figure><img src="viaggi/lodi/IMG_3191.jpg" alt="Fotografia 1 di 23: Lodi, la città in cui vivo" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/IMG_3303.jpg" alt="Fotografia 2 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/IMG_3318.jpg" alt="Fotografia 3 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/IMG_3664.jpg" alt="Fotografia 4 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_DSC0561.jpg" alt="Fotografia 5 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_DSC0587.jpg" alt="Fotografia 6 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_DSC0606.jpg" alt="Fotografia 7 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0700.jpg" alt="Fotografia 8 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0704.jpg" alt="Fotografia 9 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0804.jpg" alt="Fotografia 10 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0817.jpg" alt="Fotografia 11 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0839.jpg" alt="Fotografia 12 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0840.jpg" alt="Fotografia 13 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0852.jpg" alt="Fotografia 14 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0869.jpg" alt="Fotografia 15 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0901.jpg" alt="Fotografia 16 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0914.jpg" alt="Fotografia 17 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0920.jpg" alt="Fotografia 18 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0929.jpg" alt="Fotografia 19 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0952.jpg" alt="Fotografia 20 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB1693.jpg" alt="Fotografia 21 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB1935.jpg" alt="Fotografia 22 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB1982.jpg" alt="Fotografia 23 di 23: Lodi, la città in cui vivo" loading="lazy" decoding="async"></figure>
+    </section>
+    <!-- LODI-GALLERY-END -->
+    <p class="lodi-credito">Stemma cittadino di Lodi: <a href="https://commons.wikimedia.org/wiki/File:Lodi-Stemma.svg" target="_blank" rel="noopener">«Lodi-Stemma.svg»</a> di MostEpic, da Wikimedia Commons, licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Blasonatura: d'oro alla croce piana di rosso, ornamenti esteriori di città.</p>
+    <footer class="static-footer">
+      <a href="index.html">← Torna alla home</a>
+      <a href="bio.html">Chi sono</a>
+      <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener">Instagram @lorfab_photos</a>
+    </footer>
+  </main>
+  <script src="lightbox.js" defer></script>
+</body>
+</html>

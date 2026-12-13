@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fabrizio Lorenzetti, fotografo di viaggio — Bio | LORFAB</title>
+  <meta name="description" content="Sono Fabrizio Lorenzetti, classe 1983. Fotografo le icone, i luoghi della memoria e le architetture post-sovietiche e post-jugoslave: 18 destinazioni, 14 paesi, 1.102 fotografie.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Fabrizio Lorenzetti">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="canonical" href="https://lorfabphotos.com/bio.html">
+  <meta property="og:title" content="Fabrizio Lorenzetti, fotografo di viaggio — Bio">
+  <meta property="og:description" content="Petra e Samarcanda, Srebrenica e Birkenau, Tashkent e Pristina: il mio archivio fotografico di viaggio, 18 destinazioni in 14 paesi.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://lorfabphotos.com/bio.html">
+  <meta property="og:image" content="https://lorfabphotos.com/assets/fabrizio.jpg">
+  <meta property="og:image:alt" content="Fabrizio Lorenzetti a Petra, in Giordania">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="LORFAB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fabrizio Lorenzetti, fotografo di viaggio — Bio">
+  <meta name="twitter:description" content="Fotografia di viaggio e architettura: 18 destinazioni, 14 paesi, 1.102 fotografie.">
+  <meta name="twitter:image" content="https://lorfabphotos.com/assets/fabrizio.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://lorfabphotos.com/bio.html",
+    "inLanguage": "it-IT",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+      "name": "Fabrizio Lorenzetti",
+      "url": "https://lorfabphotos.com/bio.html",
+      "image": "https://lorfabphotos.com/assets/fabrizio.jpg",
+      "jobTitle": "Fotografo",
+      "sameAs": ["https://www.instagram.com/lorfab_photos"]
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bio-page">
+  <!-- Minimal Header -->
+  <header class="site-header">
+    <div class="header-left">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-title">LORFAB</span>
+        <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
+      </a>
+    </div>
+    <div class="header-center">
+      <span class="bio-header-tag">CHI SONO</span>
+    </div>
+    <nav class="header-right">
+      <a href="https://www.instagram.com/lorfab_photos" class="nav-link" target="_blank" rel="noopener">INSTAGRAM</a>
+      <a href="index.html" class="nav-link active">← HOME</a>
+    </nav>
+  </header>
+
+  <!-- Main Bio Content -->
+  <main class="bio-container">
+    <article class="bio-article">
+      <header class="bio-hero">
+        <span class="bio-eyebrow">FABRIZIO LORENZETTI &mdash; CLASSE 1983</span>
+        <h1 class="bio-headline">Fotografo i luoghi che mi restano addosso.</h1>
+      </header>
+
+      <div class="bio-layout">
+        <!-- Textual Narrative Column -->
+        <div class="bio-narrative">
+          <section class="bio-section">
+            <h2 class="bio-section-title">CHI SONO</h2>
+            <p>
+              Sono Fabrizio Lorenzetti, classe 1983. La fotografia l’ho imparata all’<strong>Associazione Lodigiana Progetto Immagine</strong>, tra corsi base e corsi avanzati, e da allora non ho più smesso: ogni viaggio parte con la macchina fotografica in borsa e torna con una cartella di foto da riguardare, scegliere, ordinare.
+            </p>
+            <p>
+              Questo sito è il risultato: <strong>18 destinazioni in 14 paesi, 1.102 fotografie</strong>. Non è una vetrina, è il mio archivio. Il modo in cui tengo insieme i posti dove sono stato e provo a raccontarli a chi non c’era.
+            </p>
+          </section>
+
+          <section class="bio-section">
+            <h2 class="bio-section-title">COSA CERCO</h2>
+            <p>
+              Cerco geometrie, luce e storia. Mi fermo davanti a una facciata brutalista a Tashkent, a una finestra murata a Londra, ai binari di Birkenau che spariscono nella nebbia. Non mi interessa la cartolina: mi interessa il dettaglio che dice com’è fatto un posto. Una finestra, un’insegna, una crepa nel cemento.
+            </p>
+            <p>
+              In home ho diviso i viaggi in tre capitoli, perché è così che li guardo io. <strong>Le icone</strong>: Petra, Samarcanda, Istanbul, Atene, Siviglia, i luoghi che conoscono tutti e che volevo vedere con i miei occhi. <strong>Luoghi della memoria</strong>: Srebrenica, Berlino, Auschwitz e Birkenau, dove si fotografa in silenzio e si torna a casa diversi. <strong>Decadentismo</strong>: Tashkent, Yerevan, Pristina, le architetture post-sovietiche e post-jugoslave che si sgretolano piano e raccontano un mondo che non c’è più.
+            </p>
+            <p>
+              E poi c’è tutto il resto: i gatti di Istanbul, la luce di Lodi di notte, un lemure di Nosy Be che mangia una banana e mi guarda come se l’attrazione fossi io.
+            </p>
+          </section>
+
+          <section class="bio-section">
+            <h2 class="bio-section-title">COME VIAGGIO</h2>
+            <p>
+              Organizzo i viaggi da me, pezzo per pezzo: voli, auto a noleggio, strade da fare. Mi piace arrivare preparato e poi perdermi lo stesso, perché le foto a cui tengo di più le ho fatte quasi sempre fuori programma.
+            </p>
+            <p>
+              Fotografare, per me, è anche un modo di capire dove sono stato. Sul posto scatto d’istinto; è quando torno, riguardando le foto una a una, che capisco cosa mi ha colpito davvero di un luogo.
+            </p>
+          </section>
+
+          <section class="bio-section">
+            <h2 class="bio-section-title">DA DOVE PARTIRE</h2>
+            <p>
+              Se è la prima volta che arrivi qui, parti dal <a href="mondo.html">mappamondo</a>: scegli un paese, apri una destinazione e scorri le foto. Oppure seguimi su Instagram, <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener noreferrer">@lorfab_photos</a>, dove pubblico una foto a settimana dal mio archivio, con la cornice bianca che è diventata la mia firma.
+            </p>
+            <p>
+              Se una foto ti fa venire voglia di partire, o ti ricorda un posto dove sei stato anche tu, ho fatto centro. Scrivimi su Instagram: rispondo volentieri.
+            </p>
+          </section>
+        </div>
+
+        <!-- Sidebar / Details Column -->
+        <aside class="bio-aside">
+          <div class="bio-portrait-card">
+            <img src="assets/fabrizio.jpg" alt="Fabrizio Lorenzetti — Petra, Giordania" class="bio-portrait-img" />
+            <span class="bio-portrait-caption">Fabrizio Lorenzetti &mdash; Petra, Giordania</span>
+          </div>
+
+          <div class="bio-card">
+            <h3 class="bio-card-title">INFORMAZIONI</h3>
+            <div class="bio-meta-row">
+              <span class="bio-meta-label">AUTORE</span>
+              <span class="bio-meta-val">Fabrizio Lorenzetti</span>
+            </div>
+            <div class="bio-meta-row">
+              <span class="bio-meta-label">CLASSE</span>
+              <span class="bio-meta-val">1983</span>
+            </div>
+            <div class="bio-meta-row">
+              <span class="bio-meta-label">FORMAZIONE</span>
+              <span class="bio-meta-val">Progetto Immagine</span>
+            </div>
+            <div class="bio-meta-row">
+              <span class="bio-meta-label">ARCHIVIO</span>
+              <span class="bio-meta-val">18 destinazioni · 14 paesi · 1.102 fotografie</span>
+            </div>
+            <div class="bio-meta-row">
+              <span class="bio-meta-label">DOMINIO</span>
+              <span class="bio-meta-val">lorfabphotos.com</span>
+            </div>
+          </div>
+
+          <div class="bio-card bio-instagram-card">
+            <h3 class="bio-card-title">INSTAGRAM</h3>
+            <p class="bio-card-text">
+              Una foto a settimana dal mio archivio, con la cornice bianca:
+            </p>
+            <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener noreferrer" class="bio-instagram-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>@lorfab_photos</span>
+            </a>
+
+            <div class="bio-qr-wrapper">
+              <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener noreferrer" title="Inquadra o clicca per aprire Instagram">
+                <img src="assets/instagram-qr.png" alt="QR Code Instagram @lorfab_photos" class="bio-qr-img" />
+              </a>
+              <span class="bio-qr-hint">INQUADRA O CLICCA IL QR CODE</span>
+            </div>
+          </div>
+
+          <div class="bio-back-cta">
+            <a href="mondo.html" class="btn-primary full-width">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+              <span>ESPLORA IL MAPPAMONDO</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <span>&copy; Fabrizio Lorenzetti — All Rights Reserved</span>
+      <a href="https://lorfabphotos.com">lorfabphotos.com</a>
+    </div>
+  </footer>
+</body>
+</html>

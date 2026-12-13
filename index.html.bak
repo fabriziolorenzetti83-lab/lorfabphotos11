@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>LORFAB — Fotografia di viaggio e architettura | Fabrizio Lorenzetti</title>
+  <meta name="description" content="Archivio fotografico di Fabrizio Lorenzetti, fotografo di viaggio: 1.102 fotografie di architettura, città storiche e paesaggi in 18 destinazioni e 14 paesi, da esplorare per capitoli, destinazioni o sul mappamondo interattivo.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Fabrizio Lorenzetti">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="canonical" href="https://lorfabphotos.com/">
+  <meta property="og:title" content="LORFAB — Fotografia di viaggio e architettura">
+  <meta property="og:description" content="18 destinazioni, 14 paesi, 1.102 fotografie. Esplora il mondo attraverso gli occhi di Fabrizio Lorenzetti.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lorfabphotos.com/">
+  <meta property="og:image" content="https://lorfabphotos.com/hero/petra.jpg">
+  <meta property="og:image:alt" content="Il Tesoro di Petra in Giordania, fotografia di Fabrizio Lorenzetti">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="LORFAB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LORFAB — Fotografia di viaggio e architettura">
+  <meta name="twitter:description" content="18 destinazioni, 14 paesi, 1.102 fotografie di viaggio e architettura di Fabrizio Lorenzetti.">
+  <meta name="twitter:image" content="https://lorfabphotos.com/hero/petra.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://lorfabphotos.com/#website",
+        "url": "https://lorfabphotos.com/",
+        "name": "LORFAB — Archivio fotografico di Fabrizio Lorenzetti",
+        "inLanguage": "it-IT",
+        "author": { "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html",
+        "image": "https://lorfabphotos.com/assets/fabrizio.jpg",
+        "jobTitle": "Fotografo",
+        "sameAs": ["https://www.instagram.com/lorfab_photos"]
+      },
+      {
+        "@type": "ImageGallery",
+        "@id": "https://lorfabphotos.com/#archivio",
+        "name": "Archivio fotografico LORFAB",
+        "description": "1.102 fotografie di viaggio e architettura in 18 destinazioni e 14 paesi.",
+        "url": "https://lorfabphotos.com/",
+        "inLanguage": "it-IT",
+        "author": { "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti" },
+        "hasPart": [
+        {"@type":"ImageGallery","name":"Fotografie di Atene","url":"https://lorfabphotos.com/atene.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Cracovia","url":"https://lorfabphotos.com/cracovia.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Giordania","url":"https://lorfabphotos.com/giordania.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Istanbul","url":"https://lorfabphotos.com/istanbul.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Praga","url":"https://lorfabphotos.com/praga.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Pristina","url":"https://lorfabphotos.com/pristina.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Sarajevo e Srebrenica","url":"https://lorfabphotos.com/sarajevo-srebrenica.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Siviglia","url":"https://lorfabphotos.com/siviglia.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Uzbekistan","url":"https://lorfabphotos.com/uzbekistan.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Yerevan","url":"https://lorfabphotos.com/yerevan.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Lanzarote","url":"https://lorfabphotos.com/lanzarote.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Corfù","url":"https://lorfabphotos.com/corfu.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Malaga","url":"https://lorfabphotos.com/malaga.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Londra","url":"https://lorfabphotos.com/londra.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Berlino","url":"https://lorfabphotos.com/berlino.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Oman","url":"https://lorfabphotos.com/oman.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Granada","url":"https://lorfabphotos.com/granada.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Nosy Be","url":"https://lorfabphotos.com/nosybe.html"},
+        {"@type":"ImageGallery","name":"Fotografie di Lodi","url":"https://lorfabphotos.com/lodi.html"}
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="hero/petra.jpg" fetchpriority="high">
+  <link rel="preload" as="image" href="hero/samarcanda.jpg" fetchpriority="high">
+  <link rel="preload" as="image" href="hero/nosybe.jpg" fetchpriority="high">
+
+</head>
+<body class="home home-v7 home-v8 home-v10 home-v13">
+  <header class="site-header v7-header">
+    <a href="index.html" class="brand-logo"><span class="brand-title">LORFAB</span><span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span></a>
+    <nav class="v7-nav" aria-label="Navigazione principale">
+      <a href="mondo.html" class="nav-link nav-link--globe">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9S14.5 18.4 12 21c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3z"/></svg>
+        <span>MAPPAMONDO</span>
+      </a>
+      <a href="#destinazioni" class="nav-link">DESTINAZIONI</a>
+      <a href="lodi.html" class="nav-link">LODI</a>
+      <a href="bio.html" class="nav-link">BIO</a>
+      <a href="https://www.instagram.com/lorfab_photos" class="nav-link" target="_blank" rel="noopener">INSTAGRAM</a>
+    </nav>
+  </header>
+
+  <section class="v7-hero" aria-label="I tre scatti più belli di Fabrizio Lorenzetti">
+    <div class="v7-frames">
+      <figure class="v7-frame"><a href="giordania.html"><span class="v7-photo"><img src="hero/petra.jpg" alt="Il Tesoro di Petra, facciata scolpita nella roccia rosa, Giordania" fetchpriority="high"></span><figcaption><strong>Petra</strong><span>Giordania</span></figcaption></a></figure>
+      <figure class="v7-frame"><a href="uzbekistan.html"><span class="v7-photo"><img src="hero/samarcanda.jpg" alt="La piazza del Registan a Samarcanda, Uzbekistan" fetchpriority="high"></span><figcaption><strong>Samarcanda</strong><span>Uzbekistan</span></figcaption></a></figure>
+      <figure class="v7-frame"><a href="nosybe.html"><span class="v7-photo"><img src="hero/nosybe.jpg" alt="Lemure che mangia una banana aggrappato a un albero a Nosy Be, Madagascar" fetchpriority="high"></span><figcaption><strong>Nosy Be</strong><span>Madagascar</span></figcaption></a></figure>
+    </div>
+    <div class="v7-hero-foot">
+      <h1 class="hero-signature">Fabrizio Lorenzetti</h1>
+      <p>Fotografia di viaggio e architettura · 18 destinazioni, 14 paesi, 1.102 fotografie</p>
+    </div>
+  </section>
+
+  <main class="v7-main" id="categorie">
+    <section class="v7-cat" aria-label="Le icone">
+      <header><h2>Le icone</h2><p>Una selezione dall'archivio.</p></header>
+      <div class="v7-thumbs">
+        <figure><a href="giordania.html"><img src="hero/petra.jpg" alt="Petra, Giordania" loading="lazy"><figcaption>Petra</figcaption></a></figure>
+        <figure><a href="uzbekistan.html"><img src="hero/samarcanda.jpg" alt="Samarcanda, Uzbekistan" loading="lazy"><figcaption>Samarcanda</figcaption></a></figure>
+        <figure><a href="istanbul.html"><img src="hero/istanbul.jpg" alt="Istanbul, Turchia" loading="lazy"><figcaption>Istanbul</figcaption></a></figure>
+        <figure><a href="atene.html"><img src="hero/atene.jpg" alt="Atene, Grecia" loading="lazy"><figcaption>Atene</figcaption></a></figure>
+        <figure><a href="siviglia.html"><img src="hero/siviglia.jpg" alt="Siviglia, Spagna" loading="lazy"><figcaption>Siviglia</figcaption></a></figure>
+      </div>
+    </section>
+    <section class="v7-cat" aria-label="Luoghi della memoria">
+      <header><h2>Luoghi della memoria</h2><p>Una selezione dall'archivio.</p></header>
+      <div class="v7-thumbs v7-thumbs--bw">
+        <figure><a href="sarajevo-srebrenica.html"><img src="hero/srebrenica.jpg" alt="Srebrenica" loading="lazy"><figcaption>Srebrenica</figcaption></a></figure>
+        <figure><a href="berlino.html"><img src="hero/berlino-memoriale.jpg" alt="Berlino, Memoriale dell'Olocausto" loading="lazy"><figcaption>Berlino</figcaption></a></figure>
+        <figure><a href="cracovia.html"><img src="hero/auschwitz.jpg" alt="Auschwitz" loading="lazy"><figcaption>Auschwitz</figcaption></a></figure>
+        <figure><a href="cracovia.html"><img src="hero/birkenau.jpg" alt="Birkenau" loading="lazy"><figcaption>Birkenau</figcaption></a></figure>
+      </div>
+    </section>
+    <section class="v7-cat" aria-label="Decadentismo">
+      <header><h2>Decadentismo</h2><p>Cemento e brutalismo. Una selezione dall'archivio.</p></header>
+      <div class="v7-thumbs">
+        <figure><a href="uzbekistan.html"><img src="hero/tashkent.jpg" alt="Tashkent, Uzbekistan" loading="lazy"><figcaption>Tashkent</figcaption></a></figure>
+        <figure><a href="yerevan.html"><img src="hero/yerevan.jpg" alt="Yerevan, Armenia" loading="lazy"><figcaption>Yerevan</figcaption></a></figure>
+        <figure><a href="pristina.html"><img src="hero/pristina.jpg" alt="Pristina, Kosovo" loading="lazy"><figcaption>Pristina</figcaption></a></figure>
+      </div>
+    </section>
+
+    <section class="lodi-home" id="lodi" aria-label="Lodi, la città in cui vivo">
+      <img class="lodi-home-stemma" src="assets/stemma-lodi.png" alt="Stemma cittadino di Lodi: croce rossa in campo d'oro" width="500" height="683" loading="lazy" decoding="async">
+      <div>
+        <h2>Lodi <span class="lodi-casa">— casa</span></h2>
+        <p>Viaggio in tutto il mondo, ma è qui che torno. Lodi è la città in cui vivo: la fotografo di notte, quando le strade si svuotano e la luce resta accesa solo per chi la guarda. Una sezione dedicata, diversa dalle destinazioni: non un viaggio, casa.</p>
+        <a class="lodi-home-link" href="lodi.html">Entra a Lodi <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="v7-flags" id="destinazioni" aria-label="Destinazioni">
+      <header><h2>Destinazioni</h2><p>18 destinazioni, 14 paesi, 1.102 fotografie. Tocca una città per aprire la galleria, o il globo in alto per il mappamondo.</p></header>
+      <ul class="destinations-list flags-gallery">
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/es.png" alt="Bandiera Spagna nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Spagna</span><span class="flag-links"><a href="siviglia.html">Siviglia</a><a href="malaga.html">Malaga</a><a href="granada.html">Granada</a><a href="lanzarote.html">Lanzarote</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/gr.png" alt="Bandiera Grecia nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Grecia</span><span class="flag-links"><a href="atene.html">Atene</a><a href="corfu.html">Corfù</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/jo.png" alt="Bandiera Giordania nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Giordania</span><span class="flag-links"><a href="giordania.html">Petra e Giordania</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/uz.png" alt="Bandiera Uzbekistan nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Uzbekistan</span><span class="flag-links"><a href="uzbekistan.html">Samarcanda e Tashkent</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/tr.png" alt="Bandiera Turchia nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Turchia</span><span class="flag-links"><a href="istanbul.html">Istanbul</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/ba.png" alt="Bandiera Bosnia ed Erzegovina nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Bosnia ed Erzegovina</span><span class="flag-links"><a href="sarajevo-srebrenica.html">Sarajevo e Srebrenica</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/pl.png" alt="Bandiera Polonia nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Polonia</span><span class="flag-links"><a href="cracovia.html">Cracovia</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/de.png" alt="Bandiera Germania nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Germania</span><span class="flag-links"><a href="berlino.html">Berlino</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/am.png" alt="Bandiera Armenia nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Armenia</span><span class="flag-links"><a href="yerevan.html">Yerevan</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/xk.png" alt="Bandiera Kosovo nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Kosovo</span><span class="flag-links"><a href="pristina.html">Pristina</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/cz.png" alt="Bandiera Repubblica Ceca nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Repubblica Ceca</span><span class="flag-links"><a href="praga.html">Praga</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/gb.png" alt="Bandiera Regno Unito nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Regno Unito</span><span class="flag-links"><a href="londra.html">Londra</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/om.png" alt="Bandiera Oman nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Oman</span><span class="flag-links"><a href="oman.html">Oman</a></span></li>
+        <li class="flag-card"><span class="flag-frame"><img src="flags-forma/mg.png" alt="Bandiera Madagascar nella forma del paese" width="480" height="300" loading="lazy" decoding="async"></span><span class="flag-name">Madagascar</span><span class="flag-links"><a href="nosybe.html">Nosy Be</a></span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer v7-footer">
+    <span class="footer-signature">Fabrizio Lorenzetti</span>
+    <nav aria-label="Collegamenti a piè di pagina">
+      <a href="mondo.html">Mappamondo</a><a href="#destinazioni">Destinazioni</a><a href="lodi.html">Lodi</a><a href="bio.html">Bio</a>
+      <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+    <span class="footer-stat">18 DESTINAZIONI · 1.102 FOTO</span>
+  </footer>
+</body>
+</html>
