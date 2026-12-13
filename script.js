@@ -67,8 +67,8 @@
   };
 
   // Lodi non è una destinazione di viaggio e non sta in viaggi.json:
-  // è casa. Il mappamondo la mostra comunque, con bandiera italiana
-  // come le altre città (stemma nella sezione dedicata),
+  // è casa. Il mappamondo la mostra comunque, con lo stemma
+  // cittadino nell'etichetta e la bandiera italiana nella scheda,
   // senza farla entrare nei conteggi (18 destinazioni / 14 paesi).
   // Copertina e numero foto arrivano da manifest.json quando lo
   // strumento lo rigenera; prima di allora li legge dalla scheda
@@ -578,7 +578,7 @@
       : `Seleziona viaggio in ${tripData.titolo} (${tripData.paese || ''})`);
 
     const flagHtml = tripData.casa
-      ? `<img src="flags-forma/it.png" class="marker-flag" alt="Bandiera Italia" loading="lazy" />`
+      ? `<img src="assets/stemma-lodi.png" class="marker-stemma" alt="Stemma di Lodi" width="16" height="22" loading="lazy" decoding="async" />`
       : (tripData.codice_paese
         ? `<img src="flags/${tripData.codice_paese.toLowerCase()}.png" class="marker-flag" alt="Bandiera ${tripData.paese || ''}" loading="lazy" />`
         : '');
@@ -674,7 +674,7 @@
 
     // Country Flag (per Lodi, casa, lo stemma cittadino)
     const flagHtml = trip.casa
-      ? `<img src="flags-forma/it.png" class="card-flag" alt="Bandiera Italia" />`
+      ? `<img src="assets/stemma-lodi.png" class="card-stemma" alt="Stemma di Lodi" width="22" height="30" decoding="async" /><img src="flags-forma/it.png" class="card-flag" alt="Bandiera Italia" />`
       : (trip.codice_paese
         ? `<img src="flags/${trip.codice_paese.toLowerCase()}.png" class="card-flag" alt="${trip.paese || ''}" />`
         : '');
