@@ -2098,3 +2098,5 @@ body.plb-open{overflow:hidden}
   .globe-marker-italia[data-id="lodi"]{--label-dx:-95px!important;--stem-height:82px!important}
   .globe-marker-italia[data-id="pizzighettone"]{--label-dx:185px!important;--stem-height:20px!important}
 }
+
+.static-places{margin:8px 0 32px}.static-places h2{font-size:20px;margin:0 0 14px}.static-places ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}.static-places li{border:1px solid var(--border);border-radius:var(--radius-full);padding:6px 14px;font-size:13px;color:var(--text-secondary)}

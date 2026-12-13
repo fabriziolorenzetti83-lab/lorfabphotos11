@@ -38,14 +38,14 @@
   }
   function show(i) {
     current = (i + imgs.length) % imgs.length;
-    imgEl.src = imgs[current].currentSrc || imgs[current].src;
+    imgEl.src = imgs[current].dataset.full || imgs[current].src;
     imgEl.alt = imgs[current].alt || '';
     capEl.textContent = captionFor(current);
     capEl.hidden = !capEl.textContent;
     counterEl.textContent = (current + 1) + ' / ' + imgs.length;
     [current - 1, current + 1].forEach(function (j) {
       var n = imgs[(j + imgs.length) % imgs.length];
-      if (n) { var pre = new Image(); pre.src = n.currentSrc || n.src; }
+      if (n) { var pre = new Image(); pre.src = n.dataset.full || n.src; }
     });
   }
   function open(i) {

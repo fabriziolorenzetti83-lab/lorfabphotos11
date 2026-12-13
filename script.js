@@ -396,8 +396,8 @@
     }
     const photos = state.manifest[trip.id] || [];
     return {
-      title: `Fotografie di ${trip.titolo} (${trip.paese || ''}) — LORFAB | Fabrizio Lorenzetti`,
-      description: `${photos.length} fotografie di ${trip.titolo}, ${trip.paese || ''} (${trip.anno || ''}): ${trip.sottotitolo || 'viaggio e architettura'} — archivio fotografico di Fabrizio Lorenzetti.`
+      title: trip.titolo_seo || `Fotografie di ${trip.titolo} (${trip.paese || ''}) — LORFAB | Fabrizio Lorenzetti`,
+      description: trip.descrizione_seo || `${photos.length} fotografie di ${trip.titolo}, ${trip.paese || ''} (${trip.anno || ''}): ${trip.sottotitolo || 'viaggio e architettura'} — archivio fotografico di Fabrizio Lorenzetti.`
     };
   }
 
@@ -869,7 +869,7 @@
 
     if (coverPhoto) {
       DOM.cardPreviewImg.src = encodeURI(coverPhoto);
-      DOM.cardPreviewImg.alt = `Fotografia di ${trip.titolo}, ${trip.paese || ''} — ${trip.sottotitolo || ''}`;
+      DOM.cardPreviewImg.alt = trip.alt_copertina || `Fotografia di ${trip.titolo}, ${trip.paese || ''} — ${trip.sottotitolo || ''}`;
       DOM.cardPreviewContainer.style.display = 'block';
     } else {
       DOM.cardPreviewContainer.style.display = 'none';
@@ -997,8 +997,13 @@
         const formattedIndex = String(index + 1).padStart(2, '0');
         const formattedTotal = String(photos.length).padStart(2, '0');
 
+        const temaAlt = (trip.temi_alt && trip.temi_alt.length)
+          ? `${trip.temi_alt[index % trip.temi_alt.length]} — fotografia ${index + 1} di ${photos.length} di ${trip.titolo}, ${trip.paese || ''}`
+          : `Fotografia ${index + 1} di ${photos.length}: ${trip.titolo}, ${trip.paese || ''}, ${trip.anno || ''}`;
+        const webpThumb = photoPath.replace(/^(viaggi\/[^/]+)\/(.+\/)?([^/]+)\.[^.]+$/,
+          (m, base, sub, nome) => `${base}/webp/${sub || ''}${nome}-800.webp`);
         item.innerHTML = `
-          <img class="gallery-img" src="${encodeURI(photoPath)}" alt="Fotografia ${index + 1} di ${photos.length}: ${trip.titolo}, ${trip.paese || ''}, ${trip.anno || ''}" loading="lazy" decoding="async" />
+          <img class="gallery-img" src="${encodeURI(webpThumb)}" data-full="${encodeURI(photoPath)}" onerror="this.onerror=null;this.src=this.dataset.full" alt="${temaAlt}" loading="lazy" decoding="async" />
           <div class="gallery-item-overlay">
             <span class="item-index">${formattedIndex} / ${formattedTotal}</span>
           </div>
