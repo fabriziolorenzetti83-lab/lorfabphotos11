@@ -109,38 +109,38 @@
   "id": "giordania",
   "titolo": "Giordania",
   "label": "GIORDANIA",
-  "sottotitolo": "Dalla pietra scolpita di Petra alle sabbie rosse del Wadi Rum",
+  "sottotitolo": "Da Amman a Petra, dal Wadi Rum al Mar Morto",
   "paese": "Giordania",
   "codice_paese": "jo",
   "stem_height": 24,
   "lat": 31.9539,
   "lng": 35.9106,
   "anno": 2024,
-  "storia": "Un viaggio tra le meraviglie nabatee scavate nell'arenaria rosa, le distese marziane del Wadi Rum e la pietra bianca della cittadella di Amman.",
+  "storia": "Un viaggio in quattro tappe: la pietra bianca di Amman, le meraviglie nabatee di Petra scavate nell'arenaria rosa, le distese marziane del Wadi Rum e la riva salina del Mar Morto.",
   "articolo": [
    "La Giordania è una terra in cui la geologia e l'ingegno umano hanno dato vita a paesaggi visivi senza eguali. L'esperienza di Petra, accessibile attraverso la stretta gola del Siq che culmina nella visione improvvisa e vertiginosa del Tesoro (Al-Khazneh), rappresenta una delle massime vette dell'architettura rupestre mondiale.",
    "Nel deserto del Wadi Rum, il paesaggio si trasforma in una superficie quasi marziana: pareti di roccia arenaria e granito emergono da dune di sabbia rossa e ocra, creando scale monumentali in cui la figura umana scompare e il silenzio si fa assoluto. La luce all'alba e al tramonto accende la pietra di tonalità calde e drammatiche.",
-   "Completano il percorso i mosaici bizantini di Madaba e i contrasti topografici di Amman, componendo un racconto visivo dove il tempo sembra essersi fermato tra roccia e vento."
+   "Chiude il percorso il Mar Morto, con la sua riva chiara e salina e l'acqua turchese sotto le colline aride: un paesaggio essenziale, dove il silenzio e la luce piatta rendono ogni dettaglio quasi astratto."
   ],
   "peculiarita": [
+   "Cittadella e Teatro romano di Amman",
    "Petra & Architettura Nabatea Rupestre",
    "Deserto e Canyon del Wadi Rum",
-   "Arenaria Rosa e Sabbia Rossa",
-   "Cittadella di Amman & Madaba"
+   "Riva salina del Mar Morto"
   ],
-  "titolo_seo": "Giordania: Petra, Tesoro e Wadi Rum in foto | LORFAB",
-  "descrizione_seo": "Fotografie della Giordania tra Petra, il Tesoro, il Siq, il Wadi Rum, Amman e Madaba: arenaria rosa, deserti rossi e architettura nabatea scolpita.",
+  "titolo_seo": "Giordania in foto: Amman, Petra, Wadi Rum e Mar Morto | LORFAB",
+  "descrizione_seo": "Fotografie della Giordania in quattro tappe: Amman, Petra con il Tesoro e il Siq, il deserto del Wadi Rum e la riva salina del Mar Morto.",
   "luoghi": [
+   "Cittadella di Amman",
+   "Teatro romano di Amman",
    "Petra",
    "Al-Khazneh, il Tesoro",
    "Gola del Siq",
    "Monastero di Petra (Ad Deir)",
    "Wadi Rum",
-   "Cittadella di Amman",
-   "Madaba",
-   "Teatro romano di Amman"
+   "Mar Morto"
   ],
-  "paragrafo_extra": "In Giordania la forma nasce dalla roccia. A Petra il Siq stringe lo sguardo prima di aprirlo sul Tesoro, e questa sequenza è già una lezione di composizione: linee convergenti, ombra, poi la facciata scolpita nell'arenaria rosa. Nel Wadi Rum cambia la scala, con pareti di granito e dune rosse che chiedono figure piccole o assenti per restituire il vuoto. Amman e Madaba aggiungono pietra bianca, mosaici e stratificazioni urbane. Per fotografare conviene sfruttare luce radente e contrasti di colore, evitando di saturare il deserto: bastano geometria, distanza e silenzio.",
+  "paragrafo_extra": "In Giordania la forma nasce dalla roccia. Ad Amman la pietra bianca e le colline fitte di case danno la scala urbana; a Petra il Siq stringe lo sguardo prima di aprirlo sul Tesoro, sequenza che è già una lezione di composizione: linee convergenti, ombra, poi la facciata scolpita nell'arenaria rosa. Nel Wadi Rum cambia la scala, con pareti di granito e dune rosse che chiedono figure piccole o assenti per restituire il vuoto. Al Mar Morto restano riva salina, acqua turchese e silenzio. Per fotografare conviene sfruttare luce radente e contrasti di colore, evitando di saturare il deserto: bastano geometria, distanza e silenzio.",
   "alt_copertina": "Colline di Amman in bianco e nero, case fitte e teatro romano incastonato tra gli edifici sotto nuvole bianche",
   "temi_alt": [
    "geometrie e architettura a Giordania",
@@ -799,45 +799,40 @@
   "id": "oman",
   "titolo": "Oman",
   "label": "OMAN",
-  "sottotitolo": "Dalle fortezze di terra cruda alle geometrie monumentali di Mascate",
+  "sottotitolo": "Salalah, tra hotel, deserto e oceano",
   "paese": "Oman",
   "codice_paese": "om",
   "stem_height": 20,
-  "lat": 23.588,
-  "lng": 58.3829,
+  "lat": 17.0151,
+  "lng": 54.0924,
   "anno": 2019,
-  "storia": "Crocevia millenario tra deserto e oceano: i forti in fango essiccato dell'entroterra, la sobrietà bianca dell'architettura islamica contemporanea e i paesaggi aridi dei monti Hajar.",
+  "storia": "Salalah e i suoi dintorni: un Oman visto da vicino, tra hotel, piste desertiche, dune e orizzonti aperti sul mare arabico.",
   "articolo": [
-   "L'Oman offre un paesaggio visivo dominato dal dialogo silenzioso tra l'architettura tradizionale e una natura monumentale. Fotografare il Sultanato significa confrontarsi con una luce desertica intensa e avvolgente, che scolpisce le superfici porose dei forti storici in terra cruda e accende il candore abbacinante dei marmi della Grande Moschea del Sultano Qaboos.",
-   "Dalle geometrie essenziali di Mascate alle oasi fortificate di Nizwa e Bahla, fino alle distese sabbiose di Wahiba Sands e ai canyon rocciosi del Jebel Akhdar, ogni luogo rivela un equilibrio rigoroso tra tradizione e modernità misurata, priva di eccessi verticali.",
-   "Ogni inquadratura ricerca l'armonia tra il silenzio degli spazi aperti e la pulizia delle forme architettoniche, restituendo l'essenza austera e luminosa della penisola arabica."
+   "Di Oman ho visto Salalah e l'hotel, non la capitale: questa galleria resta volutamente piccola e onesta, fatta di dettagli incontrati sul posto e di uscite nei dintorni.",
+   "Le fotografie alternano archi e corridoi dell'hotel a piste polverose, dune, una tenda nel deserto e un dromedario su una pianura pietrosa. È il racconto di un soggiorno, non di un viaggio attraverso tutto il Sultanato.",
+   "La luce è la vera protagonista: chiara, radente ai margini del giorno, capace di scolpire la sabbia e di lasciare gli orizzonti quasi vuoti."
   ],
   "peculiarita": [
-   "Fortezze in Terra Cruda & Oasi di Nizwa",
-   "Architettura Islamica Contemporanea di Mascate",
-   "Dune di Wahiba Sands & Monti Hajar",
-   "Luce Desertica & Orizzonti Aperti"
+   "Salalah e dintorni",
+   "Hotel, archi e luce calda",
+   "Dune e piste desertiche",
+   "Orizzonti aperti"
   ],
-  "titolo_seo": "Oman in foto: Mascate, Nizwa, Wahiba Sands e Hajar",
-  "descrizione_seo": "Fotografie dell'Oman tra la Grande Moschea di Mascate, Mutrah, i forti di Nizwa e Bahla, le dune di Wahiba Sands e i monti Hajar, tra deserto e oceano.",
+  "titolo_seo": "Oman in foto: Salalah, deserto e hotel | LORFAB",
+  "descrizione_seo": "Fotografie di Salalah, in Oman: hotel, piste desertiche, dune, tenda nel deserto e dromedario, in una piccola galleria di viaggio.",
   "luoghi": [
-   "Grande Moschea del Sultano Qaboos a Mascate",
-   "Corniche e Souq di Mutrah",
-   "Forte di Nizwa",
-   "Forte di Bahla",
-   "Dune di Wahiba Sands",
-   "Monti Hajar e Jebel Akhdar",
-   "Wadi Shab",
-   "Royal Opera House Muscat"
+   "Salalah",
+   "Hotel a Salalah",
+   "Dintorni desertici di Salalah"
   ],
-  "paragrafo_extra": "In Oman la forma è quasi sempre essenziale: il bianco della Grande Moschea del Sultano Qaboos, le torri in terra cruda di Nizwa e Bahla, le case basse di Mutrah affacciate sulla baia. Cerco il rapporto tra questa architettura misurata e un paesaggio che non concede distrazioni, dalle dune di Wahiba Sands ai profili rocciosi dei monti Hajar e alle gole di Wadi Shab. È un luogo dove il dettaglio conta: una porta intagliata, una griglia che filtra la luce, l'ombra netta di un bastione sulla sabbia. Fotograficamente conviene lavorare ai margini della giornata, quando la luce desertica diventa radente e i volumi acquistano rilievo.",
+  "paragrafo_extra": "A Salalah ho fotografato soprattutto ciò che stava intorno al soggiorno: un corridoio ad archi, un gatto accanto a un'auto, la polvere sollevata da un fuoristrada, le creste delle dune e una tenda illuminata di notte. Non è l'Oman delle grandi tappe, ed è giusto dirlo: è un frammento del Dhofar visto da vicino, dove contano luce, sabbia e piccoli incontri. Fotograficamente conviene lavorare ai margini della giornata, quando il deserto smette di essere piatto e ogni increspatura disegna un'ombra.",
   "alt_copertina": "Gatto tigrato seduto accanto a un'auto con targa gialla omanita, tra polvere e paglia",
   "temi_alt": [
-   "geometrie e architettura a Oman",
-   "dettagli e luce a Oman, Oman",
-   "scorcio urbano di Oman",
-   "storia e pietra a Oman, Oman",
-   "luce e ombre a Oman"
+   "geometrie e architettura a Salalah",
+   "dettagli e luce a Salalah, Oman",
+   "scorcio di Salalah",
+   "deserto intorno a Salalah, Oman",
+   "luce e ombre a Salalah"
   ],
   "descrizioni_foto": {
    "00001408.jpg": "Gatto tigrato seduto accanto a un'auto con targa gialla omanita, tra polvere e paglia",
