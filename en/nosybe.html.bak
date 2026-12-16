@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../plugin.css">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <meta property="og:type" content="article">
+    <meta property="og:type" content="article">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="it_IT">
   <meta property="og:site_name" content="LorFab Photos">
@@ -39,7 +39,7 @@
   <meta name="twitter:image:alt" content="Nosy Be, Madagascar">
   <meta name="pinterest-rich-pin" content="true">
   <!-- v41:preload -->
-  <link rel="preload" as="image" href="../viaggi/nosybe/IMG_0101.jpg" fetchpriority="high">
+  <link rel="preload" as="image" href="../viaggi/nosybe/webp/IMG_0101-1600.webp" fetchpriority="high">
   <!-- /v41:preload -->
 </head>
 <body class="static-page">

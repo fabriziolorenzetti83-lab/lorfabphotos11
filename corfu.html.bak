@@ -224,8 +224,8 @@
       <h2>Destinazioni simili</h2>
       <div class="similar-grid">
         <a class="similar-card" href="atene.html"><img src="viaggi/atene/_LFB2467.jpg" alt="Arco di Adriano ad Atene tra traffico, moto e auto, sotto cavi elettrici e cielo grigio percorso da nuvole" loading="lazy"><div><strong>Atene</strong><span>Grecia · 2024</span></div></a>
-        <a class="similar-card" href="cracovia.html"><img src="viaggi/cracovia/_LFB1061.jpg" alt="Monumento con statue bronzee in primo piano e torri in mattoni della Basilica di Santa Maria a Cracovia" loading="lazy"><div><strong>Cracovia</strong><span>Polonia · 2023</span></div></a>
-        <a class="similar-card" href="malaga.html"><img src="viaggi/malaga/_LFB4467.jpg" alt="Grande vetrata colorata del mercato centrale di Malaga, tra facciate in mattoni e cielo azzurro" loading="lazy"><div><strong>Malaga</strong><span>Spagna · 2026</span></div></a>
+        <a class="similar-card" href="naxos.html"><img src="viaggi/naxos/_LFB1215-Pano.jpg" alt="Naxos" loading="lazy"><div><strong>Naxos</strong><span>Grecia · 2023</span></div></a>
+        <a class="similar-card" href="rodi.html"><img src="viaggi/rodi/Città.jpg" alt="Rodi" loading="lazy"><div><strong>Rodi</strong><span>Grecia · 2024</span></div></a>
       </div>
     </section>
     <!-- /plugin-v35: simili -->
@@ -254,6 +254,10 @@
         <li><a href="pizzighettone.html">Pizzighettone <span>Italia · 2023</span></a></li>
         <li><a href="milano.html">Milano <span>Italia · 2022</span></a></li>
         <li><a href="bozzola.html">Bozzola <span>Italia · 2023</span></a></li>
+        <li><a href="naxos.html">Naxos <span>Grecia · 2023</span></a></li>
+        <li><a href="rodi.html">Rodi <span>Grecia · 2024</span></a></li>
+        <li><a href="paros.html">Paros <span>Grecia · 2022</span></a></li>
+        <li><a href="maiorca.html">Maiorca <span>Spagna · 2023</span></a></li>
       </ul>
     </section>
     <footer class="static-footer">
