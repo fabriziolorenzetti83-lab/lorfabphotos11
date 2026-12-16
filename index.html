@@ -130,7 +130,7 @@
 .footer-copy{font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.55);margin-left:auto;white-space:nowrap}
 @media(max-width:760px){html{scroll-padding-top:165px}section[id],main [id]{scroll-margin-top:165px}.site-header{padding-left:10px;padding-right:10px}.brand-sub{display:none}.site-header nav,.v7-nav,.header-right{justify-content:flex-start;width:100%}.site-header .nav-link,.v7-nav .nav-link{font-size:10px;letter-spacing:.04em;padding:6px 6px;min-height:36px}.tb-group{padding-bottom:0;margin-bottom:0}.tb-group.open{flex:1 1 100%;flex-direction:column;align-items:stretch}.tb-menu{position:static;min-width:0;width:100%;box-sizing:border-box;margin:2px 0 6px;padding:6px;box-shadow:none}.tb-menu::before{display:none}.tb-menu a{padding:12px}.footer-copy{margin-left:0}}
 @media(prefers-reduced-motion:reduce){.tb-group.open .tb-menu{animation:none}.tb-chev{transition:none}}
-</style><style data-cover-v52>
+</style><style data-cover-v53>
 @font-face{font-family:'LorFabDisplay';src:url('fonts/lorfab-display.woff2') format('woff2');font-weight:900;font-style:normal;font-display:swap}
 @font-face{font-family:'Saira Stencil One';src:url('fonts/saira-stencil-one.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
 .v7-hero{position:relative;overflow:hidden;isolation:isolate;min-height:auto;padding-top:clamp(10px,2vh,22px);background:radial-gradient(90% 70% at 12% 0%,rgba(232,163,61,.28) 0%,transparent 55%),radial-gradient(80% 65% at 88% 8%,rgba(23,162,170,.26) 0%,transparent 55%),radial-gradient(120% 90% at 50% 0%,#2a251c 0%,#141311 62%)}
@@ -138,10 +138,10 @@
 .cover-masthead{position:relative;max-width:1420px;width:100%;margin:0 auto clamp(6px,1.5vh,14px);text-align:center;color:#f3efe6}
 .cover-meta{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:4px solid #e8a33d;border-bottom:1px solid rgba(243,239,230,.45);padding:8px 2px;font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#e6ddca}
 .cover-meta span:last-child{color:#ffb84d}
-.cover-title{font-family:'Saira Stencil One',sans-serif;font-size:clamp(96px,17.5vw,252px);line-height:.86;letter-spacing:.015em;margin:clamp(2px,1vh,10px) 0 0;font-weight:400;text-transform:uppercase;background:linear-gradient(178deg,#fffaf0 18%,#f3e3bd 52%,#e8a33d 96%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 10px 26px rgba(0,0,0,.55));animation:coverRise .8s cubic-bezier(.2,.8,.2,1) both}
+.cover-title{white-space:nowrap;font-family:'Saira Stencil One',sans-serif;font-size:clamp(96px,17.5vw,252px);line-height:.86;letter-spacing:.015em;margin:clamp(2px,1vh,10px) 0 0;font-weight:400;text-transform:uppercase;background:linear-gradient(178deg,#fffaf0 18%,#f3e3bd 52%,#e8a33d 96%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 10px 26px rgba(0,0,0,.55));animation:coverRise .8s cubic-bezier(.2,.8,.2,1) both}
 .cover-sub{margin:clamp(4px,1vh,10px) 0 0;font-size:clamp(12px,1.7vw,18px);font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:#17a2aa}
 .cover-lines{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.6vw,22px);margin-top:clamp(16px,3vh,30px);text-align:left}
-.cover-lines span{position:relative;padding:14px 16px 13px;background:rgba(10,10,10,.62);border:1px solid rgba(243,239,230,.22);border-left:6px solid #e8a33d;font-size:13.5px;color:#ddd5c3;line-height:1.45;backdrop-filter:blur(3px);animation:coverRise .8s cubic-bezier(.2,.8,.2,1) both}
+.cover-lines>a{position:relative;display:block;padding:14px 42px 13px 16px;text-decoration:none;cursor:pointer;transition:transform .25s ease,background .25s ease,box-shadow .25s ease;background:rgba(10,10,10,.62);border:1px solid rgba(243,239,230,.22);border-left:6px solid #e8a33d;font-size:13.5px;color:#ddd5c3;line-height:1.45;backdrop-filter:blur(3px);animation:coverRise .8s cubic-bezier(.2,.8,.2,1) both}
 .cover-lines .line-1{transform:rotate(-1.4deg);animation-delay:.08s}
 .cover-lines .line-2{transform:rotate(.9deg) translateY(6px);border-left-color:#17a2aa;animation-delay:.16s}
 .cover-lines .line-3{transform:rotate(-.7deg);border-left-color:#d84f35;animation-delay:.24s}
@@ -164,14 +164,14 @@
 .chapters-label{display:flex;align-items:center;gap:16px;margin:0 0 16px;font-size:12px;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:#e6ddca}
 .chapters-label::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,rgba(232,163,61,.85),rgba(23,162,170,.55),rgba(216,79,53,.75))}
 .chapters-index .cover-lines{margin-top:0}
-.chapters-index .cover-lines span{transform:none!important}
+.chapters-index .cover-lines>a{transform:none!important}.cover-lines>a::after{content:"↗";position:absolute;top:12px;right:14px;font-size:20px;font-weight:800;color:#ffb84d}.cover-lines>a.line-2::after{color:#7fe3ea}.cover-lines>a.line-3::after{color:#ff9a7a}.cover-lines>a:hover,.cover-lines>a:focus-visible{background:rgba(38,32,22,.92);box-shadow:0 0 0 2px rgba(232,163,61,.75);outline:none;transform:translateY(-3px)!important}
 .v7-hero-foot{margin-top:26px}
 .cover-barcode-wrap{max-width:1420px;width:100%;margin:10px auto 0;display:flex;justify-content:flex-end}
 .cover-barcode{display:inline-block;text-align:center;background:#f3efe6;padding:6px 8px 4px;transform:rotate(-2deg)}
 .cover-barcode i{display:block;width:104px;height:34px;background:repeating-linear-gradient(90deg,#111 0 2px,transparent 2px 5px,#111 5px 6px,transparent 6px 9px,#111 9px 12px,transparent 12px 14px,#111 14px 15px,transparent 15px 19px)}
 .cover-barcode b{display:block;margin-top:3px;font-size:8px;font-weight:700;letter-spacing:.3em;color:#111}
-@media(max-width:760px){.v7-hero{padding-top:64px;padding-left:12px;padding-right:12px}.cover-meta{justify-content:center;text-align:center;font-size:9.5px;letter-spacing:.18em}.cover-title{font-size:clamp(76px,24vw,118px)}.cover-sub{letter-spacing:.2em;font-size:11px}.cover-lines{grid-template-columns:1fr;gap:9px;margin-top:16px}.cover-lines span{padding:10px 12px;font-size:12.5px}.cover-lines .line-2{transform:rotate(.7deg)}.cover-lines strong{font-size:26px;display:inline-block;margin:0 8px 0 0}.v7-frames{gap:0;padding:20px 2px 14px}.v7-frame{width:102%}.v7-frame:nth-child(1){grid-column:1/-1;transform:rotate(-1.6deg);margin:0 0 -12px;width:100%;z-index:2}.v7-frame:nth-child(1) .v7-photo{aspect-ratio:16/10}.v7-frame:nth-child(2){transform:rotate(2.4deg) translateY(6px);margin-right:-2%;z-index:3}.v7-frame:nth-child(3){transform:rotate(-2.4deg) translateY(6px);margin-left:-2%;z-index:1}.v7-frame:hover,.v7-frame:focus-within{transform:rotate(0deg) translateY(-4px) scale(1.02)}.cover-barcode i{width:80px;height:27px}.chapters-index{margin-top:24px;padding:18px 2px 2px}.chapters-label{letter-spacing:.24em}}
-@media(prefers-reduced-motion:reduce){.cover-title,.cover-lines span,.v7-photo img{animation:none}.v7-frame{transition:none}}
+@media(max-width:760px){.v7-hero{padding-top:64px;padding-left:12px;padding-right:12px}.cover-meta{justify-content:center;text-align:center;font-size:9.5px;letter-spacing:.18em}.cover-title{font-size:clamp(50px,15.6vw,84px);letter-spacing:0}.cover-sub{letter-spacing:.2em;font-size:11px}.cover-lines{grid-template-columns:1fr;gap:9px;margin-top:16px}.cover-lines>a{padding:10px 38px 10px 12px;font-size:12.5px}.cover-lines .line-2{transform:rotate(.7deg)}.cover-lines strong{font-size:26px;display:inline-block;margin:0 8px 0 0}.v7-frames{gap:0;padding:20px 2px 14px}.v7-frame{width:102%}.v7-frame:nth-child(1){grid-column:1/-1;transform:rotate(-1.6deg);margin:0 0 -12px;width:100%;z-index:2}.v7-frame:nth-child(1) .v7-photo{aspect-ratio:16/10}.v7-frame:nth-child(2){transform:rotate(2.4deg) translateY(6px);margin-right:-2%;z-index:3}.v7-frame:nth-child(3){transform:rotate(-2.4deg) translateY(6px);margin-left:-2%;z-index:1}.v7-frame:hover,.v7-frame:focus-within{transform:rotate(0deg) translateY(-4px) scale(1.02)}.cover-barcode i{width:80px;height:27px}.chapters-index{margin-top:24px;padding:18px 2px 2px}.chapters-label{letter-spacing:.24em}}
+@media(prefers-reduced-motion:reduce){.cover-title,.cover-lines>a,.v7-photo img{animation:none}.v7-frame,.cover-lines>a{transition:none}}
 </style></head>
 <body class="home home-v7 home-v8 home-v10 home-v13">
   <header class="site-header v7-header">
@@ -184,7 +184,7 @@
       <figure class="v7-frame"><a href="uzbekistan.html" data-dest="uzbekistan"><span class="v7-photo"><img src="hero/samarcanda.jpg" alt="Piazza del Registan a Samarcanda con madrasse turchesi e visitatori al tramonto" fetchpriority="high" decoding="async"></span><figcaption><strong>Samarcanda</strong><span>Uzbekistan</span></figcaption></a></figure>
       <figure class="v7-frame"><a href="nosybe.html" data-dest="nosybe"><span class="v7-photo"><img src="hero/nosybe.jpg" alt="Lemure aggrappato a un tronco a Nosy Be mentre mangia, tra foglie illuminate dal sole" fetchpriority="high" decoding="async"></span><figcaption><strong>Nosy Be</strong><span>Madagascar</span></figcaption></a></figure>
     </div>
-    <nav class="chapters-index" aria-label="I tre capitoli dell'archivio"><p class="chapters-label">I tre capitoli</p><div class="cover-lines"><span class="line-1"><strong>Le icone</strong>I luoghi simbolo dell'archivio</span><span class="line-2"><strong>Luoghi della memoria</strong>Srebrenica, Berlino, Auschwitz</span><span class="line-3"><strong>Decadentismo</strong>Tashkent, Yerevan, Pristina</span></div></nav>
+    <nav class="chapters-index" aria-label="I tre capitoli dell'archivio"><p class="chapters-label">I tre capitoli</p><div class="cover-lines"><a class="line-1" href="#capitolo-icone"><strong>Le icone</strong>I luoghi simbolo dell'archivio</a><a class="line-2" href="#capitolo-memoria"><strong>Luoghi della memoria</strong>Srebrenica, Berlino, Auschwitz</a><a class="line-3" href="#capitolo-decadentismo"><strong>Decadentismo</strong>Tashkent, Yerevan, Pristina</a></div></nav>
         <div class="v7-hero-foot">
       <h1 class="hero-signature">Fabrizio Lorenzetti</h1>
       <p>Fotografia di viaggio e architettura · 27 destinazioni, 15 paesi, 1.429 fotografie</p>
@@ -192,7 +192,7 @@
   <div class="cover-barcode-wrap"><span class="cover-barcode" aria-hidden="true"><i></i><b>LORFABPHOTOS.COM</b></span></div></section>
 
   <main class="v7-main" id="categorie">
-    <section class="v7-cat" aria-label="Le icone">
+    <section class="v7-cat" id="capitolo-icone" aria-label="Le icone">
       <header><h2>Le icone</h2><p>Una selezione dall'archivio.</p></header>
       <div class="v7-thumbs">
         <figure><a href="giordania.html" data-dest="giordania"><img src="hero/petra.jpg" alt="Tesoro di Petra scavato nella roccia rosa, colpito da un raggio di luce nel canyon" loading="lazy" decoding="async"><figcaption>Petra</figcaption></a></figure>
@@ -202,7 +202,7 @@
         <figure><a href="siviglia.html" data-dest="siviglia"><img src="hero/siviglia.jpg" alt="Ponte decorato sul canale di Plaza de España a Siviglia sotto un cielo azzurro intenso" loading="lazy" decoding="async"><figcaption>Siviglia</figcaption></a></figure>
       </div>
     </section>
-    <section class="v7-cat" aria-label="Luoghi della memoria">
+    <section class="v7-cat" id="capitolo-memoria" aria-label="Luoghi della memoria">
       <header><h2>Luoghi della memoria</h2><p>Una selezione dall'archivio.</p></header>
       <div class="v7-thumbs v7-thumbs--bw">
         <figure><a href="sarajevo-srebrenica.html" data-dest="sarajevo-srebrenica"><img src="hero/srebrenica.jpg" alt="Lapidi bianche allineate sulla collina del memoriale di Srebrenica, in bianco e nero" loading="lazy" decoding="async"><figcaption>Srebrenica</figcaption></a></figure>
@@ -211,7 +211,7 @@
         <figure><a href="cracovia.html" data-dest="cracovia"><img src="hero/birkenau.jpg" alt="Binari che conducono all&#x27;ingresso di Birkenau in bianco e nero, sotto un cielo nuvoloso" loading="lazy" decoding="async"><figcaption>Birkenau</figcaption></a></figure>
       </div>
     </section>
-    <section class="v7-cat" aria-label="Decadentismo">
+    <section class="v7-cat" id="capitolo-decadentismo" aria-label="Decadentismo">
       <header><h2>Decadentismo</h2><p>Cemento e brutalismo. Una selezione dall'archivio.</p></header>
       <div class="v7-thumbs">
         <figure><a href="uzbekistan.html" data-dest="uzbekistan"><img src="hero/tashkent.jpg" alt="Hotel Uzbekistan a Tashkent in bianco e nero, con la facciata sovietica a griglia curva" loading="lazy" decoding="async"><figcaption>Tashkent</figcaption></a></figure>
