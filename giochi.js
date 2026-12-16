@@ -18,12 +18,15 @@ function newQuiz(){if(!quizDeck.length)quizDeck=shuffle((D.quiz&&D.quiz.length)?
  const opts=shuffle([d,...shuffle(D.destinations.filter(x=>x.id!==d.id)).slice(0,3)]);
  $("#quiz-options").innerHTML=opts.map(o=>`<button type="button" class="g-btn g-option" data-id="${esc(o.id)}">${esc(name(o))}</button>`).join("");
  $("#quiz-status").textContent=`${T.score}: ${quizScore}/${quizTotal}`;
- document.querySelectorAll("#quiz-options button").forEach(b=>b.onclick=()=>{if(quizAnswered)return;quizAnswered=true;quizTotal++;const ok=b.dataset.id===d.id;if(ok)quizScore++;
+ let firstTry=true;
+ document.querySelectorAll("#quiz-options button").forEach(b=>b.onclick=()=>{if(quizAnswered)return;const ok=b.dataset.id===d.id;
+  if(!ok){firstTry=false;b.remove();$("#quiz-status").textContent=EN?"Not this one. Try again.":"Non è questo. Riprova.";track("gioco-quiz",{esito:"sbagliato",destinazione:d.id});return;}
+  quizAnswered=true;quizTotal++;if(firstTry)quizScore++;
   document.querySelectorAll("#quiz-options button").forEach(x=>{x.disabled=true;if(x.dataset.id===d.id)x.classList.add("correct")});
-  if(!ok)b.classList.add("wrong");
-  $("#quiz-status").textContent=`${ok?T.correct:T.wrong}. ${T.reveal} ${name(d)}, ${country(d)} (${d.year}). ${(EN?q.alt_en:q.alt)||alt(d)} — ${T.score}: ${quizScore}/${quizTotal}`;
+  $("#quiz-status").textContent=`${EN?"Right!":"Giusto!"} ${name(d)}, ${country(d)} (${d.year}). — ${T.score}: ${quizScore}/${quizTotal}`;
   next.disabled=false;next.removeAttribute("aria-disabled");
-  track("gioco-quiz",{esito:ok?"corretto":"sbagliato",destinazione:d.id});});}
+  track("gioco-quiz",{esito:"corretto",destinazione:d.id});
+  setTimeout(()=>{if(quizAnswered)newQuiz();},1100);});}
 let duelPool=[],duelRound=0,duelWins={},duelBusy=false;
 const duelDest=q=>D.destinations.find(x=>x.id===q.dest);
 function renderRanking(){$("#duel-ranking").innerHTML=Object.entries(duelWins).sort((a,b)=>b[1]-a[1]).map(([id,n])=>{const d=D.destinations.find(x=>x.id===id);return d?`<li>${esc(name(d))}: ${n}</li>`:""}).join("");}
