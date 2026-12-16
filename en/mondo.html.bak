@@ -84,10 +84,7 @@
       <button type="button" class="share-copy" data-copy-link="https://lorfabphotos.com/en/mondo.html"><svg class="share-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span class="share-text">Copy link</span></button>
     </div>
   </main>
-  <footer class="site-footer v7-footer">
-    <span class="footer-signature">Fabrizio Lorenzetti</span>
-    <nav aria-label="Footer links"><a href="mondo.html">Globe</a><a href="mondo.html#destinations">Destinations</a><a href="lodi.html">Lodi</a><a href="bio.html">Bio</a><a href="privacy.html">Privacy</a><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Message me on Instagram</a></nav>
-  </footer>
+  <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="../assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Footer links"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Message me on Instagram</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© LorFab Photos</span></footer>
   <script src="../plugin.js" defer></script>
 </body>
 </html>
