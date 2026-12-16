@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Home, mappamondo, bio e una pagina statica indicizzabile per ciascuna delle 26 destinazioni, più Lodi (casa). -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://lorfabphotos.com/</loc>
@@ -7,278 +6,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/mondo.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/mondo.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/mondo.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/mondo.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/bio.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/bio.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/bio.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/bio.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/privacy.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/lodi.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/lodi.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/lodi.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/lodi.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/atene.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/atene.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/atene.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/atene.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/cracovia.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/cracovia.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/cracovia.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/cracovia.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/giordania.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/giordania.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/giordania.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/giordania.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/istanbul.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/istanbul.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/istanbul.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/istanbul.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/praga.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/praga.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/praga.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/praga.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/pristina.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/pristina.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/pristina.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/pristina.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/sarajevo-srebrenica.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/sarajevo-srebrenica.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/sarajevo-srebrenica.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/sarajevo-srebrenica.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/siviglia.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/siviglia.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/siviglia.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/siviglia.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/uzbekistan.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/uzbekistan.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/uzbekistan.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/uzbekistan.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/yerevan.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/yerevan.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/yerevan.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/yerevan.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/lanzarote.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/lanzarote.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/lanzarote.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/lanzarote.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/corfu.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/corfu.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/corfu.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/corfu.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/malaga.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/malaga.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/malaga.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/malaga.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/londra.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/londra.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/londra.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/londra.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/berlino.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/berlino.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/berlino.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/berlino.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/oman.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/oman.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/oman.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/oman.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/granada.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/granada.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/granada.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/granada.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/nosybe.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/nosybe.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/nosybe.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/nosybe.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/brescia.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/brescia.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/brescia.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/brescia.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/crespi.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/crespi.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/crespi.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/crespi.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/pizzighettone.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/pizzighettone.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/pizzighettone.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/pizzighettone.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/milano.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/milano.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/milano.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/milano.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/bozzola.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/bozzola.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/bozzola.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/bozzola.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/naxos.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/naxos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/naxos.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/naxos.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/rodi.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/rodi.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/rodi.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/rodi.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/paros.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/paros.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/paros.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/paros.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/</loc>
@@ -286,8 +13,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/mondo.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/mondo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/mondo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/mondo.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/mondo.html</loc>
@@ -295,8 +27,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/mondo.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/mondo.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/bio.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/bio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/bio.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/bio.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/bio.html</loc>
@@ -304,17 +41,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/bio.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/bio.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lorfabphotos.com/en/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/privacy.html"/>
+    <loc>https://lorfabphotos.com/lodi.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/lodi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/lodi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/lodi.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/lodi.html</loc>
@@ -322,8 +55,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/lodi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/lodi.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/atene.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/atene.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/atene.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/atene.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/atene.html</loc>
@@ -331,8 +69,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/atene.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/atene.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/cracovia.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/cracovia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/cracovia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/cracovia.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/cracovia.html</loc>
@@ -340,8 +83,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/cracovia.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/cracovia.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/giordania.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/giordania.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/giordania.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/giordania.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/giordania.html</loc>
@@ -349,8 +97,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/giordania.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/giordania.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/istanbul.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/istanbul.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/istanbul.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/istanbul.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/istanbul.html</loc>
@@ -358,8 +111,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/istanbul.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/istanbul.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/praga.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/praga.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/praga.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/praga.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/praga.html</loc>
@@ -367,8 +125,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/praga.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/praga.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/pristina.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/pristina.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/pristina.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/pristina.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/pristina.html</loc>
@@ -376,8 +139,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/pristina.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/pristina.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/sarajevo-srebrenica.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/sarajevo-srebrenica.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/sarajevo-srebrenica.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/sarajevo-srebrenica.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/sarajevo-srebrenica.html</loc>
@@ -385,8 +153,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/sarajevo-srebrenica.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/sarajevo-srebrenica.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/siviglia.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/siviglia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/siviglia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/siviglia.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/siviglia.html</loc>
@@ -394,8 +167,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/siviglia.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/siviglia.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/uzbekistan.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/uzbekistan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/uzbekistan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/uzbekistan.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/uzbekistan.html</loc>
@@ -403,8 +181,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/uzbekistan.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/uzbekistan.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/yerevan.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/yerevan.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/yerevan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/yerevan.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/yerevan.html</loc>
@@ -412,8 +195,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/yerevan.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/yerevan.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/lanzarote.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/lanzarote.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/lanzarote.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/lanzarote.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/lanzarote.html</loc>
@@ -421,8 +209,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/lanzarote.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/lanzarote.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/corfu.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/corfu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/corfu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/corfu.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/corfu.html</loc>
@@ -430,8 +223,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/corfu.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/corfu.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/malaga.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/malaga.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/malaga.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/malaga.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/malaga.html</loc>
@@ -439,8 +237,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/malaga.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/malaga.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/londra.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/londra.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/londra.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/londra.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/londra.html</loc>
@@ -448,8 +251,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/londra.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/londra.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/berlino.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/berlino.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/berlino.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/berlino.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/berlino.html</loc>
@@ -457,8 +265,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/berlino.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/berlino.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/oman.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/oman.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/oman.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/oman.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/oman.html</loc>
@@ -466,8 +279,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/oman.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/oman.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/granada.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/granada.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/granada.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/granada.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/granada.html</loc>
@@ -475,8 +293,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/granada.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/granada.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/nosybe.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/nosybe.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/nosybe.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/nosybe.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/nosybe.html</loc>
@@ -484,8 +307,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/nosybe.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/nosybe.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/brescia.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/brescia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/brescia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/brescia.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/brescia.html</loc>
@@ -493,8 +321,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/brescia.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/brescia.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/crespi.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/crespi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/crespi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/crespi.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/crespi.html</loc>
@@ -502,8 +335,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/crespi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/crespi.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/pizzighettone.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/pizzighettone.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/pizzighettone.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/pizzighettone.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/pizzighettone.html</loc>
@@ -511,8 +349,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/pizzighettone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/pizzighettone.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/milano.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/milano.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/milano.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/milano.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/milano.html</loc>
@@ -520,8 +363,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/milano.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/milano.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/bozzola.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/bozzola.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/bozzola.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/bozzola.html"/>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://lorfabphotos.com/en/bozzola.html</loc>
@@ -529,34 +377,27 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/bozzola.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/bozzola.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lorfabphotos.com/en/naxos.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/naxos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/naxos.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/naxos.html"/>
+    <loc>https://lorfabphotos.com/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/privacy.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lorfabphotos.com/en/rodi.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/rodi.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/rodi.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/rodi.html"/>
+    <loc>https://lorfabphotos.com/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/privacy.html"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
   </url>
-  <url>
-    <loc>https://lorfabphotos.com/en/paros.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/paros.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/paros.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/paros.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
+  <url><loc>https://lorfabphotos.com/esperienza.html</loc></url>
+  <url><loc>https://lorfabphotos.com/en/experience.html</loc></url>
+  <url><loc>https://lorfabphotos.com/instagram.html</loc></url>
+  <url><loc>https://lorfabphotos.com/en/instagram.html</loc></url>
+  <url><loc>https://lorfabphotos.com/newsletter.html</loc></url>
+  <url><loc>https://lorfabphotos.com/en/newsletter.html</loc></url>
+  <url><loc>https://lorfabphotos.com/giochi.html</loc></url>
+  <url><loc>https://lorfabphotos.com/en/games.html</loc></url>
 </urlset>

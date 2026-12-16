@@ -1,10 +1,10 @@
 /* LorFab Photos service worker v40: app-shell + pagine visitate offline.
    HTML network-first, asset statici cache-first.
    Mai in cache: Brevo, Behold, Umami e altri domini esterni. */
-const CACHE = 'lorfab-v41';
-const SHELL = ['/', '/index.html', '/en/', '/en/index.html', '/style.css',
+const CACHE = 'lorfab-v45';
+const SHELL = ['/', '/index.html', '/giochi.js', '/giochi.css', '/en/games.html', '/giochi.html', '/en/newsletter.html', '/newsletter.html', '/en/instagram.html', '/instagram.html', '/esperienza.js', '/esperienza.css', '/en/experience.html', '/esperienza.html', '/en/', '/en/index.html', '/style.css',
   '/plugin.css', '/plugin.js', '/manifest.webmanifest',
-  '/icons/icon-192.png', '/icons/icon-512.png',
+  '/assets/logo-lorfab.webp', '/icons/icon-192.png', '/icons/icon-512.png',
   '/icons/icon-maskable-512.png', '/icons/apple-touch-icon.png',
   '/flags/it.png', '/flags/gb.png', '/assets/bandiera-lodi.svg'];
 self.addEventListener('install', (e) => {

@@ -78,7 +78,8 @@
 
   <link rel="stylesheet" href="plugin.css">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-    <!-- hreflang v38 -->
+    <link rel="stylesheet" href="esperienza.css">
+<style data-toolbar-v45>@media(max-width:900px){.site-header nav,.v7-nav,.header-right{display:flex;flex-wrap:wrap;gap:4px 10px;justify-content:flex-end}.site-header .nav-link,.v7-nav .nav-link{font-size:11px;letter-spacing:.08em;padding:6px 2px}}@media(max-width:560px){.site-header nav,.v7-nav,.header-right{max-width:72vw}.site-header .nav-link,.v7-nav .nav-link{font-size:10px}}</style>  <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/">
   <link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/">
@@ -111,7 +112,7 @@
 </head>
 <body class="home home-v7 home-v8 home-v10 home-v13">
   <header class="site-header v7-header">
-    <a href="index.html" class="brand-logo"><span class="brand-title">LORFAB</span><span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span></a>
+    <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true" decoding="async" loading="lazy"><span class="brand-title">LORFAB</span><span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span></a>
     <nav class="v7-nav" aria-label="Navigazione principale">
       <a href="mondo.html" class="nav-link nav-link--globe">
         <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9S14.5 18.4 12 21c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3z"/></svg>
@@ -119,8 +120,7 @@
       </a>
       <a href="#destinazioni" class="nav-link">DESTINAZIONI</a>
       <a href="lodi.html" class="nav-link">LODI</a>
-      <a href="bio.html" class="nav-link">BIO</a>
-      <a href="https://www.instagram.com/lorfab_photos" class="nav-link" target="_blank" rel="noopener">INSTAGRAM</a>
+      <a href="bio.html" class="nav-link">BIO</a><a href="esperienza.html" class="nav-link" data-toolbar-link>ESPERIENZA</a><a href="giochi.html" class="nav-link" data-toolbar-link>GIOCHI</a><a href="newsletter.html" class="nav-link" data-toolbar-link>NEWSLETTER</a><a href="https://www.instagram.com/lorfab_photos" class="nav-link" target="_blank" rel="noopener">INSTAGRAM</a>
     <button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true" loading="lazy" decoding="async">IT</span><a class="lang-item" href="en/" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true" loading="lazy" decoding="async">EN</a></span></nav>
   </header>
 
@@ -202,93 +202,29 @@
 
 
 
+    
+    
+    
+    
+    
+
+
+    
 
 
 
+    
+    
+    
+    
+    
+    
 
-
-
-
-    <!-- v41:archivio -->
-    <section class="archivio" id="archivio" data-archivio aria-label="Esplora l'archivio">
-      <h2>Esplora l'archivio</h2>
-      <p>Filtra le destinazioni per capitolo, Paese o anno, segui la timeline dei viaggi o lascia scegliere al caso.</p>
-      <div class="filtri">
-        <label>Capitolo<select data-filtro="capitolo"><option value="">Tutti i capitoli</option><option value="icone">Le icone</option><option value="memoria">Luoghi della memoria</option><option value="decadentismo">Decadentismo</option><option value="altre">Altre destinazioni</option></select></label>
-        <label>Paese<select data-filtro="paese"><option value="">Tutti i Paesi</option><option value="Armenia">Armenia</option><option value="Bosnia ed Erzegovina">Bosnia ed Erzegovina</option><option value="Germania">Germania</option><option value="Giordania">Giordania</option><option value="Grecia">Grecia</option><option value="Italia">Italia</option><option value="Kosovo">Kosovo</option><option value="Madagascar">Madagascar</option><option value="Oman">Oman</option><option value="Polonia">Polonia</option><option value="Regno Unito">Regno Unito</option><option value="Repubblica Ceca">Repubblica Ceca</option><option value="Spagna">Spagna</option><option value="Turchia">Turchia</option><option value="Uzbekistan">Uzbekistan</option></select></label>
-        <label>Anno<select data-filtro="anno"><option value="">Tutti gli anni</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2019">2019</option><option value="2018">2018</option></select></label>
-      </div>
-      <button type="button" class="sorpresa" data-sorpresa>&#10022; Sorprendimi</button>
-      <ul class="archivio-grid">
-        <li><a class="archivio-card" href="atene.html" data-dest="atene" data-capitoli="icone" data-paese="Grecia" data-anno="2024"><img src="viaggi/atene/_LFB2467.jpg" alt="" loading="lazy" decoding="async"><strong>Atene</strong><span>Grecia · 2024</span></a></li>
-        <li><a class="archivio-card" href="cracovia.html" data-dest="cracovia" data-capitoli="memoria" data-paese="Polonia" data-anno="2023"><img src="viaggi/cracovia/_LFB1061.jpg" alt="" loading="lazy" decoding="async"><strong>Cracovia</strong><span>Polonia · 2023</span></a></li>
-        <li><a class="archivio-card" href="giordania.html" data-dest="giordania" data-capitoli="icone" data-paese="Giordania" data-anno="2024"><img src="viaggi/giordania/_LFB1985.jpg" alt="" loading="lazy" decoding="async"><strong>Giordania</strong><span>Giordania · 2024</span></a></li>
-        <li><a class="archivio-card" href="istanbul.html" data-dest="istanbul" data-capitoli="icone" data-paese="Turchia" data-anno="2026"><img src="viaggi/istanbul/Istanbul (1).jpg" alt="" loading="lazy" decoding="async"><strong>Istanbul</strong><span>Turchia · 2026</span></a></li>
-        <li><a class="archivio-card" href="praga.html" data-dest="praga" data-capitoli="altre" data-paese="Repubblica Ceca" data-anno="2025"><img src="viaggi/praga/_LFB3333.jpg" alt="" loading="lazy" decoding="async"><strong>Praga</strong><span>Repubblica Ceca · 2025</span></a></li>
-        <li><a class="archivio-card" href="pristina.html" data-dest="pristina" data-capitoli="decadentismo" data-paese="Kosovo" data-anno="2026"><img src="viaggi/pristina/_LFB4187.jpg" alt="" loading="lazy" decoding="async"><strong>Pristina</strong><span>Kosovo · 2026</span></a></li>
-        <li><a class="archivio-card" href="sarajevo-srebrenica.html" data-dest="sarajevo-srebrenica" data-capitoli="memoria" data-paese="Bosnia ed Erzegovina" data-anno="2024"><img src="viaggi/sarajevo-srebrenica/20241006_100515.jpg" alt="" loading="lazy" decoding="async"><strong>Sarajevo e Srebrenica</strong><span>Bosnia ed Erzegovina · 2024</span></a></li>
-        <li><a class="archivio-card" href="siviglia.html" data-dest="siviglia" data-capitoli="icone" data-paese="Spagna" data-anno="2023"><img src="viaggi/siviglia/Alcazar/Alcazar (1).jpg" alt="" loading="lazy" decoding="async"><strong>Siviglia</strong><span>Spagna · 2023</span></a></li>
-        <li><a class="archivio-card" href="uzbekistan.html" data-dest="uzbekistan" data-capitoli="decadentismo icone" data-paese="Uzbekistan" data-anno="2026"><img src="viaggi/uzbekistan/_LFB3718-HDR.jpg" alt="" loading="lazy" decoding="async"><strong>Uzbekistan</strong><span>Uzbekistan · 2026</span></a></li>
-        <li><a class="archivio-card" href="yerevan.html" data-dest="yerevan" data-capitoli="decadentismo" data-paese="Armenia" data-anno="2023"><img src="viaggi/yerevan/_LFB1584.jpg" alt="" loading="lazy" decoding="async"><strong>Yerevan</strong><span>Armenia · 2023</span></a></li>
-        <li><a class="archivio-card" href="lanzarote.html" data-dest="lanzarote" data-capitoli="altre" data-paese="Spagna" data-anno="2025"><img src="viaggi/lanzarote/_LFB3039.jpg" alt="" loading="lazy" decoding="async"><strong>Lanzarote</strong><span>Spagna · 2025</span></a></li>
-        <li><a class="archivio-card" href="corfu.html" data-dest="corfu" data-capitoli="altre" data-paese="Grecia" data-anno="2026"><img src="viaggi/corfu/_LFB4298-HDR.jpg" alt="" loading="lazy" decoding="async"><strong>Corfù</strong><span>Grecia · 2026</span></a></li>
-        <li><a class="archivio-card" href="malaga.html" data-dest="malaga" data-capitoli="altre" data-paese="Spagna" data-anno="2026"><img src="viaggi/malaga/_LFB4467.jpg" alt="" loading="lazy" decoding="async"><strong>Malaga</strong><span>Spagna · 2026</span></a></li>
-        <li><a class="archivio-card" href="londra.html" data-dest="londra" data-capitoli="altre" data-paese="Regno Unito" data-anno="2022"><img src="viaggi/londra/IMG_4001.jpg" alt="" loading="lazy" decoding="async"><strong>Londra</strong><span>Regno Unito · 2022</span></a></li>
-        <li><a class="archivio-card" href="berlino.html" data-dest="berlino" data-capitoli="memoria" data-paese="Germania" data-anno="2022"><img src="viaggi/berlino/IMG_4281.jpg" alt="" loading="lazy" decoding="async"><strong>Berlino</strong><span>Germania · 2022</span></a></li>
-        <li><a class="archivio-card" href="oman.html" data-dest="oman" data-capitoli="altre" data-paese="Oman" data-anno="2019"><img src="viaggi/oman/00001408.jpg" alt="" loading="lazy" decoding="async"><strong>Oman</strong><span>Oman · 2019</span></a></li>
-        <li><a class="archivio-card" href="granada.html" data-dest="granada" data-capitoli="altre" data-paese="Spagna" data-anno="2018"><img src="viaggi/granada/IMG_1000.jpg" alt="" loading="lazy" decoding="async"><strong>Granada</strong><span>Spagna · 2018</span></a></li>
-        <li><a class="archivio-card" href="nosybe.html" data-dest="nosybe" data-capitoli="altre" data-paese="Madagascar" data-anno="2018"><img src="viaggi/nosybe/IMG_0101.jpg" alt="" loading="lazy" decoding="async"><strong>Nosy Be</strong><span>Madagascar · 2018</span></a></li>
-        <li><a class="archivio-card" href="brescia.html" data-dest="brescia" data-capitoli="altre" data-paese="Italia" data-anno="2022"><img src="viaggi/brescia/IMG_3896.jpg" alt="" loading="lazy" decoding="async"><strong>Brescia</strong><span>Italia · 2022</span></a></li>
-        <li><a class="archivio-card" href="crespi.html" data-dest="crespi" data-capitoli="altre" data-paese="Italia" data-anno="2024"><img src="viaggi/crespi/_LFB1947.jpg" alt="" loading="lazy" decoding="async"><strong>Crespi</strong><span>Italia · 2024</span></a></li>
-        <li><a class="archivio-card" href="pizzighettone.html" data-dest="pizzighettone" data-capitoli="altre" data-paese="Italia" data-anno="2023"><img src="viaggi/pizzighettone/IMG_6047.jpg" alt="" loading="lazy" decoding="async"><strong>Pizzighettone</strong><span>Italia · 2023</span></a></li>
-        <li><a class="archivio-card" href="milano.html" data-dest="milano" data-capitoli="altre" data-paese="Italia" data-anno="2022"><img src="viaggi/milano/IMG_3773.jpg" alt="" loading="lazy" decoding="async"><strong>Milano</strong><span>Italia · 2022</span></a></li>
-        <li><a class="archivio-card" href="bozzola.html" data-dest="bozzola" data-capitoli="altre" data-paese="Italia" data-anno="2023"><img src="viaggi/bozzola/IMG_4736.jpg" alt="" loading="lazy" decoding="async"><strong>Bozzola</strong><span>Italia · 2023</span></a></li>
-        <li><a class="archivio-card" href="naxos.html" data-dest="naxos" data-capitoli="altre" data-paese="Grecia" data-anno="2023"><img src="viaggi/naxos/_LFB1215-Pano.jpg" alt="" loading="lazy" decoding="async"><strong>Naxos</strong><span>Grecia · 2023</span></a></li>
-        <li><a class="archivio-card" href="rodi.html" data-dest="rodi" data-capitoli="altre" data-paese="Grecia" data-anno="2024"><img src="viaggi/rodi/Città.jpg" alt="" loading="lazy" decoding="async"><strong>Rodi</strong><span>Grecia · 2024</span></a></li>
-        <li><a class="archivio-card" href="paros.html" data-dest="paros" data-capitoli="altre" data-paese="Grecia" data-anno="2022"><img src="viaggi/paros/IMG_4901.jpg" alt="" loading="lazy" decoding="async"><strong>Paros</strong><span>Grecia · 2022</span></a></li>
-        <li><a class="archivio-card" href="maiorca.html" data-dest="maiorca" data-capitoli="altre" data-paese="Spagna" data-anno="2023"><img src="viaggi/maiorca/_LFB1507.jpg" alt="" loading="lazy" decoding="async"><strong>Maiorca</strong><span>Spagna · 2023</span></a></li>
-      </ul>
-      <p class="archivio-vuoto" hidden>Nessuna destinazione con questi filtri.</p>
-      <div class="timeline">
-        <h3>Timeline dei viaggi</h3>
-      <div class="timeline-anno"><strong>2018</strong><div class="timeline-voci"><a href="granada.html" data-dest="granada"><img src="viaggi/granada/IMG_1000.jpg" alt="" loading="lazy" decoding="async">Granada</a><a href="nosybe.html" data-dest="nosybe"><img src="viaggi/nosybe/IMG_0101.jpg" alt="" loading="lazy" decoding="async">Nosy Be</a></div></div>
-      <div class="timeline-anno"><strong>2019</strong><div class="timeline-voci"><a href="oman.html" data-dest="oman"><img src="viaggi/oman/00001408.jpg" alt="" loading="lazy" decoding="async">Oman</a></div></div>
-      <div class="timeline-anno"><strong>2022</strong><div class="timeline-voci"><a href="berlino.html" data-dest="berlino"><img src="viaggi/berlino/IMG_4281.jpg" alt="" loading="lazy" decoding="async">Berlino</a><a href="brescia.html" data-dest="brescia"><img src="viaggi/brescia/IMG_3896.jpg" alt="" loading="lazy" decoding="async">Brescia</a><a href="londra.html" data-dest="londra"><img src="viaggi/londra/IMG_4001.jpg" alt="" loading="lazy" decoding="async">Londra</a><a href="milano.html" data-dest="milano"><img src="viaggi/milano/IMG_3773.jpg" alt="" loading="lazy" decoding="async">Milano</a><a href="paros.html" data-dest="paros"><img src="viaggi/paros/IMG_4901.jpg" alt="" loading="lazy" decoding="async">Paros</a></div></div>
-      <div class="timeline-anno"><strong>2023</strong><div class="timeline-voci"><a href="bozzola.html" data-dest="bozzola"><img src="viaggi/bozzola/IMG_4736.jpg" alt="" loading="lazy" decoding="async">Bozzola</a><a href="cracovia.html" data-dest="cracovia"><img src="viaggi/cracovia/_LFB1061.jpg" alt="" loading="lazy" decoding="async">Cracovia</a><a href="maiorca.html" data-dest="maiorca"><img src="viaggi/maiorca/_LFB1507.jpg" alt="" loading="lazy" decoding="async">Maiorca</a><a href="naxos.html" data-dest="naxos"><img src="viaggi/naxos/_LFB1215-Pano.jpg" alt="" loading="lazy" decoding="async">Naxos</a><a href="pizzighettone.html" data-dest="pizzighettone"><img src="viaggi/pizzighettone/IMG_6047.jpg" alt="" loading="lazy" decoding="async">Pizzighettone</a><a href="siviglia.html" data-dest="siviglia"><img src="viaggi/siviglia/Alcazar/Alcazar (1).jpg" alt="" loading="lazy" decoding="async">Siviglia</a><a href="yerevan.html" data-dest="yerevan"><img src="viaggi/yerevan/_LFB1584.jpg" alt="" loading="lazy" decoding="async">Yerevan</a></div></div>
-      <div class="timeline-anno"><strong>2024</strong><div class="timeline-voci"><a href="atene.html" data-dest="atene"><img src="viaggi/atene/_LFB2467.jpg" alt="" loading="lazy" decoding="async">Atene</a><a href="crespi.html" data-dest="crespi"><img src="viaggi/crespi/_LFB1947.jpg" alt="" loading="lazy" decoding="async">Crespi</a><a href="giordania.html" data-dest="giordania"><img src="viaggi/giordania/_LFB1985.jpg" alt="" loading="lazy" decoding="async">Giordania</a><a href="rodi.html" data-dest="rodi"><img src="viaggi/rodi/Città.jpg" alt="" loading="lazy" decoding="async">Rodi</a><a href="sarajevo-srebrenica.html" data-dest="sarajevo-srebrenica"><img src="viaggi/sarajevo-srebrenica/20241006_100515.jpg" alt="" loading="lazy" decoding="async">Sarajevo e Srebrenica</a></div></div>
-      <div class="timeline-anno"><strong>2025</strong><div class="timeline-voci"><a href="lanzarote.html" data-dest="lanzarote"><img src="viaggi/lanzarote/_LFB3039.jpg" alt="" loading="lazy" decoding="async">Lanzarote</a><a href="praga.html" data-dest="praga"><img src="viaggi/praga/_LFB3333.jpg" alt="" loading="lazy" decoding="async">Praga</a></div></div>
-      <div class="timeline-anno"><strong>2026</strong><div class="timeline-voci"><a href="corfu.html" data-dest="corfu"><img src="viaggi/corfu/_LFB4298-HDR.jpg" alt="" loading="lazy" decoding="async">Corfù</a><a href="istanbul.html" data-dest="istanbul"><img src="viaggi/istanbul/Istanbul (1).jpg" alt="" loading="lazy" decoding="async">Istanbul</a><a href="malaga.html" data-dest="malaga"><img src="viaggi/malaga/_LFB4467.jpg" alt="" loading="lazy" decoding="async">Malaga</a><a href="pristina.html" data-dest="pristina"><img src="viaggi/pristina/_LFB4187.jpg" alt="" loading="lazy" decoding="async">Pristina</a><a href="uzbekistan.html" data-dest="uzbekistan"><img src="viaggi/uzbekistan/_LFB3718-HDR.jpg" alt="" loading="lazy" decoding="async">Uzbekistan</a></div></div>
-      </div>
-    </section>
-    <!-- /v41:archivio -->
-    <!-- plugin-v35: condividi -->
-    <div class="share-row" aria-label="Condividi questa pagina">
-      <span class="share-label">Condividi</span>
-      <a class="share-whatsapp" href="https://wa.me/?text=LorFab%20Photos%20%E2%80%94%20fotografia%20di%20viaggio%20%E2%80%94%20fotografie%20su%20LorFab%20Photos%20https%3A%2F%2Florfabphotos.com%2F" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.2A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.9"/><path transform="translate(6.1 6.1) scale(.49)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2Z"/></svg><span class="share-text">WhatsApp</span></a>
-      <a class="share-telegram" href="https://t.me/share/url?url=https%3A%2F%2Florfabphotos.com%2F&text=LorFab%20Photos%20%E2%80%94%20fotografia%20di%20viaggio%20%E2%80%94%20fotografie%20su%20LorFab%20Photos" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="#fff" d="M18.2 5.8 4.8 11l3.4 1.1 1.3 4.2 2.2-2.1 3.5 2.7 1.7-9.7c.1-.8-.6-1.5-1.4-1.2Z"/></svg><span class="share-text">Telegram</span></a>
-      <a class="share-pinterest" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Florfabphotos.com%2F&amp;media=https%3A%2F%2Florfabphotos.com%2Fhero%2Fpetra.jpg&amp;description=LorFab%20Photos%20%E2%80%94%20fotografia%20di%20viaggio%20%E2%80%94%20fotografie%20su%20LorFab%20Photos" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="#fff" d="M12.6 5.2c-2.9-.3-5.3 1.8-5.6 4.6-.2 1.8.6 3.4 2.1 4.3l.6-2.4c-.5-.4-.8-1.1-.7-1.8.2-1.7 1.6-2.9 3.4-2.7 1.5.2 2.5 1.3 2.3 2.9-.2 1.8-1.1 3.2-2.4 3-.6-.1-1-.6-.8-1.2l.6-2.1c.2-.6-.1-1.1-.7-1.1-.6-.1-1.1.4-1.2 1l-.2.8-1.5 6.2c-.1.6-.1 1.5.1 2.1l1.9-2.6c.3.4.9.8 1.5.8 2.1.2 3.9-1.6 4.2-4.1.3-2.4-1.2-4.4-3.6-4.7Z"/></svg><span class="share-text">Pinterest</span></a>
-      <button type="button" class="share-copy" data-copy-link="https://lorfabphotos.com/"><svg class="share-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span class="share-text">Copia link</span></button>
-    </div>
-    <!-- /plugin-v35: condividi -->
-    <!-- Instagram via Behold (v37): feed reale @lorfab_photos -->
-    <section class="instagram-home" aria-label="Su Instagram">
-      <h2>Su Instagram</h2>
-      <p>Gli scatti recenti e le storie dei viaggi sono su Instagram.</p>
-      <script src="https://w.behold.so/widget.js" type="module"></script>
-      <behold-widget feed-id="D4sN90Ji8cktOMiGVuI7"></behold-widget>
-      <a class="instagram-link" href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener">Segui @lorfab_photos</a>
-    </section>
-    <section class="newsletter" aria-label="Per non perderti i prossimi scatti, resta collegato!">
-      <p class="newsletter-eyebrow">Newsletter</p>
-      <div class="newsletter-frame">
-        <iframe title="Iscrizione alla newsletter LorFab Photos" src="https://547128c5.sibforms.com/v2/serve/MUIFANdpuXsFAd65h0niGe2bklDMaHdBU3qgvLH9nwA4fWlr-mdpNwwon4AgHZeM7T6iJgqBErrUbYEzQSE6kSwVQQmbekqJYoN32AgEjq2Ii2R6ssR-WPnAUOzN_tomL5tG9DFdfGue5wfFpAy7VpoRNV2Mw64q7rEPjRfhUlRncp2S4CGcaJqZTc3otxo2kAxP-aMuVZVOPcCzuQ==" width="540" height="430" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      </div>
-      <p class="newsletter-note">Riceverai una email solo quando verrà caricato un nuovo viaggio. Niente spam. <a href="privacy.html">Privacy</a></p>
-    </section>
+    
   </main>
 
   <footer class="site-footer v7-footer">
-    <span class="footer-signature">Fabrizio Lorenzetti</span>
+    <span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span>
     <nav aria-label="Collegamenti a piè di pagina">
       <a href="mondo.html">Mappamondo</a><a href="#destinazioni">Destinazioni</a><a href="lodi.html">Lodi</a><a href="bio.html">Bio</a><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Scrivimi su Instagram</a><a href="privacy.html">Privacy</a>
     </nav>

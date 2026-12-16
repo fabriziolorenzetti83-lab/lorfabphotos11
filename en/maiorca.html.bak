@@ -20,21 +20,27 @@
   <meta name="apple-mobile-web-app-title" content="LorFab">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
-  <meta property="og:title" content="Maiorca, Spagna in photographs | LorFab Photos">
-  <meta property="og:description" content="Photographs of Maiorca, Spagna: photographs of Maiorca, Spagna. 24 photographs by Fabrizio Lorenzetti.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://lorfabphotos.com/en/maiorca.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/maiorca/_LFB1507.jpg">
-  <meta property="og:locale" content="en_GB">
-  <meta property="og:locale:alternate" content="it_IT">
-  <meta property="og:site_name" content="LorFab Photos">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Maiorca, Spagna in photographs | LorFab Photos">
-  <meta name="twitter:description" content="Photographs of Maiorca, Spagna: photographs of Maiorca, Spagna. 24 photographs by Fabrizio Lorenzetti.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/maiorca/_LFB1507.jpg">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../plugin.css">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+    <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:site_name" content="LorFab Photos">
+  <meta property="og:title" content="Maiorca, Spagna in photographs | LorFab Photos">
+  <meta property="og:description" content="Photographs of Maiorca, Spagna (2023) by Fabrizio Lorenzetti.">
+  <meta property="og:url" content="https://lorfabphotos.com/en/maiorca.html">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/maiorca/_LFB1507.jpg">
+  <meta property="og:image:alt" content="Maiorca, Spagna">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Maiorca, Spagna in photographs | LorFab Photos">
+  <meta name="twitter:description" content="Photographs of Maiorca, Spagna (2023) by Fabrizio Lorenzetti.">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/maiorca/_LFB1507.jpg">
+  <meta name="twitter:image:alt" content="Maiorca, Spagna">
+  <meta name="pinterest-rich-pin" content="true">
+  <!-- v41:preload -->
+  <link rel="preload" as="image" href="../viaggi/maiorca/webp/_LFB1507-1600.webp" fetchpriority="high">
+  <!-- /v41:preload -->
 </head>
 <body class="static-page">
   <header class="site-header v7-header">

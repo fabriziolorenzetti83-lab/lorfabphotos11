@@ -544,6 +544,10 @@
     }
   }
 
+  function chronologicalRouteArcs(markerData) {
+    const sorted = markerData.slice().sort((a,b)=>(a.anno||0)-(b.anno||0));
+    return sorted.slice(1).map((d,i)=>({startLat:sorted[i].lat,startLng:sorted[i].lng,endLat:d.lat,endLng:d.lng,label:`${sorted[i].anno||''} ${sorted[i].titolo||sorted[i].id} → ${d.anno||''} ${d.titolo||d.id}`}));
+  }
   function buildRouteArcs(markerData) {
     const byId = {};
     markerData.forEach(d => { byId[d.id] = d; });
@@ -651,7 +655,8 @@
       .htmlAltitude(0.015)
       .htmlElement(d => createMarkerElement(d))
       // Archi/rotte sottili tra destinazioni (decorativi, molto discreti)
-      .arcsData(buildRouteArcs(state.places.filter(t => typeof t.lat === 'number')))
+      .arcsData(chronologicalRouteArcs(state.places.filter(t => typeof t.lat === 'number')))
+      .arcLabel(d => d.label || '')
       .arcStartLat(d => d.startLat)
       .arcStartLng(d => d.startLng)
       .arcEndLat(d => d.endLat)
@@ -662,7 +667,7 @@
       .arcDashLength(0.45)
       .arcDashGap(1.4)
       .arcDashInitialGap(() => Math.random() * 2)
-      .arcDashAnimateTime(window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 12000)
+      .arcDashAnimateTime(window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 7000)
       // Rings for glowing pulsing beacon with click handler
       .ringsData(visibleMarkerData())
       .ringLat(d => d.lat)
@@ -1256,3 +1261,9 @@
     init();
   }
 })();
+
+  document.addEventListener('click', function(e){
+    const btn=e.target.closest('[data-route-toggle]'); if(!btn||!state.globeInstance) return;
+    const on=btn.getAttribute('aria-pressed')!=='true'; btn.setAttribute('aria-pressed',String(on));
+    state.globeInstance.arcsData(on?chronologicalRouteArcs(state.places.filter(t=>typeof t.lat==='number')):[]);
+  });

@@ -97,7 +97,7 @@
 <body class="static-page">
   <header class="site-header">
     <div class="header-left">
-      <a href="index.html" class="brand-logo">
+      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true">
         <span class="brand-title">LORFAB</span>
         <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
       </a>
