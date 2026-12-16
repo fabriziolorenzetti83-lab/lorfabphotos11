@@ -8,7 +8,7 @@
 .games-nav a:hover,.g-btn:hover:not(:disabled),.g-btn[aria-pressed="true"]{background:#f5f1e8;color:#000}
 .g-btn:disabled{opacity:.38;cursor:not-allowed}
 .g-card{border:1px solid #ffffff2b;border-radius:22px;padding:24px;margin:24px 0;background:linear-gradient(180deg,#141414,#080808);overflow:hidden;min-width:0;scroll-margin-top:150px}
-.g-card h2{margin-top:0}.g-muted{color:#cfc8b8}.g-img{display:block;width:100%;height:min(56vw,520px);max-height:520px;aspect-ratio:16/9;object-fit:cover;border-radius:16px;background:#222}
+.g-card h2{margin-top:0}.g-muted{color:#cfc8b8}.g-img{display:block;width:100%;height:auto;max-height:min(72vh,640px);object-fit:contain;border-radius:16px;background:#000}
 .g-options,.g-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:14px;margin-top:16px;min-width:0}
 .g-option{text-align:left}.g-option.correct{background:#1d5c38;color:#fff}.g-option.wrong{background:#7a2424;color:#fff}
 .g-status{min-height:1.5em;font-weight:700}.g-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
@@ -17,10 +17,10 @@
 .duel button{min-width:0;width:100%;padding:0;border:3px solid transparent;border-radius:18px;background:none;cursor:pointer;color:#fff;text-align:left;overflow:hidden;transition:border-color .2s,transform .2s,opacity .2s}
 .duel button.chosen{border-color:#ffd34d;transform:scale(1.015)}
 .duel button.dim{opacity:.45}
-.duel img{display:block;width:100%;height:auto;aspect-ratio:4/3;max-height:340px;object-fit:cover;border-radius:14px}
+.duel img{display:block;width:100%;height:auto;max-height:min(58vh,460px);object-fit:contain;border-radius:14px;background:#000}
 .duel span{display:block;padding:10px 4px;font-weight:700;overflow-wrap:anywhere}
-.ba{position:relative;overflow:hidden;border-radius:16px;max-width:100%;touch-action:pan-y}
-.ba img{width:100%;height:min(56vw,520px);max-height:520px;aspect-ratio:16/9;object-fit:cover;display:block}
+.ba{position:relative;overflow:hidden;border-radius:16px;max-width:100%;touch-action:none;cursor:ew-resize;background:#000}
+.ba img{width:100%;height:auto;max-height:min(72vh,640px);object-fit:contain;display:block;pointer-events:none}
 .ba .top{position:absolute;inset:0;filter:grayscale(1)}
 .ba-handle{position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px #0009,0 0 18px #000;pointer-events:none;z-index:3}
 .ba-handle::after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:#fff;color:#000;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;box-shadow:0 4px 18px #000a}
@@ -28,11 +28,11 @@
 .ba-label--bw{left:12px}.ba-label--color{right:12px}
 .ba-range{width:100%;margin-top:14px;accent-color:#f5f1e8}
 .puzzle{display:grid;gap:3px;width:100%;max-width:760px;min-height:240px;margin:auto;overflow:hidden;background:#111;border-radius:12px}
-.puzzle button{min-width:0;width:100%;min-height:64px;aspect-ratio:4/3;border:0;border-radius:6px;background-repeat:no-repeat;cursor:pointer;padding:0;touch-action:manipulation}
+.puzzle button{min-width:0;width:100%;min-height:0;height:100%;border:0;border-radius:6px;background-repeat:no-repeat;cursor:pointer;padding:0;touch-action:manipulation}
 .puzzle button.selected{outline:4px solid #ffd34d;outline-offset:-4px}
 .puzzle button:focus-visible,.g-btn:focus-visible,.games-nav a:focus-visible,.duel button:focus-visible{outline:3px solid #ffd34d;outline-offset:2px}
 .route-list{display:grid;gap:12px;min-width:0}.route-list a{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;color:#fff;text-decoration:none;border:1px solid #ffffff2b;border-radius:16px;overflow:hidden;min-width:0}
 .route-list img{display:block;width:110px;max-width:110px;height:86px;max-height:86px;aspect-ratio:55/43;object-fit:cover}.route-list div{padding:12px;min-width:0;overflow-wrap:anywhere}
 #poll-options>div{min-width:0}#poll-options .g-btn{width:100%;min-height:52px;text-align:left}
 .poll-bar{height:10px;background:#333;border-radius:99px;overflow:hidden;margin-top:10px}.poll-bar i{display:block;height:100%;background:#f5f1e8}
-@media(max-width:700px){.games-wrap{padding:195px 14px 50px}.g-card{padding:18px;scroll-margin-top:185px}.duel{gap:10px}.duel img{aspect-ratio:4/3;max-height:190px}.duel span{font-size:14px}.g-img,.ba img{height:min(62vw,360px);max-height:360px}.puzzle{min-height:180px}.puzzle button{min-height:48px}.route-list a{grid-template-columns:88px minmax(0,1fr)}.route-list img{width:88px;max-width:88px;height:76px;max-height:76px}}
+@media(max-width:700px){.games-wrap{padding:195px 14px 50px}.g-card{padding:18px;scroll-margin-top:185px}.duel{gap:10px}.duel img{max-height:42vh}.duel span{font-size:14px}.g-img{max-height:62vh}.ba img{max-height:62vh}.puzzle{min-height:180px}.puzzle button{min-height:48px}.route-list a{grid-template-columns:88px minmax(0,1fr)}.route-list img{width:88px;max-width:88px;height:76px;max-height:76px}}

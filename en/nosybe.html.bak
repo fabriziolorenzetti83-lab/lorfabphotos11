@@ -31,10 +31,17 @@
   <meta property="og:title" content="Nosy Be, Madagascar in photographs | LorFab Photos">
   <meta property="og:description" content="Photographs of Nosy Be, Madagascar: From ylang-ylang fields to volcanic profiles over the Indian Ocean.">
   <meta property="og:url" content="https://lorfabphotos.com/en/nosybe.html">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/nosybe/IMG_0101.jpg">
+  <meta property="og:image:alt" content="Nosy Be, Madagascar">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Nosy Be, Madagascar in photographs | LorFab Photos">
   <meta name="twitter:description" content="Photographs of Nosy Be, Madagascar: From ylang-ylang fields to volcanic profiles over the Indian Ocean.">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/nosybe/IMG_0101.jpg">
+  <meta name="twitter:image:alt" content="Nosy Be, Madagascar">
   <meta name="pinterest-rich-pin" content="true">
+  <!-- v41:preload -->
+  <link rel="preload" as="image" href="../viaggi/nosybe/webp/IMG_0101-1600.webp" fetchpriority="high">
+  <!-- /v41:preload -->
 <style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}
 .site-header{height:auto;min-height:64px;flex-wrap:wrap;row-gap:2px;padding-top:8px;padding-bottom:8px;box-sizing:border-box;max-width:100vw;overflow:visible}
 .site-header nav,.v7-nav,.header-right{display:flex;flex-wrap:wrap;gap:2px 4px;justify-content:flex-end;align-items:center;min-width:0;max-width:100%}
