@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Home, mappamondo, bio e una pagina statica indicizzabile per ciascuna delle 27 destinazioni, più Lodi (casa). -->
+<!-- Home, mappamondo, bio e una pagina statica indicizzabile per ciascuna delle 23 destinazioni, più Lodi (casa). -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://lorfabphotos.com/</loc>
@@ -249,42 +249,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/bozzola.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/bozzola.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/bozzola.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/naxos.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/naxos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/naxos.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/naxos.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/rodi.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/rodi.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/rodi.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/rodi.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/paros.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/paros.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/paros.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/paros.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/maiorca.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/maiorca.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/maiorca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/maiorca.html"/>
     <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
@@ -541,48 +505,10 @@
     <changefreq>yearly</changefreq>
     <priority>0.9</priority>
   </url>
-  <url>
-    <loc>https://lorfabphotos.com/en/naxos.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/naxos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/naxos.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/naxos.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/en/rodi.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/rodi.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/rodi.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/rodi.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/en/paros.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/paros.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/paros.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/paros.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lorfabphotos.com/en/maiorca.html</loc>
-    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/maiorca.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/maiorca.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/maiorca.html"/>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.9</priority>
-  </url>
   <url><loc>https://lorfabphotos.com/esperienza.html</loc></url>
   <url><loc>https://lorfabphotos.com/en/experience.html</loc></url>
   <url><loc>https://lorfabphotos.com/instagram.html</loc></url>
   <url><loc>https://lorfabphotos.com/en/instagram.html</loc></url>
-  <url><loc>https://lorfabphotos.com/newsletter.html</loc></url>
-  <url><loc>https://lorfabphotos.com/en/newsletter.html</loc></url>
   <url><loc>https://lorfabphotos.com/giochi.html</loc></url>
   <url><loc>https://lorfabphotos.com/en/games.html</loc></url>
 </urlset>
