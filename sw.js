@@ -1,11 +1,12 @@
-/* LorFab Photos service worker v39: app-shell + pagine visitate offline.
+/* LorFab Photos service worker v40: app-shell + pagine visitate offline.
    HTML network-first, asset statici cache-first.
    Mai in cache: Brevo, Behold, Umami e altri domini esterni. */
-const CACHE = 'lorfab-v39';
+const CACHE = 'lorfab-v41';
 const SHELL = ['/', '/index.html', '/en/', '/en/index.html', '/style.css',
   '/plugin.css', '/plugin.js', '/manifest.webmanifest',
   '/icons/icon-192.png', '/icons/icon-512.png',
-  '/icons/icon-maskable-512.png', '/icons/apple-touch-icon.png'];
+  '/icons/icon-maskable-512.png', '/icons/apple-touch-icon.png',
+  '/flags/it.png', '/flags/gb.png', '/assets/bandiera-lodi.svg'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });

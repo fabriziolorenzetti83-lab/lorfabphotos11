@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-label="Bandiera di Lodi">
+  <title>Bandiera di Lodi</title>
+  <defs>
+    <clipPath id="pennone">
+      <polygon points="2,2 298,100 2,198"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#pennone)">
+    <rect width="300" height="200" fill="#f5c400"/>
+    <rect x="36" width="48" height="200" fill="#c8102e"/>
+    <rect y="76" width="300" height="48" fill="#c8102e"/>
+  </g>
+  <polygon points="2,2 298,100 2,198" fill="none" stroke="rgba(0,0,0,.22)" stroke-width="3" stroke-linejoin="round"/>
+</svg>

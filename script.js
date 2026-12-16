@@ -71,7 +71,7 @@
   };
 
   // Lodi non è una destinazione di viaggio e non sta in viaggi.json:
-  // è casa. Il mappamondo la mostra comunque, con lo stemma
+  // è casa. Il mappamondo la mostra comunque, con la bandiera
   // cittadino nell'etichetta e la bandiera italiana nella scheda,
   // senza farla entrare nei conteggi (18 destinazioni / 14 paesi).
   // Copertina e numero foto arrivano da manifest.json quando lo
@@ -85,7 +85,7 @@
     codice_paese: 'it',
     casa: true,
     href: 'lodi.html',
-    icona: 'assets/stemma-lodi.png',
+    icona: 'assets/bandiera-lodi.svg',
     lat: 45.3099,
     lng: 9.5009,
     anno: 'CASA',
@@ -245,7 +245,7 @@
         ? `Casa · ${place.photoCount} foto`
         : `${place.anno || ''} · ${place.photoCount} foto`;
       const badge = place.casa
-        ? '<img class="cluster-place-stemma" src="assets/stemma-lodi.png" alt="Stemma di Lodi" width="20" height="27" loading="lazy" decoding="async" />'
+        ? '<img class="cluster-place-bandiera" src="assets/bandiera-lodi.svg" alt="Bandiera di Lodi" width="24" height="16" loading="lazy" decoding="async" />'
         : (code ? `<img class="cluster-place-flag" src="flags/${code}.png" alt="" loading="lazy" decoding="async" />` : '');
       return `<li><button type="button" class="cluster-place" data-place="${place.id}" aria-label="Apri la scheda di ${place.titolo}">`
         + `<span class="cluster-place-thumb">${place.coverPhoto ? `<img src="${encodeURI(place.coverPhoto)}" alt="${escAlt(place.alt_copertina || altFoto(place, place.coverPhoto))}" loading="lazy" decoding="async" />` : ''}${badge}</span>`
@@ -769,7 +769,7 @@
         : `Seleziona viaggio in ${tripData.titolo} (${tripData.paese || ''})`));
 
     const flagHtml = tripData.casa
-      ? `<img src="assets/stemma-lodi.png" class="marker-stemma" alt="Stemma di Lodi" width="16" height="22" loading="lazy" decoding="async" />`
+      ? `<img src="assets/bandiera-lodi.svg" class="marker-bandiera" alt="Bandiera di Lodi" width="22" height="15" loading="lazy" decoding="async" />`
       : (tripData.codice_paese
         ? `<img src="flags/${tripData.codice_paese.toLowerCase()}.png" class="marker-flag" alt="Bandiera ${tripData.paese || ''}" loading="lazy" />`
         : '');
@@ -866,9 +866,9 @@
     // Summary story for the preview card
     const summaryStory = trip.storia || (Array.isArray(trip.articolo) ? trip.articolo[0] : trip.articolo) || '';
 
-    // Country Flag (per Lodi, casa, lo stemma cittadino)
+    // Country Flag (per Lodi, casa, la bandiera di Lodi)
     const flagHtml = trip.casa
-      ? `<img src="assets/stemma-lodi.png" class="card-stemma" alt="Stemma di Lodi" width="22" height="30" decoding="async" /><img src="flags-forma/it.png" class="card-flag" alt="Bandiera Italia" />`
+      ? `<img src="assets/bandiera-lodi.svg" class="card-bandiera" alt="Bandiera di Lodi" width="30" height="20" decoding="async" /><img src="flags-forma/it.png" class="card-flag" alt="Bandiera Italia" />`
       : (trip.codice_paese
         ? `<img src="flags/${trip.codice_paese.toLowerCase()}.png" class="card-flag" alt="${trip.paese || ''}" />`
         : '');

@@ -32,7 +32,7 @@
     if(e.target.closest('.search-btn')){open();}
     var copy=e.target.closest('[data-copy-link]');
     if(copy){var url=copy.getAttribute('data-copy-link');
-      if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){copy.textContent=T.copied;setTimeout(function(){copy.textContent=T.copy;},1800);});}
+      if(navigator.clipboard){var label=copy.querySelector('.share-text')||copy;navigator.clipboard.writeText(url).then(function(){label.textContent=T.copied;setTimeout(function(){label.textContent=T.copy;},1800);});}
     }
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
@@ -43,7 +43,7 @@
     document.head.appendChild(s);
   }
 
-  // PWA v39: service worker (solo stesso dominio; esterni mai in cache)
+  // PWA v40: service worker (solo stesso dominio; esterni mai in cache)
   if('serviceWorker' in navigator){
     window.addEventListener('load',function(){
       navigator.serviceWorker.register('/sw.js',{scope:'/'}).catch(function(){});
@@ -66,4 +66,66 @@
     installBtn.hidden=false;
   });
   window.addEventListener('appinstalled',function(){if(installBtn)installBtn.hidden=true;});
+})();
+
+/* v41: eventi Umami (nessun dato personale), filtri, sorpresa */
+(function(){
+  function track(nome,dati){try{if(window.umami&&window.umami.track)window.umami.track(nome,dati||{});}catch(e){}}
+  window.__lorfabTrack=track;
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a');var b=e.target.closest('button');
+    if(a&&/instagram\.com/.test(a.href))track('clic-instagram');
+    if(a&&a.closest('.share-row'))track('condivisione',{canale:(a.className.match(/share-(\w+)/)||[])[1]||'link'});
+    if(b&&b.hasAttribute('data-copy-link'))track('condivisione',{canale:'copia-link'});
+    if(a&&a.closest('.lang-switch'))track('cambio-lingua',{verso:a.textContent.trim()});
+    var dest=e.target.closest('[data-dest]');
+    if(dest)track('destinazione-aperta',{destinazione:dest.getAttribute('data-dest')});
+    if(a&&a.closest('.search-results'))track('ricerca-risultato');
+    if(e.target.closest('.search-btn'))track('ricerca-aperta');
+    var img=e.target.closest('.static-gallery figure img,.static-hero');
+    if(img)track('foto-ingrandita',{pagina:location.pathname});
+    if(b&&b.classList.contains('install-btn'))track('installa-pwa-clic');
+    var sur=e.target.closest('[data-sorpresa]');
+    if(sur){
+      var cards=Array.prototype.slice.call(document.querySelectorAll('.archivio-card'));
+      if(cards.length){var c=cards[Math.floor(Math.random()*cards.length)];
+        track('destinazione-casuale',{destinazione:c.getAttribute('data-dest')});
+        location.href=c.getAttribute('href');}
+    }
+  });
+  var nl=document.querySelector('.newsletter iframe');
+  if(nl){var visto=false;
+    ['pointerenter','focus'].forEach(function(ev){nl.addEventListener(ev,function(){
+      if(!visto){visto=true;track('newsletter-interazione');}});});
+  }
+  var cercaTimer=null;
+  document.addEventListener('input',function(e){
+    if(e.target.matches('.search-panel input[type="search"]')){
+      clearTimeout(cercaTimer);
+      cercaTimer=setTimeout(function(){
+        if(e.target.value.trim().length>=3)track('ricerca',{lunghezza:e.target.value.trim().length});
+      },900);
+    }
+  });
+  window.addEventListener('appinstalled',function(){track('installa-pwa-completata');});
+  document.querySelectorAll('[data-archivio]').forEach(function(box){
+    var cards=Array.prototype.slice.call(box.querySelectorAll('.archivio-card,[data-filtrabile]'));
+    var vuoto=box.querySelector('.archivio-vuoto');
+    function applica(){
+      var cap=box.querySelector('[data-filtro="capitolo"]').value;
+      var paese=box.querySelector('[data-filtro="paese"]').value;
+      var anno=box.querySelector('[data-filtro="anno"]').value;
+      var visibili=0;
+      cards.forEach(function(c){
+        var ok=(!cap||(c.getAttribute('data-capitoli')||'').split(' ').indexOf(cap)>-1)
+          &&(!paese||c.getAttribute('data-paese')===paese)
+          &&(!anno||c.getAttribute('data-anno')===anno);
+        var li=c.closest('li')||c;li.hidden=!ok;if(ok)visibili++;
+      });
+      if(vuoto)vuoto.hidden=visibili>0;
+      track('filtro-archivio',{capitolo:cap||'tutti',paese:paese||'tutti',anno:anno||'tutti',risultati:visibili});
+    }
+    box.querySelectorAll('select[data-filtro]').forEach(function(s){
+      s.addEventListener('change',applica);});
+  });
 })();

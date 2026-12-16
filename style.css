@@ -1966,7 +1966,7 @@ body.plb-open{overflow:hidden}
 
 /* ===== Sezione Lodi (casa) v18 ===== */
 .lodi-home{padding:38px 0 30px;border-top:1px solid rgba(255,255,255,.12);display:flex;gap:clamp(20px,4vw,48px);align-items:center}
-.lodi-home-stemma{flex:0 0 auto;width:clamp(84px,12vw,128px);height:auto;filter:drop-shadow(0 10px 24px rgba(0,0,0,.55))}
+.lodi-home-bandiera{flex:0 0 auto;width:clamp(120px,16vw,180px);height:auto;filter:drop-shadow(0 10px 18px rgba(0,0,0,.55))}
 .lodi-home h2{font-family:Syne,sans-serif;font-size:clamp(22px,3vw,32px);margin:0 0 8px;letter-spacing:.06em}
 .lodi-home h2 .lodi-casa{font-family:Caveat,cursive;font-weight:600;letter-spacing:0;color:#d8b36a;font-size:1.15em}
 .lodi-home p{margin:0 0 16px;color:#a49d90;font-size:15px;line-height:1.65;max-width:62ch}
@@ -1974,26 +1974,24 @@ body.plb-open{overflow:hidden}
 .lodi-home-link:hover,.lodi-home-link:focus-visible{color:#fff}
 @media(max-width:640px){.lodi-home{flex-direction:column;text-align:center}.lodi-home p{margin-left:auto;margin-right:auto}}
 .lodi-head{display:flex;gap:clamp(20px,4vw,44px);align-items:center;flex-wrap:wrap}
-.lodi-stemma{width:clamp(110px,16vw,168px);height:auto;filter:drop-shadow(0 12px 28px rgba(0,0,0,.55))}
-.lodi-credito{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);color:var(--text-muted);font-size:12.5px;line-height:1.6}
-.lodi-credito a{color:var(--text-secondary)}
+.lodi-bandiera{width:clamp(140px,20vw,210px);height:auto;filter:drop-shadow(0 12px 20px rgba(0,0,0,.55))}
 .lodi-vuota{border:1.5px dashed rgba(216,179,106,.5);border-radius:var(--radius-lg);padding:clamp(28px,6vw,56px);text-align:center;background:rgba(216,179,106,.04)}
-.lodi-vuota img{width:84px;height:auto;margin:0 auto 16px;display:block;opacity:.92}
+.lodi-vuota img{width:140px;height:auto;margin:0 auto 16px;display:block;opacity:.92}
 .lodi-vuota h2{font-family:Caveat,cursive;font-size:clamp(28px,4vw,38px);margin:0 0 8px;color:#f2efe9}
 .lodi-vuota p{margin:0 auto;color:#a49d90;font-size:14.5px;line-height:1.65;max-width:52ch}
 .lodi-vuota code{color:#d8b36a;font-size:.92em}
 .lodi-home{scroll-margin-top:96px}
 
 /* ===== Lodi sul mappamondo (casa) v19 ===== */
-.marker-stemma{width:16px;height:22px;object-fit:contain;flex-shrink:0;display:inline-block;filter:drop-shadow(0 1px 3px rgba(0,0,0,.65))}
+.marker-bandiera{width:22px;height:15px;object-fit:cover;border-radius:2px;flex-shrink:0;display:inline-block;filter:drop-shadow(0 1px 3px rgba(0,0,0,.65))}
 .globe-marker-casa .marker-label{border-color:rgba(255,213,79,.55);background:rgba(24,18,8,.94)}
 .globe-marker-casa .marker-core{background:#ffd54f;box-shadow:0 0 10px rgba(255,213,79,.95),0 0 22px rgba(255,213,79,.45)}
 .globe-marker-casa .marker-ring{border-color:rgba(255,213,79,.75)}
-.card-stemma{width:22px;height:30px;vertical-align:middle;margin-right:8px;object-fit:contain;border-radius:0;box-shadow:none}
+.card-bandiera{width:30px;height:20px;vertical-align:middle;margin-right:8px;object-fit:cover;border-radius:3px;box-shadow:none}
 .destination-card-casa{border-color:rgba(255,213,79,.38)}
-.destination-stemma{position:absolute;right:10px;bottom:8px;z-index:2;width:24px;height:33px;object-fit:contain;border-radius:0;outline:none;filter:drop-shadow(0 1px 5px rgba(0,0,0,.65))}
-@media (max-width:640px){.marker-stemma{width:12px;height:16px}.globe-marker-node.selected .marker-stemma{width:14px;height:19px}.destination-stemma{right:7px;bottom:6px}}
-@media (max-width:768px){.destination-stemma{width:19px;height:26px}}
+.destination-bandiera{position:absolute;right:10px;bottom:8px;z-index:2;width:30px;height:20px;object-fit:cover;border-radius:3px;outline:none;filter:drop-shadow(0 1px 5px rgba(0,0,0,.65))}
+@media (max-width:640px){.marker-bandiera{width:18px;height:12px}.globe-marker-node.selected .marker-bandiera{width:20px;height:13px}.destination-bandiera{right:7px;bottom:6px}}
+@media (max-width:768px){.destination-bandiera{width:24px;height:16px}}
 
 .marker-flag,.card-flag,.gallery-flag{object-fit:contain}
 
@@ -2051,8 +2049,8 @@ body.plb-open{overflow:hidden}
   .globe-marker-italia[data-id="pizzighettone"]{--label-dx:150px!important;--stem-height:25px!important}
 }
 
-.globe-marker-node.selected .marker-stemma{width:18px;height:25px}
-@media (max-width:640px){.globe-marker-node.selected .marker-stemma{width:14px;height:19px}}
+.globe-marker-node.selected .marker-bandiera{width:24px;height:16px}
+@media (max-width:640px){.globe-marker-node.selected .marker-bandiera{width:20px;height:13px}}
 
 /* ==========================================================================
    PIN CLUSTER PER STATO v24 — più di due luoghi nello stesso stato:
@@ -2076,7 +2074,7 @@ body.plb-open{overflow:hidden}
 .cluster-place-thumb{position:relative;flex:0 0 72px;width:72px;height:48px;border-radius:8px;overflow:hidden;background:#171a22}
 .cluster-place-thumb>img:first-child{width:100%;height:100%;display:block;object-fit:cover}
 .cluster-place-flag{position:absolute;left:5px;bottom:5px;width:18px;height:12px;object-fit:cover;border-radius:2px;box-shadow:0 1px 5px rgba(0,0,0,.6);outline:1px solid rgba(255,255,255,.35)}
-.cluster-place-stemma{position:absolute;right:4px;bottom:3px;width:17px;height:23px;object-fit:contain;filter:drop-shadow(0 1px 4px rgba(0,0,0,.75))}
+.cluster-place-bandiera{position:absolute;right:4px;bottom:3px;width:24px;height:16px;object-fit:cover;border-radius:2px;filter:drop-shadow(0 1px 4px rgba(0,0,0,.75))}
 .cluster-place-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
 .cluster-place-name{font-family:var(--font-display);font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cluster-place-meta{font-size:12px;color:var(--text-secondary)}
