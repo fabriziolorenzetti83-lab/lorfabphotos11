@@ -1,4 +1,4 @@
-/* LORFAB-SCRIPT v79 sughero */
+/* LORFAB-SCRIPT v82 sughero */
 /**
  * LORFAB PHOTOS - Photographic Archive & 3D WebGL Globe
  * Minimal, Pure Vanilla ES6+, Open Source, Zero Paid APIs
@@ -688,22 +688,23 @@
 
 
   // --- Mappa piatta (v77, decisione Fabrizio): niente globo 3D.
-
-  /* v78-cork-map:start */
+  /* v82-cork-map:start */
   // Lavagna di sughero con cornice nera e continenti neri
-  // (assets/mappa-sughero.jpg, Natural Earth dominio pubblico,
-  // proiezione equirettangolare ritagliata lat 85..-62).
+  // (assets/mappa-sughero.svg?v=82 VETTORIALE nitida a ogni zoom,
+  // Natural Earth dominio pubblico, reticolo lat/lon ogni 15 gradi,
+  // proiezione Web Mercator (Leaflet/Google) lat 80..-56:
+  // stessa formula per basemap SVG e pin, verificata punto per punto.
   // Pin colorati veri con bandierina e nome sopra/accanto.
   // Vista Mondo: paesi con piu' di 2 luoghi = un pin cluster con
   // numerino conteggio, cliccabile per l'elenco. Zoom regione
   // (Europa/Asia/Africa/Italia): sempre destinazioni singole.
-  const FLAT_ASPECT = 360 / 147;
+  const FLAT_ASPECT = 3600 / 2075;
   const FLAT_VIEWS = {
-    mondo:  { lat: 24,   lng: 16,   scale: 1,   pin: 1 },
-    europa: { lat: 46,   lng: 15,   scale: 4.7, pin: 0.95 },
-    italia: { lat: 44.7, lng: 10.3, scale: 13,  pin: 0.95 },
-    asia:   { lat: 33,   lng: 54,   scale: 3.5, pin: 0.95 },
-    africa: { lat: 8,    lng: 28,   scale: 3.2, pin: 0.95 }
+    mondo:  { lat: 26,   lng: 14,   scale: 1,   pin: 1 },
+    europa: { lat: 46.5, lng: 15,   scale: 5.6, pin: 0.95 },
+    italia: { lat: 44.1, lng: 10.9, scale: 19,   pin: 0.95 },
+    asia:   { lat: 34,   lng: 54,   scale: 4.2, pin: 0.95 },
+    africa: { lat: 7,    lng: 26,   scale: 3.8, pin: 0.95 }
   };
   const PIN_COLORS = ['#e63946','#f77f00','#fcbf49','#2a9d8f','#277da1',
     '#4361ee','#7209b7','#f72585','#43aa8b','#577590','#e76f51','#06d6a0'];
@@ -711,25 +712,40 @@
   // risolutore in declutterFlatLabels li rifinisce senza nascondere
   // mai un'etichetta nelle viste zoom.
   const FLAT_LABEL_OFFSETS = {
-    milano: [-72, -6], crespi: [-18, -58], brescia: [70, -48],
-    lodi: [74, 8], pizzighettone: [92, 38], bozzola: [-80, 34],
-    siviglia: [-58, -24], malaga: [-24, 38], granada: [58, -30],
-    maiorca: [52, -58], lanzarote: [-52, 24],
-    corfu: [-64, -18], atene: [58, -38], naxos: [86, 14],
-    paros: [30, 50], rodi: [80, -8],
-    'sarajevo-srebrenica': [-78, -34], pristina: [60, 18],
-    istanbul: [72, -32], yerevan: [66, -18], giordania: [62, 24],
-    londra: [-52, -20], berlino: [48, -34], praga: [-58, 16],
-    cracovia: [62, -16], oman: [56, 10], nosybe: [58, 16],
-    uzbekistan: [0, -10]
+    milano: [-36, -4], crespi: [-8, -36], brescia: [38, -30],
+    lodi: [40, 8], pizzighettone: [44, 28], bozzola: [-38, 20],
+    siviglia: [-30, -8], malaga: [-8, 30], granada: [32, -18],
+    maiorca: [30, -30], lanzarote: [-30, 14],
+    corfu: [-34, -8], atene: [32, -20], naxos: [40, 6],
+    paros: [14, 32], rodi: [38, -2],
+    'sarajevo-srebrenica': [-36, -16], pristina: [32, 10],
+    istanbul: [36, -16], yerevan: [34, -8], giordania: [34, 14],
+    londra: [-30, -8], berlino: [28, -18], praga: [-32, 8],
+    cracovia: [34, -6], oman: [32, 6], nosybe: [34, 8],
+    uzbekistan: [0, -6],
+    'cluster-it': [-4, -40], 'cluster-es': [-40, 4], 'cluster-gr': [40, 4]
   };
   const MAP_LABEL_EN = { crespi: "CRESPI D'ADDA", 'sarajevo-srebrenica': 'SARAJEVO & SREBRENICA' };
   let flatBoard = null, flatScale = 1;
 
+  const MERC_TOP = Math.log(Math.tan(Math.PI / 4 + 80 * Math.PI / 360));
+  const MERC_BOT = Math.log(Math.tan(Math.PI / 4 - 56 * Math.PI / 360));
   function flatXY(lat, lng) {
-    return { x: (lng + 180) / 360 * 100, y: (85 - lat) / 147 * 100 };
+    const cl = Math.max(-85, Math.min(85, lat));
+    const my = Math.log(Math.tan(Math.PI / 4 + cl * Math.PI / 360));
+    return { x: (lng + 180) / 360 * 100,
+             y: (MERC_TOP - my) / (MERC_TOP - MERC_BOT) * 100 };
   }
 
+  function setLabelOffset(pin, dx, dy) {
+    pin.style.setProperty('--label-dx', dx + 'px');
+    pin.style.setProperty('--label-dy', dy + 'px');
+    // Filo etichetta->puntina: l'etichetta puo' spostarsi per non
+    // sovrapporsi, ma resta sempre visivamente ancorata al suo pin.
+    const vx = dx, vy = dy - 46;
+    pin.style.setProperty('--leader-len', Math.hypot(vx, vy).toFixed(1) + 'px');
+    pin.style.setProperty('--leader-ang', Math.atan2(vy, vx).toFixed(3) + 'rad');
+  }
   function pinColor(id) {
     let h = 0;
     for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0;
@@ -742,7 +758,7 @@
     DOM.globeContainer.classList.add('flat-map');
     flatBoard = document.createElement('div');
     flatBoard.className = 'flat-board';
-    flatBoard.style.backgroundImage = `url("${BASE}assets/mappa-sughero.jpg")`;
+    flatBoard.style.backgroundImage = `url("${BASE}assets/mappa-sughero.svg?v=82")`;
     DOM.globeContainer.appendChild(flatBoard);
     allMarkerData().forEach(d => flatBoard.appendChild(createFlatPin(d)));
     if (DOM.globeHint) {
@@ -770,11 +786,10 @@
     const off = FLAT_LABEL_OFFSETS[d.id] || [0, 0];
     pin.dataset.baseDx = off[0];
     pin.dataset.baseDy = off[1];
-    pin.style.setProperty('--label-dx', off[0] + 'px');
-    pin.style.setProperty('--label-dy', off[1] + 'px');
+    setLabelOffset(pin, off[0], off[1]);
     pin.style.setProperty('--label-rot', ((pinColor(d.id).charCodeAt(1) % 5) - 2) + 'deg');
     pin.dataset.id = d.id;
-    pin.dataset.priority = d.cluster ? 80 : (d.casa ? 70 : 40 + Math.min(20, (d.photoCount || 0) / 10));
+    pin.dataset.priority = d.cluster ? 90 : (d.casa ? 70 : 40 + Math.min(20, (d.photoCount || 0) / 10));
     const label = d.cluster ? paeseDi(d).toUpperCase()
       : (d.casa ? (IS_EN ? 'LODI \u00b7 HOME' : 'LODI \u00b7 CASA')
         : (IS_EN ? (MAP_LABEL_EN[d.id] || titoloDi(d).toUpperCase()) : (d.label || d.titolo.toUpperCase())));
@@ -789,6 +804,7 @@
       `<span class="flat-label">${flag}<span>${label}</span>`
       + (d.cluster ? `<span class="flat-count">${d.places.length}</span>` : '')
       + '</span>'
+      + '<span class="flat-leader" aria-hidden="true"></span>'
       + '<span class="pushpin" aria-hidden="true"><span class="pushpin-needle"></span><span class="pushpin-head"></span></span>';
     pin.addEventListener('click', () => {
       state.lastMarkerClickTime = Date.now();
@@ -849,8 +865,7 @@
         ? pin.classList.contains('flat-pin-cluster')
         : pin.classList.contains('flat-pin-clustered');
       // Reset offset base prima di misurare.
-      pin.style.setProperty('--label-dx', (pin.dataset.baseDx || 0) + 'px');
-      pin.style.setProperty('--label-dy', (pin.dataset.baseDy || 0) + 'px');
+      setLabelOffset(pin, parseFloat(pin.dataset.baseDx || 0), parseFloat(pin.dataset.baseDy || 0));
       pin.classList.remove('label-collided');
       if (hiddenByCluster || !label) { pin.classList.add('flat-offscreen'); return; }
       const r = pin.getBoundingClientRect();
@@ -892,7 +907,7 @@
         for (let gx = -ring; gx <= ring; gx++) {
           for (let gy = -ring; gy <= ring; gy++) {
             if (Math.max(Math.abs(gx), Math.abs(gy)) !== ring) continue;
-            candidates.push([gx * 30, gy * 24]);
+            candidates.push([gx * 15, gy * 13]);
           }
         }
       }
@@ -910,13 +925,11 @@
       }
       if (!best) best = { ox: 0, oy: 0, r: r0 };
       it.dx += best.ox; it.dy += best.oy;
-      it.pin.style.setProperty('--label-dx', it.dx + 'px');
-      it.pin.style.setProperty('--label-dy', it.dy + 'px');
+      setLabelOffset(it.pin, it.dx, it.dy);
       placed.push(best.r);
     });
   }
-  /* v78-cork-map:end */
-
+  /* v82-cork-map:end */
 
   // --- 3D WebGL Globe Initialization (non usato da v77) (Globe.gl / Three.js) ---
   function initGlobe() {

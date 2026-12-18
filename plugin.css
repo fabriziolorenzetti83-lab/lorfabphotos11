@@ -1,3 +1,4 @@
+/* LORFAB-PLUGIN v82 */
 /* Plugin v40: ricerca, simili, condividi con icone, Instagram, bandierine lingua */
 .search-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;margin-left:6px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:transparent;color:inherit;cursor:pointer;vertical-align:middle}
 .search-btn:hover{border-color:rgba(255,255,255,.65)}
@@ -219,3 +220,7 @@ body.globe-active .install-btn{bottom:92px;right:16px;z-index:90}
 .flat-pin .ui-ico,.flat-pin>svg{display:none!important}
 body.globe-active .globe-hint{color:#f3e5c8;text-shadow:0 2px 8px rgba(0,0,0,.8)}
 @media(max-width:760px){.flat-board{border-width:8px}.flat-pin{width:32px;height:34px}.pushpin{width:21px;height:30px}.pushpin-head{width:18px;height:18px}.flat-label{bottom:30px;font-size:8.5px;padding:2px 6px 2px 4px;gap:4px}.flat-flag{width:14px;height:10px}.flat-count{min-width:16px;height:16px;font-size:9px}.globe-views{flex-wrap:nowrap!important;border-radius:999px!important;max-width:calc(100vw - 16px)}.globe-views button{padding:8px 9px!important;font-size:9.5px!important;letter-spacing:.06em!important}.globe-views button .ui-ico{display:none}}
+/* v82: filo etichetta-puntina evidente, mappa Mercator nitida */
+.flat-leader{position:absolute;left:50%;bottom:7px;width:var(--leader-len,0px);height:3px;box-shadow:0 0 0 1px rgba(255,250,240,.65);border-radius:2px;background:linear-gradient(90deg,rgba(36,23,8,.85),rgba(36,23,8,.35));transform-origin:0 50%;transform:rotate(var(--leader-ang,0rad));pointer-events:none;z-index:2}
+.flat-label{z-index:4}
+.flat-pin.label-collided .flat-leader{opacity:0}

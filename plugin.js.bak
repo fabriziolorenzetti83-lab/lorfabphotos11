@@ -1,6 +1,7 @@
+/* LORFAB-PLUGIN v82 */
 (function(){
   var overlay=null,input=null,results=null,index=null,lastFocus=null;
-  var EN=document.documentElement.lang==='en';
+  var EN=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);
   var T=EN?{label:'Search places and photographs',ph:'Search Petra, brutalism, Lodi...',hint:'Search destinations, places and photo descriptions.',close:'Close search',loading:'Loading the archive...',none:'No results. Try a place or a theme.',unavailable:'Search index unavailable.',copied:'Link copied',copy:'Copy link',install:'Install app'}:{label:'Cerca luoghi e foto',ph:'Cerca Petra, brutalismo, Lodi...',hint:'Cerca tra destinazioni, luoghi e descrizioni delle foto.',close:'Chiudi ricerca',loading:'Carico l\u2019archivio...',none:'Nessun risultato. Prova con un luogo o un tema.',unavailable:'Indice non disponibile.',copied:'Link copiato',copy:'Copia link',install:'Installa app'};
   function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
   function build(){
@@ -133,8 +134,8 @@
 /* Diari di viaggio «Segui le mie tracce» v76: anteprima sfogliabile + scarica, IT/EN */
 (function(){
   var GUIDE=[['atene','Atene'],['cracovia','Cracovia'],['giordania','Giordania'],['istanbul','Istanbul'],['praga','Praga'],['pristina','Pristina'],['sarajevo-srebrenica','Sarajevo e Srebrenica'],['siviglia','Siviglia'],['uzbekistan','Uzbekistan'],['yerevan','Yerevan'],['lanzarote','Lanzarote'],['corfu','Corfù'],['malaga','Malaga'],['londra','Londra'],['berlino','Berlino'],['oman','Oman'],['granada','Granada'],['nosybe','Nosy Be'],['brescia','Brescia'],['crespi','Crespi d’Adda'],['pizzighettone','Pizzighettone'],['milano','Milano'],['bozzola','Bozzola'],['naxos','Naxos'],['rodi','Rodi'],['paros','Paros'],['maiorca','Maiorca']];
-  var GUIDE_EN={atene:'Athens',cracovia:'Krakow',giordania:'Jordan',praga:'Prague','sarajevo-srebrenica':'Sarajevo and Srebrenica',siviglia:'Seville',corfu:'Corfu',londra:'London',berlino:'Berlin',rodi:'Rhodes',maiorca:'Majorca',crespi:'Crespi d’Adda'};
-  var EN=document.documentElement.lang==='en';
+  var GUIDE_EN={atene:'Athens',cracovia:'Krakow',giordania:'Jordan',istanbul:'Istanbul',praga:'Prague',pristina:'Pristina','sarajevo-srebrenica':'Sarajevo and Srebrenica',siviglia:'Seville',uzbekistan:'Uzbekistan',yerevan:'Yerevan',lanzarote:'Lanzarote',corfu:'Corfu',malaga:'Malaga',londra:'London',berlino:'Berlin',oman:'Oman',granada:'Granada',nosybe:'Nosy Be',brescia:'Brescia',crespi:'Crespi d’Adda',pizzighettone:'Pizzighettone',milano:'Milan',bozzola:'Bozzola',naxos:'Naxos',rodi:'Rhodes',paros:'Paros',maiorca:'Majorca'};
+  var EN=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);
   var path=location.pathname.replace(/\/+$/,'');
   var file=path.split('/').pop()||'index.html';
   var prefix=EN?'../':'';
@@ -200,7 +201,8 @@
   if(file==='index.html'||file===''||path===''||(EN&&(file==='en'||/\/en$/.test(path)))){
     var news=document.getElementById('newsletter');
     var main=document.querySelector('main');
-    if(main&&!document.getElementById('guide-pdf')){
+    var oldSec=document.getElementById('guide-pdf');if(oldSec)oldSec.remove();
+    if(main){
       var sec=document.createElement('section');
       sec.className='guide-pdf';sec.id='guide-pdf';
       sec.setAttribute('aria-label',T.aria);
@@ -218,7 +220,8 @@
   /* Pagina destinazione: banner anteprima + scarica dopo il titolo */
   var id=file.replace(/\.html$/,'');
   var found=GUIDE.filter(function(g){return g[0]===id;})[0];
-  if(found&&document.querySelector('.static-main')&&!document.querySelector('.guida-banner')){
+  document.querySelectorAll('.guida-banner').forEach(function(x){x.remove();});
+  if(found&&document.querySelector('.static-main')){
     var b=document.createElement('div');b.className='guida-banner';
     b.innerHTML='<div class="guida-banner-txt"><strong>'+T.title+' · '+name(found)+'</strong>'+
       '<span>'+T.banner+'</span></div>'+actions(id);
@@ -229,7 +232,7 @@
 
 /* v72: icona SVG accanto a ogni bottone/punto menu + bandiere cliccabili */
 (function(){
-  var EN=document.documentElement.lang==='en';
+  var EN=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);
   var P={
     pin:'<path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/>',
     globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/>',
