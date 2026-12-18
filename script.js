@@ -20,6 +20,7 @@
     isUserInteracting: false,
     lastMarkerClickTime: 0,
     rotationPausedByUser: false,
+    routesVisible: true,
     suppressHashChange: false,
     clustersExpanded: false,
     openCluster: null
@@ -655,7 +656,7 @@
       .htmlAltitude(0.015)
       .htmlElement(d => createMarkerElement(d))
       // Archi/rotte sottili tra destinazioni (decorativi, molto discreti)
-      .arcsData(chronologicalRouteArcs(state.places.filter(t => typeof t.lat === 'number')))
+      .arcsData(state.routesVisible ? chronologicalRouteArcs(state.places.filter(t => typeof t.lat === 'number')) : [])
       .arcLabel(d => d.label || '')
       .arcStartLat(d => d.startLat)
       .arcStartLng(d => d.startLng)
@@ -1260,10 +1261,21 @@
   } else {
     init();
   }
-})();
-
-  document.addEventListener('click', function(e){
-    const btn=e.target.closest('[data-route-toggle]'); if(!btn||!state.globeInstance) return;
-    const on=btn.getAttribute('aria-pressed')!=='true'; btn.setAttribute('aria-pressed',String(on));
-    state.globeInstance.arcsData(on?chronologicalRouteArcs(state.places.filter(t=>typeof t.lat==='number')):[]);
+  // Toggle «Rotte cronologiche» (mondo.html): handler dentro l'IIFE,
+  // dove state e chronologicalRouteArcs sono in scope. Gli archi
+  // partono visibili (aria-pressed="true" nel markup).
+  document.querySelectorAll('[data-route-toggle]').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('aria-pressed') === 'true');
   });
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-route-toggle]');
+    if (!btn) return;
+    const on = btn.getAttribute('aria-pressed') !== 'true';
+    state.routesVisible = on;
+    btn.setAttribute('aria-pressed', String(on));
+    btn.classList.toggle('active', on);
+    if (state.globeInstance) state.globeInstance.arcsData(on
+      ? chronologicalRouteArcs(state.places.filter(t => typeof t.lat === 'number'))
+      : []);
+  });
+})();
