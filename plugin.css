@@ -136,3 +136,20 @@ body .route-toggle{right:max(16px,env(safe-area-inset-right));max-width:calc(100
 
 .globe-hint{bottom:88px!important;max-width:min(92vw,720px);text-align:center}
 @media(max-width:760px){.globe-hint{display:none}}
+/* v73: pulsante rotte leggibile (spazio parola + gap icona/testo),
+   etichette Grecia non sovrapposte a cluster espanso */
+body .route-toggle{gap:9px;word-spacing:.28em;letter-spacing:.01em}
+body .route-toggle .ui-ico{margin-right:0}
+@media(max-width:760px){body .route-toggle{gap:8px;word-spacing:.24em}}
+#globe-container[data-clusters="expanded"] .globe-marker-node[data-id="naxos"] .marker-label,
+#globe-container[data-clusters="expanded"] .globe-marker-node[data-id="paros"] .marker-label,
+#globe-container[data-clusters="expanded"] .globe-marker-node[data-id="atene"] .marker-label,
+#globe-container[data-clusters="expanded"] .globe-marker-node[data-id="corfu"] .marker-label,
+#globe-container[data-clusters="expanded"] .globe-marker-node[data-id="rodi"] .marker-label{font-size:10px!important;padding:3px 7px!important}
+@media(max-width:640px){
+#globe-container[data-clusters="expanded"] .globe-marker-node[data-id="naxos"]{--label-dx:160px!important;--stem-height:58px!important}
+#globe-container[data-clusters="expanded"] .globe-marker-node[data-id="paros"]{--label-dx:-100px!important;--stem-height:14px!important}
+#globe-container[data-clusters="expanded"] .globe-marker-node[data-id="atene"]{--label-dx:-70px!important;--stem-height:84px!important}
+#globe-container[data-clusters="expanded"] .globe-marker-node[data-id="corfu"]{--label-dx:-130px!important;--stem-height:30px!important}
+#globe-container[data-clusters="expanded"] .globe-marker-node[data-id="rodi"]{--label-dx:96px!important;--stem-height:16px!important}
+}

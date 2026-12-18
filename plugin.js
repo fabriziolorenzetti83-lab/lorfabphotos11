@@ -134,6 +134,7 @@
 (function(){
   var GUIDE=[['atene','Atene'],['cracovia','Cracovia'],['giordania','Giordania'],['istanbul','Istanbul'],['praga','Praga'],['pristina','Pristina'],['sarajevo-srebrenica','Sarajevo e Srebrenica'],['siviglia','Siviglia'],['uzbekistan','Uzbekistan'],['yerevan','Yerevan'],['lanzarote','Lanzarote'],['corfu','Corfù'],['malaga','Malaga'],['londra','Londra'],['berlino','Berlino'],['oman','Oman'],['granada','Granada'],['nosybe','Nosy Be'],['brescia','Brescia'],['crespi','Crespi d’Adda'],['pizzighettone','Pizzighettone'],['milano','Milano'],['bozzola','Bozzola'],['naxos','Naxos'],['rodi','Rodi'],['paros','Paros'],['maiorca','Maiorca']];
   var EN=document.documentElement.lang==='en';
+  var GUIDE_EN={atene:'Athens',cracovia:'Krakow',giordania:'Jordan',praga:'Prague','sarajevo-srebrenica':'Sarajevo and Srebrenica',siviglia:'Seville',corfu:'Corfu',londra:'London',berlino:'Berlin',rodi:'Rhodes',maiorca:'Majorca',crespi:'Crespi d’Adda'};
   var path=location.pathname.replace(/\/+$/,'');
   var file=path.split('/').pop()||'index.html';
   var prefix=EN?'../':'';
@@ -143,7 +144,7 @@
     var a=e.target.closest('[data-guida-pdf]');if(a)trackGuida(a.getAttribute('data-guida-pdf'));
   });
   // Home: sezione guide prima della newsletter
-  if(file==='index.html'||file===''||path==='' ){
+  if(file==='index.html'||file===''||path===''||(EN&&(file==='en'||/\/en$/.test(path)))){
     var news=document.getElementById('newsletter');
     var main=document.querySelector('main');
     if(main&&!document.getElementById('guide-pdf')){
@@ -152,7 +153,7 @@
       sec.setAttribute('aria-label',EN?'Free travel diaries':'Diari di viaggio gratuiti');
       var cards=GUIDE.map(function(g){
         return '<a class="guida-card" data-guida-pdf="'+g[0]+'" href="'+pdf(g[0])+'" download>'+
-          '<span class="guida-card-nome">'+g[1]+'</span>'+
+          '<span class="guida-card-nome">'+(EN?(GUIDE_EN[g[0]]||g[1]):g[1])+'</span>'+
           '<span class="guida-card-cta">'+(EN?'Download travel diary (Italian)':'Scarica il diario di viaggio')+'</span></a>';
       }).join('');
       sec.innerHTML='<p class="guide-pdf-eyebrow">Segui le mie tracce</p>'+

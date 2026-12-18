@@ -1,7 +1,7 @@
 /* LorFab Photos service worker v40: app-shell + pagine visitate offline.
    HTML network-first, asset statici cache-first.
    Mai in cache: Brevo, Behold, Umami e altri domini esterni. */
-const CACHE = 'lorfab-v72';
+const CACHE = 'lorfab-v74';
 const SHELL = ['/', '/index.html', '/fonts/saira-stencil-one.woff2', '/fonts/lorfab-display.woff2', '/giochi.js', '/giochi.css', '/en/games.html', '/giochi.html', '/en/instagram.html', '/instagram.html', '/esperienza.js', '/esperienza.css', '/en/experience.html', '/esperienza.html', '/en/', '/en/index.html', '/style.css',
   '/plugin.css', '/plugin.js', '/manifest.webmanifest',
   '/assets/logo-lorfab.webp', '/icons/icon-192.png', '/icons/icon-512.png',
