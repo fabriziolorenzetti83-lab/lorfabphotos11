@@ -56,5 +56,56 @@
 @media (max-width:760px){.en-dest-grid{grid-template-columns:1fr 1fr}.lang-switch{margin-left:4px;gap:7px}.lang-flag{width:16px;height:11px}}
 @media (max-width:480px){.en-dest-grid{grid-template-columns:1fr}}
 @media (max-width:760px){.search-btn{width:34px;height:34px;margin-left:2px;flex:0 0 auto}.similar-grid{grid-template-columns:1fr}.instagram-grid{grid-template-columns:repeat(3,1fr)}.search-overlay{padding-top:5vh}.search-results img{width:62px;height:46px}}
+
+/* v41: archivio filtrabile, timeline, EXIF, sorpresa */
+.archivio{max-width:1040px;margin:56px auto 8px;padding:34px 18px 4px;border-top:1px solid rgba(255,255,255,.14)}
+.archivio h2{margin:0 0 8px;font-size:26px}
+.archivio>p{color:rgba(255,255,255,.68);font-size:14px;line-height:1.55;max-width:640px}
+.filtri{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.filtri label{display:flex;flex-direction:column;gap:5px;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.58)}
+.filtri select{appearance:none;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:9px 34px 9px 14px;background:#111318 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23fff' fill='none' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 13px center;color:#fff;font:inherit;font-size:14px;letter-spacing:0;text-transform:none;cursor:pointer;max-width:100%}
+.sorpresa{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 18px;background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer;margin:2px 0 18px}
+.sorpresa:hover{border-color:rgba(255,255,255,.75)}
+.archivio-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.archivio-card{display:block;color:inherit;text-decoration:none;border:1px solid rgba(255,255,255,.14);border-radius:16px;overflow:hidden;background:rgba(255,255,255,.03)}
+.archivio-card img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;background:#1b1e26}
+.archivio-card strong{display:block;padding:12px 14px 0;font-size:17px}
+.archivio-card span{display:block;padding:2px 14px 14px;font-size:13px;color:rgba(255,255,255,.65)}
+.archivio-vuoto{color:rgba(255,255,255,.65);font-size:14px}
+.timeline{margin:44px 0 8px}
+.timeline h3{font-size:21px;margin:0 0 16px}
+.timeline-anno{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:12px 0;border-top:1px solid rgba(255,255,255,.1)}
+.timeline-anno>strong{font-size:18px;letter-spacing:.06em}
+.timeline-voci{display:flex;flex-wrap:wrap;gap:10px}
+.timeline-voci a{display:inline-flex;align-items:center;gap:9px;color:inherit;text-decoration:none;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:4px 14px 4px 4px;font-size:14px}
+.timeline-voci a:hover{border-color:rgba(255,255,255,.6)}
+.timeline-voci img{width:44px;height:44px;border-radius:999px;object-fit:cover;background:#1b1e26}
+figcaption.exif{font-size:12px;color:rgba(255,255,255,.6);padding:7px 2px 2px;letter-spacing:.02em}
+@media (max-width:760px){.archivio-grid{grid-template-columns:1fr 1fr}.filtri label{flex:1 1 42%}.filtri select{width:100%}.timeline-anno{grid-template-columns:52px 1fr}}
+@media (max-width:480px){.archivio-grid{grid-template-columns:1fr}}
+/* v49: newsletter Brevo nativa nera, compatta, senza filtro ne' barra */
+.newsletter{display:block;visibility:visible;opacity:1;box-sizing:border-box;max-width:640px;margin:36px auto 0;padding:24px 16px 8px;text-align:center;border-top:1px solid rgba(255,255,255,.14);scroll-margin-top:160px}
+.newsletter-title{display:block;visibility:visible;opacity:1;margin:0 0 18px;font-size:clamp(1.6rem,4vw,2.4rem);letter-spacing:.08em;color:#fff}.newsletter-frame{display:block;visibility:visible;opacity:1;min-height:460px;max-width:560px;margin:0 auto;background:#000;border:1px solid rgba(255,255,255,.16);border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.newsletter-frame iframe{display:block;visibility:visible;opacity:1;width:100%;max-width:560px;height:460px;min-height:460px;border:0;background:#000;overflow:hidden}
+@media (max-width:640px){.newsletter{margin-top:28px;padding-left:12px;padding-right:12px;scroll-margin-top:195px}.newsletter-frame iframe{height:520px}}
+@media (max-width:380px){.newsletter-frame iframe{height:560px}}
 /* Bio: su mobile l'header toolbar va a capo (~150px): titolo sotto l'header */
 @media (max-width:760px){.bio-container{margin-top:178px}}
+
+/* Guide PDF «Segui le mie tracce» v69 */
+.guide-pdf{max-width:1100px;margin:56px auto 0;padding:40px 20px 8px;text-align:center;border-top:1px solid rgba(255,255,255,.14);scroll-margin-top:160px}
+.guide-pdf-eyebrow{font-family:'CaveatFirma','CaveatPolaroid',cursive;font-size:1.9rem;color:#e8c98a;margin:0}
+.guide-pdf-title{font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:.06em;color:#fff;margin:6px 0 10px;text-transform:uppercase}
+.guide-pdf-sub{color:rgba(255,255,255,.75);max-width:640px;margin:0 auto 28px;line-height:1.6}
+.guide-pdf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;text-align:left}
+.guida-card{display:flex;flex-direction:column;gap:6px;padding:18px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(255,255,255,.04);color:#fff;text-decoration:none;transition:border-color .2s,background .2s}
+.guida-card:hover{border-color:#e8c98a;background:rgba(255,255,255,.08)}
+.guida-card-nome{font-weight:700;letter-spacing:.04em;font-size:1.05rem}
+.guida-card-cta{color:#e8c98a;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase}
+.guida-banner{display:flex;flex-wrap:wrap;align-items:center;gap:16px;justify-content:space-between;max-width:900px;margin:26px auto;padding:20px 24px;border:1px solid rgba(232,201,138,.55);border-radius:16px;background:rgba(232,201,138,.08)}
+.guida-banner-txt{display:flex;flex-direction:column;gap:4px;color:#fff}
+.guida-banner-txt strong{letter-spacing:.04em}
+.guida-banner-txt span{color:rgba(255,255,255,.78);font-size:.95rem}
+.guida-banner-btn{background:#e8c98a;color:#111;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:14px 22px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.guida-banner-btn:hover{background:#f3ddae}
+@media(max-width:640px){.guide-pdf-grid{grid-template-columns:1fr 1fr}.guida-banner{flex-direction:column;align-items:stretch;text-align:center}.guida-banner-btn{text-align:center}}
