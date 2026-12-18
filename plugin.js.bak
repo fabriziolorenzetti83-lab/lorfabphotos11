@@ -15,7 +15,7 @@
   function open(){
     if(!overlay)build();
     lastFocus=document.activeElement;overlay.hidden=false;input.value='';render();input.focus();
-    if(!index){fetch(EN?'search-index.json':'search-index.json').then(function(r){return r.json();}).then(function(d){index=d;render();}).catch(function(){results.innerHTML='<li class="search-hint">'+T.unavailable+'</li>';});}
+    if(!index){fetch(EN?((/\/en\//.test(location.pathname)?'':'en/')+'search-index.json'):'search-index.json').then(function(r){return r.json();}).then(function(d){index=d;render();}).catch(function(){results.innerHTML='<li class="search-hint">'+T.unavailable+'</li>';});}
   }
   function close(){if(overlay)overlay.hidden=true;if(lastFocus)lastFocus.focus();}
   function render(){
@@ -130,48 +130,98 @@
   });
 })();
 
-/* Guide PDF «Segui le mie tracce» v69: sezione home + pulsante destinazione */
+/* Diari di viaggio «Segui le mie tracce» v76: anteprima sfogliabile + scarica, IT/EN */
 (function(){
   var GUIDE=[['atene','Atene'],['cracovia','Cracovia'],['giordania','Giordania'],['istanbul','Istanbul'],['praga','Praga'],['pristina','Pristina'],['sarajevo-srebrenica','Sarajevo e Srebrenica'],['siviglia','Siviglia'],['uzbekistan','Uzbekistan'],['yerevan','Yerevan'],['lanzarote','Lanzarote'],['corfu','Corfù'],['malaga','Malaga'],['londra','Londra'],['berlino','Berlino'],['oman','Oman'],['granada','Granada'],['nosybe','Nosy Be'],['brescia','Brescia'],['crespi','Crespi d’Adda'],['pizzighettone','Pizzighettone'],['milano','Milano'],['bozzola','Bozzola'],['naxos','Naxos'],['rodi','Rodi'],['paros','Paros'],['maiorca','Maiorca']];
-  var EN=document.documentElement.lang==='en';
   var GUIDE_EN={atene:'Athens',cracovia:'Krakow',giordania:'Jordan',praga:'Prague','sarajevo-srebrenica':'Sarajevo and Srebrenica',siviglia:'Seville',corfu:'Corfu',londra:'London',berlino:'Berlin',rodi:'Rhodes',maiorca:'Majorca',crespi:'Crespi d’Adda'};
+  var EN=document.documentElement.lang==='en';
   var path=location.pathname.replace(/\/+$/,'');
   var file=path.split('/').pop()||'index.html';
   var prefix=EN?'../':'';
-  function pdf(id){return prefix+'guide/diario-di-viaggio-'+id+'.pdf';}
-  function trackGuida(id){try{if(window.umami)umami.track('scarica-diario',{destinazione:id});}catch(e){}}
+  var T=EN?{preview:'Preview',download:'Download',close:'Close preview',open:'Open in new tab',
+    title:'Travel diary',sub:'Only places I photographed: what you are looking at, the legend, and a verified unusual fact. Preview it here or download the PDF.',
+    banner:'Free travel diary in English with my photographs, legends and unusual facts.',
+    aria:'Free travel diaries'}
+    :{preview:'Anteprima',download:'Scarica',close:'Chiudi anteprima',open:'Apri in nuova scheda',
+    title:'Diario di viaggio',sub:'Solo luoghi che ho fotografato: cosa stai guardando, la leggenda distinta dai fatti, e un fatto insolito verificato. Sfoglialo qui o scarica il PDF.',
+    banner:'Diario di viaggio gratuito con le mie foto, leggende e fatti insoliti.',
+    aria:'Diari di viaggio gratuiti'};
+  function pdf(id){return prefix+'guide/'+(EN?'travel-diary-':'diario-di-viaggio-')+id+'.pdf';}
+  function name(g){return EN?(GUIDE_EN[g[0]]||g[1]):g[1];}
+  function track(id,what){try{if(window.umami)umami.track(what,{destinazione:id,lingua:EN?'en':'it'});}catch(e){}}
+  var EYE='<svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+  var DL='<svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/></svg>';
+  function actions(id){
+    return '<span class="guida-actions">'+
+      '<button type="button" class="guida-btn guida-btn-preview" data-diario-preview="'+id+'">'+EYE+T.preview+'</button>'+
+      '<a class="guida-btn guida-btn-download" data-guida-pdf="'+id+'" href="'+pdf(id)+'" download>'+DL+T.download+'</a></span>';
+  }
+  /* Viewer anteprima: PDF sfogliabile in pagina, senza scaricare */
+  var viewer=null,lastFocus=null;
+  function buildViewer(){
+    viewer=document.createElement('div');viewer.className='diario-viewer';viewer.hidden=true;
+    viewer.innerHTML='<div class="diario-viewer-panel" role="dialog" aria-modal="true" aria-label="'+T.title+'">'+
+      '<div class="diario-viewer-head"><strong class="diario-viewer-title"></strong>'+
+      '<span class="diario-viewer-tools">'+
+      '<a class="guida-btn guida-btn-download diario-viewer-dl" href="#" download>'+DL+T.download+'</a>'+
+      '<a class="guida-btn diario-viewer-open" href="#" target="_blank" rel="noopener">'+T.open+'</a>'+
+      '<button type="button" class="diario-viewer-close" aria-label="'+T.close+'">&times;</button></span></div>'+
+      '<iframe class="diario-viewer-frame" title="'+T.title+'"></iframe></div>';
+    document.body.appendChild(viewer);
+    viewer.addEventListener('click',function(e){if(e.target===viewer)closeViewer();});
+    viewer.querySelector('.diario-viewer-close').addEventListener('click',closeViewer);
+  }
+  function openViewer(id){
+    var g=GUIDE.filter(function(x){return x[0]===id;})[0];if(!g)return;
+    if(!viewer)buildViewer();
+    lastFocus=document.activeElement;
+    viewer.querySelector('.diario-viewer-title').textContent=T.title+' · '+name(g);
+    var url=pdf(id);
+    viewer.querySelector('.diario-viewer-frame').src=url+'#toolbar=0&navpanes=0&view=FitH';
+    var dl=viewer.querySelector('.diario-viewer-dl');dl.href=url;dl.setAttribute('data-guida-pdf',id);
+    viewer.querySelector('.diario-viewer-open').href=url;
+    viewer.hidden=false;document.body.classList.add('diario-viewer-open');
+    viewer.querySelector('.diario-viewer-close').focus();
+    track(id,'anteprima-diario');
+  }
+  function closeViewer(){
+    if(!viewer)return;viewer.hidden=true;
+    viewer.querySelector('.diario-viewer-frame').src='about:blank';
+    document.body.classList.remove('diario-viewer-open');
+    if(lastFocus)lastFocus.focus();
+  }
   document.addEventListener('click',function(e){
-    var a=e.target.closest('[data-guida-pdf]');if(a)trackGuida(a.getAttribute('data-guida-pdf'));
+    var p=e.target.closest('[data-diario-preview]');
+    if(p){openViewer(p.getAttribute('data-diario-preview'));return;}
+    var a=e.target.closest('[data-guida-pdf]');if(a)track(a.getAttribute('data-guida-pdf'),'scarica-diario');
   });
-  // Home: sezione guide prima della newsletter
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&viewer&&!viewer.hidden)closeViewer();});
+  /* Home: sezione diari prima della newsletter */
   if(file==='index.html'||file===''||path===''||(EN&&(file==='en'||/\/en$/.test(path)))){
     var news=document.getElementById('newsletter');
     var main=document.querySelector('main');
     if(main&&!document.getElementById('guide-pdf')){
       var sec=document.createElement('section');
       sec.className='guide-pdf';sec.id='guide-pdf';
-      sec.setAttribute('aria-label',EN?'Free travel diaries':'Diari di viaggio gratuiti');
+      sec.setAttribute('aria-label',T.aria);
       var cards=GUIDE.map(function(g){
-        return '<a class="guida-card" data-guida-pdf="'+g[0]+'" href="'+pdf(g[0])+'" download>'+
-          '<span class="guida-card-nome">'+(EN?(GUIDE_EN[g[0]]||g[1]):g[1])+'</span>'+
-          '<span class="guida-card-cta">'+(EN?'Download travel diary (Italian)':'Scarica il diario di viaggio')+'</span></a>';
+        return '<div class="guida-card"><span class="guida-card-nome">'+name(g)+'</span>'+actions(g[0])+'</div>';
       }).join('');
-      sec.innerHTML='<p class="guide-pdf-eyebrow">Segui le mie tracce</p>'+
-        '<h2 class="guide-pdf-title">'+(EN?'Travel diary':'Diario di viaggio')+'</h2>'+
-        '<p class="guide-pdf-sub">'+(EN?'Only places I photographed: what you are looking at, the legend, and a verified unusual fact.':'Solo luoghi che ho fotografato: cosa stai guardando, la leggenda distinta dai fatti, e un fatto insolito verificato.')+'</p>'+
+      sec.innerHTML='<p class="guide-pdf-eyebrow">'+(EN?'Follow my traces':'Segui le mie tracce')+'</p>'+
+        '<h2 class="guide-pdf-title">'+T.title+'</h2>'+
+        '<p class="guide-pdf-sub">'+T.sub+'</p>'+
         '<div class="guide-pdf-grid">'+cards+'</div>';
       if(news&&news.parentNode===main)main.insertBefore(sec,news);else main.appendChild(sec);
     }
     return;
   }
-  // Pagina destinazione: banner download dopo il titolo
+  /* Pagina destinazione: banner anteprima + scarica dopo il titolo */
   var id=file.replace(/\.html$/,'');
   var found=GUIDE.filter(function(g){return g[0]===id;})[0];
   if(found&&document.querySelector('.static-main')&&!document.querySelector('.guida-banner')){
     var b=document.createElement('div');b.className='guida-banner';
-    b.innerHTML='<div class="guida-banner-txt"><strong>Diario di viaggio · '+found[1]+'</strong>'+
-      '<span>'+(EN?'Free travel diary with my photographs, legends and unusual facts (Italian).':'Diario di viaggio gratuito con le mie foto, leggende e fatti insoliti.')+'</span></div>'+
-      '<a class="guida-banner-btn" data-guida-pdf="'+id+'" href="'+pdf(id)+'" download>'+(EN?'Download travel diary (Italian)':'Scarica il diario di viaggio')+'</a>';
+    b.innerHTML='<div class="guida-banner-txt"><strong>'+T.title+' · '+name(found)+'</strong>'+
+      '<span>'+T.banner+'</span></div>'+actions(id);
     var title=document.querySelector('.static-title');
     if(title&&title.parentNode)title.parentNode.insertBefore(b,title.nextSibling);
   }

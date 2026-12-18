@@ -124,8 +124,6 @@ a.has-ui-icon,button.has-ui-icon{display:inline-flex;align-items:center;gap:0}
 .flag-frame.flag-link:focus-visible{outline:2px solid #d8b36a;outline-offset:4px}
 .flag-card:hover .flag-frame.flag-link{transform:translateY(-4px)}
 /* Pulsante rotte sempre dentro il viewport */
-body .route-toggle{right:max(16px,env(safe-area-inset-right));max-width:calc(100vw - 32px);white-space:normal;box-sizing:border-box;z-index:40}
-@media(max-width:760px){body .route-toggle{right:max(10px,env(safe-area-inset-right));top:195px;max-width:min(62vw,calc(100vw - 20px));padding:9px 12px;font-size:13px}}
 /* Marker globo: etichette leggibili, punti evidenti */
 .marker-label{background:rgba(10,13,18,.94)!important;border-color:rgba(255,255,255,.42)!important;font-size:11px!important;letter-spacing:.07em!important;padding:4px 8px!important}
 .globe-marker-cluster .marker-label{border-color:rgba(232,201,138,.75)!important;color:#f3ddae}
@@ -138,9 +136,6 @@ body .route-toggle{right:max(16px,env(safe-area-inset-right));max-width:calc(100
 @media(max-width:760px){.globe-hint{display:none}}
 /* v73: pulsante rotte leggibile (spazio parola + gap icona/testo),
    etichette Grecia non sovrapposte a cluster espanso */
-body .route-toggle{gap:9px;word-spacing:.28em;letter-spacing:.01em}
-body .route-toggle .ui-ico{margin-right:0}
-@media(max-width:760px){body .route-toggle{gap:8px;word-spacing:.24em}}
 #globe-container[data-clusters="expanded"] .globe-marker-node[data-id="naxos"] .marker-label,
 #globe-container[data-clusters="expanded"] .globe-marker-node[data-id="paros"] .marker-label,
 #globe-container[data-clusters="expanded"] .globe-marker-node[data-id="atene"] .marker-label,
@@ -153,3 +148,74 @@ body .route-toggle .ui-ico{margin-right:0}
 #globe-container[data-clusters="expanded"] .globe-marker-node[data-id="corfu"]{--label-dx:-130px!important;--stem-height:30px!important}
 #globe-container[data-clusters="expanded"] .globe-marker-node[data-id="rodi"]{--label-dx:96px!important;--stem-height:16px!important}
 }
+
+/* v76: anteprima diari sfogliabile + azioni card/banner */
+.guida-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.guida-btn{display:inline-flex;align-items:center;gap:2px;padding:9px 14px;border-radius:999px;border:1px solid rgba(232,201,138,.6);background:transparent;color:#e8c98a;font-weight:700;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;cursor:pointer;font-family:inherit}
+.guida-btn:hover{background:rgba(232,201,138,.14)}
+.guida-btn-download{background:#e8c98a;color:#111}
+.guida-btn-download:hover{background:#f3ddae}
+.guida-banner .guida-actions{margin-top:0}
+.diario-viewer{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.82);display:flex;align-items:center;justify-content:center;padding:18px}
+.diario-viewer[hidden]{display:none}
+.diario-viewer-panel{display:flex;flex-direction:column;width:min(920px,100%);height:min(92vh,1200px);background:#111;border:1px solid rgba(232,201,138,.45);border-radius:16px;overflow:hidden}
+.diario-viewer-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;color:#fff;border-bottom:1px solid rgba(255,255,255,.14)}
+.diario-viewer-title{letter-spacing:.04em}
+.diario-viewer-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.diario-viewer-close{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;width:38px;height:38px;border-radius:50%;font-size:1.3rem;line-height:1;cursor:pointer}
+.diario-viewer-frame{flex:1;width:100%;border:0;background:#222}
+body.diario-viewer-open{overflow:hidden}
+@media(max-width:640px){.diario-viewer{padding:0}.diario-viewer-panel{height:100dvh;border-radius:0}.guida-actions .guida-btn{flex:1;justify-content:center}}
+
+/* v77 globo declutter: marker semplici dimensione costante,
+   etichette con collisioni gestite e fade bordo sfera (script.js),
+   controlli ordinati in una barra, pausa mai coperta da Installa. */
+.globe-marker-node{opacity:var(--limb-fade,1);transition:opacity .25s ease}
+.globe-marker-node.limb-hidden{pointer-events:none!important}
+.globe-marker-node .marker-label,.globe-marker-node .marker-stem{transition:opacity .2s ease}
+.globe-marker-node.label-collided .marker-label,.globe-marker-node.label-collided .marker-stem{opacity:0;pointer-events:none}
+#globe-container[data-clusters="clustered"] .globe-marker-clustered .marker-label,
+#globe-container[data-clusters="clustered"] .globe-marker-clustered .marker-stem{opacity:0;pointer-events:none}
+.marker-beacon{width:12px!important;height:12px!important}
+.marker-core{width:7px!important;height:7px!important;box-shadow:0 0 6px rgba(255,255,255,.85)}
+.marker-ring{display:none!important}
+.globe-marker-cluster .marker-core{width:9px!important;height:9px!important;background:#e8c98a}
+.globe-views{left:50%!important;transform:translateX(-50%);bottom:22px!important;align-items:center;background:rgba(10,13,18,.72);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:5px;backdrop-filter:blur(10px);max-width:calc(100vw - 24px);overflow-x:auto;scrollbar-width:none}
+.globe-views::-webkit-scrollbar{display:none}
+.globe-views button{border-color:transparent!important;background:transparent!important;white-space:nowrap}
+.globe-views button.active{background:#fff!important;color:#0a0a0a!important}
+.globe-views .globe-pause-btn{position:static!important;width:44px;height:44px;min-height:44px;flex:0 0 auto;border-radius:50%;background:rgba(255,255,255,.08)!important;color:#fff;border:1px solid rgba(255,255,255,.25)!important}
+.globe-views .globe-pause-btn[aria-pressed="true"]{background:#fff!important;color:#0a0a0a!important}
+body.globe-active .install-btn{bottom:92px;right:16px;z-index:90}
+.globe-hint{bottom:86px!important}
+@media(max-width:760px){.globe-views{bottom:14px!important;padding:4px}.globe-views button{padding:9px 10px!important;font-size:10px!important}body.globe-active .install-btn{bottom:82px;right:12px}.marker-label{font-size:9.5px!important}}
+
+/* v78 lavagna di sughero: cornice nera, continenti neri, pin
+   colorati veri con bandierina e nome. Vista Mondo: paesi con
+   piu' di 2 luoghi = pin cluster con numerino cliccabile (elenco);
+   zoom Europa/Asia/Africa/Italia: sempre destinazioni singole. */
+#globe-container.flat-map{position:absolute;inset:0;overflow:hidden;background:radial-gradient(120% 100% at 50% 0%,#2a211a 0%,#171310 55%,#0d0a08 100%)}
+.flat-board{position:absolute;box-sizing:border-box;border:14px solid #111;border-radius:8px;box-shadow:0 34px 90px rgba(0,0,0,.75),inset 0 0 0 2px rgba(255,255,255,.08),inset 0 0 90px rgba(70,38,12,.45);background-size:100% 100%;background-position:center;background-color:#c58a4e}
+.flat-board::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.34;mix-blend-mode:overlay;background-image:radial-gradient(circle at 18% 30%,rgba(90,50,20,.8) 0 1.2px,transparent 1.8px),radial-gradient(circle at 72% 64%,rgba(255,220,170,.9) 0 1px,transparent 1.7px),radial-gradient(circle at 42% 82%,rgba(70,38,15,.75) 0 1.4px,transparent 2px),radial-gradient(circle at 88% 18%,rgba(255,205,145,.8) 0 .9px,transparent 1.5px);background-size:137px 137px,173px 173px,211px 211px,97px 97px}
+.flat-board::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 70px rgba(60,32,10,.5);pointer-events:none;z-index:1}
+.flat-pin{position:absolute;z-index:3;width:36px;height:38px;transform:translate(-50%,-94%) scale(var(--pin-scale,1));transform-origin:50% 94%;background:none;border:0;padding:0;cursor:pointer;font:inherit;-webkit-tap-highlight-color:transparent}
+.flat-pin:hover,.flat-pin.selected,.flat-pin:focus-visible{z-index:12;outline:none}
+.pushpin{position:absolute;left:50%;bottom:0;width:24px;height:34px;transform:translateX(-50%);filter:drop-shadow(3px 5px 3px rgba(40,20,5,.55));transition:transform .18s ease}
+.flat-pin:hover .pushpin,.flat-pin.selected .pushpin{transform:translateX(-50%) translateY(-3px) scale(1.14)}
+.pushpin-head{position:absolute;left:50%;top:0;width:21px;height:21px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95) 0 12%,rgba(255,255,255,.35) 24%,transparent 42%),radial-gradient(circle at 50% 55%,var(--pin-color,#e63946) 0 58%,rgba(0,0,0,.38) 100%);box-shadow:inset -3px -4px 6px rgba(0,0,0,.35),inset 2px 3px 4px rgba(255,255,255,.35),0 3px 6px rgba(0,0,0,.45)}
+.pushpin-head::after{content:"";position:absolute;left:50%;bottom:-5px;width:9px;height:9px;transform:translateX(-50%);border-radius:50%;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(0,0,0,.28)),var(--pin-color,#e63946)}
+.pushpin-needle{position:absolute;left:50%;bottom:0;width:2px;height:13px;transform:translateX(-50%) rotate(7deg);transform-origin:top;background:linear-gradient(90deg,#8a8a8a,#f2f2f2 45%,#6f6f6f);border-radius:2px}
+.flat-label{position:absolute;left:50%;bottom:34px;display:inline-flex;align-items:center;gap:6px;transform:translate(calc(-50% + var(--label-dx,0px)),var(--label-dy,0px)) rotate(var(--label-rot,0deg));background:linear-gradient(180deg,#fffaf0,#f3e5c8);border:1px solid rgba(90,58,25,.45);color:#241708;border-radius:4px;padding:3px 8px 3px 5px;font-size:10px;font-weight:800;letter-spacing:.06em;white-space:nowrap;box-shadow:0 5px 14px rgba(45,25,5,.5);transition:opacity .2s ease}
+.flat-label::after{content:"";position:absolute;left:50%;bottom:-5px;width:8px;height:8px;transform:translateX(-50%) rotate(45deg);background:#f3e5c8;border-right:1px solid rgba(90,58,25,.45);border-bottom:1px solid rgba(90,58,25,.45)}
+.flat-flag{width:17px;height:12px;object-fit:cover;border-radius:2px;border:1px solid rgba(0,0,0,.28);box-shadow:0 1px 3px rgba(0,0,0,.35);flex:0 0 auto}
+.flat-count{display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;padding:0 4px;border-radius:999px;background:#c1121f;color:#fff;font-size:10px;font-weight:900;letter-spacing:0;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.flat-pin-cluster .flat-label{background:linear-gradient(180deg,#fff3d6,#ecd3a0);border-color:rgba(120,72,20,.65)}
+.flat-pin-casa .flat-label{background:linear-gradient(180deg,#fff8cf,#f5dd7a)}
+.flat-pin.label-collided .flat-label{opacity:0;pointer-events:none}
+#globe-container[data-clusters="clustered"] .flat-pin-clustered{display:none}
+#globe-container[data-clusters="expanded"] .flat-pin-cluster{display:none}
+.flat-pin.flat-offscreen{visibility:hidden;pointer-events:none}
+.globe-pause-btn[hidden]{display:none!important}
+.flat-pin .ui-ico,.flat-pin>svg{display:none!important}
+body.globe-active .globe-hint{color:#f3e5c8;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+@media(max-width:760px){.flat-board{border-width:8px}.flat-pin{width:32px;height:34px}.pushpin{width:21px;height:30px}.pushpin-head{width:18px;height:18px}.flat-label{bottom:30px;font-size:8.5px;padding:2px 6px 2px 4px;gap:4px}.flat-flag{width:14px;height:10px}.flat-count{min-width:16px;height:16px;font-size:9px}.globe-views{flex-wrap:nowrap!important;border-radius:999px!important;max-width:calc(100vw - 16px)}.globe-views button{padding:8px 9px!important;font-size:9.5px!important;letter-spacing:.06em!important}.globe-views button .ui-ico{display:none}}

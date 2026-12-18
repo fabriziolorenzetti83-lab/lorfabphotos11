@@ -148,7 +148,7 @@
   <!-- 3D WebGL Globe Container -->
   <main id="globe-view">
     <h2 class="sr-only">LORFAB — travel and architecture photographic archive by Fabrizio Lorenzetti: 27 destinations, 15 countries, 1,429 photographs</h2>
-    <button type="button" class="exp-btn route-toggle" data-route-toggle aria-pressed="true">Chronological routes</button><div id="globe-container"></div>
+    <div id="globe-container"></div>
     
     <!-- Controls Hint Overlay (Fades out on interaction) -->
     <div class="globe-hint" id="globe-hint">
