@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>The globe — LORFAB | Fabrizio Lorenzetti</title>
-  <meta name="description" content="The interactive LORFAB globe: 27 destinations, 15 countries and 1,429 travel and architecture photographs by Fabrizio Lorenzetti to explore on a 3D globe.">
+  <title>My pins — LORFAB | Fabrizio Lorenzetti</title>
+  <meta name="description" content="My pins: the LORFAB cork board with a pin for every place photographed: 27 destinations, 15 countries and 1,429 travel and architecture photographs by Fabrizio Lorenzetti to explore pin by pin.">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Fabrizio Lorenzetti">
   <link rel="canonical" href="https://lorfabphotos.com/en/mondo.html">
-  <meta property="og:title" content="The globe — LORFAB">
+  <meta property="og:title" content="My pins — LORFAB">
   <meta property="og:description" content="27 destinations, 15 countries, 1,429 photographs. Explore the world through the eyes of Fabrizio Lorenzetti.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lorfabphotos.com/en/mondo.html">
@@ -17,7 +17,7 @@
   <meta property="og:locale" content="en_GB">
   <meta property="og:site_name" content="LORFAB">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="The globe — LORFAB">
+  <meta name="twitter:title" content="My pins — LORFAB">
   <meta name="twitter:description" content="27 destinations, 15 countries, 1,429 travel and architecture photographs by Fabrizio Lorenzetti.">
   <meta name="twitter:image" content="https://lorfabphotos.com/hero/petra.jpg">
   <script type="application/ld+json">
@@ -86,13 +86,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=82">
+  <link rel="stylesheet" href="../style.css?v=84">
   
   <!-- Globe.gl WebGL Library (Open Source, MIT) -->
   <script src="https://unpkg.com/globe.gl@2.32.1/dist/globe.gl.min.js"></script>
-  <link rel="stylesheet" href="../plugin.css?v=82">
-  <script defer src="https://cloud.umami.is/script.js?v=82" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <link rel="stylesheet" href="../esperienza.css?v=82">
+  <link rel="stylesheet" href="../plugin.css?v=84">
+  <script defer src="https://cloud.umami.is/script.js?v=84" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../esperienza.css?v=84">
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/en/mondo.html">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/mondo.html">
@@ -105,6 +105,8 @@
   <meta name="apple-mobile-web-app-title" content="LorFab">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="../plugin.css?v=84">
+  <script defer src="https://cloud.umami.is/script.js?v=84" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
 <style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}
 .site-header{height:auto;min-height:64px;flex-wrap:wrap;row-gap:2px;padding-top:8px;padding-bottom:8px;box-sizing:border-box;max-width:100vw;overflow:visible}
 .site-header nav,.v7-nav,.header-right{display:flex;flex-wrap:wrap;gap:2px 4px;justify-content:flex-end;align-items:center;min-width:0;max-width:100%}
@@ -139,10 +141,10 @@
     <div class="header-center">
       <div class="status-indicator">
         <span class="pulse-dot"></span>
-        <span class="status-text" id="status-label">EXPLORE THE GLOBE</span>
+        <span class="status-text" id="status-label">MY PINS</span>
       </div>
     </div>
-    <nav class="header-right toolbar-nav" aria-label="Main navigation"><a href="index.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>HOME</a><div class="tb-group"><button type="button" class="nav-link tb-group-btn tb-active" aria-haspopup="true" aria-expanded="false" aria-controls="tb-explore"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>EXPLORE<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-explore" role="menu"><a href="mondo.html" role="menuitem" data-toolbar-link aria-current="page"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg>Globe</a><a href="index.html#destinations" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Destinations</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-interactive"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>INTERACTIVE<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-interactive" role="menu"><a href="experience.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c3-3 6-3 9 0s6 3 9 0"/><path d="M2 14c3-3 6-3 9 0s6 3 9 0"/><path d="M2 20c3-3 6-3 9 0s6 3 9 0"/></svg>Immerse</a><a href="games.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 4.9 6.2l-.7 2.6a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-1.9 2a2.5 2.5 0 0 1-4.3-1.2l-.7-2.6A5 5 0 0 1 7 8z"/><path d="M7.5 11v4M5.5 13h4"/><circle cx="16" cy="11.5" r=".7" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.7" r=".7" fill="currentColor" stroke="none"/></svg>Games</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-follow"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0V12a10 10 0 1 0-4 8"/></svg>FOLLOW ME<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-follow" role="menu"><a href="instagram.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="index.html#newsletter" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Newsletter</a></div></div><a href="bio.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-3.8 3.9-6 8-6s7.4 2.2 8 6"/></svg>BIO</a><button type="button" class="search-btn" aria-label="Search places and photographs" title="Search places and photographs"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Language"><a class="lang-item" href="../mondo.html" hreflang="it" aria-label="Italiano"><img class="lang-flag" src="../flags/it.png" alt="" width="18" height="12" aria-hidden="true">IT</a><span class="lang-item" aria-current="true" aria-label="English, current language"><img class="lang-flag" src="../flags/gb.png" alt="" width="18" height="12" aria-hidden="true">EN</span></span></nav>
+    <nav class="header-right toolbar-nav" aria-label="Main navigation"><a href="index.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>HOME</a><div class="tb-group"><button type="button" class="nav-link tb-group-btn tb-active" aria-haspopup="true" aria-expanded="false" aria-controls="tb-explore"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>EXPLORE<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-explore" role="menu"><a href="mondo.html" role="menuitem" data-toolbar-link aria-current="page"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>My pins</a><a href="index.html#destinations" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Destinations</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-interactive"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>INTERACTIVE<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-interactive" role="menu"><a href="experience.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c3-3 6-3 9 0s6 3 9 0"/><path d="M2 14c3-3 6-3 9 0s6 3 9 0"/><path d="M2 20c3-3 6-3 9 0s6 3 9 0"/></svg>Immerse</a><a href="games.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 4.9 6.2l-.7 2.6a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-1.9 2a2.5 2.5 0 0 1-4.3-1.2l-.7-2.6A5 5 0 0 1 7 8z"/><path d="M7.5 11v4M5.5 13h4"/><circle cx="16" cy="11.5" r=".7" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.7" r=".7" fill="currentColor" stroke="none"/></svg>Games</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-follow"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0V12a10 10 0 1 0-4 8"/></svg>FOLLOW ME<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-follow" role="menu"><a href="instagram.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="index.html#newsletter" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Newsletter</a></div></div><a href="bio.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-3.8 3.9-6 8-6s7.4 2.2 8 6"/></svg>BIO</a><button type="button" class="search-btn" aria-label="Search places and photographs" title="Search places and photographs"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Language"><a class="lang-item" href="../mondo.html" hreflang="it" aria-label="Italiano"><img class="lang-flag" src="../flags/it.png" alt="" width="18" height="12" aria-hidden="true">IT</a><span class="lang-item" aria-current="true" aria-label="English, current language"><img class="lang-flag" src="../flags/gb.png" alt="" width="18" height="12" aria-hidden="true">EN</span></span></nav>
   </header>
 
   <!-- 3D WebGL Globe Container -->
@@ -152,16 +154,16 @@
     
     <!-- Controls Hint Overlay (Fades out on interaction) -->
     <div class="globe-hint" id="globe-hint">
-      <span>SPIN THE GLOBE AND TAP A PLACE OR A COUNTRY, OR OPEN THE DESTINATIONS LIST</span>
+      <span>TAP A PIN TO OPEN A PLACE, OR OPEN THE DESTINATIONS LIST</span>
     </div>
-      <nav class="globe-views" id="globe-views" aria-label="Quick globe views">
+      <nav class="globe-views" id="globe-views" aria-label="Quick pin views">
         <button type="button" data-view="mondo" aria-pressed="false">WORLD</button>
         <button type="button" data-view="europa" aria-pressed="false">EUROPE</button>
         <button type="button" data-view="italia" aria-pressed="false">ITALY</button>
         <button type="button" data-view="asia" aria-pressed="false">ASIA</button>
         <button type="button" data-view="africa" aria-pressed="false">AFRICA</button>
       </nav>
-      <button type="button" class="globe-pause-btn" id="btn-globe-pause" aria-label="Pause globe rotation" aria-pressed="false">❚❚</button>
+      <button type="button" class="globe-pause-btn" id="btn-globe-pause" aria-label="Pause" aria-pressed="false">❚❚</button>
   </main>
 
 
@@ -236,18 +238,18 @@
     <h2 class="cluster-title" id="cluster-title">Italy</h2>
     <p class="cluster-subtitle" id="cluster-subtitle"></p>
     <ul class="cluster-list" id="cluster-list"></ul>
-    <button type="button" class="cluster-zoom-btn" id="cluster-zoom-btn">SEE THE PINS ON THE GLOBE</button>
+    <button type="button" class="cluster-zoom-btn" id="cluster-zoom-btn">SEE MY PINS</button>
   </aside>
 
   <!-- Fullscreen Dynamic Editorial Gallery -->
   <section class="gallery-view" id="gallery-view" aria-hidden="true">
     <div class="gallery-header">
-      <button class="gallery-back-btn" id="gallery-back-btn" aria-label="Back to the globe">
+      <button class="gallery-back-btn" id="gallery-back-btn" aria-label="Back to my pins">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <line x1="19" y1="12" x2="5" y2="12"></line>
           <polyline points="12 19 5 12 12 5"></polyline>
         </svg>
-        <span>BACK TO THE GLOBE</span>
+        <span>BACK TO MY PINS</span>
       </button>
       <div class="gallery-header-info">
         <h1 class="gallery-title" id="gallery-title">—</h1>
@@ -302,8 +304,9 @@
   <div class="toast-container" id="toast-container" aria-live="polite"></div>
 
   <!-- Main JavaScript Application -->
-  <script src="../script.js?v=82"></script>
-  <script src="../plugin.js?v=82" defer></script>
+  <script src="../script.js?v=84"></script>
+  <script src="../plugin.js?v=84" defer></script>
+  <script src="../plugin.js?v=84" defer></script>
 <script data-toolbar-v52>(function(){
 var groups=[].slice.call(document.querySelectorAll('.tb-group'));
 function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}

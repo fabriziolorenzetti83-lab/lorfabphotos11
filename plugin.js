@@ -1,4 +1,4 @@
-/* LORFAB-PLUGIN v82 */
+/* LORFAB-PLUGIN v84 */
 (function(){
   var overlay=null,input=null,results=null,index=null,lastFocus=null;
   var EN=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);
@@ -95,7 +95,16 @@
     }
   });
   var nl=document.querySelector('.newsletter iframe');
-  if(nl){var visto=false;
+  if(nl){
+    /* v84: matita accanto a Iscriviti/Subscribe (pulsante dentro iframe Brevo) */
+    var nlFrame=nl.closest('.newsletter-frame');
+    if(nlFrame&&!nlFrame.querySelector('.newsletter-pencil')){
+      var pen=document.createElement('span');pen.className='newsletter-pencil';pen.setAttribute('aria-hidden','true');
+      pen.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/><path d="m15 5 4 4"/></svg>';
+      if(document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname))pen.classList.add('is-en');
+      nlFrame.appendChild(pen);
+    }
+    var visto=false;
     ['pointerenter','focus'].forEach(function(ev){nl.addEventListener(ev,function(){
       if(!visto){visto=true;track('newsletter-interazione');}});});
   }
@@ -239,6 +248,7 @@
     home:'<path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/>',
     book:'<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>',
     download:'<path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/>',
+    pencil:'<path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/><path d="m15 5 4 4"/>',
     mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/>',
     camera:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/>',
     shield:'<path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/>',
@@ -292,11 +302,12 @@
     if(/instagram/.test(href)||/instagram|@lorfab/.test(t))return 'camera';
     if(/newsletter/.test(href)||t==='newsletter')return 'mail';
     if(/privacy/.test(href)||t==='privacy')return 'shield';
-    if(/mondo\.html|globe|mappamondo/.test(href)||/mappamondo|^globe$|pin sul globo|pins on the globe|torna al globo|back to the globe/.test(t))return 'globe';
+    if(/le mie puntine|my pins|vedi le puntine|see my pins|torna alle puntine|back to my pins/.test(t))return 'pin';if(/mondo\.html|globe|mappamondo/.test(href)||/mappamondo|^globe$|pin sul globo|pins on the globe|torna al globo|back to the globe/.test(t))return 'pin';
     if(/esperienza|experience/.test(href)||/immergiti|immerse|viaggio guidato|guided/.test(t))return 'waves';
     if(/giochi|games/.test(href)||/giochi|^games$|gioca|play again/.test(t))return 'game';
     if(/bio\.html/.test(href)||t==='bio')return 'user';
     if(/index\.html|^\.\/$|^\.\.\/$/.test(href)&&/home|parti|start/.test(t))return 'home';
+    if(/iscriviti|subscribe/.test(t))return 'pencil';
     if(/scarica|download/.test(t))return 'download';
     if(/condividi|share/.test(t))return 'share';
     if(/copia link|copy link|link copiato|link copied/.test(t))return 'copy';

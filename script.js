@@ -1,4 +1,4 @@
-/* LORFAB-SCRIPT v82 sughero */
+/* LORFAB-SCRIPT v84 Le mie puntine */
 /**
  * LORFAB PHOTOS - Photographic Archive & 3D WebGL Globe
  * Minimal, Pure Vanilla ES6+, Open Source, Zero Paid APIs
@@ -688,9 +688,9 @@
 
 
   // --- Mappa piatta (v77, decisione Fabrizio): niente globo 3D.
-  /* v82-cork-map:start */
+  /* v84-cork-map:start */
   // Lavagna di sughero con cornice nera e continenti neri
-  // (assets/mappa-sughero.svg?v=82 VETTORIALE nitida a ogni zoom,
+  // (assets/mappa-sughero.svg?v=84 VETTORIALE nitida a ogni zoom,
   // Natural Earth dominio pubblico, reticolo lat/lon ogni 15 gradi,
   // proiezione Web Mercator (Leaflet/Google) lat 80..-56:
   // stessa formula per basemap SVG e pin, verificata punto per punto.
@@ -758,7 +758,7 @@
     DOM.globeContainer.classList.add('flat-map');
     flatBoard = document.createElement('div');
     flatBoard.className = 'flat-board';
-    flatBoard.style.backgroundImage = `url("${BASE}assets/mappa-sughero.svg?v=82")`;
+    flatBoard.style.backgroundImage = `url("${BASE}assets/mappa-sughero.svg?v=84")`;
     DOM.globeContainer.appendChild(flatBoard);
     allMarkerData().forEach(d => flatBoard.appendChild(createFlatPin(d)));
     if (DOM.globeHint) {
@@ -768,7 +768,7 @@
         : 'TOCCA UNA PUNTINA, O UN PIN CON NUMERINO PER L\u2019ELENCO DEI LUOGHI';
     }
     if (DOM.btnGlobePause) DOM.btnGlobePause.hidden = true;
-    if (DOM.statusLabel) DOM.statusLabel.textContent = IS_EN ? 'EXPLORE THE MAP' : 'ESPLORA LA MAPPA';
+    if (DOM.statusLabel) DOM.statusLabel.textContent = IS_EN ? 'MY PINS' : 'LE MIE PUNTINE';
     setFlatView('mondo', true);
     window.addEventListener('resize', () => setFlatView(state.flatView || 'mondo', true));
   }
@@ -929,7 +929,7 @@
       placed.push(best.r);
     });
   }
-  /* v82-cork-map:end */
+  /* v84-cork-map:end */
 
   // --- 3D WebGL Globe Initialization (non usato da v77) (Globe.gl / Three.js) ---
   function initGlobe() {
@@ -1211,7 +1211,7 @@
     });
 
     if (DOM.statusLabel) {
-      DOM.statusLabel.textContent = IS_EN ? 'EXPLORE THE GLOBE' : 'ESPLORA IL MAPPAMONDO';
+      DOM.statusLabel.textContent = IS_EN ? 'MY PINS' : 'LE MIE PUNTINE';
     }
 
     // Resume auto-rotation after delay
@@ -1498,7 +1498,7 @@
         state.rotationPausedByUser = !state.rotationPausedByUser;
         DOM.btnGlobePause.setAttribute('aria-pressed', String(state.rotationPausedByUser));
         DOM.btnGlobePause.setAttribute('aria-label', state.rotationPausedByUser
-          ? (IS_EN ? 'Resume globe rotation' : 'Riprendi la rotazione del globo') : (IS_EN ? 'Pause globe rotation' : 'Metti in pausa la rotazione del globo'));
+          ? (IS_EN ? 'Resume' : 'Riprendi') : (IS_EN ? 'Pause' : 'Metti in pausa'));
         DOM.btnGlobePause.innerHTML = state.rotationPausedByUser ? '<svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>' : '<svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14"/><path d="M16 5v14"/></svg>';
         setAutoRotate(!state.rotationPausedByUser && !state.selectedTrip);
       });

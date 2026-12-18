@@ -1,4 +1,4 @@
-/* LORFAB-PLUGIN v82 */
+/* LORFAB-PLUGIN v84 */
 /* Plugin v40: ricerca, simili, condividi con icone, Instagram, bandierine lingua */
 .search-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;margin-left:6px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:transparent;color:inherit;cursor:pointer;vertical-align:middle}
 .search-btn:hover{border-color:rgba(255,255,255,.65)}
@@ -86,7 +86,7 @@ figcaption.exif{font-size:12px;color:rgba(255,255,255,.6);padding:7px 2px 2px;le
 @media (max-width:480px){.archivio-grid{grid-template-columns:1fr}}
 /* v49: newsletter Brevo nativa nera, compatta, senza filtro ne' barra */
 .newsletter{display:block;visibility:visible;opacity:1;box-sizing:border-box;max-width:640px;margin:36px auto 0;padding:24px 16px 8px;text-align:center;border-top:1px solid rgba(255,255,255,.14);scroll-margin-top:160px}
-.newsletter-title{display:block;visibility:visible;opacity:1;margin:0 0 18px;font-size:clamp(1.6rem,4vw,2.4rem);letter-spacing:.08em;color:#fff}.newsletter-frame{display:block;visibility:visible;opacity:1;min-height:460px;max-width:560px;margin:0 auto;background:#000;border:1px solid rgba(255,255,255,.16);border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.newsletter-title{display:block;visibility:visible;opacity:1;margin:0 0 18px;font-size:clamp(1.6rem,4vw,2.4rem);letter-spacing:.08em;color:#fff}.newsletter-frame{position:relative;display:block;visibility:visible;opacity:1;min-height:460px;max-width:560px;margin:0 auto;background:#000;border:1px solid rgba(255,255,255,.16);border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.45)}
 .newsletter-frame iframe{display:block;visibility:visible;opacity:1;width:100%;max-width:560px;height:460px;min-height:460px;border:0;background:#000;overflow:hidden}
 @media (max-width:640px){.newsletter{margin-top:28px;padding-left:12px;padding-right:12px;scroll-margin-top:195px}.newsletter-frame iframe{height:520px}}
 @media (max-width:380px){.newsletter-frame iframe{height:560px}}
@@ -152,10 +152,12 @@ a.has-ui-icon,button.has-ui-icon{display:inline-flex;align-items:center;gap:0}
 
 /* v76: anteprima diari sfogliabile + azioni card/banner */
 .guida-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.guida-btn{display:inline-flex;align-items:center;gap:2px;padding:9px 14px;border-radius:999px;border:1px solid rgba(232,201,138,.6);background:transparent;color:#e8c98a;font-weight:700;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;cursor:pointer;font-family:inherit}
+.guida-btn{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;border:1px solid rgba(232,201,138,.6);background:transparent;color:#e8c98a;font-weight:700;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;cursor:pointer;font-family:inherit}
 .guida-btn:hover{background:rgba(232,201,138,.14)}
 .guida-btn-download{background:#e8c98a;color:#111}
 .guida-btn-download:hover{background:#f3ddae}
+.guida-btn .ui-ico{margin:0;color:currentColor;flex:0 0 auto}
+.guida-btn-download .ui-ico{color:#111}
 .guida-banner .guida-actions{margin-top:0}
 .diario-viewer{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.82);display:flex;align-items:center;justify-content:center;padding:18px}
 .diario-viewer[hidden]{display:none}
@@ -220,7 +222,9 @@ body.globe-active .install-btn{bottom:92px;right:16px;z-index:90}
 .flat-pin .ui-ico,.flat-pin>svg{display:none!important}
 body.globe-active .globe-hint{color:#f3e5c8;text-shadow:0 2px 8px rgba(0,0,0,.8)}
 @media(max-width:760px){.flat-board{border-width:8px}.flat-pin{width:32px;height:34px}.pushpin{width:21px;height:30px}.pushpin-head{width:18px;height:18px}.flat-label{bottom:30px;font-size:8.5px;padding:2px 6px 2px 4px;gap:4px}.flat-flag{width:14px;height:10px}.flat-count{min-width:16px;height:16px;font-size:9px}.globe-views{flex-wrap:nowrap!important;border-radius:999px!important;max-width:calc(100vw - 16px)}.globe-views button{padding:8px 9px!important;font-size:9.5px!important;letter-spacing:.06em!important}.globe-views button .ui-ico{display:none}}
-/* v82: filo etichetta-puntina evidente, mappa Mercator nitida */
+
+/* v84: Le mie puntine, filo etichetta-puntina evidente, mappa Mercator nitida */
 .flat-leader{position:absolute;left:50%;bottom:7px;width:var(--leader-len,0px);height:3px;box-shadow:0 0 0 1px rgba(255,250,240,.65);border-radius:2px;background:linear-gradient(90deg,rgba(36,23,8,.85),rgba(36,23,8,.35));transform-origin:0 50%;transform:rotate(var(--leader-ang,0rad));pointer-events:none;z-index:2}
 .flat-label{z-index:4}
 .flat-pin.label-collided .flat-leader{opacity:0}
+#globe-container[data-clusters="clustered"] .flat-pin-clustered .flat-leader{opacity:0}
