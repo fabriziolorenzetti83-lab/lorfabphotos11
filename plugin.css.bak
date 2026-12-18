@@ -109,3 +109,30 @@ figcaption.exif{font-size:12px;color:rgba(255,255,255,.6);padding:7px 2px 2px;le
 .guida-banner-btn{background:#e8c98a;color:#111;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:14px 22px;border-radius:999px;text-decoration:none;white-space:nowrap}
 .guida-banner-btn:hover{background:#f3ddae}
 @media(max-width:640px){.guide-pdf-grid{grid-template-columns:1fr 1fr}.guida-banner{flex-direction:column;align-items:stretch;text-align:center}.guida-banner-btn{text-align:center}}
+
+/* v72: icone UI ovunque, bandiere cliccabili, globo leggibile */
+.ui-ico{width:16px;height:16px;flex:0 0 auto;vertical-align:-3px;margin-right:7px}
+.ui-ico-label{width:13px;height:13px;margin-right:5px;vertical-align:-2px}
+a.has-ui-icon,button.has-ui-icon{display:inline-flex;align-items:center;gap:0}
+.flag-links a.has-ui-icon{display:inline-flex;align-items:center}
+.flag-links .ui-ico{width:13px;height:13px;margin-right:4px;opacity:.75}
+.chapter-card .ui-ico,.exp-nav .ui-ico,.giochi-nav .ui-ico{width:18px;height:18px}
+.guida-card .ui-ico{width:20px;height:20px;color:#e8c98a;margin:0 0 2px}
+.guida-banner-btn .ui-ico{margin-right:8px}
+.site-footer nav a.has-ui-icon,.v7-footer nav a.has-ui-icon{display:inline-flex;align-items:center}
+.flag-frame.flag-link{display:block;cursor:pointer;border-radius:6px}
+.flag-frame.flag-link:focus-visible{outline:2px solid #d8b36a;outline-offset:4px}
+.flag-card:hover .flag-frame.flag-link{transform:translateY(-4px)}
+/* Pulsante rotte sempre dentro il viewport */
+body .route-toggle{right:max(16px,env(safe-area-inset-right));max-width:calc(100vw - 32px);white-space:normal;box-sizing:border-box;z-index:40}
+@media(max-width:760px){body .route-toggle{right:max(10px,env(safe-area-inset-right));top:195px;max-width:min(62vw,calc(100vw - 20px));padding:9px 12px;font-size:13px}}
+/* Marker globo: etichette leggibili, punti evidenti */
+.marker-label{background:rgba(10,13,18,.94)!important;border-color:rgba(255,255,255,.42)!important;font-size:11px!important;letter-spacing:.07em!important;padding:4px 8px!important}
+.globe-marker-cluster .marker-label{border-color:rgba(232,201,138,.75)!important;color:#f3ddae}
+.marker-count{background:#e8c98a;color:#111;border-radius:999px;min-width:17px;height:17px;display:inline-flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;padding:0 4px}
+.marker-core{width:8px!important;height:8px!important}
+.marker-beacon{width:18px!important;height:18px!important}
+@media(max-width:640px){.marker-label{font-size:9px!important;padding:3px 6px!important;letter-spacing:.03em!important}}
+
+.globe-hint{bottom:88px!important;max-width:min(92vw,720px);text-align:center}
+@media(max-width:760px){.globe-hint{display:none}}

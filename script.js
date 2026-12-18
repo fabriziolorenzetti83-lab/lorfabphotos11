@@ -66,6 +66,13 @@
     giordania: { dx: 34,  stem: 32 },
     uzbekistan:{ dx: 0,   stem: 40 },
     oman:      { dx: 30,  stem: 30 },
+    naxos:     { dx: 52,  stem: 62 },
+    paros:     { dx: -58, stem: 44 },
+    rodi:      { dx: 58,  stem: 30 },
+    maiorca:   { dx: -54, stem: 40 },
+    'cluster-it': { dx: -64, stem: 54 },
+    'cluster-es': { dx: -58, stem: 62 },
+    'cluster-gr': { dx: 56,  stem: 58 },
     nosybe:    { dx: 34,  stem: 32 },
     // Cluster Italia (Lombardia): cinque città a pochi pixel l'una
     // dall'altra sul globo. Etichette a ventaglio con stem inclinati
@@ -384,7 +391,7 @@
   function setMapsLink(el, trip, label) {
     if (!el) return;
     el.href = mapsUrl(trip);
-    if (trip) el.setAttribute('aria-label', `${label}: ${trip.titolo} su Google Maps`);
+    if (trip) el.setAttribute('aria-label', IS_EN ? `${label}: ${titoloDi(trip)} on Google Maps` : `${label}: ${trip.titolo} su Google Maps`);
   }
 
   // --- Toast Notification Helper ---
@@ -488,12 +495,14 @@
     }
   }
 
+  const FALLBACK_COORDS = {"atene": [37.9838, 23.7275, "gr"], "cracovia": [50.0647, 19.945, "pl"], "giordania": [31.9539, 35.9106, "jo"], "istanbul": [41.0082, 28.9784, "tr"], "praga": [50.0755, 14.4378, "cz"], "pristina": [42.6629, 21.1655, "xk"], "sarajevo-srebrenica": [43.8563, 18.4131, "ba"], "siviglia": [37.3891, -5.9845, "es"], "uzbekistan": [39.6542, 66.9597, "uz"], "yerevan": [40.1792, 44.4991, "am"], "lanzarote": [29.035, -13.633, "es"], "corfu": [39.6243, 19.9217, "gr"], "malaga": [36.7213, -4.4214, "es"], "londra": [51.5072, -0.1276, "gb"], "berlino": [52.52, 13.405, "de"], "oman": [17.0151, 54.0924, "om"], "granada": [37.1773, -3.5986, "es"], "nosybe": [-13.3117, 48.2592, "mg"], "brescia": [45.7796, 10.4259, "it"], "crespi": [45.5963, 9.5357, "it"], "pizzighettone": [45.1913, 9.802, "it"], "milano": [45.4642, 9.1896, "it"], "bozzola": [44.8566, 9.2316, "it"], "naxos": [37.1036, 25.376, "gr"], "rodi": [36.4341, 28.2176, "gr"], "paros": [37.0856, 25.1514, "gr"], "maiorca": [39.6953, 3.0176, "es"]};
+
   // --- Load Data (viaggi.json + manifest.json) ---
   async function loadData() {
     try {
       const [resViaggi, resManifest] = await Promise.all([
-        fetch(BASE + 'viaggi.json'),
-        fetch(BASE + 'manifest.json')
+        fetch(BASE + 'viaggi.json', { cache: 'no-cache' }),
+        fetch(BASE + 'manifest.json', { cache: 'no-cache' })
       ]);
 
       if (!resViaggi.ok) throw new Error(`viaggi.json non trovato (${resViaggi.status})`);
@@ -510,41 +519,37 @@
       console.warn('Avviso: impossibile caricare i dati via fetch (possibile visualizzazione da file:// locale):', err);
       if (window.location.protocol === 'file:') showToast(IS_EN ? 'Fallback mode active. For the best experience, run via a web server.' : 'Modalità fallback attiva. Per la migliore esperienza, esegui tramite server web.');
       
-      // Fallback minimale se fetch locale fallisce
-      state.viaggi = [
-        {
-          id: "uzbekistan",
-          titolo: "Uzbekistan",
-          sottotitolo: "Dalla Via della Seta al post-brutalismo sovietico",
-          lat: 41.2995,
-          lng: 69.2401,
-          storia: "Un percorso attraverso città, architetture e paesaggi dell'Asia Centrale.",
-          anno: 2025
-        },
-        {
-          id: "bosnia",
-          titolo: "Bosnia",
-          sottotitolo: "Tracce indelebili di un passato ancora presente",
-          lat: 43.8563,
-          lng: 18.4131,
-          storia: "Un percorso attraverso luoghi che conservano ancora le tracce della storia recente dei Balcani.",
-          anno: 2025
-        },
-        {
-          id: "armenia",
-          titolo: "Armenia",
-          sottotitolo: "Monasteri di pietra e memorie del Caucaso",
-          lat: 40.1792,
-          lng: 44.4991,
-          storia: "Tra altipiani vulcanici e antiche pietre intagliate all'ombra del Monte Ararat.",
-          anno: 2024
-        }
-      ];
-      state.manifest = {
-        uzbekistan: ["viaggi/uzbekistan/001.jpg", "viaggi/uzbekistan/002.jpg", "viaggi/uzbekistan/003.jpg"],
-        bosnia: ["viaggi/bosnia/001.jpg", "viaggi/bosnia/002.jpg"],
-        armenia: ["viaggi/armenia/001.jpg"]
-      };
+      // Fallback reale: dati dalle schede statiche in pagina
+      // (nome, paese, anno, conteggio, copertina). Mai dati finti.
+      state.viaggi = [];
+      state.manifest = {};
+      document.querySelectorAll('a[data-destination]').forEach(card => {
+        const id = card.getAttribute('data-destination');
+        if (!id || id === 'lodi') return;
+        const nameEl = card.querySelector('.destination-name');
+        const metaEl = card.querySelector('.destination-meta');
+        const meta = metaEl ? metaEl.textContent : '';
+        const yearMatch = meta.match(/(\d{4})/);
+        const countMatch = meta.match(/(\d[\d.]*)\s*(?:foto|photos|photographs)/i);
+        const thumb = card.querySelector('.destination-thumb img[data-src]');
+        const cover = card.getAttribute('data-cover')
+          || (thumb ? thumb.getAttribute('data-src') : '');
+        const en = EN_DEST_JS[id] || {};
+        state.viaggi.push({
+          id,
+          titolo: IS_EN ? (en.t || (nameEl ? nameEl.textContent.trim() : id))
+                        : (nameEl ? nameEl.textContent.trim() : id),
+          paese: IS_EN ? (en.c || '') : meta.split('·')[0].trim(),
+          anno: yearMatch ? parseInt(yearMatch[1], 10) : '',
+          lat: (FALLBACK_COORDS[id] || [])[0],
+          lng: (FALLBACK_COORDS[id] || [])[1],
+          codice_paese: (FALLBACK_COORDS[id] || [])[2] || '',
+          sottotitolo: en.s || '', storia: en.st || '',
+          photoCount: countMatch ? parseInt(countMatch[1].replace(/\./g, ''), 10) : 0,
+          coverPhoto: cover || ''
+        });
+        if (cover) state.manifest[id] = [cover];
+      });
       refreshPlaces();
     }
   }
@@ -700,7 +705,7 @@
       .ringLat(d => d.lat)
       .ringLng(d => d.lng)
       .ringAltitude(0.01)
-      .ringColor(() => () => 'rgba(255, 255, 255, 0.45)')
+      .ringColor(d => () => d.cluster ? 'rgba(255, 214, 140, 0.65)' : 'rgba(255, 255, 255, 0.55)')
       .ringMaxRadius(3.5)
       .ringPropagationSpeed(1.2)
       .ringRepeatPeriod(2400)
@@ -710,7 +715,7 @@
       .pointLng(d => d.lng)
       .pointAltitude(0.015)
       .pointColor(d => d.cluster ? 'rgba(255,214,140,0.95)' : 'rgba(255,255,255,0.92)')
-      .pointRadius(d => d.cluster ? 0.55 : 0.38)
+      .pointRadius(d => d.cluster ? 0.72 : 0.52)
       .onPointClick((d, event) => {
         if (event) event.stopPropagation?.();
         state.lastMarkerClickTime = Date.now();
@@ -808,7 +813,8 @@
 
     const labelText = tripData.cluster
       ? paeseDi(tripData).toUpperCase()
-      : (IS_EN ? titoloDi(tripData).toUpperCase() : (tripData.label || tripData.titolo.toUpperCase()));
+      : (tripData.casa ? (IS_EN ? 'LODI · HOME' : 'LODI · CASA')
+        : (IS_EN ? titoloDi(tripData).toUpperCase() : (tripData.label || tripData.titolo.toUpperCase())));
     const countHtml = tripData.cluster
       ? `<span class="marker-count" aria-hidden="true">${tripData.places.length}</span>` : '';
 
@@ -946,7 +952,7 @@
     });
 
     if (DOM.statusLabel) {
-      DOM.statusLabel.textContent = 'EXPLORE THE GLOBE';
+      DOM.statusLabel.textContent = IS_EN ? 'EXPLORE THE GLOBE' : 'ESPLORA IL MAPPAMONDO';
     }
 
     // Resume auto-rotation after delay
@@ -1005,7 +1011,7 @@
       }
 
       let peculiaritiesHtml = '';
-      if (Array.isArray(trip.peculiarita) && trip.peculiarita.length > 0) {
+      if (!IS_EN && Array.isArray(trip.peculiarita) && trip.peculiarita.length > 0) {
         const tags = trip.peculiarita.map(p => `<span class="peculiarity-tag">${p}</span>`).join('');
         peculiaritiesHtml = `
           <div class="gallery-peculiarities">
@@ -1108,9 +1114,11 @@
     const currentPhoto = photos[state.lightboxIndex];
     if (!currentPhoto) return;
 
-    DOM.lightboxImage.src = encodeURI(currentPhoto);
+    DOM.lightboxImage.src = encodeURI(asset(currentPhoto));
     if (state.selectedTrip) {
-      DOM.lightboxImage.alt = altFoto(state.selectedTrip, currentPhoto)
+      DOM.lightboxImage.alt = (IS_EN
+        ? `Photograph ${state.lightboxIndex + 1} of ${photos.length}: ${titoloDi(state.selectedTrip)}, ${paeseDi(state.selectedTrip)}, ${state.selectedTrip.anno || ''}`
+        : altFoto(state.selectedTrip, currentPhoto))
         || `Fotografia ${state.lightboxIndex + 1} di ${photos.length}: ${state.selectedTrip.titolo}, ${state.selectedTrip.paese || ''}, ${state.selectedTrip.anno || ''}`;
     }
     const formattedIndex = String(state.lightboxIndex + 1).padStart(2, '0');
@@ -1118,12 +1126,14 @@
     
     DOM.lightboxCounter.textContent = `${formattedIndex} / ${formattedTotal}`;
     
-    setMapsLink(DOM.lightboxMapsLink, state.selectedTrip, 'Luogo su Maps');
+    setMapsLink(DOM.lightboxMapsLink, state.selectedTrip, IS_EN ? 'Place on Maps' : 'Luogo su Maps');
     if (state.selectedTrip) {
-      DOM.lightboxCaption.textContent = altFoto(state.selectedTrip, currentPhoto)
+      DOM.lightboxCaption.textContent = (IS_EN
+        ? `${titoloDi(state.selectedTrip)} — ${formattedIndex}`
+        : altFoto(state.selectedTrip, currentPhoto))
         || `${state.selectedTrip.titolo} — ${formattedIndex}`;
     } else {
-      DOM.lightboxCaption.textContent = `Fotografia ${formattedIndex}`;
+      DOM.lightboxCaption.textContent = IS_EN ? `Photograph ${formattedIndex}` : `Fotografia ${formattedIndex}`;
     }
   }
 
@@ -1227,7 +1237,7 @@
         DOM.btnGlobePause.setAttribute('aria-pressed', String(state.rotationPausedByUser));
         DOM.btnGlobePause.setAttribute('aria-label', state.rotationPausedByUser
           ? (IS_EN ? 'Resume globe rotation' : 'Riprendi la rotazione del globo') : (IS_EN ? 'Pause globe rotation' : 'Metti in pausa la rotazione del globo'));
-        DOM.btnGlobePause.textContent = state.rotationPausedByUser ? '▶' : '❚❚';
+        DOM.btnGlobePause.innerHTML = state.rotationPausedByUser ? '<svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>' : '<svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14"/><path d="M16 5v14"/></svg>';
         setAutoRotate(!state.rotationPausedByUser && !state.selectedTrip);
       });
     }
