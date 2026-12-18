@@ -26,6 +26,19 @@
     openCluster: null
   };
 
+
+  // --- Lingua: en/mondo.html è il mappamondo inglese, pari all'italiano ---
+  const IS_EN = (document.documentElement.lang || '').toLowerCase().startsWith('en')
+    || /\/en\//.test(window.location.pathname);
+  const BASE = IS_EN ? '../' : '';
+  const EN_DEST_JS = {"atene": {"t": "Athens", "c": "Greece", "s": "From the classical Acropolis to the rationalist geometries of Attica", "st": "Athens is a city of layers, where the white Pentelic marble of the Acropolis rises above the dense streets of Plaka and Monastiraki. In the hard Aegean light, ancient columns, low houses and modern blocks share the same frame. From Lycabettus Hill, the city opens out in roofs, shadows and stone."}, "cracovia": {"t": "Krakow", "c": "Poland", "s": "Medieval stone, quiet geometries and the memory of Kazimierz", "st": "Krakow holds its history in brick, stone and enclosed courtyards, from the Gothic towers of St Mary's Basilica to the walls of Wawel. In Kazimierz, worn facades and long shadows slow the pace of looking. It is a city to photograph quietly, letting memory surface in the details."}, "giordania": {"t": "Jordan", "c": "Jordan", "s": "From Amman to Petra, from Wadi Rum to the Dead Sea", "st": "Jordan unfolds in four landscapes: the pale stone hills of Amman, the rose-red facades of Petra reached through the narrow Siq, and the vast silence of Wadi Rum. The journey ends on the salt-white shore of the Dead Sea, where turquoise water meets arid hills. Rock, light and distance shape every frame."}, "istanbul": {"t": "Istanbul", "c": "Turkey", "s": "On the Bosphorus: Byzantine domes, minarets and horizons between two continents", "st": "Istanbul is a city written in domes and minarets, reflected in the Bosphorus and the Golden Horn. From Hagia Sophia and the Süleymaniye Mosque to the steep streets of Balat, Byzantine and Ottoman layers meet the life of a modern metropolis. At dusk, ferries and silhouettes turn the skyline into pure graphic form."}, "praga": {"t": "Prague", "c": "Czech Republic", "s": "Gothic towers, stone bridges and the Baroque perspectives of Bohemia", "st": "Prague rises in towers above the Vltava, from the statues of Charles Bridge to the spires of St Vitus Cathedral. In Malá Strana and the Old Town, Baroque facades, rooftops and river reflections build a dense, theatrical geometry. Morning mist and low light reveal the city at its most magnetic."}, "pristina": {"t": "Pristina", "c": "Kosovo", "s": "Brutalist geometries, post-war memory and the energy of the Balkans", "st": "Pristina, Europe's youngest capital, is angular, concrete and unmistakably alive. The National Library of Kosovo, wrapped in its metal lattice and white domes, stands beside Yugoslav-era blocks and the Newborn monument. Photographing it means working with repetition, texture and urban voids still in transformation."}, "sarajevo-srebrenica": {"t": "Sarajevo and Srebrenica", "c": "Bosnia and Herzegovina", "s": "Enduring traces, the silence of memory and Balkan contrasts", "st": "In Sarajevo, Ottoman minarets, Austro-Hungarian facades and the scars of the siege stand within a few streets of each other. The Tunnel of Hope and the Potočari Memorial in Srebrenica ask for a slower, more restrained gaze. Here photography becomes testimony: distance, clean light and silence."}, "siviglia": {"t": "Seville", "c": "Spain", "s": "Mudéjar architecture, azulejos and the avant-garde of Metropol Parasol", "st": "Seville is a study in geometry and colour, from the Mudéjar courtyards of the Real Alcázar to the tiled semicircle of Plaza de España. The Giralda and the Cathedral give the city its vertical line, while the wooden grid of Metropol Parasol redraws the sky above the old town. Andalusian light does the rest, cutting sharp shadows across white, ochre and blue."}, "uzbekistan": {"t": "Uzbekistan", "c": "Uzbekistan", "s": "From the Silk Road to Soviet modernism", "st": "Uzbekistan moves from the turquoise tilework of Samarkand and Bukhara to the monumental modernism of Tashkent, by way of the walled old town of Khiva. Minarets, madrasas and metro stations decorated like palaces tell very different centuries in the same clear Central Asian light. I look for the detail where geometry becomes story."}, "yerevan": {"t": "Yerevan", "c": "Armenia", "s": "The pink tuff city, the monumental Cascade and the memory of the Caucasus", "st": "Yerevan is built of pink and ochre volcanic tuff, in a circular plan where Soviet monumentality meets neoclassical stone. The Cascade climbs the hill in terraces, fountains and sculpture, opening towards the snow-capped profile of Mount Ararat. In low mountain light, the porous stone changes colour and begins to tell its story."}, "lanzarote": {"t": "Lanzarote", "c": "Spain", "s": "Volcanic geometries, dark earth and Manrique's organic visions", "st": "Lanzarote is an open-air laboratory of black basalt, white walls and Atlantic blue. In Timanfaya, lava flows and craters become essential forms; at La Geria, stone semicircles protecting the vines repeat like a drawn pattern. César Manrique's works frame the landscape rather than covering it."}, "corfu": {"t": "Corfu", "c": "Greece", "s": "Venetian heritage, Ionian cliffs and the golden light of the Ionian Islands", "st": "Corfu is a fortified Venetian town facing the Ionian Sea, its ochre facades and narrow kantounia held between two fortresses. Beyond the old town, the limestone cliffs of Paleokastritsa and Sidari meet turquoise water in clean, coastal lines. Late afternoon light warms the terracotta and deepens the shadows in the alleys."}, "malaga": {"t": "Malaga", "c": "Spain", "s": "Between Moorish monumentality and the energy of the Costa del Sol", "st": "Malaga holds two heights at once: the defensive walls of the Alcazaba and Gibralfaro above the Mediterranean, and the everyday life of Calle Larios, the Roman Theatre and the unfinished cathedral. Moorish arches frame the port, while the coloured cube of Centre Pompidou breaks the line of the Muelle Uno waterfront. Early and late light model the warm stone best."}, "londra": {"t": "London", "c": "United Kingdom", "s": "From Victorian brick to glass vertigo on the banks of the Thames", "st": "London is a confrontation of weights: the neo-Gothic stone of Westminster, the dome of St Paul's and the glass towers of the City, all held together by the Thames. At the Barbican and King's Cross, brutalist and industrial geometries offer another register. Low Atlantic clouds and wet reflections often give the city more character than perfect sun."}, "berlino": {"t": "Berlin", "c": "Germany", "s": "From Prussian rigour to the brutalism of contemporary reconstruction", "st": "Berlin photographs itself through voids and layers: Museum Island and the Brandenburg Gate, Alexanderplatz and Karl-Marx-Allee, the East Side Gallery and the Memorial to the Murdered Jews of Europe. Long lines, exposed concrete and glass surfaces open suddenly along the Spree. Northern light, diffuse or raking, rewards those who wait."}, "oman": {"t": "Oman", "c": "Oman", "s": "Salalah, between hotel, desert and ocean", "st": "Of Oman I saw Salalah and its surroundings, not the capital: this small gallery stays deliberately honest. Hotel arches and corridors alternate with dusty tracks, dunes, a tent in the desert and a dromedary on a stony plain. Clear light at the edges of the day sculpts the sand and leaves the horizons almost empty."}, "granada": {"t": "Granada", "c": "Spain", "s": "From the Nasrid lacework of the Alhambra to the white alleys of the Albaicín", "st": "In Granada, geometry is not ornament but the way the city lets itself be read. In the Nasrid palaces of the Alhambra, stucco, arches and pools double forms in water under sharp Andalusian light. From the Albaicín and the Mirador de San Nicolás, the Alhambra faces you again, with the Sierra Nevada behind it."}, "nosybe": {"t": "Nosy Be", "c": "Madagascar", "s": "From ylang-ylang fields to volcanic profiles over the Indian Ocean", "st": "Nosy Be is photographed through horizons and colour: the dense green of Lokobe forest, red earth inland and turquoise lagoons. From Mont Passot, crater lakes and the neighbouring islands of Nosy Komba and Nosy Tanikely reduce the composition to lines of coast, sea and sky. At Nosy Iranja, the tide itself redraws the sandbank through the day."}, "brescia": {"t": "Brescia", "c": "Italy", "s": "Three thousand years set in stone", "st": "Brescia, ancient Brixia, keeps more than three thousand years of history in its historic centre. Along Via Musei, the Roman Capitolium and Forum stand a few steps from the Lombard complex of San Salvatore-Santa Giulia. Squares, porticoes and stone details tell the story better than any single wide view."}, "crespi": {"t": "Crespi d'Adda and Trezzo sull'Adda", "c": "Italy", "s": "The workers' village drawn as a geometry", "st": "Crespi d'Adda, the UNESCO workers' village founded from 1877 beside the Crespi cotton mill between the Adda and Brembo rivers, is drawn as a geometry. Aligned workers' houses, tree-lined parallel streets, church and school form a complete town built around the factory. Across the water at Trezzo sull'Adda, the river softens that order with reflections and silence."}, "pizzighettone": {"t": "Pizzighettone", "c": "Italy", "s": "Walls and bastions on the banks of the Adda", "st": "Pizzighettone is a fortified town grown on both banks of the Adda, long contested between Milan and Cremona. Its ring of walls, bastions and casemates draw severe defensive lines now crossed by silence, with the Torre del Guado and the bridge holding the two shores together. Low plain light lengthens the shadows and turns the river into a mirror."}, "milano": {"t": "Milan", "c": "Italy", "s": "Stone, glass and vertical perspectives", "st": "Milan is photographed through contrasts: the stone spires of the Duomo against the glass of Porta Nuova and the Bosco Verticale, hidden courtyards in Brera against the verticals of CityLife. The Galleria Vittorio Emanuele II and the reflections of the Navigli add their own lines. It is a city changing skin without erasing its layers."}, "bozzola": {"t": "Bozzola", "c": "Italy", "s": "A hamlet in the Oltrepò, between hills and silence", "st": "Bozzola is a hamlet of Valverde, in the municipality of Colli Verdi in the Oltrepò Pavese, between the Tidone and Nizza valleys. There is no monument to frame here, only a handful of houses, climbing roads and a landscape that widens at every bend. Walls, roofs and changing light ask to be looked at slowly, up close."}, "lodi": {"t": "Lodi", "c": "Italy", "s": "The town where I live, photographed when everyone is asleep", "st": "I travel the world, but this is where I come back to. Lodi is not a destination: it is home, the town I cross every day and photograph mostly at night, among light, geometries and empty streets."}};
+  const EN_COUNTRY = {Italia:'Italy',Grecia:'Greece',Polonia:'Poland',Giordania:'Jordan',Turchia:'Turkey','Repubblica Ceca':'Czech Republic',Kosovo:'Kosovo','Bosnia ed Erzegovina':'Bosnia and Herzegovina',Spagna:'Spain',Uzbekistan:'Uzbekistan',Armenia:'Armenia','Regno Unito':'United Kingdom',Germania:'Germany',Oman:'Oman',Madagascar:'Madagascar'};
+  const titoloDi = t => (IS_EN && EN_DEST_JS[t.id]) ? EN_DEST_JS[t.id].t : t.titolo;
+  const paeseDi = t => IS_EN ? ((EN_DEST_JS[t.id] && EN_DEST_JS[t.id].c) || EN_COUNTRY[t.paese] || t.paese || '') : (t.paese || '');
+  const sottotitoloDi = t => (IS_EN && EN_DEST_JS[t.id]) ? EN_DEST_JS[t.id].s : (t.sottotitolo || '');
+  const storiaDi = t => (IS_EN && EN_DEST_JS[t.id]) ? EN_DEST_JS[t.id].st : (t.storia || (Array.isArray(t.articolo) ? t.articolo[0] : t.articolo) || '');
+  const asset = path => (!path || /^(https?:|data:|\/)/.test(path)) ? path : BASE + path;
+
   // --- Layout etichette: offset orizzontale (dx, px) e altezza stem per
   // destinazione, per separare i cluster che si sovrappongono (Spagna,
   // Europa centrale, Balcani). Le nuove destinazioni senza voce qui
@@ -81,7 +94,7 @@
   const LODI_CASA = {
     id: 'lodi',
     titolo: 'Lodi',
-    label: 'LODI · CASA',
+    label: IS_EN ? 'LODI · HOME' : 'LODI · CASA',
     paese: 'Italia',
     codice_paese: 'it',
     casa: true,
@@ -89,7 +102,7 @@
     icona: 'assets/bandiera-lodi.svg',
     lat: 45.3099,
     lng: 9.5009,
-    anno: 'CASA',
+    anno: IS_EN ? 'HOME' : 'CASA',
     sottotitolo: 'La città in cui vivo, fotografata quando tutti dormono',
     storia: 'Viaggio in tutto il mondo, ma è qui che torno. Lodi non è una destinazione: è casa, la città che attraverso ogni giorno e che fotografo soprattutto di notte, tra luce, geometrie e strade vuote.'
   };
@@ -236,21 +249,21 @@
     if (!DOM.clusterPanel) return;
     const code = (cluster.codice_paese || '').toLowerCase();
     DOM.clusterTitle.innerHTML =
-      (code ? `<img src="flags-forma/${code}.png" class="cluster-flag-forma" alt="Bandiera ${cluster.paese} nella forma del paese" />` : '')
-      + cluster.paese;
+      (code ? `<img src="${BASE}flags-forma/${code}.png" class="cluster-flag-forma" alt="${IS_EN ? 'Flag of ' + paeseDi(cluster) + ' in the shape of the country' : 'Bandiera ' + cluster.paese + ' nella forma del paese'}" />` : '')
+      + paeseDi(cluster);
     const totalPhotos = cluster.places.reduce((sum, p) => sum + (p.photoCount || 0), 0);
     DOM.clusterSubtitle.textContent =
-      `${cluster.places.length} luoghi · ${totalPhotos} fotografie — tocca una città`;
+      IS_EN ? `${cluster.places.length} places · ${totalPhotos} photographs — tap a town` : `${cluster.places.length} luoghi · ${totalPhotos} fotografie — tocca una città`;
     DOM.clusterList.innerHTML = cluster.places.map(place => {
       const meta = place.casa
-        ? `Casa · ${place.photoCount} foto`
-        : `${place.anno || ''} · ${place.photoCount} foto`;
+        ? `${IS_EN ? 'Home' : 'Casa'} · ${place.photoCount} ${IS_EN ? 'photos' : 'foto'}`
+        : `${place.anno || ''} · ${place.photoCount} ${IS_EN ? 'photos' : 'foto'}`;
       const badge = place.casa
-        ? '<img class="cluster-place-bandiera" src="assets/bandiera-lodi.svg" alt="Bandiera di Lodi" width="24" height="16" loading="lazy" decoding="async" />'
-        : (code ? `<img class="cluster-place-flag" src="flags/${code}.png" alt="" loading="lazy" decoding="async" />` : '');
-      return `<li><button type="button" class="cluster-place" data-place="${place.id}" aria-label="Apri la scheda di ${place.titolo}">`
-        + `<span class="cluster-place-thumb">${place.coverPhoto ? `<img src="${encodeURI(place.coverPhoto)}" alt="${escAlt(place.alt_copertina || altFoto(place, place.coverPhoto))}" loading="lazy" decoding="async" />` : ''}${badge}</span>`
-        + `<span class="cluster-place-info"><span class="cluster-place-name">${place.casa ? 'Lodi · casa' : place.titolo}</span>`
+        ? `<img class="cluster-place-bandiera" src="${BASE}assets/bandiera-lodi.svg" alt="${IS_EN ? 'Flag of Lodi' : 'Bandiera di Lodi'}" width="24" height="16" loading="lazy" decoding="async" />`
+        : (code ? `<img class="cluster-place-flag" src="${BASE}flags/${code}.png" alt="" loading="lazy" decoding="async" />` : '');
+      return `<li><button type="button" class="cluster-place" data-place="${place.id}" aria-label="${IS_EN ? 'Open the card for ' + titoloDi(place) : 'Apri la scheda di ' + place.titolo}">`
+        + `<span class="cluster-place-thumb">${place.coverPhoto ? `<img src="${encodeURI(asset(place.coverPhoto))}" alt="${escAlt(place.alt_copertina || altFoto(place, place.coverPhoto))}" loading="lazy" decoding="async" />` : ''}${badge}</span>`
+        + `<span class="cluster-place-info"><span class="cluster-place-name">${place.casa ? (IS_EN ? 'Lodi · home' : 'Lodi · casa') : titoloDi(place)}</span>`
         + `<span class="cluster-place-meta">${meta}</span></span>`
         + '<span class="cluster-place-chevron" aria-hidden="true">›</span></button></li>';
     }).join('');
@@ -264,7 +277,7 @@
     DOM.clusterPanel.classList.add('active');
     DOM.clusterPanel.setAttribute('aria-hidden', 'false');
     if (DOM.statusLabel) {
-      DOM.statusLabel.textContent = `${cluster.paese.toUpperCase()}: ${cluster.places.length} LUOGHI`;
+      DOM.statusLabel.textContent = `${paeseDi(cluster).toUpperCase()}: ${cluster.places.length} ${IS_EN ? 'PLACES' : 'LUOGHI'}`;
     }
   }
 
@@ -403,6 +416,11 @@
   }
 
   function tripMeta(trip) {
+    if (IS_EN) {
+      const photos = state.manifest[trip.id] || [];
+      return { title: `${titoloDi(trip)}, ${paeseDi(trip)} in photographs | LORFAB`,
+               description: `${photos.length} photographs of ${titoloDi(trip)}, ${paeseDi(trip)}: ${sottotitoloDi(trip)} — photographic archive by Fabrizio Lorenzetti.` };
+    }
     if (trip.casa) {
       return {
         title: 'Lodi — la città in cui vivo | LORFAB',
@@ -460,12 +478,14 @@
     try {
       await loadData();
       initGlobe();
+      applyRoutes();
+      window.__lorfab = { globe: () => state.globeInstance, routesVisible: () => state.routesVisible, arcs: () => (state.globeInstance ? state.globeInstance.arcsData().length : -1) };
       setupEventListeners();
       updateGlobalStats();
       openFromHash();
     } catch (error) {
       console.error('Inizializzazione fallita:', error);
-      showToast('Errore nel caricamento dell\'archivio fotografico.');
+      showToast(IS_EN ? 'Error loading the photographic archive.' : 'Errore nel caricamento dell\'archivio fotografico.');
     }
   }
 
@@ -473,8 +493,8 @@
   async function loadData() {
     try {
       const [resViaggi, resManifest] = await Promise.all([
-        fetch('./viaggi.json'),
-        fetch('./manifest.json')
+        fetch(BASE + 'viaggi.json'),
+        fetch(BASE + 'manifest.json')
       ]);
 
       if (!resViaggi.ok) throw new Error(`viaggi.json non trovato (${resViaggi.status})`);
@@ -483,13 +503,13 @@
       state.viaggi = await resViaggi.json();
       state.manifest = await resManifest.json();
       try {
-        const resDesc = await fetch('./descrizioni-foto.json');
+        const resDesc = await fetch(BASE + 'descrizioni-foto.json');
         if (resDesc.ok) state.descrizioni = await resDesc.json();
       } catch (e) { /* descrizioni opzionali */ }
       refreshPlaces();
     } catch (err) {
       console.warn('Avviso: impossibile caricare i dati via fetch (possibile visualizzazione da file:// locale):', err);
-      showToast('Modalità fallback attiva. Per la migliore esperienza, esegui tramite server web.');
+      showToast(IS_EN ? 'Fallback mode active. For the best experience, run via a web server.' : 'Modalità fallback attiva. Per la migliore esperienza, esegui tramite server web.');
       
       // Fallback minimale se fetch locale fallisce
       state.viaggi = [
@@ -541,13 +561,20 @@
     }
 
     if (DOM.archiveStat) {
-      DOM.archiveStat.textContent = `${tripCount} DESTINAZIONI · ${photoCount.toLocaleString('it-IT')} FOTO`;
+      DOM.archiveStat.textContent = IS_EN ? `${tripCount} DESTINATIONS · ${photoCount.toLocaleString('en-GB')} PHOTOS` : `${tripCount} DESTINAZIONI · ${photoCount.toLocaleString('it-IT')} FOTO`;
     }
   }
 
   function chronologicalRouteArcs(markerData) {
     const sorted = markerData.slice().sort((a,b)=>(a.anno||0)-(b.anno||0));
     return sorted.slice(1).map((d,i)=>({startLat:sorted[i].lat,startLng:sorted[i].lng,endLat:d.lat,endLng:d.lng,label:`${sorted[i].anno||''} ${sorted[i].titolo||sorted[i].id} → ${d.anno||''} ${d.titolo||d.id}`}));
+  }
+  function applyRoutes() {
+    if (!state.globeInstance || typeof state.globeInstance.arcsData !== 'function') return;
+    const arcs = state.routesVisible
+      ? chronologicalRouteArcs(state.places.filter(t => typeof t.lat === 'number' && typeof t.lng === 'number'))
+      : [];
+    state.globeInstance.arcsData(arcs);
   }
   function buildRouteArcs(markerData) {
     const byId = {};
@@ -662,11 +689,11 @@
       .arcStartLng(d => d.startLng)
       .arcEndLat(d => d.endLat)
       .arcEndLng(d => d.endLng)
-      .arcColor(() => ['rgba(255,255,255,0.02)', 'rgba(255,255,255,0.22)', 'rgba(255,255,255,0.02)'])
+      .arcColor(() => ['rgba(255,214,140,0.15)', 'rgba(255,214,140,0.85)', 'rgba(255,214,140,0.15)'])
       .arcAltitudeAutoScale(0.28)
-      .arcStroke(0.35)
-      .arcDashLength(0.45)
-      .arcDashGap(1.4)
+      .arcStroke(0.7)
+      .arcDashLength(0.75)
+      .arcDashGap(0.3)
       .arcDashInitialGap(() => Math.random() * 2)
       .arcDashAnimateTime(window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 7000)
       // Rings for glowing pulsing beacon with click handler
@@ -769,20 +796,20 @@
     marker.setAttribute('role', 'button');
     marker.setAttribute('tabindex', '0');
     marker.setAttribute('aria-label', tripData.cluster
-      ? `Apri l'elenco dei ${tripData.places.length} luoghi in ${tripData.paese}`
+      ? (IS_EN ? `Open the list of ${tripData.places.length} places in ${paeseDi(tripData)}` : `Apri l'elenco dei ${tripData.places.length} luoghi in ${tripData.paese}`)
       : (tripData.casa
-        ? 'Seleziona Lodi, la città in cui vive Fabrizio (casa)'
-        : `Seleziona viaggio in ${tripData.titolo} (${tripData.paese || ''})`));
+        ? (IS_EN ? 'Select Lodi, the town where Fabrizio lives (home)' : 'Seleziona Lodi, la città in cui vive Fabrizio (casa)')
+        : (IS_EN ? `Select the journey to ${titoloDi(tripData)} (${paeseDi(tripData)})` : `Seleziona viaggio in ${tripData.titolo} (${tripData.paese || ''})`)));
 
     const flagHtml = tripData.casa
-      ? `<img src="assets/bandiera-lodi.svg" class="marker-bandiera" alt="Bandiera di Lodi" width="22" height="15" loading="lazy" decoding="async" />`
+      ? `<img src="${BASE}assets/bandiera-lodi.svg" class="marker-bandiera" alt="${IS_EN ? 'Flag of Lodi' : 'Bandiera di Lodi'}" width="22" height="15" loading="lazy" decoding="async" />`
       : (tripData.codice_paese
-        ? `<img src="flags/${tripData.codice_paese.toLowerCase()}.png" class="marker-flag" alt="Bandiera ${tripData.paese || ''}" loading="lazy" />`
+        ? `<img src="${BASE}flags/${tripData.codice_paese.toLowerCase()}.png" class="marker-flag" alt="${IS_EN ? 'Flag of ' + paeseDi(tripData) : 'Bandiera ' + (tripData.paese || '')}" loading="lazy" />`
         : '');
 
     const labelText = tripData.cluster
-      ? tripData.paese.toUpperCase()
-      : (tripData.label || tripData.titolo.toUpperCase());
+      ? paeseDi(tripData).toUpperCase()
+      : (IS_EN ? titoloDi(tripData).toUpperCase() : (tripData.label || tripData.titolo.toUpperCase()));
     const countHtml = tripData.cluster
       ? `<span class="marker-count" aria-hidden="true">${tripData.places.length}</span>` : '';
 
@@ -866,34 +893,34 @@
     // Read photo data from manifest (Lodi: fallback dalla scheda statica)
     const photos = state.manifest[trip.id] || [];
     const photoCount = photos.length || trip.photoCount || 0;
-    const photoCountText = `${photoCount} FOTOGRAFIE`;
+    const photoCountText = `${photoCount} ${IS_EN ? 'PHOTOGRAPHS' : 'FOTOGRAFIE'}`;
     const coverPhoto = photos[0] || trip.coverPhoto || '';
 
     // Summary story for the preview card
-    const summaryStory = trip.storia || (Array.isArray(trip.articolo) ? trip.articolo[0] : trip.articolo) || '';
+    const summaryStory = storiaDi(trip);
 
     // Country Flag (per Lodi, casa, la bandiera di Lodi)
     const flagHtml = trip.casa
-      ? `<img src="assets/bandiera-lodi.svg" class="card-bandiera" alt="Bandiera di Lodi" width="30" height="20" decoding="async" /><img src="flags-forma/it.png" class="card-flag" alt="Bandiera Italia" />`
+      ? `<img src="${BASE}assets/bandiera-lodi.svg" class="card-bandiera" alt="${IS_EN ? 'Flag of Lodi' : 'Bandiera di Lodi'}" width="30" height="20" decoding="async" /><img src="${BASE}flags-forma/it.png" class="card-flag" alt="${IS_EN ? 'Flag of Italy' : 'Bandiera Italia'}" />`
       : (trip.codice_paese
-        ? `<img src="flags/${trip.codice_paese.toLowerCase()}.png" class="card-flag" alt="${trip.paese || ''}" />`
+        ? `<img src="${BASE}flags/${trip.codice_paese.toLowerCase()}.png" class="card-flag" alt="${paeseDi(trip)}" />`
         : '');
 
     // Populate Info Card
-    DOM.cardTitle.innerHTML = `${flagHtml}${trip.titolo}`;
-    DOM.cardSubtitle.textContent = trip.sottotitolo || '';
-    DOM.cardYear.textContent = trip.anno ? trip.anno : 'ARCHIVIO';
+    DOM.cardTitle.innerHTML = `${flagHtml}${titoloDi(trip)}`;
+    DOM.cardSubtitle.textContent = sottotitoloDi(trip);
+    DOM.cardYear.textContent = trip.casa ? (IS_EN ? 'HOME' : 'CASA') : (trip.anno ? trip.anno : (IS_EN ? 'ARCHIVE' : 'ARCHIVIO'));
     DOM.cardCount.textContent = photoCountText;
     DOM.cardStory.textContent = summaryStory;
     if (DOM.btnOpenGallery) {
       const label = DOM.btnOpenGallery.querySelector('span');
-      if (label) label.textContent = trip.casa ? 'APRI LA SEZIONE LODI' : 'VEDI FOTOGRAFIE';
+      if (label) label.textContent = trip.casa ? (IS_EN ? 'OPEN THE LODI SECTION' : 'APRI LA SEZIONE LODI') : (IS_EN ? 'SEE PHOTOGRAPHS' : 'VEDI FOTOGRAFIE');
     }
-    setMapsLink(DOM.cardMapsLink, trip, 'Apri su Google Maps');
+    setMapsLink(DOM.cardMapsLink, trip, IS_EN ? 'Open in Google Maps' : 'Apri su Google Maps');
 
     if (coverPhoto) {
-      DOM.cardPreviewImg.src = encodeURI(coverPhoto);
-      DOM.cardPreviewImg.alt = trip.alt_copertina || `Fotografia di ${trip.titolo}, ${trip.paese || ''} — ${trip.sottotitolo || ''}`;
+      DOM.cardPreviewImg.src = encodeURI(asset(coverPhoto));
+      DOM.cardPreviewImg.alt = IS_EN ? `Photograph of ${titoloDi(trip)}, ${paeseDi(trip)} — ${sottotitoloDi(trip)}` : (trip.alt_copertina || `Fotografia di ${trip.titolo}, ${trip.paese || ''} — ${trip.sottotitolo || ''}`);
       DOM.cardPreviewContainer.style.display = 'block';
     } else {
       DOM.cardPreviewContainer.style.display = 'none';
@@ -904,7 +931,7 @@
     DOM.tripCard.setAttribute('aria-hidden', 'false');
     
     if (DOM.statusLabel) {
-      DOM.statusLabel.textContent = `LUOGO SELEZIONATO: ${trip.titolo.toUpperCase()}`;
+      DOM.statusLabel.textContent = `${IS_EN ? 'SELECTED PLACE' : 'LUOGO SELEZIONATO'}: ${titoloDi(trip).toUpperCase()}`;
     }
   }
 
@@ -957,19 +984,20 @@
     state.activeGalleryPhotos = photos;
 
     const flagHtml = trip.codice_paese 
-      ? `<img src="flags/${trip.codice_paese.toLowerCase()}.png" class="gallery-flag" alt="${trip.paese || ''}" />` 
+      ? `<img src="${BASE}flags/${trip.codice_paese.toLowerCase()}.png" class="gallery-flag" alt="${paeseDi(trip)}" />` 
       : '';
 
-    DOM.galleryTitle.innerHTML = `${flagHtml}${trip.titolo}`;
-    DOM.gallerySubtitle.textContent = trip.sottotitolo || '';
-    DOM.galleryCountBadge.textContent = `${photos.length} FOTOGRAFIE`;
-    setMapsLink(DOM.galleryMapsLink, trip, 'Apri su Google Maps');
+    DOM.galleryTitle.innerHTML = `${flagHtml}${titoloDi(trip)}`;
+    DOM.gallerySubtitle.textContent = sottotitoloDi(trip);
+    DOM.galleryCountBadge.textContent = `${photos.length} ${IS_EN ? 'PHOTOGRAPHS' : 'FOTOGRAFIE'}`;
+    setMapsLink(DOM.galleryMapsLink, trip, IS_EN ? 'Open in Google Maps' : 'Apri su Google Maps');
 
     // Render Article & Peculiarities
     const narrativeContainer = document.getElementById('gallery-intro-narrative');
     if (narrativeContainer) {
       let articleParagraphs = [];
-      if (Array.isArray(trip.articolo)) {
+      if (IS_EN) { articleParagraphs = [storiaDi(trip)]; }
+      else if (Array.isArray(trip.articolo)) {
         articleParagraphs = trip.articolo;
       } else if (typeof trip.articolo === 'string' && trip.articolo.trim()) {
         articleParagraphs = trip.articolo.split('\n\n');
@@ -982,7 +1010,7 @@
         const tags = trip.peculiarita.map(p => `<span class="peculiarity-tag">${p}</span>`).join('');
         peculiaritiesHtml = `
           <div class="gallery-peculiarities">
-            <span class="gallery-peculiarities-title">PECULIARITÀ:</span>
+            <span class="gallery-peculiarities-title">${IS_EN ? 'HIGHLIGHTS:' : 'PECULIARITÀ:'}</span>
             ${tags}
           </div>
         `;
@@ -993,7 +1021,7 @@
         .join('');
 
       narrativeContainer.innerHTML = `
-        <span class="gallery-article-tag">NOTE DI VIAGGIO &amp; NARRAZIONE</span>
+        <span class="gallery-article-tag">${IS_EN ? 'TRAVEL NOTES &amp; STORY' : 'NOTE DI VIAGGIO &amp; NARRAZIONE'}</span>
         <div class="gallery-article-body">
           ${paragraphsHtml}
         </div>
@@ -1007,7 +1035,7 @@
     if (photos.length === 0) {
       DOM.galleryGrid.innerHTML = `
         <div style="grid-column: 1 / -1; text-align: center; padding: 60px 0; color: var(--text-muted);">
-          <p>Nessuna fotografia presente in questa cartella.</p>
+          <p>${IS_EN ? 'No photographs in this gallery yet.' : 'Nessuna fotografia presente in questa cartella.'}</p>
         </div>
       `;
     } else {
@@ -1016,18 +1044,18 @@
         item.className = 'gallery-item';
         item.setAttribute('role', 'button');
         item.setAttribute('tabindex', '0');
-        item.setAttribute('aria-label', `Apri fotografia ${index + 1} di ${trip.titolo}`);
+        item.setAttribute('aria-label', IS_EN ? `Open photograph ${index + 1} of ${titoloDi(trip)}` : `Apri fotografia ${index + 1} di ${trip.titolo}`);
 
         const formattedIndex = String(index + 1).padStart(2, '0');
         const formattedTotal = String(photos.length).padStart(2, '0');
 
-        const temaAlt = altFoto(trip, photoPath) || ((trip.temi_alt && trip.temi_alt.length)
+        const temaAlt = (IS_EN ? `Photograph ${index + 1} of ${photos.length}: ${titoloDi(trip)}, ${paeseDi(trip)}, ${trip.anno || ''}` : altFoto(trip, photoPath)) || ((trip.temi_alt && trip.temi_alt.length)
           ? `${trip.temi_alt[index % trip.temi_alt.length]} — fotografia ${index + 1} di ${photos.length} di ${trip.titolo}, ${trip.paese || ''}`
           : `Fotografia ${index + 1} di ${photos.length}: ${trip.titolo}, ${trip.paese || ''}, ${trip.anno || ''}`);
         const webpThumb = photoPath.replace(/^(viaggi\/[^/]+)\/(.+\/)?([^/]+)\.[^.]+$/,
           (m, base, sub, nome) => `${base}/webp/${sub || ''}${nome}-800.webp`);
         item.innerHTML = `
-          <img class="gallery-img" src="${encodeURI(webpThumb)}" data-full="${encodeURI(photoPath)}" onerror="this.onerror=null;this.src=this.dataset.full" alt="${escAlt(temaAlt)}" loading="lazy" decoding="async" />
+          <img class="gallery-img" src="${encodeURI(asset(webpThumb))}" data-full="${encodeURI(asset(photoPath))}" onerror="this.onerror=null;this.src=this.dataset.full" alt="${escAlt(temaAlt)}" loading="lazy" decoding="async" />
           <div class="gallery-item-overlay">
             <span class="item-index">${formattedIndex} / ${formattedTotal}</span>
           </div>
@@ -1199,7 +1227,7 @@
         state.rotationPausedByUser = !state.rotationPausedByUser;
         DOM.btnGlobePause.setAttribute('aria-pressed', String(state.rotationPausedByUser));
         DOM.btnGlobePause.setAttribute('aria-label', state.rotationPausedByUser
-          ? 'Riprendi la rotazione del globo' : 'Metti in pausa la rotazione del globo');
+          ? (IS_EN ? 'Resume globe rotation' : 'Riprendi la rotazione del globo') : (IS_EN ? 'Pause globe rotation' : 'Metti in pausa la rotazione del globo'));
         DOM.btnGlobePause.textContent = state.rotationPausedByUser ? '▶' : '❚❚';
         setAutoRotate(!state.rotationPausedByUser && !state.selectedTrip);
       });
@@ -1274,8 +1302,6 @@
     state.routesVisible = on;
     btn.setAttribute('aria-pressed', String(on));
     btn.classList.toggle('active', on);
-    if (state.globeInstance) state.globeInstance.arcsData(on
-      ? chronologicalRouteArcs(state.places.filter(t => typeof t.lat === 'number'))
-      : []);
+    applyRoutes();
   });
 })();
