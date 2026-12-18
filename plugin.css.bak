@@ -56,3 +56,5 @@
 @media (max-width:760px){.en-dest-grid{grid-template-columns:1fr 1fr}.lang-switch{margin-left:4px;gap:7px}.lang-flag{width:16px;height:11px}}
 @media (max-width:480px){.en-dest-grid{grid-template-columns:1fr}}
 @media (max-width:760px){.search-btn{width:34px;height:34px;margin-left:2px;flex:0 0 auto}.similar-grid{grid-template-columns:1fr}.instagram-grid{grid-template-columns:repeat(3,1fr)}.search-overlay{padding-top:5vh}.search-results img{width:62px;height:46px}}
+/* Bio: su mobile l'header toolbar va a capo (~150px): titolo sotto l'header */
+@media (max-width:760px){.bio-container{margin-top:178px}}

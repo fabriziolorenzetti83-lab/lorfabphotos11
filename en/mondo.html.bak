@@ -40,8 +40,8 @@
   <header class="site-header v7-header">
     <div class="header-left"><a href="index.html" class="brand-logo"><span class="brand-title">LORFAB</span><span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span></a></div>
     <nav class="header-right" aria-label="Main navigation">
-      <a href="mondo.html" class="nav-link">GLOBE</a>
-      <a href="mondo.html#destinations" class="nav-link">DESTINATIONS</a>
+      <a href="../mondo.html" class="nav-link">GLOBE</a>
+      <a href="index.html#destinations" class="nav-link">DESTINATIONS</a>
       <a href="lodi.html" class="nav-link">LODI</a>
       <a href="bio.html" class="nav-link">BIO</a>
       <a href="https://www.instagram.com/lorfab_photos" class="nav-link" target="_blank" rel="noopener">INSTAGRAM</a>

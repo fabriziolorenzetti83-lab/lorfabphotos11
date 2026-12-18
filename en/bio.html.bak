@@ -3,11 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Bio — Fabrizio Lorenzetti | LorFab Photos</title>
-  <meta name="description" content="Fabrizio Lorenzetti, born in 1983, photographs places that stay with him: geometry, light and history across 27 destinations and 1,429 photographs.">
+  <title>Fabrizio Lorenzetti, travel photographer — Bio | LORFAB</title>
+  <meta name="description" content="I'm Fabrizio Lorenzetti, born in 1983. I photograph the icons, places of memory and decadentism: 27 destinations, 15 countries, 1,429 photographs.">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Fabrizio Lorenzetti">
   <link rel="canonical" href="https://lorfabphotos.com/en/bio.html">
+  <meta property="og:title" content="Fabrizio Lorenzetti, travel photographer — Bio">
+  <meta property="og:description" content="Petra and Samarkand, Srebrenica and Birkenau, Tashkent and Pristina: my travel photography archive, 27 destinations in 15 countries.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://lorfabphotos.com/en/bio.html">
+  <meta property="og:image" content="https://lorfabphotos.com/assets/fabrizio.jpg">
+  <meta property="og:image:alt" content="Fabrizio Lorenzetti in Petra, Jordan">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:site_name" content="LORFAB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fabrizio Lorenzetti, travel photographer — Bio">
+  <meta name="twitter:description" content="Travel and architecture photography: 27 destinations, 15 countries, 1,429 photographs.">
+  <meta name="twitter:image" content="https://lorfabphotos.com/assets/fabrizio.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://lorfabphotos.com/en/bio.html",
+    "inLanguage": "en-GB",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+      "name": "Fabrizio Lorenzetti",
+      "url": "https://lorfabphotos.com/en/bio.html",
+      "image": "https://lorfabphotos.com/assets/fabrizio.jpg",
+      "jobTitle": "Photographer",
+      "sameAs": ["https://www.instagram.com/lorfab_photos"]
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../plugin.css">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/bio.html">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/bio.html">
@@ -20,21 +56,6 @@
   <meta name="apple-mobile-web-app-title" content="LorFab">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
-  <meta property="og:title" content="Bio — Fabrizio Lorenzetti | LorFab Photos">
-  <meta property="og:description" content="Fabrizio Lorenzetti, born in 1983, photographs places that stay with him: geometry, light and history across 27 destinations and 1,429 photographs.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://lorfabphotos.com/en/bio.html">
-  <meta property="og:image" content="https://lorfabphotos.com/hero/petra.jpg">
-  <meta property="og:locale" content="en_GB">
-  <meta property="og:locale:alternate" content="it_IT">
-  <meta property="og:site_name" content="LorFab Photos">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Bio — Fabrizio Lorenzetti | LorFab Photos">
-  <meta name="twitter:description" content="Fabrizio Lorenzetti, born in 1983, photographs places that stay with him: geometry, light and history across 27 destinations and 1,429 photographs.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/hero/petra.jpg">
-  <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="../plugin.css">
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
 <style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}
 .site-header{height:auto;min-height:64px;flex-wrap:wrap;row-gap:2px;padding-top:8px;padding-bottom:8px;box-sizing:border-box;max-width:100vw;overflow:visible}
 .site-header nav,.v7-nav,.header-right{display:flex;flex-wrap:wrap;gap:2px 4px;justify-content:flex-end;align-items:center;min-width:0;max-width:100%}
@@ -57,20 +78,142 @@
 @media(max-width:760px){html{scroll-padding-top:165px}section[id],main [id]{scroll-margin-top:165px}.site-header{padding-left:10px;padding-right:10px}.brand-sub{display:none}.site-header nav,.v7-nav,.header-right{justify-content:flex-start;width:100%}.site-header .nav-link,.v7-nav .nav-link{font-size:10px;letter-spacing:.04em;padding:6px 6px;min-height:36px}.tb-group{padding-bottom:0;margin-bottom:0}.tb-group.open{flex:1 1 100%;flex-direction:column;align-items:stretch}.tb-menu{position:static;min-width:0;width:100%;box-sizing:border-box;margin:2px 0 6px;padding:6px;box-shadow:none}.tb-menu::before{display:none}.tb-menu a{padding:12px}.footer-copy{margin-left:0}}
 @media(prefers-reduced-motion:reduce){.tb-group.open .tb-menu{animation:none}.tb-chev{transition:none}}
 </style></head>
-<body>
-  <header class="site-header v7-header">
-    <div class="header-left"><a href="index.html" class="brand-logo"><img class="brand-mark" src="../assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true"><span class="brand-title">LORFAB</span><span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span></a></div>
-    <nav class="header-right toolbar-nav" aria-label="Main navigation"><a href="index.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>HOME</a><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-explore"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>EXPLORE<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-explore" role="menu"><a href="mondo.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg>Globe</a><a href="mondo.html#destinations" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Destinations</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-interactive"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>INTERACTIVE<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-interactive" role="menu"><a href="experience.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c3-3 6-3 9 0s6 3 9 0"/><path d="M2 14c3-3 6-3 9 0s6 3 9 0"/><path d="M2 20c3-3 6-3 9 0s6 3 9 0"/></svg>Immerse</a><a href="games.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 4.9 6.2l-.7 2.6a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-1.9 2a2.5 2.5 0 0 1-4.3-1.2l-.7-2.6A5 5 0 0 1 7 8z"/><path d="M7.5 11v4M5.5 13h4"/><circle cx="16" cy="11.5" r=".7" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.7" r=".7" fill="currentColor" stroke="none"/></svg>Games</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-follow"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0V12a10 10 0 1 0-4 8"/></svg>FOLLOW<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-follow" role="menu"><a href="instagram.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="index.html#newsletter" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Newsletter</a></div></div><a href="bio.html" class="nav-link" data-toolbar-link aria-current="page"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-3.8 3.9-6 8-6s7.4 2.2 8 6"/></svg>BIO</a><button type="button" class="search-btn" aria-label="Search places and photographs" title="Search places and photographs"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Language"><a class="lang-item" href="../bio.html" hreflang="it" aria-label="Italiano"><img class="lang-flag" src="../flags/it.png" alt="" width="18" height="12" aria-hidden="true">IT</a><span class="lang-item" aria-current="true" aria-label="English, current language"><img class="lang-flag" src="../flags/gb.png" alt="" width="18" height="12" aria-hidden="true">EN</span></span></nav>
-  </header>
-  <main class="en-page"><p class="static-kicker">Bio</p><h1>I photograph the places that stay with me.</h1><p>I'm not a professional: I travel, take photographs and come home with more photos than souvenirs. I am Fabrizio Lorenzetti, born in 1983. I learned photography at the Associazione Lodigiana Progetto Immagine, through its basic and advanced courses, and I have been building this archive ever since: 27 destinations, 15 countries, 1,429 photographs. It is not a showcase. It is the record of where I have been and of what I noticed there.</p><p>I look for geometry, light and history: the brutalist facades of Tashkent, a bricked-up window in London, the railway tracks at Birkenau. Three chapters run through the archive — <strong>The Icons</strong>, the places everyone dreams of; <strong>Places of Memory</strong>, where history asks for silence; and <strong>Decadentism</strong>, the concrete poetry of Tashkent, Yerevan and Pristina.</p><p>There is also room for the cats of Istanbul, the night light of Lodi, the town where I live, and a lemur eating a banana in Nosy Be. I organise my journeys myself, and I usually understand a place only after I come home and look at the photographs again.</p><h2>Where to start</h2><p>Start from the <a href="index.html">home page</a> and its three chapters, then wander through the <a href="mondo.html#destinations">destinations</a>. Leave the globe for later, when you feel like getting lost among countries.</p><p>On Instagram, <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener">@lorfab_photos</a>, I publish photographs and reels from the archive, in the white frame that has become my signature. If a photograph makes you want to leave, or reminds you of somewhere you have been, I have done my job. <a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Message me on Instagram</a>.</p>
-    <div class="share-row" aria-label="Share this page">
-      <span class="share-label">Share</span>
-      <a class="share-whatsapp" href="https://wa.me/?text=Bio%20%E2%80%94%20Fabrizio%20Lorenzetti%20%E2%80%94%20photographs%20on%20LorFab%20Photos%20https%3A%2F%2Florfabphotos.com%2Fen%2Fbio.html" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.2A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.9"/><path transform="translate(6.1 6.1) scale(.49)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2Z"/></svg><span class="share-text">WhatsApp</span></a>
-      <a class="share-telegram" href="https://t.me/share/url?url=https%3A%2F%2Florfabphotos.com%2Fen%2Fbio.html&text=Bio%20%E2%80%94%20Fabrizio%20Lorenzetti%20%E2%80%94%20photographs%20on%20LorFab%20Photos" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="#fff" d="M18.2 5.8 4.8 11l3.4 1.1 1.3 4.2 2.2-2.1 3.5 2.7 1.7-9.7c.1-.8-.6-1.5-1.4-1.2Z"/></svg><span class="share-text">Telegram</span></a>
-      <a class="share-pinterest" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Florfabphotos.com%2Fen%2Fbio.html&amp;media=&amp;description=Bio%20%E2%80%94%20Fabrizio%20Lorenzetti%20%E2%80%94%20photographs%20on%20LorFab%20Photos" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="#fff" d="M12.6 5.2c-2.9-.3-5.3 1.8-5.6 4.6-.2 1.8.6 3.4 2.1 4.3l.6-2.4c-.5-.4-.8-1.1-.7-1.8.2-1.7 1.6-2.9 3.4-2.7 1.5.2 2.5 1.3 2.3 2.9-.2 1.8-1.1 3.2-2.4 3-.6-.1-1-.6-.8-1.2l.6-2.1c.2-.6-.1-1.1-.7-1.1-.6-.1-1.1.4-1.2 1l-.2.8-1.5 6.2c-.1.6-.1 1.5.1 2.1l1.9-2.6c.3.4.9.8 1.5.8 2.1.2 3.9-1.6 4.2-4.1.3-2.4-1.2-4.4-3.6-4.7Z"/></svg><span class="share-text">Pinterest</span></a>
-      <button type="button" class="share-copy" data-copy-link="https://lorfabphotos.com/en/bio.html"><svg class="share-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span class="share-text">Copy link</span></button>
+<body class="bio-page">
+  <!-- Minimal Header -->
+  <header class="site-header">
+    <div class="header-left">
+      <a href="index.html" class="brand-logo"><img class="brand-mark" src="../assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true"><span class="brand-title">LORFAB</span>
+        <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
+      </a>
     </div>
+    <div class="header-center">
+      <span class="bio-header-tag">ABOUT ME</span>
+    </div>
+    <nav class="header-right toolbar-nav" aria-label="Main navigation"><a href="index.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>HOME</a><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-explore"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>EXPLORE<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-explore" role="menu"><a href="../mondo.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.7 2.6 4 5.6 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.6-4-9s1.3-6.4 4-9z"/></svg>Globe</a><a href="index.html#destinations" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Destinations</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-interactive"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>INTERACTIVE<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-interactive" role="menu"><a href="experience.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c3-3 6-3 9 0s6 3 9 0"/><path d="M2 14c3-3 6-3 9 0s6 3 9 0"/><path d="M2 20c3-3 6-3 9 0s6 3 9 0"/></svg>Immerse</a><a href="games.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 4.9 6.2l-.7 2.6a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-1.9 2a2.5 2.5 0 0 1-4.3-1.2l-.7-2.6A5 5 0 0 1 7 8z"/><path d="M7.5 11v4M5.5 13h4"/><circle cx="16" cy="11.5" r=".7" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.7" r=".7" fill="currentColor" stroke="none"/></svg>Games</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-follow"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0V12a10 10 0 1 0-4 8"/></svg>FOLLOW ME<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-follow" role="menu"><a href="instagram.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="index.html#newsletter" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Newsletter</a></div></div><a href="bio.html" class="nav-link" data-toolbar-link aria-current="page"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-3.8 3.9-6 8-6s7.4 2.2 8 6"/></svg>BIO</a><button type="button" class="search-btn" aria-label="Search places and photographs" title="Search places and photographs"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Language"><a class="lang-item" href="../bio.html" hreflang="it" aria-label="Italiano"><img class="lang-flag" src="../flags/it.png" alt="" width="18" height="12" aria-hidden="true">IT</a><span class="lang-item" aria-current="true" aria-label="English, current language"><img class="lang-flag" src="../flags/gb.png" alt="" width="18" height="12" aria-hidden="true">EN</span></span></nav>
+  </header>
+
+  <!-- Main Bio Content -->
+  <main class="bio-container">
+    <article class="bio-article">
+      <header class="bio-hero">
+        <span class="bio-eyebrow">FABRIZIO LORENZETTI &mdash; BORN IN 1983</span>
+        <h1 class="bio-headline">I photograph the places that stay with me.</h1>
+      </header>
+
+      <div class="bio-layout">
+        <!-- Textual Narrative Column -->
+        <div class="bio-narrative">
+          <section class="bio-section">
+            <h2 class="bio-section-title">WHO I AM</h2>
+            <p>
+              I'm not a professional: I travel, take photographs and come home with more photos than souvenirs. I'm Fabrizio Lorenzetti, born in 1983. I learned photography at the <strong>Associazione Lodigiana Progetto Immagine</strong>, through its basic and advanced courses, and I haven't stopped since: every trip starts with a camera in my bag and comes home as a folder of photographs to look through, choose and put in order.
+            </p>
+            <p>
+              This site is the result: <strong>27 destinations in 15 countries, 1,429 photographs</strong>. It isn't a showcase, it's my archive. My way of holding together the places I've been and telling them to people who weren't there.
+            </p>
+          </section>
+
+          <section class="bio-section">
+            <h2 class="bio-section-title">WHAT I LOOK FOR</h2>
+            <p>
+              I look for geometry, light and history. I stop in front of a brutalist facade in Tashkent, a bricked-up window in London, the Birkenau railway tracks disappearing into the fog. I'm not interested in the postcard: I'm interested in the detail that says what a place is made of. A window, a sign, a crack in the concrete.
+            </p>
+            <p>
+              On the home page I've divided my trips into three chapters, because that's how I see them. <strong>The Icons</strong>: Petra, Samarkand, Istanbul, Athens, Seville, the places everyone knows and that I wanted to see with my own eyes. <strong>Places of Memory</strong>: Srebrenica, Berlin, Auschwitz and Birkenau, where you take photographs in silence and come home changed. <strong>Decadentism</strong>: Tashkent, Yerevan, Pristina, post-Soviet and post-Yugoslav buildings slowly crumbling, telling the story of a world that no longer exists.
+            </p>
+            <p>
+              And then there's everything else: the cats of Istanbul, the light of Lodi at night, a lemur in Nosy Be eating a banana and looking at me as if I were the attraction.
+            </p>
+          </section>
+
+          <section class="bio-section">
+            <h2 class="bio-section-title">HOW I TRAVEL</h2>
+            <p>
+              I organise my trips myself, piece by piece: flights, hire cars, roads to drive. I like arriving prepared and then getting lost anyway, because the photographs I care about most were almost always taken off programme.
+            </p>
+            <p>
+              Photography, for me, is also a way of understanding where I've been. On the spot I shoot on instinct; it's when I get home, looking through the photographs one by one, that I understand what really struck me about a place.
+            </p>
+          </section>
+
+          <section class="bio-section">
+            <h2 class="bio-section-title">WHERE TO START</h2>
+            <p>
+              If this is your first time here, start from the <a href="index.html">home page</a>: three chapters, the icons, the places of memory and decadentism, and then all the destinations with their flags. Leave the <a href="../mondo.html">globe</a> for when you want to get lost among countries. Or follow me on Instagram, <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener noreferrer">@lorfab_photos</a>, where I post photographs and reels from my archive, in the white frame that has become my signature.
+            </p>
+            <p>
+              If a photograph makes you want to set off, or reminds you of somewhere you've been too, I've hit the mark. <a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Message me on Instagram</a>: I'm always happy to reply.
+            </p>
+          </section>
+        </div>
+
+        <!-- Sidebar / Details Column -->
+        <aside class="bio-aside">
+          <div class="bio-portrait-card">
+            <img src="../assets/fabrizio.jpg" alt="Fabrizio Lorenzetti — Petra, Jordan" class="bio-portrait-img" />
+            <span class="bio-portrait-caption">Fabrizio Lorenzetti &mdash; Petra, Jordan</span>
+          </div>
+
+          <div class="bio-card">
+            <h3 class="bio-card-title">INFORMATION</h3>
+            <div class="bio-meta-row">
+              <span class="bio-meta-label">AUTHOR</span>
+              <span class="bio-meta-val">Fabrizio Lorenzetti</span>
+            </div>
+            <div class="bio-meta-row">
+              <span class="bio-meta-label">BORN</span>
+              <span class="bio-meta-val">1983</span>
+            </div>
+            <div class="bio-meta-row">
+              <span class="bio-meta-label">TRAINING</span>
+              <span class="bio-meta-val">Progetto Immagine</span>
+            </div>
+            <div class="bio-meta-row">
+              <span class="bio-meta-label">ARCHIVE</span>
+              <span class="bio-meta-val">27 destinations · 15 countries · 1,429 photographs</span>
+            </div>
+            <div class="bio-meta-row">
+              <span class="bio-meta-label">DOMAIN</span>
+              <span class="bio-meta-val">lorfabphotos.com</span>
+            </div>
+          </div>
+
+          <div class="bio-card bio-instagram-card">
+            <h3 class="bio-card-title">INSTAGRAM</h3>
+            <p class="bio-card-text">
+              Photographs and reels from my archive, in the white frame:
+            </p>
+            <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener noreferrer" class="bio-instagram-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>@lorfab_photos</span>
+            </a>
+
+            <div class="bio-qr-wrapper">
+              <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener noreferrer" title="Scan or click to open Instagram">
+                <img src="../assets/instagram-qr.png" alt="Instagram QR code @lorfab_photos" class="bio-qr-img" />
+              </a>
+              <span class="bio-qr-hint">SCAN OR CLICK THE QR CODE</span>
+            </div>
+          </div>
+
+          <div class="bio-back-cta">
+            <a href="index.html" class="btn-primary full-width">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              <span>START FROM THE HOME PAGE</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </article>
   </main>
+
   <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="../assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Footer links"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
   <script src="../plugin.js" defer></script>
 <script data-toolbar-v52>(function(){
