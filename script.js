@@ -1,3 +1,4 @@
+/* LORFAB-SCRIPT v79 sughero */
 /**
  * LORFAB PHOTOS - Photographic Archive & 3D WebGL Globe
  * Minimal, Pure Vanilla ES6+, Open Source, Zero Paid APIs
@@ -688,7 +689,6 @@
 
   // --- Mappa piatta (v77, decisione Fabrizio): niente globo 3D.
 
-
   /* v78-cork-map:start */
   // Lavagna di sughero con cornice nera e continenti neri
   // (assets/mappa-sughero.jpg, Natural Earth dominio pubblico,
@@ -916,7 +916,6 @@
     });
   }
   /* v78-cork-map:end */
-
 
 
   // --- 3D WebGL Globe Initialization (non usato da v77) (Globe.gl / Three.js) ---
