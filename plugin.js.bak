@@ -1,4 +1,4 @@
-/* LORFAB-PLUGIN v84 */
+/* LORFAB-PLUGIN v88 */
 (function(){
   var overlay=null,input=null,results=null,index=null,lastFocus=null;
   var EN=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);
@@ -94,19 +94,55 @@
         location.href=c.getAttribute('href');}
     }
   });
-  var nl=document.querySelector('.newsletter iframe');
-  if(nl){
-    /* v84: matita accanto a Iscriviti/Subscribe (pulsante dentro iframe Brevo) */
-    var nlFrame=nl.closest('.newsletter-frame');
-    if(nlFrame&&!nlFrame.querySelector('.newsletter-pencil')){
-      var pen=document.createElement('span');pen.className='newsletter-pencil';pen.setAttribute('aria-hidden','true');
-      pen.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/><path d="m15 5 4 4"/></svg>';
-      if(document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname))pen.classList.add('is-en');
-      nlFrame.appendChild(pen);
-    }
-    var visto=false;
-    ['pointerenter','focus'].forEach(function(ev){nl.addEventListener(ev,function(){
-      if(!visto){visto=true;track('newsletter-interazione');}});});
+  /* v88: newsletter nativa IT/EN (matita dentro il pulsante, allineata);
+     invio a Brevo, fallback iframe originale se l'invio fallisce */
+  var nlFrame=document.querySelector('.newsletter-frame');
+  if(nlFrame&&!nlFrame.querySelector('.newsletter-form')){
+    var nlIframe=nlFrame.querySelector('iframe');
+    var nlSrc=nlIframe?nlIframe.src:'';
+    var nlEn=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);
+    var nlT=nlEn?{titolo:"Don't miss the next shots, stay connected!",sotto:"You'll get an email only when a new trip is uploaded. No spam.",ph:'Your email',consenso:'I agree to receive your emails and confirm I have read the <a href="privacy.html">privacy notice</a>.',bottone:'Subscribe',ok:'Check your email and confirm your subscription.',err:'Subscription failed: please try again with the form below.',invio:'Sending...'}
+      :{titolo:'Per non perderti i prossimi scatti, resta collegato!',sotto:'Riceverai una email solo quando verrà caricato un nuovo viaggio. Niente spam.',ph:'La tua email',consenso:'Accetto di ricevere le tue email e confermo di aver letto l\'informativa sulla <a href="privacy.html">privacy</a>.',bottone:'Iscriviti',ok:'Controlla la tua email e conferma l\'iscrizione.',err:'Iscrizione non riuscita: riprova dal modulo qui sotto.',invio:'Invio...'};
+    var nlForm=document.createElement('form');
+    nlForm.className='newsletter-form';nlForm.method='post';
+    nlForm.action=nlSrc.replace('/v2/serve/','/serve/');
+    nlForm.innerHTML='<p class="newsletter-form-title">'+nlT.titolo+'</p>'
+      +'<p class="newsletter-form-sub">'+nlT.sotto+'</p>'
+      +'<label class="newsletter-form-label">Email<input type="email" name="EMAIL" required autocomplete="email" placeholder="'+nlT.ph+'"></label>'
+      +'<label class="newsletter-form-consent"><input type="checkbox" name="OPT_IN" value="1" required><span>'+nlT.consenso+'</span></label>'
+      +'<input type="hidden" name="locale" value="'+(nlEn?'en':'it')+'">'
+      +'<input type="hidden" name="html_type" value="simple">'
+      +'<input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">'
+      +'<button type="submit" class="newsletter-submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/><path d="m15 5 4 4"/></svg><span>'+nlT.bottone+'</span></button>'
+      +'<p class="newsletter-form-msg" role="status" aria-live="polite"></p>';
+    if(nlIframe)nlIframe.remove();
+    nlFrame.appendChild(nlForm);
+    var nlVisto=false;
+    nlForm.addEventListener('pointerenter',function(){if(!nlVisto){nlVisto=true;track('newsletter-interazione');}});
+    nlForm.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var btn=nlForm.querySelector('.newsletter-submit'),msg=nlForm.querySelector('.newsletter-form-msg');
+      btn.disabled=true;btn.querySelector('span').textContent=nlT.invio;msg.textContent='';
+      var dati=new URLSearchParams(new FormData(nlForm));
+      fetch(nlForm.action+'?isAjax=1',{method:'POST',body:dati,headers:{'Content-Type':'application/x-www-form-urlencoded'}})
+        .then(function(r){return r.text().then(function(t){var d=null;try{d=JSON.parse(t);}catch(e){}return{ok:r.ok,data:d};});})
+        .then(function(res){
+          if(res.ok&&(!res.data||res.data.success!==false)){
+            msg.textContent=nlT.ok;track('newsletter-iscrizione');
+            btn.querySelector('span').textContent=nlT.bottone;
+          }else{throw new Error('brevo');}
+        })
+        .catch(function(){
+          msg.textContent=nlT.err;btn.disabled=false;
+          btn.querySelector('span').textContent=nlT.bottone;
+          if(nlSrc&&!nlFrame.querySelector('iframe')){
+            var f=document.createElement('iframe');
+            f.title=nlEn?'Subscribe to the LorFab Photos newsletter':'Iscrizione alla newsletter LorFab Photos';
+            f.src=nlSrc;f.width='560';f.height='460';f.setAttribute('scrolling','no');
+            nlFrame.appendChild(f);
+          }
+        });
+    });
   }
   var cercaTimer=null;
   document.addEventListener('input',function(e){
@@ -142,8 +178,8 @@
 
 /* Diari di viaggio «Segui le mie tracce» v76: anteprima sfogliabile + scarica, IT/EN */
 (function(){
-  var GUIDE=[['atene','Atene'],['cracovia','Cracovia'],['giordania','Giordania'],['istanbul','Istanbul'],['praga','Praga'],['pristina','Pristina'],['sarajevo-srebrenica','Sarajevo e Srebrenica'],['siviglia','Siviglia'],['uzbekistan','Uzbekistan'],['yerevan','Yerevan'],['lanzarote','Lanzarote'],['corfu','Corfù'],['malaga','Malaga'],['londra','Londra'],['berlino','Berlino'],['oman','Oman'],['granada','Granada'],['nosybe','Nosy Be'],['brescia','Brescia'],['crespi','Crespi d’Adda'],['pizzighettone','Pizzighettone'],['milano','Milano'],['bozzola','Bozzola'],['naxos','Naxos'],['rodi','Rodi'],['paros','Paros'],['maiorca','Maiorca']];
-  var GUIDE_EN={atene:'Athens',cracovia:'Krakow',giordania:'Jordan',istanbul:'Istanbul',praga:'Prague',pristina:'Pristina','sarajevo-srebrenica':'Sarajevo and Srebrenica',siviglia:'Seville',uzbekistan:'Uzbekistan',yerevan:'Yerevan',lanzarote:'Lanzarote',corfu:'Corfu',malaga:'Malaga',londra:'London',berlino:'Berlin',oman:'Oman',granada:'Granada',nosybe:'Nosy Be',brescia:'Brescia',crespi:'Crespi d’Adda',pizzighettone:'Pizzighettone',milano:'Milan',bozzola:'Bozzola',naxos:'Naxos',rodi:'Rhodes',paros:'Paros',maiorca:'Majorca'};
+  var GUIDE=[['lodi','Lodi'],['atene','Atene'],['cracovia','Cracovia'],['giordania','Giordania'],['istanbul','Istanbul'],['praga','Praga'],['pristina','Pristina'],['sarajevo-srebrenica','Sarajevo e Srebrenica'],['siviglia','Siviglia'],['uzbekistan','Uzbekistan'],['yerevan','Yerevan'],['lanzarote','Lanzarote'],['corfu','Corfù'],['malaga','Malaga'],['londra','Londra'],['berlino','Berlino'],['oman','Oman'],['granada','Granada'],['nosybe','Nosy Be'],['brescia','Brescia'],['crespi','Crespi d’Adda'],['pizzighettone','Pizzighettone'],['milano','Milano'],['bozzola','Bozzola'],['naxos','Naxos'],['rodi','Rodi'],['paros','Paros'],['maiorca','Maiorca']];
+  var GUIDE_EN={lodi:'Lodi',atene:'Athens',cracovia:'Krakow',giordania:'Jordan',istanbul:'Istanbul',praga:'Prague',pristina:'Pristina','sarajevo-srebrenica':'Sarajevo and Srebrenica',siviglia:'Seville',uzbekistan:'Uzbekistan',yerevan:'Yerevan',lanzarote:'Lanzarote',corfu:'Corfu',malaga:'Malaga',londra:'London',berlino:'Berlin',oman:'Oman',granada:'Granada',nosybe:'Nosy Be',brescia:'Brescia',crespi:'Crespi d’Adda',pizzighettone:'Pizzighettone',milano:'Milan',bozzola:'Bozzola',naxos:'Naxos',rodi:'Rhodes',paros:'Paros',maiorca:'Majorca'};
   var EN=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);
   var path=location.pathname.replace(/\/+$/,'');
   var file=path.split('/').pop()||'index.html';
