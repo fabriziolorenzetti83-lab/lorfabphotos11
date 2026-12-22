@@ -14,6 +14,6 @@ vj=root/"viaggi.json"
 if vj.exists():
  d=json.loads(vj.read_text(encoding="utf-8"))
  for dest in d:
-  if dest.get("id")=="atene": dest.setdefault("descrizioni_foto",{}).update({k:v[0] for k,v in CAP.items()})
+  if dest.get("id")=="atene": dest.setdefault("descrizioni_foto",{}).update({k:v[0] for k,v in CAP.items()}); dest.setdefault("descrizioni_foto_en",{}).update({k:v[1] for k,v in CAP.items()})
  vj.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding="utf-8")
 print("atene fatto")
