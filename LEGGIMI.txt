@@ -1,0 +1,5 @@
+Pacchetto unico correzioni 22/12/2026
+1. Copia tutto il contenuto nella cartella del sito (dove sta lodi.html), incluse le cartelle crespi-dadda e portfolio-2.
+2. Doppio clic su Applica-tutto.bat
+3. Commit e push.
+Contiene: didascalie Lodi IT+EN + anteprima hover + lightbox didascalia/EXIF; didascalie Oman (Moschea Sultano Qaboos, Empty Quarter); didascalie Granada (battente Palazzo di Carlo V); reindirizzamenti crespi-dadda/ e portfolio-2/.
