@@ -86,4 +86,7 @@ if css.exists():
 .plb-zoomable{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2732%27%20height%3D%2732%27%20viewBox%3D%270%200%2032%2032%27%3E%3Ccircle%20cx%3D%2713%27%20cy%3D%2713%27%20r%3D%278%27%20fill%3D%27rgba%280%2C0%2C0%2C.25%29%27%20stroke%3D%27white%27%20stroke-width%3D%272.5%27/%3E%3Cline%20x1%3D%2719%27%20y1%3D%2719%27%20x2%3D%2727%27%20y2%3D%2727%27%20stroke%3D%27white%27%20stroke-width%3D%273.5%27%20stroke-linecap%3D%27round%27/%3E%3C/svg%3E") 13 13,zoom-in}
 """
         css.write_text(s,encoding='utf-8'); print('css aggiornato')
+    s=css.read_text(encoding='utf-8')
+    if 'cursor:url' not in s:
+        css.write_text(s+'\n.plb-zoomable{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2732%27%20height%3D%2732%27%20viewBox%3D%270%200%2032%2032%27%3E%3Ccircle%20cx%3D%2713%27%20cy%3D%2713%27%20r%3D%278%27%20fill%3D%27rgba%280%2C0%2C0%2C.25%29%27%20stroke%3D%27white%27%20stroke-width%3D%272.5%27/%3E%3Cline%20x1%3D%2719%27%20y1%3D%2719%27%20x2%3D%2727%27%20y2%3D%2727%27%20stroke%3D%27white%27%20stroke-width%3D%273.5%27%20stroke-linecap%3D%27round%27/%3E%3C/svg%3E") 13 13,zoom-in}\n',encoding='utf-8'); print('cursore lente aggiunto')
 print('Fatto. Ora commit e push.')
