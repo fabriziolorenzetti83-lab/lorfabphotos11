@@ -17,9 +17,10 @@ for rel,idx in [('oman.html',0),('en/oman.html',1)]:
     if not p.exists(): print('manca',p); continue
     shutil.copy(p,str(p)+'.bak-didascalie'); h=p.read_text(encoding='utf-8')
     for fn,caps in CAP.items():
-        cap=caps[idx]
-        h=re.sub(r'(<img[^>]+src="[^"]*'+re.escape(fn)+r'"[^>]*alt=")[^"]*(")',r'\g<1>'+cap+r'\g<2>',h)
-        h=re.sub(r'(<img[^>]+alt=")[^"]*("[^>]*src="[^"]*'+re.escape(fn)+r'")',r'\g<1>'+cap+r'\g<2>',h)
+        for fn in [fn,fn.replace("%20"," ")]:
+            cap=caps[idx]
+            h=re.sub(r'(<img[^>]+src="[^"]*'+re.escape(fn)+r'"[^>]*alt=")[^"]*(")',r'\g<1>'+cap+r'\g<2>',h)
+            h=re.sub(r'(<img[^>]+alt=")[^"]*("[^>]*src="[^"]*'+re.escape(fn)+r'")',r'\g<1>'+cap+r'\g<2>',h)
     p.write_text(h,encoding='utf-8'); print('aggiornato',p)
 # viaggi.json descrizioni_foto oman
 vj=root/'viaggi.json'
