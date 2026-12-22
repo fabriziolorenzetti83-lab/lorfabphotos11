@@ -178,7 +178,7 @@
 
 /* Diari di viaggio «Segui le mie tracce» v76: anteprima sfogliabile + scarica, IT/EN */
 (function(){
-  var GUIDE=[['lodi','Lodi'],['atene','Atene'],['cracovia','Cracovia'],['giordania','Giordania'],['istanbul','Istanbul'],['praga','Praga'],['pristina','Pristina'],['sarajevo-srebrenica','Sarajevo e Srebrenica'],['siviglia','Siviglia'],['uzbekistan','Uzbekistan'],['yerevan','Yerevan'],['lanzarote','Lanzarote'],['corfu','Corfù'],['malaga','Malaga'],['londra','Londra'],['berlino','Berlino'],['oman','Oman'],['granada','Granada'],['nosybe','Nosy Be'],['brescia','Brescia'],['crespi','Crespi d’Adda'],['pizzighettone','Pizzighettone'],['milano','Milano'],['bozzola','Bozzola'],['naxos','Naxos'],['rodi','Rodi'],['paros','Paros'],['maiorca','Maiorca']];
+  var GUIDE=[['yerevan','Yerevan','am'],['sarajevo-srebrenica','Sarajevo e Srebrenica','ba'],['berlino','Berlino','de'],['giordania','Giordania','jo'],['atene','Atene','gr'],['corfu','Corfù','gr'],['naxos','Naxos','gr'],['paros','Paros','gr'],['rodi','Rodi','gr'],['bozzola','Bozzola','it'],['brescia','Brescia','it'],['crespi','Crespi d’Adda','it'],['lodi','Lodi','it'],['milano','Milano','it'],['pizzighettone','Pizzighettone','it'],['pristina','Pristina','xk'],['nosybe','Nosy Be','mg'],['oman','Oman','om'],['cracovia','Cracovia','pl'],['londra','Londra','gb'],['praga','Praga','cz'],['granada','Granada','es'],['lanzarote','Lanzarote','es'],['maiorca','Maiorca','es'],['malaga','Malaga','es'],['siviglia','Siviglia','es'],['istanbul','Istanbul','tr'],['uzbekistan','Uzbekistan','uz']];
   var GUIDE_EN={lodi:'Lodi',atene:'Athens',cracovia:'Krakow',giordania:'Jordan',istanbul:'Istanbul',praga:'Prague',pristina:'Pristina','sarajevo-srebrenica':'Sarajevo and Srebrenica',siviglia:'Seville',uzbekistan:'Uzbekistan',yerevan:'Yerevan',lanzarote:'Lanzarote',corfu:'Corfu',malaga:'Malaga',londra:'London',berlino:'Berlin',oman:'Oman',granada:'Granada',nosybe:'Nosy Be',brescia:'Brescia',crespi:'Crespi d’Adda',pizzighettone:'Pizzighettone',milano:'Milan',bozzola:'Bozzola',naxos:'Naxos',rodi:'Rhodes',paros:'Paros',maiorca:'Majorca'};
   var EN=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);
   var path=location.pathname.replace(/\/+$/,'');
@@ -252,7 +252,8 @@
       sec.className='guide-pdf';sec.id='guide-pdf';
       sec.setAttribute('aria-label',T.aria);
       var cards=GUIDE.map(function(g){
-        return '<div class="guida-card"><span class="guida-card-nome">'+name(g)+'</span>'+actions(g[0])+'</div>';
+        var flag=g[2]?'<img src="'+prefix+'flags/'+g[2]+'.png" alt="" width="30" height="20" loading="lazy" style="border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25);vertical-align:-4px;margin-right:9px">':'';
+        return '<div class="guida-card"><span class="guida-card-nome">'+flag+name(g)+'</span>'+actions(g[0])+'</div>';
       }).join('');
       sec.innerHTML='<p class="guide-pdf-eyebrow">'+(EN?'Follow my traces':'Segui le mie tracce')+'</p>'+
         '<h2 class="guide-pdf-title">'+T.title+'</h2>'+
