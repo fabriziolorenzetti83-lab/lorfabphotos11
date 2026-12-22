@@ -241,3 +241,9 @@ body.globe-active .globe-hint{color:#f3e5c8;text-shadow:0 2px 8px rgba(0,0,0,.8)
 .flat-label{z-index:4}
 .flat-pin.label-collided .flat-leader{opacity:0}
 #globe-container[data-clusters="clustered"] .flat-pin-clustered .flat-leader{opacity:0}
+/* v93: anteprima didascalia al passaggio del mouse in galleria.
+   Sta qui dentro perche' plugin.css viene riscritto a ogni
+   rigenerazione: cosi' l'anteprima non si perde piu'. */
+.static-gallery figure.plb-has-hover{position:relative;overflow:hidden}
+.plb-hover-caption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;color:#fff;font-weight:600;font-size:15px;line-height:1.35;background:linear-gradient(transparent,rgba(0,0,0,.78));opacity:0;transform:translateY(8px);transition:opacity .25s ease,transform .25s ease;pointer-events:none}
+.static-gallery figure.plb-has-hover:hover .plb-hover-caption,.static-gallery figure.plb-has-hover:focus-within .plb-hover-caption{opacity:1;transform:none}

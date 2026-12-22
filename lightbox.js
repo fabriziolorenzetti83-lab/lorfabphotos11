@@ -33,8 +33,10 @@
   function captionFor(i) {
     var fig = imgs[i].closest('figure');
     var cap = fig ? fig.querySelector('figcaption') : null;
-    if (cap && cap.textContent.trim()) return cap.textContent.trim();
-    return imgs[i].alt || '';
+    var exif = cap ? cap.textContent.trim() : '';
+    var alt = imgs[i].alt || '';
+    if (alt && exif && alt !== exif) return alt + ' — ' + exif;
+    return alt || exif;
   }
   function show(i) {
     current = (i + imgs.length) % imgs.length;
@@ -62,6 +64,16 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
+  imgs.forEach(function (im) {
+    var fig = im.closest('figure');
+    if (fig && im.alt && !fig.querySelector('.plb-hover-caption')) {
+      fig.classList.add('plb-has-hover');
+      var hc = document.createElement('span');
+      hc.className = 'plb-hover-caption';
+      hc.textContent = im.alt;
+      fig.appendChild(hc);
+    }
+  });
   imgs.forEach(function (im, i) {
     im.classList.add('plb-zoomable');
     im.setAttribute('tabindex', '0');
