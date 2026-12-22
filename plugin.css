@@ -134,7 +134,10 @@ a.has-ui-icon,button.has-ui-icon{display:inline-flex;align-items:center;gap:0}
 .guida-card .ui-ico{width:20px;height:20px;color:#e8c98a;margin:0 0 2px}
 .guida-banner-btn .ui-ico{margin-right:8px}
 .site-footer nav a.has-ui-icon,.v7-footer nav a.has-ui-icon{display:inline-flex;align-items:center}
-.flag-frame.flag-link{display:block;cursor:pointer;border-radius:6px}
+.flag-frame.flag-link{display:block;cursor:pointer;border:none;border-radius:0;background:transparent;box-shadow:none}
+.flag-card{border:none;background:transparent;box-shadow:none}
+a.flag-name{text-decoration:none;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+a.flag-name:hover,a.flag-name:focus-visible{color:#d8b36a;border-bottom-color:#d8b36a}
 .flag-frame.flag-link:focus-visible{outline:2px solid #d8b36a;outline-offset:4px}
 .flag-card:hover .flag-frame.flag-link{transform:translateY(-4px)}
 /* Pulsante rotte sempre dentro il viewport */
