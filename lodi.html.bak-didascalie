@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lodi di notte in foto: la città in cui vivo | LORFAB</title>
+  <meta name="description" content="Fotografie di Lodi di Fabrizio Lorenzetti, la città in cui vive: Piazza della Vittoria, Duomo, Incoronata e portici fotografati di notte, tra luce e geometrie.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Fabrizio Lorenzetti">
+  <link rel="canonical" href="https://lorfabphotos.com/lodi.html">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ImageGallery",
+      "@id": "https://lorfabphotos.com/lodi.html#galleria",
+      "name": "Fotografie di Lodi",
+      "url": "https://lorfabphotos.com/lodi.html",
+      "description": "Fotografie di Lodi, la città in cui vive Fabrizio Lorenzetti, soprattutto scatti notturni tra luce e geometrie urbane.",
+      "inLanguage": "it",
+      "author": { "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti" },
+      "about": {
+        "@type": "Place",
+        "name": "Lodi, Italia",
+        "geo": { "@type": "GeoCoordinates", "latitude": 45.3142, "longitude": 9.5037 }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "LORFAB", "item": "https://lorfabphotos.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Lodi", "item": "https://lorfabphotos.com/lodi.html" }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=88">
+  <link rel="stylesheet" href="plugin.css?v=88">
+  <script defer src="https://cloud.umami.is/script.js?v=88" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="plugin.css?v=88">
+  <script defer src="https://cloud.umami.is/script.js?v=88" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="plugin.css?v=88">
+  <script defer src="https://cloud.umami.is/script.js?v=88" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="plugin.css?v=88">
+  <script defer src="https://cloud.umami.is/script.js?v=88" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="plugin.css?v=88">
+  <script defer src="https://cloud.umami.is/script.js?v=88" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="plugin.css?v=88">
+  <script defer src="https://cloud.umami.is/script.js?v=88" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <!-- hreflang v38 -->
+  <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/lodi.html">
+  <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/lodi.html">
+  <link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/lodi.html">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#000000">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="LorFab">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:site_name" content="LorFab Photos">
+  <meta property="og:title" content="Lodi di notte in foto | LorFab Photos">
+  <meta property="og:description" content="La città in cui vivo, fotografata di notte.">
+  <meta property="og:url" content="https://lorfabphotos.com/lodi.html">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/lodi/IMG_3191.jpg">
+  <meta property="og:image:alt" content="Lodi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lodi di notte in foto | LorFab Photos">
+  <meta name="twitter:description" content="La città in cui vivo, fotografata di notte.">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/lodi/IMG_3191.jpg">
+  <meta name="twitter:image:alt" content="Lodi">
+  <meta name="pinterest-rich-pin" content="true">
+<style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}
+.site-header{height:auto;min-height:64px;flex-wrap:wrap;row-gap:2px;padding-top:8px;padding-bottom:8px;box-sizing:border-box;max-width:100vw;overflow:visible}
+.site-header nav,.v7-nav,.header-right{display:flex;flex-wrap:wrap;gap:2px 4px;justify-content:flex-end;align-items:center;min-width:0;max-width:100%}
+.site-header .nav-link,.v7-nav .nav-link{font-size:11px;letter-spacing:.08em;padding:7px 8px;min-height:38px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:none;border:0;cursor:pointer;color:inherit;font-family:inherit;text-transform:uppercase}
+.tb-ico{width:16px;height:16px;flex:0 0 auto}
+.tb-chev{width:11px;height:11px;flex:0 0 auto;transition:transform .18s ease}
+.tb-group{position:relative;display:inline-flex;padding-bottom:10px;margin-bottom:-10px}
+.tb-group.open .tb-chev{transform:rotate(180deg)}
+.tb-group-btn.tb-active,.site-header .nav-link[aria-current="page"]{color:#fff}
+.tb-group.open .tb-group-btn{color:#fff;background:rgba(255,255,255,.08);border-radius:9px}
+.tb-menu{position:absolute;top:100%;left:0;min-width:224px;background:#0a0a0a;border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 6px 6px;display:none;flex-direction:column;z-index:1300;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.tb-menu::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
+.tb-group.open .tb-menu{display:flex;animation:tbDrop .16s ease}
+@keyframes tbDrop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.tb-menu a{display:flex;align-items:center;gap:10px;padding:12px;border-radius:9px;color:rgba(255,255,255,.88);font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.tb-menu a:hover,.tb-menu a:focus-visible{background:rgba(255,255,255,.09);color:#fff}
+.tb-menu a[aria-current="page"]{background:rgba(255,255,255,.12);color:#fff}
+.site-header .lang-switch{display:inline-flex;gap:6px;align-items:center}
+.footer-copy{font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.55);margin-left:auto;white-space:nowrap}
+@media(max-width:760px){html{scroll-padding-top:165px}section[id],main [id]{scroll-margin-top:165px}.site-header{padding-left:10px;padding-right:10px}.brand-sub{display:none}.site-header nav,.v7-nav,.header-right{justify-content:flex-start;width:100%}.site-header .nav-link,.v7-nav .nav-link{font-size:10px;letter-spacing:.04em;padding:6px 6px;min-height:36px}.tb-group{padding-bottom:0;margin-bottom:0}.tb-group.open{flex:1 1 100%;flex-direction:column;align-items:stretch}.tb-menu{position:static;min-width:0;width:100%;box-sizing:border-box;margin:2px 0 6px;padding:6px;box-shadow:none}.tb-menu::before{display:none}.tb-menu a{padding:12px}.footer-copy{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.tb-group.open .tb-menu{animation:none}.tb-chev{transition:none}}
+</style></head>
+<body class="static-page">
+  <header class="site-header">
+    <div class="header-left">
+      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true" decoding="async" loading="lazy"><span class="brand-title">LORFAB</span>
+        <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
+      </a>
+    </div>
+    <nav class="header-right toolbar-nav" aria-label="Navigazione principale"><a href="index.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>HOME</a><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-esplora"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>ESPLORA<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-esplora" role="menu"><a href="mondo.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Le mie puntine</a><a href="index.html#destinazioni" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Destinazioni</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-interattivo"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>INTERATTIVO<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-interattivo" role="menu"><a href="esperienza.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c3-3 6-3 9 0s6 3 9 0"/><path d="M2 14c3-3 6-3 9 0s6 3 9 0"/><path d="M2 20c3-3 6-3 9 0s6 3 9 0"/></svg>Immergiti</a><a href="giochi.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 4.9 6.2l-.7 2.6a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-1.9 2a2.5 2.5 0 0 1-4.3-1.2l-.7-2.6A5 5 0 0 1 7 8z"/><path d="M7.5 11v4M5.5 13h4"/><circle cx="16" cy="11.5" r=".7" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.7" r=".7" fill="currentColor" stroke="none"/></svg>Giochi</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-segui"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0V12a10 10 0 1 0-4 8"/></svg>SEGUIMI<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-segui" role="menu"><a href="instagram.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="index.html#newsletter" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Newsletter</a></div></div><a href="bio.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-3.8 3.9-6 8-6s7.4 2.2 8 6"/></svg>BIO</a><button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true">IT</span><a class="lang-item" href="en/lodi.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true">EN</a></span></nav>
+  </header>
+
+  <main class="static-main">
+    <nav class="static-breadcrumb" aria-label="Percorso">
+      <a href="index.html">LORFAB</a> · <span>Lodi</span>
+    </nav>
+    <div class="lodi-head">
+      <img class="lodi-bandiera" src="assets/bandiera-lodi.svg" alt="Bandiera di Lodi" width="300" height="200" decoding="async" loading="lazy">
+      <div>
+        <p class="static-kicker">Casa · Lombardia, Italia</p>
+        <h1 class="static-title">Lodi</h1>
+        <p class="static-subtitle">La città in cui vivo, fotografata quando tutti dormono</p>
+        <!-- LODI-META-START -->
+        <p class="static-meta">23 fotografie · Fabrizio Lorenzetti</p>
+        <!-- LODI-META-END -->
+      </div>
+    </div>
+    <section class="static-story">
+      <p>Viaggio in tutto il mondo, ma è qui che torno. Lodi non è una destinazione: è la città in cui vivo, quella che attraverso ogni giorno senza guardarla davvero. Fotografarla è il modo per guardarla di nuovo.</p>
+      <p>La cerco soprattutto di notte, quando le strade si svuotano, le vetrine si spengono e la luce resta accesa solo per chi passa. È la stessa luce che cerco in viaggio, ma qui ha un altro sapore: non è scoperta, è casa. Le geometrie sono quelle di sempre — una facciata, un portico, una crepa nel cemento — ma raccontano il posto da cui parto e a cui ritorno.</p>
+      <p>Questa sezione crescerà col tempo, una foto alla volta, senza fretta: come si fotografa un luogo che non si finisce mai di conoscere.</p>
+      <p>Lodi non è una destinazione di viaggio: è la città in cui vivo, quella che attraverso ogni giorno e che fotografare mi aiuta a guardare di nuovo. La cerco soprattutto di notte, quando le strade si svuotano, le vetrine si spengono e la luce resta accesa solo per chi passa: i portici di Piazza della Vittoria, la facciata del Duomo, il Tempio dell'Incoronata diventano geometrie pulite, quasi astratte. È la stessa luce che cerco in viaggio, ma qui non è scoperta, è casa. Per fotografare la propria città conviene uscire senza un piano, nelle ore vuote, e lasciare che siano le ombre familiari a suggerire l'inquadratura.</p>
+    </section>
+    <section class="static-places">
+      <h2>Luoghi in questa galleria fotografica di Lodi</h2>
+      <ul>
+        <li>Piazza della Vittoria</li>
+        <li>Cattedrale di Lodi</li>
+        <li>Tempio Civico dell'Incoronata</li>
+        <li>Chiesa di San Francesco</li>
+        <li>Portici del centro storico</li>
+        <li>Castello Visconteo</li>
+        <li>Ponte sull'Adda</li>
+        <li>Strade del centro di notte</li>
+      </ul>
+    </section>
+    <ul class="static-highlights">
+      <li>Luce di casa, di notte</li>
+      <li>Geometrie urbane</li>
+      <li>Strade vuote</li>
+    </ul>
+    <!-- LODI-GALLERY-START -->
+    <section class="static-gallery" aria-label="Galleria fotografica di Lodi">
+      <figure><img src="viaggi/lodi/IMG_3191.jpg" srcset="viaggi/lodi/webp/IMG_3191-800.webp 800w, viaggi/lodi/webp/IMG_3191-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/IMG_3191.jpg" alt="Campanile della chiesa di San Rocco a Lodi tra alberi spogli, in bianco e nero sotto un cielo pallido" loading="eager" decoding="async"><figcaption class="exif">Canon EOS 200D · EF-S18-55mm f/3.5-5.6 III · 55 mm · f/5.6 · 1/1600 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/lodi/IMG_3303.jpg" srcset="viaggi/lodi/webp/IMG_3303-800.webp 800w, viaggi/lodi/webp/IMG_3303-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/IMG_3303.jpg" alt="Strade e portici di Lodi dopo il tramonto — fotografia 2 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/IMG_3318.jpg" srcset="viaggi/lodi/webp/IMG_3318-800.webp 800w, viaggi/lodi/webp/IMG_3318-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/IMG_3318.jpg" alt="Dettagli architettonici a Lodi in luce notturna — fotografia 3 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/IMG_3664.jpg" srcset="viaggi/lodi/webp/IMG_3664-800.webp 800w, viaggi/lodi/webp/IMG_3664-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/IMG_3664.jpg" alt="Ciclabile per Boffalora d&#x27;Adda di notte in bianco e nero, scandita dalle pozze di luce dei lampioni" loading="lazy" decoding="async"><figcaption class="exif">Canon EOS 200D · EF-S18-55mm f/3.5-5.6 III · 18 mm · f/3.5 · 1/20 s · ISO 3200</figcaption></figure>
+      <figure><img src="viaggi/lodi/_DSC0561.jpg" srcset="viaggi/lodi/webp/_DSC0561-800.webp 800w, viaggi/lodi/webp/_DSC0561-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_DSC0561.jpg" alt="Ombre e riflessi nelle vie di Lodi — fotografia 5 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_DSC0587.jpg" srcset="viaggi/lodi/webp/_DSC0587-800.webp 800w, viaggi/lodi/webp/_DSC0587-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_DSC0587.jpg" alt="Lodi di notte, luce e geometrie urbane — fotografia 6 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_DSC0606.jpg" srcset="viaggi/lodi/webp/_DSC0606-800.webp 800w, viaggi/lodi/webp/_DSC0606-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_DSC0606.jpg" alt="Lampione in controluce al tramonto a Lodi, con alberi scuri e nuvole striate nel cielo" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 59 mm · f/4 · 1/60 s · ISO 250</figcaption></figure>
+      <figure><img src="viaggi/lodi/_LFB0700.jpg" srcset="viaggi/lodi/webp/_LFB0700-800.webp 800w, viaggi/lodi/webp/_LFB0700-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0700.jpg" alt="Dettagli architettonici a Lodi in luce notturna — fotografia 8 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0704.jpg" srcset="viaggi/lodi/webp/_LFB0704-800.webp 800w, viaggi/lodi/webp/_LFB0704-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0704.jpg" alt="Piazze e facciate di Lodi, la città in cui vivo — fotografia 9 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0804.jpg" srcset="viaggi/lodi/webp/_LFB0804-800.webp 800w, viaggi/lodi/webp/_LFB0804-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0804.jpg" alt="Ombre e riflessi nelle vie di Lodi — fotografia 10 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0817.jpg" srcset="viaggi/lodi/webp/_LFB0817-800.webp 800w, viaggi/lodi/webp/_LFB0817-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0817.jpg" alt="Lodi di notte, luce e geometrie urbane — fotografia 11 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0839.jpg" srcset="viaggi/lodi/webp/_LFB0839-800.webp 800w, viaggi/lodi/webp/_LFB0839-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0839.jpg" alt="Strade e portici di Lodi dopo il tramonto — fotografia 12 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0840.jpg" srcset="viaggi/lodi/webp/_LFB0840-800.webp 800w, viaggi/lodi/webp/_LFB0840-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0840.jpg" alt="Dettagli architettonici a Lodi in luce notturna — fotografia 13 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0852.jpg" srcset="viaggi/lodi/webp/_LFB0852-800.webp 800w, viaggi/lodi/webp/_LFB0852-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0852.jpg" alt="Pali e fili della ferrovia in silhouette al crepuscolo a Lodi, tra arancio e blu" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 35 mm · f/5.6 · 1/125 s · ISO 320</figcaption></figure>
+      <figure><img src="viaggi/lodi/_LFB0869.jpg" srcset="viaggi/lodi/webp/_LFB0869-800.webp 800w, viaggi/lodi/webp/_LFB0869-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0869.jpg" alt="Ombre e riflessi nelle vie di Lodi — fotografia 15 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0901.jpg" srcset="viaggi/lodi/webp/_LFB0901-800.webp 800w, viaggi/lodi/webp/_LFB0901-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0901.jpg" alt="Lodi di notte, luce e geometrie urbane — fotografia 16 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0914.jpg" srcset="viaggi/lodi/webp/_LFB0914-800.webp 800w, viaggi/lodi/webp/_LFB0914-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0914.jpg" alt="Ponte in mattoni rossi sopra un corso d&#x27;acqua a Lodi, tra rocce e vegetazione primaverile" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 65 mm · f/8 · 1/160 s · ISO 200</figcaption></figure>
+      <figure><img src="viaggi/lodi/_LFB0920.jpg" srcset="viaggi/lodi/webp/_LFB0920-800.webp 800w, viaggi/lodi/webp/_LFB0920-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0920.jpg" alt="Dettagli architettonici a Lodi in luce notturna — fotografia 18 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0929.jpg" srcset="viaggi/lodi/webp/_LFB0929-800.webp 800w, viaggi/lodi/webp/_LFB0929-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0929.jpg" alt="Piazze e facciate di Lodi, la città in cui vivo — fotografia 19 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB0952.jpg" srcset="viaggi/lodi/webp/_LFB0952-800.webp 800w, viaggi/lodi/webp/_LFB0952-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB0952.jpg" alt="Quattro barche ormeggiate sulla riva alberata a Lodi, in bianco e nero sull&#x27;acqua calma" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/160 s · ISO 320</figcaption></figure>
+      <figure><img src="viaggi/lodi/_LFB1693.jpg" srcset="viaggi/lodi/webp/_LFB1693-800.webp 800w, viaggi/lodi/webp/_LFB1693-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB1693.jpg" alt="Lodi di notte, luce e geometrie urbane — fotografia 21 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB1935.jpg" srcset="viaggi/lodi/webp/_LFB1935-800.webp 800w, viaggi/lodi/webp/_LFB1935-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB1935.jpg" alt="Strade e portici di Lodi dopo il tramonto — fotografia 22 di 23" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/lodi/_LFB1982.jpg" srcset="viaggi/lodi/webp/_LFB1982-800.webp 800w, viaggi/lodi/webp/_LFB1982-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/lodi/_LFB1982.jpg" alt="Dettagli architettonici a Lodi in luce notturna — fotografia 23 di 23" loading="lazy" decoding="async"></figure>
+    </section>
+    <!-- LODI-GALLERY-END -->
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
+  </main>
+  <script src="lightbox.js" defer></script>
+  <script src="plugin.js?v=88" defer></script>
+  <script src="plugin.js?v=88" defer></script>
+  <script src="plugin.js?v=88" defer></script>
+  <script src="plugin.js?v=88" defer></script>
+  <script src="plugin.js?v=88" defer></script>
+  <script src="plugin.js?v=88" defer></script>
+<script data-toolbar-v52>(function(){
+var groups=[].slice.call(document.querySelectorAll('.tb-group'));
+function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
+groups.forEach(function(g){
+ var btn=g.querySelector('.tb-group-btn');if(!btn)return;
+ btn.addEventListener('click',function(e){e.stopPropagation();var open=g.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');if(open)closeAll(g);});
+ g.querySelectorAll('.tb-menu a').forEach(function(a){a.addEventListener('click',function(){closeAll(null);});});
+});
+document.addEventListener('click',function(e){if(!e.target.closest('.tb-group'))closeAll(null);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var open=document.querySelector('.tb-group.open .tb-group-btn');closeAll(null);if(open)open.focus();}});
+})();</script></body>
+</html>

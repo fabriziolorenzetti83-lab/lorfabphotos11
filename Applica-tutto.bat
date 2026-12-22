@@ -1,7 +1,6 @@
 @echo off
 cd /d "%~dp0"
-python applica-lodi.py
-python applica-oman.py
-python applica-granada.py
-echo Fatto: ora commit e push
+for %%f in (applica-*.py) do python %%f
+if exist rimuovi-foto-naxos.py python rimuovi-foto-naxos.py
+echo Fatto: ora Rigenera con strumento v93, commit e push
 pause

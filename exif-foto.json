@@ -63,6 +63,262 @@
    "apertura": 8.0,
    "tempo_s": 0.0025,
    "iso": 100
+  },
+  "_LFB2470.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 45.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 160
+  },
+  "_LFB2479.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 200
+  },
+  "_LFB2480.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 35.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 200
+  },
+  "_LFB2484-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 46.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00015625,
+   "iso": 200
+  },
+  "_LFB2487.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 40.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00125,
+   "iso": 200
+  },
+  "_LFB2491-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 200
+  },
+  "_LFB2496.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 200
+  },
+  "_LFB2497.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 200
+  },
+  "_LFB2499-Pano-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 200
+  },
+  "_LFB2503.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 35.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 160
+  },
+  "_LFB2504-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0002,
+   "iso": 160
+  },
+  "_LFB2516-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 8.0,
+   "tempo_s": 0.000125,
+   "iso": 160
+  },
+  "_LFB2537-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 45.0,
+   "apertura": 8.0,
+   "tempo_s": 0.000125,
+   "iso": 400
+  },
+  "_LFB2556-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00015625,
+   "iso": 200
+  },
+  "_LFB2559-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00015625,
+   "iso": 200
+  },
+  "_LFB2563.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 200
+  },
+  "_LFB2569.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 1250
+  },
+  "_LFB2574.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 48.0,
+   "apertura": 8.0,
+   "tempo_s": 0.001,
+   "iso": 125
+  },
+  "_LFB2578.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 8.0,
+   "tempo_s": 0.001,
+   "iso": 125
+  },
+  "_LFB2579.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 8.0,
+   "tempo_s": 0.001,
+   "iso": 125
+  },
+  "_LFB2580.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 49.0,
+   "apertura": 8.0,
+   "tempo_s": 0.001,
+   "iso": 125
+  },
+  "_LFB2586-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB2587-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB2588.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB2589-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB2590.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.004,
+   "iso": 1000
+  },
+  "_LFB2591.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 31.0,
+   "apertura": 4.5,
+   "tempo_s": 0.004,
+   "iso": 1000
+  },
+  "_LFB2596.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB2599.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB2600.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 64.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB2601-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB2603.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 65.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 100
   }
  },
  "cracovia": {
@@ -129,6 +385,326 @@
    "apertura": 8.0,
    "tempo_s": 0.0025,
    "iso": 160
+  },
+  "_LFB1063.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB1065.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "_LFB1077.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0125,
+   "iso": 100
+  },
+  "_LFB1081.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 36.0,
+   "apertura": 4.5,
+   "tempo_s": 0.0125,
+   "iso": 1250
+  },
+  "_LFB1084.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.0125,
+   "iso": 1250
+  },
+  "_LFB1085.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 40.0,
+   "apertura": 4.5,
+   "tempo_s": 0.00125,
+   "iso": 125
+  },
+  "_LFB1092.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 200
+  },
+  "_LFB1094.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 200
+  },
+  "_LFB1097.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 160
+  },
+  "_LFB1103.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 25.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 250
+  },
+  "_LFB1115.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 250
+  },
+  "_LFB1118.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB1123.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 160
+  },
+  "_LFB1124.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 60.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 160
+  },
+  "_LFB1126.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 160
+  },
+  "_LFB1127.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 59.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 160
+  },
+  "_LFB1132.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 43.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 160
+  },
+  "_LFB1134.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 33.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 160
+  },
+  "_LFB1136.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 160
+  },
+  "_LFB1139.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 160
+  },
+  "_LFB1141.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.0015625,
+   "iso": 160
+  },
+  "_LFB1144.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.0015625,
+   "iso": 4000
+  },
+  "_LFB1147.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 39.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 160
+  },
+  "_LFB1149.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.002,
+   "iso": 160
+  },
+  "_LFB1150.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 4.5,
+   "tempo_s": 0.008,
+   "iso": 4000
+  },
+  "_LFB1152.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.004,
+   "iso": 4000
+  },
+  "_LFB1155.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 4.5,
+   "tempo_s": 0.003125,
+   "iso": 4000
+  },
+  "_LFB1161.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.008,
+   "iso": 320
+  },
+  "_LFB1164.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.001,
+   "iso": 100
+  },
+  "_LFB1165.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 58.0,
+   "apertura": 5.6,
+   "tempo_s": 0.001,
+   "iso": 100
+  },
+  "_LFB1166.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.001,
+   "iso": 100
+  },
+  "_LFB1168.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.0125,
+   "iso": 100
+  },
+  "_LFB1172.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 13.0,
+   "tempo_s": 0.003125,
+   "iso": 320
+  },
+  "_LFB1173.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 13.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1174.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 13.0,
+   "tempo_s": 0.003125,
+   "iso": 400
+  },
+  "_LFB1175.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 47.0,
+   "apertura": 13.0,
+   "tempo_s": 0.00625,
+   "iso": 125
+  },
+  "_LFB1180.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 13.0,
+   "tempo_s": 0.00625,
+   "iso": 100
+  },
+  "_LFB1181.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.005,
+   "iso": 3200
+  },
+  "_LFB1182.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.005,
+   "iso": 3200
+  },
+  "_LFB1184.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 4.0,
+   "tempo_s": 0.005,
+   "iso": 3200
   }
  },
  "giordania": {
@@ -178,6 +754,742 @@
    "focale_mm": 49.0,
    "apertura": 9.0,
    "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB1986.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 35.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB1987-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB1990-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB1992.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "_LFB1995.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "_LFB1996.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 1600
+  },
+  "_LFB1997.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 1600
+  },
+  "_LFB1998.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 59.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 800
+  },
+  "_LFB2000.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB2003.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB2004.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 60.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB2008.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 35.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB2011-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB2014-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "_LFB2028.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 40.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB2030.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB2034.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "_LFB2041.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 7.1,
+   "tempo_s": 0.00625,
+   "iso": 800
+  },
+  "_LFB2042.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 4.0,
+   "tempo_s": 0.005,
+   "iso": 400
+  },
+  "_LFB2043.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 400
+  },
+  "_LFB2049.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 4.0,
+   "tempo_s": 0.005,
+   "iso": 640
+  },
+  "_LFB2054.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 200
+  },
+  "_LFB2055-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 250
+  },
+  "_LFB2056-Modifica-2.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 250
+  },
+  "_LFB2056-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 250
+  },
+  "_LFB2057.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 250
+  },
+  "_LFB2064.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 250
+  },
+  "_LFB2066.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.005,
+   "iso": 250
+  },
+  "_LFB2067.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.005,
+   "iso": 250
+  },
+  "_LFB2068.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 63.0,
+   "apertura": 4.5,
+   "tempo_s": 0.005,
+   "iso": 250
+  },
+  "_LFB2069-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.005,
+   "iso": 200
+  },
+  "_LFB2070.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 39.0,
+   "apertura": 4.5,
+   "tempo_s": 0.005,
+   "iso": 200
+  },
+  "_LFB2071.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 43.0,
+   "apertura": 4.5,
+   "tempo_s": 0.005,
+   "iso": 200
+  },
+  "_LFB2072.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "_LFB2073.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 54.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0025,
+   "iso": 200
+  },
+  "_LFB2074.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 38.0,
+   "apertura": 7.1,
+   "tempo_s": 0.005,
+   "iso": 200
+  },
+  "_LFB2078.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 33.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB2079.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 31.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB2080.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00625,
+   "iso": 320
+  },
+  "_LFB2081.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.005,
+   "iso": 250
+  },
+  "_LFB2090.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 250
+  },
+  "_LFB2093.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00125,
+   "iso": 250
+  },
+  "_LFB2094.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 9.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB2096.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 9.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB2097.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 9.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB2102-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB2107.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB2108.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB2109.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 39.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB2113.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB2117.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 38.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB2121.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 31.0,
+   "apertura": 11.0,
+   "tempo_s": 0.005,
+   "iso": 160
+  },
+  "_LFB2125.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 28.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB2137.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 25.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "_LFB2140.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB2144.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 38.0,
+   "apertura": 5.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB2147.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB2151.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB2156.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB2157.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 25.0,
+   "apertura": 5.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "_LFB2158.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 45.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB2171.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 22.0,
+   "tempo_s": 0.0005,
+   "iso": 800
+  },
+  "_LFB2172.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 22.0,
+   "tempo_s": 0.004,
+   "iso": 800
+  },
+  "_LFB2175.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 160
+  },
+  "_LFB2183-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 57.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB2192-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 49.0,
+   "apertura": 9.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB2197-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 9.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB2200-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 54.0,
+   "apertura": 9.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB2207.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 4.0,
+   "tempo_s": 20.0,
+   "iso": 250
+  },
+  "_LFB2209.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 4.0,
+   "tempo_s": 15.0,
+   "iso": 400
+  },
+  "_LFB2218.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 15.0,
+   "iso": 400
+  },
+  "_LFB2219.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 20.0,
+   "iso": 200
+  },
+  "_LFB2223.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 15.0,
+   "iso": 800
+  },
+  "_LFB2225.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 4.0,
+   "tempo_s": 20.0,
+   "iso": 800
+  },
+  "_LFB2226.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 4.0,
+   "tempo_s": 20.0,
+   "iso": 800
+  },
+  "_LFB2228.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 4.0,
+   "tempo_s": 20.0,
+   "iso": 800
+  },
+  "_LFB2229.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 4.0,
+   "tempo_s": 20.0,
+   "iso": 1250
+  },
+  "_LFB2230.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 4.0,
+   "tempo_s": 20.0,
+   "iso": 1250
+  },
+  "_LFB2231.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 4.0,
+   "tempo_s": 20.0,
+   "iso": 1250
+  },
+  "_LFB2233.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 4.0,
+   "tempo_s": 20.0,
+   "iso": 1250
+  },
+  "_LFB2234.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 4.0,
+   "tempo_s": 20.0,
+   "iso": 1250
+  },
+  "_LFB2236.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 4.0,
+   "tempo_s": 20.0,
+   "iso": 1250
+  },
+  "_LFB2238-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB2241-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB2246-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB2249-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 38.0,
+   "apertura": 16.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB2250.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB2251.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 31.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "_LFB2252.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "_LFB2253-HDR-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 25.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00015625,
+   "iso": 100
+  },
+  "_LFB2253-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 25.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00015625,
+   "iso": 100
+  },
+  "_LFB2256-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 25.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00015625,
    "iso": 100
   }
  },
@@ -311,6 +1623,14 @@
    "apertura": 4.5,
    "tempo_s": 0.0005,
    "iso": 2000
+  },
+  "_LFB3334.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 8.0,
+   "tempo_s": 0.001,
+   "iso": 640
   }
  },
  "pristina": {
@@ -377,6 +1697,310 @@
    "apertura": 5.0,
    "tempo_s": 0.004,
    "iso": 100
+  },
+  "_LFB4188.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4189.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4191.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4193.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 31.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4195.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4199-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB4202-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 43.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0002,
+   "iso": 100
+  },
+  "_LFB4205.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 42.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB4208.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 43.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4209.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4210.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 33.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4211.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00625,
+   "iso": 100
+  },
+  "_LFB4212.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4222-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 69.0,
+   "apertura": 5.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB4225-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB4228-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB4238-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB4241-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 28.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB4244-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 33.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB4247.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4248.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4249.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 35.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB4251.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4252.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 35.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4253.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4255.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4257.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "_LFB4258.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4259.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4261.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 60.0,
+   "apertura": 4.0,
+   "tempo_s": 0.008,
+   "iso": 320
+  },
+  "_LFB4262.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 125
+  },
+  "_LFB4263.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 39.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 125
+  },
+  "_LFB4264.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 200
+  },
+  "_LFB4267.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 200
+  },
+  "_LFB4268.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 200
+  },
+  "_LFB4270.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 200
+  },
+  "_LFB4275.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 200
+  },
+  "_LFB4280.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 53.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 200
   }
  },
  "sarajevo-srebrenica": {
@@ -442,6 +2066,77 @@
    "apertura": 5.0,
    "tempo_s": 0.004,
    "iso": 250
+  },
+  "20241006_100747.jpg": {
+   "fotocamera": "samsung Galaxy A54 5G",
+   "focale_mm": 5.5,
+   "apertura": 1.8,
+   "tempo_s": 0.0007142857142857143,
+   "iso": 40
+  },
+  "_LFB2751.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 35.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 250
+  },
+  "_LFB2771.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 400
+  },
+  "_LFB2772.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 400
+  },
+  "_LFB2773.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 56.0,
+   "apertura": 5.0,
+   "tempo_s": 0.003125,
+   "iso": 400
+  },
+  "_LFB2783-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 35.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 500
+  },
+  "_LFB2787.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 4.5,
+   "tempo_s": 0.003125,
+   "iso": 500
+  },
+  "_LFB2928.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.001,
+   "iso": 100
+  },
+  "_LFB2929.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0004,
+   "iso": 100
   }
  },
  "siviglia": {
@@ -492,6 +2187,38 @@
    "apertura": 8.0,
    "tempo_s": 0.0015625,
    "iso": 250
+  },
+  "Alcazar/Alcazar.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.07692307692307693,
+   "iso": 4000
+  },
+  "Monastero.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.005,
+   "iso": 500
+  },
+  "Pabellon.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 100
+  },
+  "TorreOro.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
   }
  },
  "uzbekistan": {
@@ -624,6 +2351,302 @@
    "apertura": 4.0,
    "tempo_s": 0.00625,
    "iso": 6400
+  },
+  "_LFB1586.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 41.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1587-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 25.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 100
+  },
+  "_LFB1588.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB1590.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 37.0,
+   "apertura": 16.0,
+   "tempo_s": 0.008,
+   "iso": 100
+  },
+  "_LFB1591.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 59.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB1592.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB1593.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB1595.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 52.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB1597.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB1598.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1599.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 40.0,
+   "apertura": 22.0,
+   "tempo_s": 0.008,
+   "iso": 100
+  },
+  "_LFB1604.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 43.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB1607.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB1611.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB1613.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 1250
+  },
+  "_LFB1616-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "_LFB1620.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 33.0,
+   "apertura": 4.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1623.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 36.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0008,
+   "iso": 100
+  },
+  "_LFB1624.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0008,
+   "iso": 100
+  },
+  "_LFB1625.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 7.1,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "_LFB1627.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB1631.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00625,
+   "iso": 1250
+  },
+  "_LFB1633.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.00625,
+   "iso": 1250
+  },
+  "_LFB1638.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 38.0,
+   "apertura": 4.0,
+   "tempo_s": 0.01,
+   "iso": 6400
+  },
+  "_LFB1640.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00625,
+   "iso": 6400
+  },
+  "_LFB1645.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 35.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00625,
+   "iso": 6400
+  },
+  "_LFB1647.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00625,
+   "iso": 6400
+  },
+  "_LFB1650.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 67.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00625,
+   "iso": 6400
+  },
+  "_LFB1651.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00625,
+   "iso": 125
+  },
+  "_LFB1653.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB1656.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 36.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB1661.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB1662.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 10.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB1665.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 31.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB1669.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 100
+  },
+  "_LFB1671.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 45.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 100
+  },
+  "_LFB1672-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 66.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 100
   }
  },
  "lanzarote": {
@@ -690,6 +2713,582 @@
    "apertura": 5.6,
    "tempo_s": 0.0025,
    "iso": 100
+  },
+  "_LFB3041.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3044.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 31.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB3046.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.004,
+   "iso": 3200
+  },
+  "_LFB3048.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.004,
+   "iso": 3200
+  },
+  "_LFB3050.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3052.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 36.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB3053.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB3054.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB3055.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB3056.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 41.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3057.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3058.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB3059.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "_LFB3060.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 11.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "_LFB3062.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 200
+  },
+  "_LFB3064.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.004,
+   "iso": 6400
+  },
+  "_LFB3065.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 4.5,
+   "tempo_s": 0.004,
+   "iso": 6400
+  },
+  "_LFB3067.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 35.0,
+   "apertura": 4.5,
+   "tempo_s": 0.004,
+   "iso": 8000
+  },
+  "_LFB3077.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.005,
+   "iso": 10000
+  },
+  "_LFB3081.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "_LFB3084.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "_LFB3087.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3089.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3091.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 20.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3099.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3100.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3101.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3103.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3109.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 48.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3112.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 37.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3113.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 10.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3120.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 14.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3123.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3124.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB3125.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 60.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB3129.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB3130.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB3133.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 48.0,
+   "apertura": 4.0,
+   "tempo_s": 0.001,
+   "iso": 100
+  },
+  "_LFB3134.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 39.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3137.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3138.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3139.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 48.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3141.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 9.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3144.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3147.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3148.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3154.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 5.6,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3159.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 47.0,
+   "apertura": 5.6,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB3162.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 5.6,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB3163.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 5.6,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB3167.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 67.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB3174.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 33.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "_LFB3175.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 52.0,
+   "apertura": 7.1,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3176.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 36.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3177.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3178.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3179.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3183.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3185.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3187.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3189.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 38.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3192.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB3196.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3201.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB3203.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB3204.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB3207.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB3208.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3209.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3213.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3216.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB3219.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 6.3,
+   "tempo_s": 0.003125,
+   "iso": 100
   }
  },
  "corfu": {
@@ -740,6 +3339,438 @@
    "apertura": 7.1,
    "tempo_s": 15.0,
    "iso": 100
+  },
+  "_LFB4301-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.0005,
+   "iso": 250
+  },
+  "_LFB4304.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 400
+  },
+  "_LFB4306-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 45.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 400
+  },
+  "_LFB4309.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 400
+  },
+  "_LFB4311.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 52.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 400
+  },
+  "_LFB4327.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 13.0,
+   "tempo_s": 0.005,
+   "iso": 125
+  },
+  "_LFB4329.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 60.0,
+   "apertura": 13.0,
+   "tempo_s": 0.005,
+   "iso": 125
+  },
+  "_LFB4334-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB4337.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 43.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4338.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4339.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4340.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 31.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB4341.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB4343.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB4344.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 53.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4348.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 37.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4349.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 33.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB4353-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB4356-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0002,
+   "iso": 100
+  },
+  "_LFB4360.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB4361.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 47.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB4362.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 4.5,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB4367.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "_LFB4369.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 67.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4370.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 9.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB4371.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 250
+  },
+  "_LFB4373.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 250
+  },
+  "_LFB4375.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 43.0,
+   "apertura": 5.0,
+   "tempo_s": 0.001,
+   "iso": 100
+  },
+  "_LFB4376.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 45.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB4377.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB4379.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 60.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB4381.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB4383.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB4384.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB4385.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 61.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB4386.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 41.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB4387.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB4388.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "_LFB4389.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 46.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB4390.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 58.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB4391-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0003125,
+   "iso": 100
+  },
+  "_LFB4394.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB4412.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 50.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB4416.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 31.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4418.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4420.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 320
+  },
+  "_LFB4421.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4423.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 53.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4425.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4427.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 53.0,
+   "apertura": 4.5,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB4428.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 33.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB4432.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 58.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0025,
+   "iso": 250
+  },
+  "_LFB4439.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 49.0,
+   "apertura": 7.1,
+   "tempo_s": 20.0,
+   "iso": 100
+  },
+  "_LFB4440.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 33.0,
+   "apertura": 7.1,
+   "tempo_s": 15.0,
+   "iso": 100
   }
  },
  "malaga": {
@@ -787,6 +3818,502 @@
    "fotocamera": "SONY ILCE-7M2",
    "obiettivo": "FE 24-70mm F4 ZA OSS",
    "focale_mm": 44.0,
+   "apertura": 13.0,
+   "tempo_s": 0.0005,
+   "iso": 100
+  },
+  "_LFB4468.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4469.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 60.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4471.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4472.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 22.0,
+   "tempo_s": 0.004,
+   "iso": 400
+  },
+  "_LFB4473.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4475.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4476.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 28.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4477.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4480.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 41.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4482.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4485.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4487-Stampa-2.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 46.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4488.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 48.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4489.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4490.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.004,
+   "iso": 400
+  },
+  "_LFB4491.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.004,
+   "iso": 400
+  },
+  "_LFB4493.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4496.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 250
+  },
+  "_LFB4498.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 160
+  },
+  "_LFB4500.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 1000
+  },
+  "_LFB4501.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 9.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB4504.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 1250
+  },
+  "_LFB4505.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 1250
+  },
+  "_LFB4506.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 10.0,
+   "tempo_s": 0.004,
+   "iso": 80
+  },
+  "_LFB4507.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 44.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 200
+  },
+  "_LFB4508.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 400
+  },
+  "_LFB4509.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 33.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4511.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 400
+  },
+  "_LFB4512-Stampa-2.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 22.0,
+   "tempo_s": 0.004,
+   "iso": 250
+  },
+  "_LFB4513.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4514.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 55.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4515.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 41.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4517.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 35.0,
+   "apertura": 5.6,
+   "tempo_s": 0.005,
+   "iso": 10000
+  },
+  "_LFB4518.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 10000
+  },
+  "_LFB4519.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 68.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 10000
+  },
+  "_LFB4521.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 63.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 10000
+  },
+  "_LFB4522.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 10000
+  },
+  "_LFB4523.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 40.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 10000
+  },
+  "_LFB4525.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 10000
+  },
+  "_LFB4526.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 55.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 10000
+  },
+  "_LFB4527.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 66.0,
+   "apertura": 11.0,
+   "tempo_s": 0.004,
+   "iso": 10000
+  },
+  "_LFB4528.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 10000
+  },
+  "_LFB4529.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 31.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 5000
+  },
+  "_LFB4530.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 41.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 5000
+  },
+  "_LFB4531.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 5000
+  },
+  "_LFB4533.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 46.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 10000
+  },
+  "_LFB4534.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 10000
+  },
+  "_LFB4535.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 10000
+  },
+  "_LFB4536.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 5.6,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4539.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4540.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 43.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4541.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4543.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 65.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4545.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4546.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 4.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB4547.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4549.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4550.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4551.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4553.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 39.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4555.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 33.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "_LFB4556-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
    "apertura": 13.0,
    "tempo_s": 0.0005,
    "iso": 100
@@ -856,6 +4383,94 @@
    "apertura": 8.0,
    "tempo_s": 0.0025,
    "iso": 100
+  },
+  "IMG_4006.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "IMG_4027.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "IMG_4057.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "IMG_4063.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 20.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "IMG_4110.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 32.0,
+   "apertura": 4.5,
+   "tempo_s": 0.001,
+   "iso": 100
+  },
+  "IMG_4116.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 30.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 100
+  },
+  "IMG_4122.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.01,
+   "iso": 100
+  },
+  "IMG_4146.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 20.0,
+   "apertura": 8.0,
+   "tempo_s": 0.016666666666666666,
+   "iso": 6400
+  },
+  "IMG_4151.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 44.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "IMG_4171.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 5.0,
+   "tempo_s": 0.02,
+   "iso": 6400
+  },
+  "IMG_4175-Migliorato-NR.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 24.0,
+   "apertura": 5.0,
+   "tempo_s": 0.02,
+   "iso": 6400
   }
  },
  "berlino": {
@@ -922,6 +4537,150 @@
    "apertura": 8.0,
    "tempo_s": 0.005,
    "iso": 100
+  },
+  "IMG_4285.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 50.0,
+   "apertura": 7.1,
+   "tempo_s": 0.016666666666666666,
+   "iso": 200
+  },
+  "IMG_4296.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 7.1,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "IMG_4299.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 24.0,
+   "apertura": 7.1,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "IMG_4304.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 24.0,
+   "apertura": 7.1,
+   "tempo_s": 0.008,
+   "iso": 400
+  },
+  "IMG_4319.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 7.1,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "IMG_4327.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 50.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "IMG_4340.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "IMG_4363.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 22.0,
+   "tempo_s": 0.0125,
+   "iso": 1600
+  },
+  "IMG_4365.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 135.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 1600
+  },
+  "IMG_4381.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.016666666666666666,
+   "iso": 800
+  },
+  "IMG_4383.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 67.0,
+   "apertura": 8.0,
+   "tempo_s": 0.016666666666666666,
+   "iso": 1600
+  },
+  "IMG_4390.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 6.3,
+   "tempo_s": 0.0125,
+   "iso": 1600
+  },
+  "IMG_4435.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 113.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "IMG_4436.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 135.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "IMG_4438.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 35.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "IMG_4447.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 50.0,
+   "apertura": 5.0,
+   "tempo_s": 0.0005,
+   "iso": 400
+  },
+  "IMG_4451.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 22.0,
+   "apertura": 4.5,
+   "tempo_s": 0.0008,
+   "iso": 100
+  },
+  "IMG_4455.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 67.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 100
   }
  },
  "oman": {
@@ -971,6 +4730,38 @@
    "focale_mm": 55.0,
    "apertura": 5.6,
    "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "00001511.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00025,
+   "iso": 400
+  },
+  "00001544.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 14.0,
+   "tempo_s": 0.002,
+   "iso": 400
+  },
+  "00001558.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 7.1,
+   "tempo_s": 0.008,
+   "iso": 100
+  },
+  "00001559.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 7.1,
+   "tempo_s": 0.00625,
    "iso": 100
   }
  },
@@ -1038,6 +4829,38 @@
    "apertura": 4.5,
    "tempo_s": 0.0008,
    "iso": 100
+  },
+  "IMG_1387.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 5.6,
+   "tempo_s": 0.00125,
+   "iso": 400
+  },
+  "IMG_1479.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 37.0,
+   "apertura": 4.5,
+   "tempo_s": 0.000625,
+   "iso": 400
+  },
+  "IMG_1545.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 3.5,
+   "tempo_s": 0.0004,
+   "iso": 100
+  },
+  "IMG_1629.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0004,
+   "iso": 800
   }
  },
  "nosybe": {
@@ -1088,6 +4911,126 @@
    "apertura": 36.0,
    "tempo_s": 0.004,
    "iso": 3200
+  },
+  "IMG_0240.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 22.0,
+   "tempo_s": 0.0015625,
+   "iso": 800
+  },
+  "IMG_0301.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 7.1,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "IMG_0393.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 13.0,
+   "tempo_s": 0.00625,
+   "iso": 3200
+  },
+  "IMG_0404.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 5.6,
+   "tempo_s": 0.02,
+   "iso": 3200
+  },
+  "IMG_0446.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 36.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "IMG_0458.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 53.0,
+   "apertura": 25.0,
+   "tempo_s": 0.00025,
+   "iso": 1600
+  },
+  "IMG_0475.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 22.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "IMG_0539.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 34.0,
+   "apertura": 11.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "IMG_0584.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 6.3,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "IMG_0587.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 25.0,
+   "apertura": 6.3,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "IMG_0679.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 36.0,
+   "apertura": 5.0,
+   "tempo_s": 0.008,
+   "iso": 800
+  },
+  "IMG_0736.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 32.0,
+   "apertura": 4.5,
+   "tempo_s": 0.025,
+   "iso": 200
+  },
+  "IMG_0739.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 41.0,
+   "apertura": 5.0,
+   "tempo_s": 0.016666666666666666,
+   "iso": 200
+  },
+  "IMG_0763.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 27.0,
+   "apertura": 18.0,
+   "tempo_s": 0.008,
+   "iso": 100
+  },
+  "IMG_0813.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 9.0,
+   "tempo_s": 0.004,
+   "iso": 100
   }
  },
  "brescia": {
@@ -1161,6 +5104,134 @@
    "focale_mm": 49.0,
    "apertura": 22.0,
    "tempo_s": 0.016666666666666666,
+   "iso": 100
+  },
+  "IMG_3899.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 7.1,
+   "tempo_s": 0.008,
+   "iso": 100
+  },
+  "IMG_3900.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 32.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "IMG_3904.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 34.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "IMG_3919.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 20.0,
+   "apertura": 7.1,
+   "tempo_s": 0.03333333333333333,
+   "iso": 400
+  },
+  "IMG_3924.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 32.0,
+   "apertura": 7.1,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "IMG_3925.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 23.0,
+   "apertura": 7.1,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "IMG_3934.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 7.1,
+   "tempo_s": 0.02,
+   "iso": 3200
+  },
+  "IMG_3935.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 28.0,
+   "apertura": 7.1,
+   "tempo_s": 0.008,
+   "iso": 3200
+  },
+  "IMG_3938.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 21.0,
+   "apertura": 7.1,
+   "tempo_s": 0.02,
+   "iso": 3200
+  },
+  "IMG_3941.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 35.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0125,
+   "iso": 200
+  },
+  "IMG_3944.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 29.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0125,
+   "iso": 800
+  },
+  "IMG_3951.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 28.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "IMG_3954.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "IMG_3964.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "IMG_3966.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "IMG_3967.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 33.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0125,
    "iso": 100
   }
  },
@@ -1244,6 +5315,78 @@
    "apertura": 8.0,
    "tempo_s": 0.004,
    "iso": 320
+  },
+  "_LFB1949.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 200
+  },
+  "_LFB1952.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 500
+  },
+  "_LFB1957.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 25.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 250
+  },
+  "_LFB1958.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 53.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 250
+  },
+  "_LFB1960.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 500
+  },
+  "_LFB1962.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 200
+  },
+  "_LFB1964.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 200
+  },
+  "_LFB1966.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 200
+  },
+  "_LFB1969-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 320
   }
  },
  "pizzighettone": {
@@ -1293,6 +5436,286 @@
    "focale_mm": 24.0,
    "apertura": 8.0,
    "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "IMG_6064.jpg": {
+   "fotocamera": "Canon EOS 6D Mark II",
+   "obiettivo": "EF100mm f/2.8L Macro IS USM",
+   "focale_mm": 100.0,
+   "apertura": 5.6,
+   "tempo_s": 0.0025,
+   "iso": 250
+  },
+  "_LFB0958.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 200
+  },
+  "_LFB0959.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 400
+  },
+  "_LFB0960.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 160
+  },
+  "_LFB0961.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 400
+  },
+  "_LFB0965.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 160
+  },
+  "_LFB0967.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 250
+  },
+  "_LFB0968.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.0,
+   "tempo_s": 0.00625,
+   "iso": 1000
+  },
+  "_LFB0970.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 2500
+  },
+  "_LFB0974.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 125
+  },
+  "_LFB0976.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 125
+  },
+  "_LFB0977.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 125
+  },
+  "_LFB0978.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 28.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 125
+  },
+  "_LFB0981.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 7.1,
+   "tempo_s": 0.005,
+   "iso": 125
+  },
+  "_LFB0984.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0005,
+   "iso": 125
+  },
+  "_LFB0988.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.001,
+   "iso": 125
+  },
+  "_LFB0989.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 41.0,
+   "apertura": 4.0,
+   "tempo_s": 0.001,
+   "iso": 125
+  },
+  "_LFB0990.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 28.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB0991.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 125
+  },
+  "_LFB0992.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 31.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 125
+  },
+  "_LFB0999.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 160
+  },
+  "_LFB1001.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 160
+  },
+  "_LFB1002.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 64.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 160
+  },
+  "_LFB1005.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 100
+  },
+  "_LFB1006.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 100
+  },
+  "_LFB1010.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1011.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1012.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 53.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1014-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1014.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1015.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1016.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1017.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1018.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1020.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 33.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
    "iso": 100
   }
  },
@@ -1344,6 +5767,398 @@
    "apertura": 5.0,
    "tempo_s": 0.004,
    "iso": 320
+  },
+  "IMG_3783.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "Tokina AT-X 116 PRO DX II 11-16mm F2.8",
+   "focale_mm": 11.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 100
+  },
+  "IMG_3796.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "Tokina AT-X 116 PRO DX II 11-16mm F2.8",
+   "focale_mm": 11.0,
+   "apertura": 7.1,
+   "tempo_s": 0.00625,
+   "iso": 100
+  },
+  "IMG_3817.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 23.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0125,
+   "iso": 100
+  },
+  "IMG_3818.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "Tokina AT-X 116 PRO DX II 11-16mm F2.8",
+   "focale_mm": 11.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "IMG_3826.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "Tokina AT-X 116 PRO DX II 11-16mm F2.8",
+   "focale_mm": 13.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 100
+  },
+  "IMG_3831.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "IMG_3836.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 45.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "IMG_3840.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.016666666666666666,
+   "iso": 100
+  },
+  "IMG_3849.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 5.6,
+   "tempo_s": 0.016666666666666666,
+   "iso": 100
+  },
+  "IMG_3859.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "Tokina AT-X 116 PRO DX II 11-16mm F2.8",
+   "focale_mm": 16.0,
+   "apertura": 4.0,
+   "tempo_s": 0.01,
+   "iso": 100
+  },
+  "IMG_3860.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 35.0,
+   "apertura": 4.5,
+   "tempo_s": 0.01,
+   "iso": 100
+  },
+  "IMG_3861.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 35.0,
+   "apertura": 4.5,
+   "tempo_s": 0.03333333333333333,
+   "iso": 100
+  },
+  "IMG_3862.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 32.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0125,
+   "iso": 100
+  },
+  "IMG_3867.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 23.0,
+   "apertura": 8.0,
+   "tempo_s": 0.016666666666666666,
+   "iso": 100
+  },
+  "IMG_3869.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 46.0,
+   "apertura": 5.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "IMG_3871.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "Tokina AT-X 116 PRO DX II 11-16mm F2.8",
+   "focale_mm": 15.0,
+   "apertura": 2.8,
+   "tempo_s": 0.005,
+   "iso": 400
+  },
+  "IMG_3873.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 20.0,
+   "apertura": 8.0,
+   "tempo_s": 0.01,
+   "iso": 200
+  },
+  "IMG_3879.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "Tokina AT-X 116 PRO DX II 11-16mm F2.8",
+   "focale_mm": 11.0,
+   "apertura": 8.0,
+   "tempo_s": 0.01,
+   "iso": 100
+  },
+  "IMG_5145.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 3.5,
+   "tempo_s": 0.04,
+   "iso": 800
+  },
+  "IMG_5154.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.016666666666666666,
+   "iso": 3200
+  },
+  "IMG_5156.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 29.0,
+   "apertura": 4.0,
+   "tempo_s": 0.016666666666666666,
+   "iso": 3200
+  },
+  "IMG_5158.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 3.5,
+   "tempo_s": 0.016666666666666666,
+   "iso": 800
+  },
+  "IMG_5170.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.02,
+   "iso": 400
+  },
+  "IMG_5171.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 19.0,
+   "apertura": 3.5,
+   "tempo_s": 0.02,
+   "iso": 1600
+  },
+  "IMG_5172.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 22.0,
+   "apertura": 3.5,
+   "tempo_s": 0.02,
+   "iso": 1600
+  },
+  "IMG_5176.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 3.5,
+   "tempo_s": 0.016666666666666666,
+   "iso": 6400
+  },
+  "IMG_5177.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 3.5,
+   "tempo_s": 0.016666666666666666,
+   "iso": 6400
+  },
+  "IMG_5184.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 4.0,
+   "tempo_s": 0.025,
+   "iso": 6400
+  },
+  "IMG_5185.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 4.0,
+   "tempo_s": 0.025,
+   "iso": 6400
+  },
+  "_LFB0663.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 42.0,
+   "apertura": 8.0,
+   "tempo_s": 0.01,
+   "iso": 320
+  },
+  "_LFB0667.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 28.0,
+   "apertura": 4.0,
+   "tempo_s": 0.016666666666666666,
+   "iso": 2500
+  },
+  "_LFB0672.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 54.0,
+   "apertura": 5.0,
+   "tempo_s": 0.02,
+   "iso": 200
+  },
+  "_LFB0674.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.02,
+   "iso": 800
+  },
+  "_LFB0676.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.02,
+   "iso": 800
+  },
+  "_LFB0938.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.01,
+   "iso": 3200
+  },
+  "_LFB0940.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 320
+  },
+  "_LFB0945.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 47.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 320
+  },
+  "_LFB0947.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 320
+  },
+  "_LFB1303.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 41.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 250
+  },
+  "_LFB1316-Modifica.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 4.0,
+   "tempo_s": 0.008,
+   "iso": 4000
+  },
+  "_LFB1320.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 28.0,
+   "apertura": 6.3,
+   "tempo_s": 0.00625,
+   "iso": 4000
+  },
+  "_LFB1322.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 41.0,
+   "apertura": 6.3,
+   "tempo_s": 0.00625,
+   "iso": 4000
+  },
+  "_LFB3006.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 160
+  },
+  "_LFB3007.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 160
+  },
+  "_LFB3009.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.5,
+   "tempo_s": 0.004,
+   "iso": 200
+  },
+  "_LFB3012.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.003125,
+   "iso": 200
+  },
+  "_LFB3016.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 500
+  },
+  "_LFB3018.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 640
+  },
+  "_LFB3019.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 640
   }
  },
  "bozzola": {
@@ -1393,6 +6208,70 @@
    "focale_mm": 43.0,
    "apertura": 8.0,
    "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "IMG_4745.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 4.0,
+   "tempo_s": 0.016666666666666666,
+   "iso": 400
+  },
+  "_LFB1338.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 10.0,
+   "iso": 500
+  },
+  "_LFB1346.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 28.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "_LFB1351.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "_LFB1443.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 29.0,
+   "apertura": 4.0,
+   "tempo_s": 30.0,
+   "iso": 1250
+  },
+  "_LFB1470.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 20.0,
+   "iso": 2500
+  },
+  "_LFB2445-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 35.0,
+   "apertura": 22.0,
+   "tempo_s": 0.0005,
+   "iso": 320
+  },
+  "_LFB3235.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
    "iso": 100
   }
  },
@@ -1444,6 +6323,1038 @@
    "apertura": 8.0,
    "tempo_s": 0.00625,
    "iso": 320
+  },
+  "IMG_3303.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 35.0,
+   "apertura": 4.5,
+   "tempo_s": 0.016666666666666666,
+   "iso": 400
+  },
+  "IMG_3318.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-55mm f/3.5-5.6 III",
+   "focale_mm": 55.0,
+   "apertura": 5.6,
+   "tempo_s": 0.0025,
+   "iso": 400
+  },
+  "_DSC0561.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.016666666666666666,
+   "iso": 320
+  },
+  "_DSC0587.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 62.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 250
+  },
+  "_LFB0700.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.016666666666666666,
+   "iso": 640
+  },
+  "_LFB0704.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 58.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 500
+  },
+  "_LFB0804.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 7.1,
+   "tempo_s": 0.002,
+   "iso": 320
+  },
+  "_LFB0817.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.0125,
+   "iso": 640
+  },
+  "_LFB0839.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.01,
+   "iso": 400
+  },
+  "_LFB0840.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.01,
+   "iso": 400
+  },
+  "_LFB0869.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 22.0,
+   "tempo_s": 0.01,
+   "iso": 320
+  },
+  "_LFB0901.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 39.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 125
+  },
+  "_LFB0920.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 32.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 200
+  },
+  "_LFB0929.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 22.0,
+   "tempo_s": 0.005,
+   "iso": 50
+  },
+  "_LFB1693.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 58.0,
+   "apertura": 5.0,
+   "tempo_s": 0.001,
+   "iso": 200
+  },
+  "_LFB1935.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 55.0,
+   "apertura": 5.0,
+   "tempo_s": 15.0,
+   "iso": 320
+  },
+  "_LFB1982.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 22.0,
+   "tempo_s": 0.004,
+   "iso": 320
+  }
+ },
+ "naxos": {
+  "_LFB1215-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 80
+  },
+  "_LFB1218.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 80
+  },
+  "_LFB1219.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 28.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 80
+  },
+  "_LFB1231.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 8.0,
+   "tempo_s": 0.01,
+   "iso": 80
+  },
+  "_LFB1232.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 34.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 125
+  },
+  "_LFB1233.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 125
+  },
+  "_LFB1234.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 8.0,
+   "tempo_s": 0.002,
+   "iso": 100
+  },
+  "_LFB1235.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1236.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1237.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 45.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "_LFB1240.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 320
+  },
+  "_LFB1241.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 320
+  },
+  "_LFB1243.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 500
+  },
+  "_LFB1244.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 125
+  },
+  "_LFB1245.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 43.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 125
+  },
+  "_LFB1246.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 125
+  },
+  "_LFB1247.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1248-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1252.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1254.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 25.0,
+   "apertura": 22.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1256.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1257.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 28.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1259.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1261.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 37.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1263.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 26.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1265.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 400
+  },
+  "_LFB1266.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 125
+  },
+  "_LFB1267.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 27.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1268.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 62.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 400
+  },
+  "_LFB1270.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 68.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 400
+  },
+  "_LFB1271.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 400
+  },
+  "_LFB1272.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 400
+  },
+  "_LFB1273.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 31.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 400
+  },
+  "_LFB1274.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 30.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 400
+  },
+  "_LFB1275.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 400
+  },
+  "_LFB1278.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.0,
+   "tempo_s": 0.005,
+   "iso": 800
+  },
+  "_LFB1281.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 22.0,
+   "tempo_s": 0.005,
+   "iso": 320
+  },
+  "_LFB1282.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 39.0,
+   "apertura": 16.0,
+   "tempo_s": 0.008,
+   "iso": 320
+  },
+  "_LFB1283.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 44.0,
+   "apertura": 16.0,
+   "tempo_s": 0.008,
+   "iso": 100
+  },
+  "_LFB1284.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 70.0,
+   "apertura": 6.3,
+   "tempo_s": 0.005,
+   "iso": 400
+  },
+  "_LFB1292.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 13.0,
+   "tempo_s": 0.05,
+   "iso": 200
+  }
+ },
+ "rodi": {
+  "City.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 250
+  },
+  "Kameiros.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.000125,
+   "iso": 100
+  },
+  "_LFB2265-HDR.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 28.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00015625,
+   "iso": 100
+  }
+ },
+ "paros": {
+  "IMG_4901.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 35.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "IMG_4905.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "IMG_4906.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 4.5,
+   "tempo_s": 0.0125,
+   "iso": 400
+  },
+  "IMG_4907.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 27.0,
+   "apertura": 8.0,
+   "tempo_s": 0.01,
+   "iso": 100
+  },
+  "IMG_4917.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 67.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "IMG_4919.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "IMG_4922.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 50.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "IMG_4936.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 27.0,
+   "apertura": 7.1,
+   "tempo_s": 0.02,
+   "iso": 800
+  },
+  "IMG_4939.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 24.0,
+   "apertura": 7.1,
+   "tempo_s": 0.0125,
+   "iso": 100
+  },
+  "IMG_4941.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 19.0,
+   "apertura": 22.0,
+   "tempo_s": 0.01,
+   "iso": 200
+  },
+  "IMG_4943.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 50.0,
+   "apertura": 5.0,
+   "tempo_s": 0.01,
+   "iso": 200
+  },
+  "IMG_4944.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 50.0,
+   "apertura": 5.0,
+   "tempo_s": 0.01,
+   "iso": 200
+  },
+  "IMG_4945.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 35.0,
+   "apertura": 5.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "IMG_4948.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "IMG_4950.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 69.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "IMG_4953.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.025,
+   "iso": 400
+  },
+  "IMG_4957.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 50.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0125,
+   "iso": 100
+  },
+  "IMG_4964.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 50.0,
+   "apertura": 5.6,
+   "tempo_s": 0.005,
+   "iso": 200
+  },
+  "IMG_4965.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 20.0,
+   "apertura": 7.1,
+   "tempo_s": 0.004,
+   "iso": 400
+  },
+  "IMG_4968.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00625,
+   "iso": 100
+  },
+  "IMG_4972.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 5.6,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "IMG_4975.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 35.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "IMG_4976.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 81.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 200
+  },
+  "IMG_4983.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "IMG_4985.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 29.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "IMG_4991.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "IMG_4998.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.001,
+   "iso": 100
+  },
+  "IMG_5003.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "IMG_5005.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 19.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 100
+  },
+  "IMG_5008.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 35.0,
+   "apertura": 29.0,
+   "tempo_s": 0.003125,
+   "iso": 100
+  },
+  "IMG_5009.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 50.0,
+   "apertura": 5.0,
+   "tempo_s": 0.016666666666666666,
+   "iso": 800
+  },
+  "IMG_5017.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 3.5,
+   "tempo_s": 0.02,
+   "iso": 800
+  },
+  "IMG_5018.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 3.5,
+   "tempo_s": 0.02,
+   "iso": 800
+  },
+  "IMG_5019.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 3.5,
+   "tempo_s": 0.02,
+   "iso": 800
+  },
+  "IMG_5033.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "IMG_5035.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 22.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 100
+  },
+  "IMG_5057.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 89.0,
+   "apertura": 8.0,
+   "tempo_s": 0.005,
+   "iso": 100
+  },
+  "IMG_5065.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 135.0,
+   "apertura": 16.0,
+   "tempo_s": 0.02,
+   "iso": 100
+  },
+  "IMG_5066.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 135.0,
+   "apertura": 16.0,
+   "tempo_s": 0.02,
+   "iso": 100
+  },
+  "IMG_5070.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 3.5,
+   "tempo_s": 0.02,
+   "iso": 800
+  },
+  "IMG_5072.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 24.0,
+   "apertura": 4.0,
+   "tempo_s": 0.05,
+   "iso": 3200
+  },
+  "IMG_5085.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00125,
+   "iso": 100
+  },
+  "IMG_5091.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 100
+  },
+  "IMG_5098.jpg": {
+   "fotocamera": "Canon EOS 200D",
+   "obiettivo": "EF-S18-135mm f/3.5-5.6 IS STM",
+   "focale_mm": 18.0,
+   "apertura": 22.0,
+   "tempo_s": 30.0,
+   "iso": 400
+  }
+ },
+ "maiorca": {
+  "_LFB1507.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 250
+  },
+  "_LFB1510.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 50.0,
+   "apertura": 8.0,
+   "tempo_s": 0.008,
+   "iso": 250
+  },
+  "_LFB1514.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 51.0,
+   "apertura": 4.0,
+   "tempo_s": 0.00625,
+   "iso": 1600
+  },
+  "_LFB1516-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.01,
+   "iso": 1600
+  },
+  "_LFB1519.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.01,
+   "iso": 1600
+  },
+  "_LFB1521.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 67.0,
+   "apertura": 5.6,
+   "tempo_s": 0.01,
+   "iso": 2500
+  },
+  "_LFB1522.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.6,
+   "tempo_s": 0.01,
+   "iso": 2500
+  },
+  "_LFB1523.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0008,
+   "iso": 250
+  },
+  "_LFB1525.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0008,
+   "iso": 250
+  },
+  "_LFB1531-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1534.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1535-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1540.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 54.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 125
+  },
+  "_LFB1541.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 49.0,
+   "apertura": 6.3,
+   "tempo_s": 0.0015625,
+   "iso": 125
+  },
+  "_LFB1542.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 125
+  },
+  "_LFB1543.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 37.0,
+   "apertura": 6.3,
+   "tempo_s": 0.004,
+   "iso": 125
+  },
+  "_LFB1544.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 41.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 125
+  },
+  "_LFB1546.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 44.0,
+   "apertura": 8.0,
+   "tempo_s": 0.0025,
+   "iso": 125
+  },
+  "_LFB1555.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.01,
+   "iso": 100
+  },
+  "_LFB1561.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.00125,
+   "iso": 320
+  },
+  "_LFB1566.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 320
+  },
+  "_LFB1567.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 36.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 320
+  },
+  "_LFB1578-Pano.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 8.0,
+   "tempo_s": 0.004,
+   "iso": 250
   }
  }
 }
