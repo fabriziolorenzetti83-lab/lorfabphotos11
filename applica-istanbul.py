@@ -6,7 +6,7 @@ for rel,idx in [("istanbul.html",0),("en/istanbul.html",1)]:
  if not p.exists(): continue
  shutil.copy(p,str(p)+".bak-didascalie"); h=p.read_text(encoding="utf-8")
  for fn,caps in CAP.items():
-  for fn in [fn,fn.replace("%20"," ")]:
+  for fn in [fn,fn.replace("%20"," ").replace("%28","(").replace("%29",")")]:
    h=re.sub(r"(<img[^>]+src=\"[^\"]*"+re.escape(fn)+r"\"[^>]*alt=\")[^\"]*(\")",r"\g<1>"+caps[idx]+r"\g<2>",h)
    h=re.sub(r"(<img[^>]+alt=\")[^\"]*(\"[^>]*src=\"[^\"]*"+re.escape(fn)+r"\")",r"\g<1>"+caps[idx]+r"\g<2>",h)
  p.write_text(h,encoding="utf-8"); print("aggiornato",p)

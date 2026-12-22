@@ -34,7 +34,7 @@ def patch_html(path,idx):
     shutil.copy(path,str(path)+'.bak-didascalie')
     h=path.read_text(encoding='utf-8')
     for fn,caps in CAP.items():
-        for fn in [fn,fn.replace("%20"," ")]:
+        for fn in [fn,fn.replace("%20"," ").replace("%28","(").replace("%29",")")]:
             cap=caps[idx].replace('"','&quot;')
             h=re.sub(r'(<img[^>]+src="[^"]*'+re.escape(fn)+r'"[^>]*alt=")[^"]*(")',r'\g<1>'+cap+r'\g<2>',h)
             h=re.sub(r'(<img[^>]+alt=")[^"]*("[^>]*src="[^"]*'+re.escape(fn)+r'")',r'\g<1>'+cap+r'\g<2>',h)
