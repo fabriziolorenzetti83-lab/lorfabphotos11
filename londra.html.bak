@@ -12,11 +12,11 @@
   <meta property="og:title" content="Londra in foto: Westminster, Tamigi e skyline City">
   <meta property="og:description" content="Fotografie di Londra tra Westminster, Tower Bridge, St Paul&#x27;s, la Southbank, il Barbican e i grattacieli della City sul Tamigi, nella luce atlantica.">
   <meta property="og:url" content="https://lorfabphotos.com/londra.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/londra/IMG_4001.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/londra/IMG_4001-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Londra in foto: Westminster, Tamigi e skyline City">
   <meta name="twitter:description" content="Fotografie di Londra tra Westminster, Tower Bridge, St Paul&#x27;s, la Southbank, il Barbican e i grattacieli della City sul Tamigi, nella luce atlantica.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/londra/IMG_4001.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/londra/IMG_4001-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/londra/IMG_4001-900.webp",
         "https://lorfabphotos.com/viaggi/londra/IMG_4001.jpg",
         "https://lorfabphotos.com/viaggi/londra/IMG_4006.jpg",
         "https://lorfabphotos.com/viaggi/londra/IMG_4027.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/londra/IMG_4064.jpg",
         "https://lorfabphotos.com/viaggi/londra/IMG_4065.jpg",
         "https://lorfabphotos.com/viaggi/londra/IMG_4110.jpg",
-        "https://lorfabphotos.com/viaggi/londra/IMG_4116.jpg",
-        "https://lorfabphotos.com/viaggi/londra/IMG_4122.jpg"
+        "https://lorfabphotos.com/viaggi/londra/IMG_4116.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Regno Unito · 2022</p>
     <h1 class="static-title">Londra</h1>
     <p class="static-subtitle">Dal mattone vittoriano alle vertigini di vetro sulla riva del Tamigi</p>
-    <p class="static-meta">19 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">20 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Londra%2C%20Regno%20Unito" target="_blank" rel="noopener" aria-label="Apri Londra su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/londra/IMG_4001.jpg" srcset="viaggi/londra/webp/IMG_4001-800.webp 800w, viaggi/londra/webp/IMG_4001-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/londra/IMG_4001.jpg" alt="Cabina telefonica e cassetta postale rosse a Londra" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/londra/IMG_4001-900.webp" alt="Fotografia di copertina di Londra, Regno Unito: Dal mattone vittoriano alle vertigini di vetro sulla riva del Tamigi" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Una capitale globale in perenne metamorfosi: l&#x27;imponenza neogotica di Westminster, le architetture industriali in mattone rosso lungo il Tamigi e le linee audaci dello skyline della City.</p>
       <p>Londra è un laboratorio architettonico a cielo aperto, dove la solennità delle istituzioni storiche dialoga senza sosta con la sperimentazione contemporanea. Fotografare la capitale britannica significa cogliere il contrasto tra la matericità del mattone vittoriano, la pietra di Portland e le superfici riflettenti dei grattacieli che ridisegnano l&#x27;orizzonte.</p>
@@ -147,7 +147,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Londra">
-      <figure><img src="viaggi/londra/IMG_4001.jpg" srcset="viaggi/londra/webp/IMG_4001-800.webp 800w, viaggi/londra/webp/IMG_4001-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/londra/IMG_4001.jpg" alt="Cabina telefonica e cassetta postale rosse a Londra" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/londra/IMG_4001-900.webp" alt="geometrie e architettura a Londra — fotografia 1 di 20 di Londra, Regno Unito" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/londra/IMG_4001.jpg" srcset="viaggi/londra/webp/IMG_4001-800.webp 800w, viaggi/londra/webp/IMG_4001-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/londra/IMG_4001.jpg" alt="Cabina telefonica e cassetta postale rosse a Londra" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/londra/IMG_4006.jpg" srcset="viaggi/londra/webp/IMG_4006-800.webp 800w, viaggi/londra/webp/IMG_4006-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/londra/IMG_4006.jpg" alt="Tower Bridge e HMS Belfast sul Tamigi" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/londra/IMG_4027.jpg" srcset="viaggi/londra/webp/IMG_4027-800.webp 800w, viaggi/londra/webp/IMG_4027-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/londra/IMG_4027.jpg" alt="Statua della Britannia a Londra" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/londra/IMG_4036.jpg" srcset="viaggi/londra/webp/IMG_4036-800.webp 800w, viaggi/londra/webp/IMG_4036-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/londra/IMG_4036.jpg" alt="Insegna di Carnaby Street a Londra" loading="lazy" decoding="async"></figure>

@@ -12,11 +12,11 @@
   <meta property="og:title" content="Oman in foto: Salalah, deserto e hotel | LORFAB">
   <meta property="og:description" content="Fotografie di Salalah, in Oman: hotel, piste desertiche, dune, tenda nel deserto e dromedario, in una piccola galleria di viaggio.">
   <meta property="og:url" content="https://lorfabphotos.com/oman.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/oman/00001408.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/oman/00001408-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Oman in foto: Salalah, deserto e hotel | LORFAB">
   <meta name="twitter:description" content="Fotografie di Salalah, in Oman: hotel, piste desertiche, dune, tenda nel deserto e dromedario, in una piccola galleria di viaggio.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/oman/00001408.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/oman/00001408-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/oman/00001408-900.webp",
         "https://lorfabphotos.com/viaggi/oman/00001408.jpg",
         "https://lorfabphotos.com/viaggi/oman/00001493.jpg",
         "https://lorfabphotos.com/viaggi/oman/00001511.jpg",
@@ -115,9 +116,9 @@
     <p class="static-kicker">Oman · 2019</p>
     <h1 class="static-title">Oman</h1>
     <p class="static-subtitle">Salalah, tra hotel, deserto e oceano</p>
-    <p class="static-meta">10 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">11 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Oman%2C%20Oman" target="_blank" rel="noopener" aria-label="Apri Oman su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/oman/00001408.jpg" srcset="viaggi/oman/webp/00001408-800.webp 800w, viaggi/oman/webp/00001408-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/oman/00001408.jpg" alt="Gatto accanto a un’auto con targa omanita a Salalah" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/oman/00001408-900.webp" alt="Fotografia di copertina di Oman, Oman: Salalah, tra hotel, deserto e oceano" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Salalah e i suoi dintorni: un Oman visto da vicino, tra hotel, piste desertiche, dune e orizzonti aperti sul mare arabico.</p>
       <p>Di Oman ho visto Salalah e l&#x27;hotel, non la capitale: questa galleria resta volutamente piccola e onesta, fatta di dettagli incontrati sul posto e di uscite nei dintorni.</p>
@@ -140,7 +141,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Oman">
-      <figure><img src="viaggi/oman/00001408.jpg" srcset="viaggi/oman/webp/00001408-800.webp 800w, viaggi/oman/webp/00001408-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/oman/00001408.jpg" alt="Gatto accanto a un’auto con targa omanita a Salalah" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/oman/00001408-900.webp" alt="geometrie e architettura a Salalah — fotografia 1 di 11 di Oman, Oman" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/oman/00001408.jpg" srcset="viaggi/oman/webp/00001408-800.webp 800w, viaggi/oman/webp/00001408-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/oman/00001408.jpg" alt="Gatto accanto a un’auto con targa omanita a Salalah" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/oman/00001493.jpg" srcset="viaggi/oman/webp/00001493-800.webp 800w, viaggi/oman/webp/00001493-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/oman/00001493.jpg" alt="Moschea del Sultano Qaboos a Salalah" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/oman/00001511.jpg" srcset="viaggi/oman/webp/00001511-800.webp 800w, viaggi/oman/webp/00001511-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/oman/00001511.jpg" alt="Via di Salalah con negozi e insegne" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/oman/00001541.jpg" srcset="viaggi/oman/webp/00001541-800.webp 800w, viaggi/oman/webp/00001541-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/oman/00001541.jpg" alt="Fuoristrada sulla pista desertica, visto dall’auto" loading="lazy" decoding="async"></figure>

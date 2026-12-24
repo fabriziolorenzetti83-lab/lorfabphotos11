@@ -12,11 +12,11 @@
   <meta property="og:title" content="Yerevan in foto: Cascata, tufo rosa e Monte Ararat">
   <meta property="og:description" content="Fotografie di Yerevan tra la Cascata, Piazza della Repubblica, il tufo rosa, il Matenadaran e il profilo del Monte Ararat all&#x27;orizzonte caucasico.">
   <meta property="og:url" content="https://lorfabphotos.com/yerevan.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/yerevan/_LFB1584.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/yerevan/_LFB1584-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Yerevan in foto: Cascata, tufo rosa e Monte Ararat">
   <meta name="twitter:description" content="Fotografie di Yerevan tra la Cascata, Piazza della Repubblica, il tufo rosa, il Matenadaran e il profilo del Monte Ararat all&#x27;orizzonte caucasico.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/yerevan/_LFB1584.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/yerevan/_LFB1584-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/yerevan/_LFB1584-900.webp",
         "https://lorfabphotos.com/viaggi/yerevan/_LFB1584.jpg",
         "https://lorfabphotos.com/viaggi/yerevan/_LFB1586.jpg",
         "https://lorfabphotos.com/viaggi/yerevan/_LFB1587-Modifica.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/yerevan/_LFB1593.jpg",
         "https://lorfabphotos.com/viaggi/yerevan/_LFB1595.jpg",
         "https://lorfabphotos.com/viaggi/yerevan/_LFB1597.jpg",
-        "https://lorfabphotos.com/viaggi/yerevan/_LFB1598.jpg",
-        "https://lorfabphotos.com/viaggi/yerevan/_LFB1599.jpg"
+        "https://lorfabphotos.com/viaggi/yerevan/_LFB1598.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Armenia · 2023</p>
     <h1 class="static-title">Yerevan</h1>
     <p class="static-subtitle">La città del tufo rosa, la monumentale Cascata e la memoria del Caucaso</p>
-    <p class="static-meta">45 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">46 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Yerevan%2C%20Armenia" target="_blank" rel="noopener" aria-label="Apri Yerevan su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/yerevan/_LFB1584.jpg" srcset="viaggi/yerevan/webp/_LFB1584-800.webp 800w, viaggi/yerevan/webp/_LFB1584-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/yerevan/_LFB1584.jpg" alt="Yerevan di notte" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/yerevan/_LFB1584-900.webp" alt="Fotografia di copertina di Yerevan, Armenia: La città del tufo rosa, la monumentale Cascata e la memoria del Caucaso" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>La capitale armena dominata dal profilo del Monte Ararat: il tufo vulcanico neoclassico e sovietico, la scalinata monumentale della Cascata e i monasteri del Caucaso.</p>
       <p>Yerevan possiede una cifra cromatica e materica unica al mondo: costruita in gran parte in tufo vulcanico rosa e ocra, la capitale dell&#x27;Armenia unisce l&#x27;urbanistica circolare pianificata da Alexander Tamanian con la severa monumentalità dell&#x27;architettura di epoca sovietica.</p>
@@ -147,7 +147,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Yerevan">
-      <figure><img src="viaggi/yerevan/_LFB1584.jpg" srcset="viaggi/yerevan/webp/_LFB1584-800.webp 800w, viaggi/yerevan/webp/_LFB1584-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/yerevan/_LFB1584.jpg" alt="Yerevan di notte" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/yerevan/_LFB1584-900.webp" alt="geometrie e architettura a Yerevan — fotografia 1 di 46 di Yerevan, Armenia" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/yerevan/_LFB1584.jpg" srcset="viaggi/yerevan/webp/_LFB1584-800.webp 800w, viaggi/yerevan/webp/_LFB1584-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/yerevan/_LFB1584.jpg" alt="Yerevan di notte" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/yerevan/_LFB1586.jpg" srcset="viaggi/yerevan/webp/_LFB1586-800.webp 800w, viaggi/yerevan/webp/_LFB1586-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/yerevan/_LFB1586.jpg" alt="Palazzo residenziale sovietico a Yerevan" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/yerevan/_LFB1587-Modifica.jpg" srcset="viaggi/yerevan/webp/_LFB1587-Modifica-800.webp 800w, viaggi/yerevan/webp/_LFB1587-Modifica-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/yerevan/_LFB1587-Modifica.jpg" alt="Complesso Karen Demirchyan a Yerevan" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/yerevan/_LFB1588.jpg" srcset="viaggi/yerevan/webp/_LFB1588-800.webp 800w, viaggi/yerevan/webp/_LFB1588-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/yerevan/_LFB1588.jpg" alt="Facciata di un palazzo sovietico a Yerevan" loading="lazy" decoding="async"></figure>

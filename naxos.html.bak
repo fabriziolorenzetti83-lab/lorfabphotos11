@@ -4,19 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Naxos — fotografie di viaggio | LORFAB</title>
-  <meta name="description" content="Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 41 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…">
+  <meta name="description" content="Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 42 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…">
   <link rel="canonical" href="https://lorfabphotos.com/naxos.html">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="it_IT">
   <meta property="og:site_name" content="LORFAB — Photography &amp; World Archive">
   <meta property="og:title" content="Naxos — fotografie di viaggio | LORFAB">
-  <meta property="og:description" content="Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 41 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…">
+  <meta property="og:description" content="Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 42 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…">
   <meta property="og:url" content="https://lorfabphotos.com/naxos.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Naxos — fotografie di viaggio | LORFAB">
-  <meta name="twitter:description" content="Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 41 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano.jpg">
+  <meta name="twitter:description" content="Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 42 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -26,7 +26,7 @@
       "@id": "https://lorfabphotos.com/naxos.html#galleria",
       "name": "Fotografie di Naxos",
       "url": "https://lorfabphotos.com/naxos.html",
-      "description": "Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 41 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…",
+      "description": "Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 42 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…",
       "inLanguage": "it",
       "author": {
         "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti"
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano-900.webp",
         "https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano.jpg",
         "https://lorfabphotos.com/viaggi/naxos/_LFB1218.jpg",
         "https://lorfabphotos.com/viaggi/naxos/_LFB1219.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/naxos/_LFB1235.jpg",
         "https://lorfabphotos.com/viaggi/naxos/_LFB1236.jpg",
         "https://lorfabphotos.com/viaggi/naxos/_LFB1237.jpg",
-        "https://lorfabphotos.com/viaggi/naxos/_LFB1240.jpg",
-        "https://lorfabphotos.com/viaggi/naxos/_LFB1241.jpg"
+        "https://lorfabphotos.com/viaggi/naxos/_LFB1240.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Grecia · 2023</p>
     <h1 class="static-title">Naxos</h1>
     <p class="static-subtitle">Tra le tracce antiche e i profili dell&#x27;isola</p>
-    <p class="static-meta">41 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">42 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Naxos%2C%20Grecia" target="_blank" rel="noopener" aria-label="Apri Naxos su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/naxos/_LFB1215-Pano.jpg" srcset="viaggi/naxos/webp/_LFB1215-Pano-800.webp 800w, viaggi/naxos/webp/_LFB1215-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1215-Pano.jpg" alt="Costa rocciosa e mare turchese a Naxos" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/naxos/_LFB1215-Pano-900.webp" alt="Fotografia di copertina di Naxos, Grecia: Tra le tracce antiche e i profili dell&#x27;isola" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La lettura fotografica di Naxos passa per le tracce antiche incastonate nella città di oggi, cercando geometrie, luce e dettagli che raccontano il luogo.</p>
       <p>Faceva parte della Prefettura delle Cicladi e attualmente fa parte dell’unità periferica di Nasso che fa a sua volta parte della Periferia dell&#x27;Egeo Meridionale. I più importanti villaggi sono Filoti, Apeiranthos, Tragea, Koronos, Sangri e Apollonas.</p>
@@ -132,7 +132,8 @@
         <li>Naxos, Egeo Meridionale, Grecia</li>
     </ul>
     <section class="static-gallery" aria-label="Galleria fotografica di Naxos">
-      <figure><img src="viaggi/naxos/_LFB1215-Pano.jpg" srcset="viaggi/naxos/webp/_LFB1215-Pano-800.webp 800w, viaggi/naxos/webp/_LFB1215-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1215-Pano.jpg" alt="Costa rocciosa e mare turchese a Naxos" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/naxos/_LFB1215-Pano-900.webp" alt="Fotografia 1 di 42: Naxos, Grecia, 2023" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/naxos/_LFB1215-Pano.jpg" srcset="viaggi/naxos/webp/_LFB1215-Pano-800.webp 800w, viaggi/naxos/webp/_LFB1215-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1215-Pano.jpg" alt="Costa rocciosa e mare turchese a Naxos" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/naxos/_LFB1218.jpg" srcset="viaggi/naxos/webp/_LFB1218-800.webp 800w, viaggi/naxos/webp/_LFB1218-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1218.jpg" alt="Chiesetta bianca a Naxos" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/naxos/_LFB1219.jpg" srcset="viaggi/naxos/webp/_LFB1219-800.webp 800w, viaggi/naxos/webp/_LFB1219-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1219.jpg" alt="Chiesetta bianca a Naxos" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/naxos/_LFB1231.jpg" srcset="viaggi/naxos/webp/_LFB1231-800.webp 800w, viaggi/naxos/webp/_LFB1231-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1231.jpg" alt="Murale con occhio nell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></figure>

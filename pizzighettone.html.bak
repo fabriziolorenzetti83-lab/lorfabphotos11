@@ -12,11 +12,11 @@
   <meta property="og:title" content="Pizzighettone in foto: mura, bastioni e Adda | LORFAB">
   <meta property="og:description" content="Fotografie di Pizzighettone, borgo fortificato sull&#x27;Adda in provincia di Cremona: mura, bastioni, Torre del Guado, casematte e luce di pianura.">
   <meta property="og:url" content="https://lorfabphotos.com/pizzighettone.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pizzighettone in foto: mura, bastioni e Adda | LORFAB">
   <meta name="twitter:description" content="Fotografie di Pizzighettone, borgo fortificato sull&#x27;Adda in provincia di Cremona: mura, bastioni, Torre del Guado, casematte e luce di pianura.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047-900.webp",
         "https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047.jpg",
         "https://lorfabphotos.com/viaggi/pizzighettone/IMG_6064.jpg",
         "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0958.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0965.jpg",
         "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0967.jpg",
         "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0968.jpg",
-        "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0970.jpg",
-        "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0971.jpg"
+        "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0970.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Italia · 2023</p>
     <h1 class="static-title">Pizzighettone</h1>
     <p class="static-subtitle">Mura e bastioni sulle rive dell&#x27;Adda</p>
-    <p class="static-meta">41 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">42 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Pizzighettone%2C%20Italia" target="_blank" rel="noopener" aria-label="Apri Pizzighettone su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/pizzighettone/IMG_6047.jpg" srcset="viaggi/pizzighettone/webp/IMG_6047-800.webp 800w, viaggi/pizzighettone/webp/IMG_6047-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/IMG_6047.jpg" alt="Papavero rosso su una pietra a Pizzighettone" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/pizzighettone/IMG_6047-900.webp" alt="Fotografia di copertina di Pizzighettone, Italia: Mura e bastioni sulle rive dell&#x27;Adda" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Pizzighettone è un borgo fortificato della provincia di Cremona, cresciuto sulle due rive dell&#x27;Adda. La lettura fotografica passa per la cerchia muraria, i bastioni e la luce del fiume che divide e unisce le due sponde.</p>
       <p>Fondato dai cremonesi nel 1133 e conteso per secoli tra Milano e Cremona, Pizzighettone conserva una possente cinta muraria e un sistema di difese bastionate sulle due rive dell&#x27;Adda: un insediamento fortificato attraversato dal fiume, raro in Lombardia.</p>
@@ -145,7 +145,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Pizzighettone">
-      <figure><img src="viaggi/pizzighettone/IMG_6047.jpg" srcset="viaggi/pizzighettone/webp/IMG_6047-800.webp 800w, viaggi/pizzighettone/webp/IMG_6047-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/IMG_6047.jpg" alt="Papavero rosso su una pietra a Pizzighettone" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/pizzighettone/IMG_6047-900.webp" alt="geometrie e architettura a Pizzighettone — fotografia 1 di 42 di Pizzighettone, Italia" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/pizzighettone/IMG_6047.jpg" srcset="viaggi/pizzighettone/webp/IMG_6047-800.webp 800w, viaggi/pizzighettone/webp/IMG_6047-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/IMG_6047.jpg" alt="Papavero rosso su una pietra a Pizzighettone" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/pizzighettone/IMG_6064.jpg" srcset="viaggi/pizzighettone/webp/IMG_6064-800.webp 800w, viaggi/pizzighettone/webp/IMG_6064-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/IMG_6064.jpg" alt="Fiore viola a Pizzighettone" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/pizzighettone/_LFB0958.jpg" srcset="viaggi/pizzighettone/webp/_LFB0958-800.webp 800w, viaggi/pizzighettone/webp/_LFB0958-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0958.jpg" alt="Porta delle mura di Pizzighettone" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/pizzighettone/_LFB0959.jpg" srcset="viaggi/pizzighettone/webp/_LFB0959-800.webp 800w, viaggi/pizzighettone/webp/_LFB0959-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0959.jpg" alt="Finestra con inferriata nelle mura di Pizzighettone" loading="lazy" decoding="async"></figure>

@@ -12,11 +12,11 @@
   <meta property="og:title" content="Cracovia: Wawel, Kazimierz e Rynek in foto | LORFAB">
   <meta property="og:description" content="Fotografie di Cracovia tra Castello del Wawel, Rynek Główny, Kazimierz e Basilica di Santa Maria: pietra gotica, cortili e luce dell&#x27;Europa centrale.">
   <meta property="og:url" content="https://lorfabphotos.com/cracovia.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/cracovia/_LFB1061.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/cracovia/_LFB1061-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cracovia: Wawel, Kazimierz e Rynek in foto | LORFAB">
   <meta name="twitter:description" content="Fotografie di Cracovia tra Castello del Wawel, Rynek Główny, Kazimierz e Basilica di Santa Maria: pietra gotica, cortili e luce dell&#x27;Europa centrale.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/cracovia/_LFB1061.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/cracovia/_LFB1061-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/cracovia/_LFB1061-900.webp",
         "https://lorfabphotos.com/viaggi/cracovia/_LFB1061.jpg",
         "https://lorfabphotos.com/viaggi/cracovia/_LFB1063.jpg",
         "https://lorfabphotos.com/viaggi/cracovia/_LFB1065.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/cracovia/_LFB1088.jpg",
         "https://lorfabphotos.com/viaggi/cracovia/_LFB1092.jpg",
         "https://lorfabphotos.com/viaggi/cracovia/_LFB1094.jpg",
-        "https://lorfabphotos.com/viaggi/cracovia/_LFB1097.jpg",
-        "https://lorfabphotos.com/viaggi/cracovia/_LFB1103.jpg"
+        "https://lorfabphotos.com/viaggi/cracovia/_LFB1097.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Polonia · 2023</p>
     <h1 class="static-title">Cracovia</h1>
     <p class="static-subtitle">Pietra medievale, geometrie del silenzio e memorie di Kazimierz</p>
-    <p class="static-meta">48 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">49 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Cracovia%2C%20Polonia" target="_blank" rel="noopener" aria-label="Apri Cracovia su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/cracovia/_LFB1061.jpg" srcset="viaggi/cracovia/webp/_LFB1061-800.webp 800w, viaggi/cracovia/webp/_LFB1061-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/cracovia/_LFB1061.jpg" alt="Monumento ad Adam Mickiewicz e Basilica di Santa Maria a Cracovia" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/cracovia/_LFB1061-900.webp" alt="Fotografia di copertina di Cracovia, Polonia: Pietra medievale, geometrie del silenzio e memorie di Kazimierz" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Un percorso fotografico nel cuore storico della Polonia, tra le architetture severe del centro, le strade dense di storia di Kazimierz e la luce malinconica dell&#x27;Europa Centrale.</p>
       <p>Cracovia è una città in cui la storia europea non si è semplicemente depositata, ma ha scolpito ogni singolo mattone, pietra e cortile. Esplorarla attraverso l&#x27;obiettivo significa entrare in sintonia con una monumentalità intima e austera, dove il gotico e il rinascimento della piazza del Mercato (Rynek Główny) e del complesso del Wawel convivono con le tracce vive del Novecento.</p>
@@ -147,7 +147,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Cracovia">
-      <figure><img src="viaggi/cracovia/_LFB1061.jpg" srcset="viaggi/cracovia/webp/_LFB1061-800.webp 800w, viaggi/cracovia/webp/_LFB1061-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/cracovia/_LFB1061.jpg" alt="Monumento ad Adam Mickiewicz e Basilica di Santa Maria a Cracovia" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/cracovia/_LFB1061-900.webp" alt="geometrie e architettura a Cracovia — fotografia 1 di 49 di Cracovia, Polonia" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/cracovia/_LFB1061.jpg" srcset="viaggi/cracovia/webp/_LFB1061-800.webp 800w, viaggi/cracovia/webp/_LFB1061-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/cracovia/_LFB1061.jpg" alt="Monumento ad Adam Mickiewicz e Basilica di Santa Maria a Cracovia" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/cracovia/_LFB1063.jpg" srcset="viaggi/cracovia/webp/_LFB1063-800.webp 800w, viaggi/cracovia/webp/_LFB1063-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/cracovia/_LFB1063.jpg" alt="Torri della Basilica di Santa Maria a Cracovia" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/cracovia/_LFB1065.jpg" srcset="viaggi/cracovia/webp/_LFB1065-800.webp 800w, viaggi/cracovia/webp/_LFB1065-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/cracovia/_LFB1065.jpg" alt="Basilica di Santa Maria in Piazza del Mercato a Cracovia" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/cracovia/_LFB1077.jpg" srcset="viaggi/cracovia/webp/_LFB1077-800.webp 800w, viaggi/cracovia/webp/_LFB1077-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/cracovia/_LFB1077.jpg" alt="Cancello del cimitero ebraico di Cracovia" loading="lazy" decoding="async"></figure>

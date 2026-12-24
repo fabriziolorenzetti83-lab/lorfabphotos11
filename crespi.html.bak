@@ -12,11 +12,11 @@
   <meta property="og:title" content="Crespi d&#x27;Adda in foto: villaggio operaio UNESCO | LORFAB">
   <meta property="og:description" content="Fotografie di Crespi d&#x27;Adda, villaggio operaio UNESCO tra Adda e Brembo: cotonificio, case operaie allineate, chiesa, scuola e geometrie industriali.">
   <meta property="og:url" content="https://lorfabphotos.com/crespi.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/crespi/_LFB1947.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/crespi/_LFB1947-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Crespi d&#x27;Adda in foto: villaggio operaio UNESCO | LORFAB">
   <meta name="twitter:description" content="Fotografie di Crespi d&#x27;Adda, villaggio operaio UNESCO tra Adda e Brembo: cotonificio, case operaie allineate, chiesa, scuola e geometrie industriali.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/crespi/_LFB1947.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/crespi/_LFB1947-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/crespi/_LFB1947-900.webp",
         "https://lorfabphotos.com/viaggi/crespi/_LFB1947.jpg",
         "https://lorfabphotos.com/viaggi/crespi/_LFB1949.jpg",
         "https://lorfabphotos.com/viaggi/crespi/_LFB1952.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/crespi/_LFB1962.jpg",
         "https://lorfabphotos.com/viaggi/crespi/_LFB1963.jpg",
         "https://lorfabphotos.com/viaggi/crespi/_LFB1964.jpg",
-        "https://lorfabphotos.com/viaggi/crespi/_LFB1965.jpg",
-        "https://lorfabphotos.com/viaggi/crespi/_LFB1966.jpg"
+        "https://lorfabphotos.com/viaggi/crespi/_LFB1965.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Italia · 2024</p>
     <h1 class="static-title">Crespi</h1>
     <p class="static-subtitle">Il villaggio operaio disegnato come una geometria</p>
-    <p class="static-meta">19 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">20 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Crespi%2C%20Italia" target="_blank" rel="noopener" aria-label="Apri Crespi su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/crespi/_LFB1947.jpg" srcset="viaggi/crespi/webp/_LFB1947-800.webp 800w, viaggi/crespi/webp/_LFB1947-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/crespi/_LFB1947.jpg" alt="Ponte ad arco sull&#x27;Adda a Crespi d&#x27;Adda" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/crespi/_LFB1947-900.webp" alt="Fotografia di copertina di Crespi, Italia: Il villaggio operaio disegnato come una geometria" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Crespi d&#x27;Adda è il villaggio operaio sorto dal 1877 accanto al cotonificio della famiglia Crespi, tra l&#x27;Adda e il Brembo. La lettura fotografica segue l&#x27;ordine delle case, le strade parallele e la memoria industriale che ancora disegna il paese.</p>
       <p>Case per gli operai, chiesa, scuola, teatro e servizi: Crespi d&#x27;Adda fu pensato come una città completa attorno alla fabbrica, ed è oggi patrimonio UNESCO come esempio di villaggio operaio tra Ottocento e Novecento. La sua pianta regolare si legge ancora camminando tra le vie alberate e le facciate allineate.</p>
@@ -147,7 +147,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Crespi">
-      <figure><img src="viaggi/crespi/_LFB1947.jpg" srcset="viaggi/crespi/webp/_LFB1947-800.webp 800w, viaggi/crespi/webp/_LFB1947-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/crespi/_LFB1947.jpg" alt="Ponte ad arco sull&#x27;Adda a Crespi d&#x27;Adda" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/crespi/_LFB1947-900.webp" alt="geometrie e architettura a Crespi — fotografia 1 di 20 di Crespi, Italia" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/crespi/_LFB1947.jpg" srcset="viaggi/crespi/webp/_LFB1947-800.webp 800w, viaggi/crespi/webp/_LFB1947-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/crespi/_LFB1947.jpg" alt="Ponte ad arco sull&#x27;Adda a Crespi d&#x27;Adda" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/crespi/_LFB1949.jpg" srcset="viaggi/crespi/webp/_LFB1949-800.webp 800w, viaggi/crespi/webp/_LFB1949-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/crespi/_LFB1949.jpg" alt="L&#x27;Adda tra gli alberi spogli a Crespi" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/crespi/_LFB1952.jpg" srcset="viaggi/crespi/webp/_LFB1952-800.webp 800w, viaggi/crespi/webp/_LFB1952-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/crespi/_LFB1952.jpg" alt="Finestra neogotica su facciata a Crespi d&#x27;Adda" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/crespi/_LFB1954-Modifica.jpg" srcset="viaggi/crespi/webp/_LFB1954-Modifica-800.webp 800w, viaggi/crespi/webp/_LFB1954-Modifica-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/crespi/_LFB1954-Modifica.jpg" alt="Viale alberato verso il cimitero di Crespi d’Adda" loading="lazy" decoding="async"></figure>

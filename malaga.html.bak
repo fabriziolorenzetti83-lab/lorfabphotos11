@@ -12,11 +12,11 @@
   <meta property="og:title" content="Malaga in foto: Alcazaba, Gibralfaro e Muelle Uno">
   <meta property="og:description" content="Fotografie di Malaga tra l&#x27;Alcazaba, il Castello di Gibralfaro, la Cattedrale, il Teatro Romano, Calle Larios e il porto Muelle Uno sul Mediterraneo.">
   <meta property="og:url" content="https://lorfabphotos.com/malaga.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/malaga/_LFB4467.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/malaga/_LFB4467-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Malaga in foto: Alcazaba, Gibralfaro e Muelle Uno">
   <meta name="twitter:description" content="Fotografie di Malaga tra l&#x27;Alcazaba, il Castello di Gibralfaro, la Cattedrale, il Teatro Romano, Calle Larios e il porto Muelle Uno sul Mediterraneo.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/malaga/_LFB4467.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/malaga/_LFB4467-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/malaga/_LFB4467-900.webp",
         "https://lorfabphotos.com/viaggi/malaga/_LFB4467.jpg",
         "https://lorfabphotos.com/viaggi/malaga/_LFB4468.jpg",
         "https://lorfabphotos.com/viaggi/malaga/_LFB4469.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/malaga/_LFB4476.jpg",
         "https://lorfabphotos.com/viaggi/malaga/_LFB4477.jpg",
         "https://lorfabphotos.com/viaggi/malaga/_LFB4480.jpg",
-        "https://lorfabphotos.com/viaggi/malaga/_LFB4481.jpg",
-        "https://lorfabphotos.com/viaggi/malaga/_LFB4482.jpg"
+        "https://lorfabphotos.com/viaggi/malaga/_LFB4481.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Spagna · 2026</p>
     <h1 class="static-title">Malaga</h1>
     <p class="static-subtitle">Tra la monumentalità moresca e il fermento della Costa del Sol</p>
-    <p class="static-meta">68 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">69 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Malaga%2C%20Spagna" target="_blank" rel="noopener" aria-label="Apri Malaga su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/malaga/_LFB4467.jpg" srcset="viaggi/malaga/webp/_LFB4467-800.webp 800w, viaggi/malaga/webp/_LFB4467-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4467.jpg" alt="Mercato di Atarazanas a Malaga" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/malaga/_LFB4467-900.webp" alt="Fotografia di copertina di Malaga, Spagna: Tra la monumentalità moresca e il fermento della Costa del Sol" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>La perla luminosa dell&#x27;Andalusia marittima: il rosso mattone dell&#x27;Alcazaba, le suggestioni romane del Teatro e il bianco abbagliante della luce andalusa riflessa sul Mediterraneo.</p>
       <p>Malaga è una vibrante metropoli di mare che unisce secoli di stratificazione fenicia, romana e moresca a una modernità culturale effervescente. Fotografare la città andalusa significa catturare la luce dorata del Mediterraneo che si riflette sulle facciate storiche e scolpisce i volumi imponenti della Gibralfaro e dell&#x27;Alcazaba.</p>
@@ -147,7 +147,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Malaga">
-      <figure><img src="viaggi/malaga/_LFB4467.jpg" srcset="viaggi/malaga/webp/_LFB4467-800.webp 800w, viaggi/malaga/webp/_LFB4467-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4467.jpg" alt="Mercato di Atarazanas a Malaga" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/malaga/_LFB4467-900.webp" alt="geometrie e architettura a Malaga — fotografia 1 di 69 di Malaga, Spagna" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/malaga/_LFB4467.jpg" srcset="viaggi/malaga/webp/_LFB4467-800.webp 800w, viaggi/malaga/webp/_LFB4467-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4467.jpg" alt="Mercato di Atarazanas a Malaga" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/malaga/_LFB4468.jpg" srcset="viaggi/malaga/webp/_LFB4468-800.webp 800w, viaggi/malaga/webp/_LFB4468-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4468.jpg" alt="Fuente de Génova a Malaga" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/malaga/_LFB4469.jpg" srcset="viaggi/malaga/webp/_LFB4469-800.webp 800w, viaggi/malaga/webp/_LFB4469-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4469.jpg" alt="Fuente de Génova tra le palme a Malaga" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/malaga/_LFB4471.jpg" srcset="viaggi/malaga/webp/_LFB4471-800.webp 800w, viaggi/malaga/webp/_LFB4471-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4471.jpg" alt="Santuario de la Victoria a Malaga" loading="lazy" decoding="async"></figure>

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>LORFAB — Fotografia di viaggio e architettura | Fabrizio Lorenzetti</title>
-  <meta name="description" content="Archivio fotografico di Fabrizio Lorenzetti, fotografo di viaggio: 1.427 fotografie di architettura, città storiche e paesaggi in 27 destinazioni e 15 paesi, da esplorare per capitoli, destinazioni o sul mappamondo interattivo.">
+  <meta name="description" content="Fotografie di viaggio di Fabrizio Lorenzetti: architettura, geometrie urbane, luoghi della memoria e decadentismo, da Petra a Sarajevo, senza filtri.">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Fabrizio Lorenzetti">
   <link rel="canonical" href="https://lorfabphotos.com/">
@@ -33,7 +33,7 @@
         "@type": "ImageGallery",
         "@id": "https://lorfabphotos.com/#archivio",
         "name": "Archivio fotografico LORFAB",
-        "description": "1.427 fotografie di viaggio e architettura in 27 destinazioni e 15 paesi.",
+        "description": "1.454 fotografie di viaggio e architettura in 27 destinazioni e 15 paesi.",
         "url": "https://lorfabphotos.com/",
         "inLanguage": "it-IT",
         "author": { "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti" },
@@ -74,43 +74,45 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=103">
+  <link rel="stylesheet" href="style.css?v=104">
 
-  <link rel="stylesheet" href="plugin.css?v=103">
-  <script defer src="https://cloud.umami.is/script.js?v=103" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-    <link rel="stylesheet" href="esperienza.css?v=103">
-    <link rel="stylesheet" href="plugin.css?v=103">
-  <script defer src="https://cloud.umami.is/script.js?v=103" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-    <link rel="stylesheet" href="plugin.css?v=103">
-  <script defer src="https://cloud.umami.is/script.js?v=103" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-    <link rel="stylesheet" href="plugin.css?v=103">
-  <script defer src="https://cloud.umami.is/script.js?v=103" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-    <link rel="stylesheet" href="plugin.css?v=103">
-  <script defer src="https://cloud.umami.is/script.js?v=103" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-    <link rel="stylesheet" href="plugin.css?v=103">
-  <script defer src="https://cloud.umami.is/script.js?v=103" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-    <link rel="stylesheet" href="plugin.css?v=103">
-  <script defer src="https://cloud.umami.is/script.js?v=103" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-    <link rel="stylesheet" href="plugin.css?v=103">
-  <script defer src="https://cloud.umami.is/script.js?v=103" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-    <link rel="stylesheet" href="plugin.css?v=103">
-  <script defer src="https://cloud.umami.is/script.js?v=103" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-    <link rel="stylesheet" href="plugin.css?v=103">
-  <script defer src="https://cloud.umami.is/script.js?v=103" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-    <link rel="stylesheet" href="plugin.css?v=103">
-  <script defer src="https://cloud.umami.is/script.js?v=103" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="plugin.css?v=104">
+  <script defer src="https://cloud.umami.is/script.js?v=104" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+    <link rel="stylesheet" href="esperienza.css?v=104">
+    <link rel="stylesheet" href="plugin.css?v=104">
+  <script defer src="https://cloud.umami.is/script.js?v=104" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+    <link rel="stylesheet" href="plugin.css?v=104">
+  <script defer src="https://cloud.umami.is/script.js?v=104" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+    <link rel="stylesheet" href="plugin.css?v=104">
+  <script defer src="https://cloud.umami.is/script.js?v=104" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+    <link rel="stylesheet" href="plugin.css?v=104">
+  <script defer src="https://cloud.umami.is/script.js?v=104" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+    <link rel="stylesheet" href="plugin.css?v=104">
+  <script defer src="https://cloud.umami.is/script.js?v=104" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+    <link rel="stylesheet" href="plugin.css?v=104">
+  <script defer src="https://cloud.umami.is/script.js?v=104" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+    <link rel="stylesheet" href="plugin.css?v=104">
+  <script defer src="https://cloud.umami.is/script.js?v=104" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+    <link rel="stylesheet" href="plugin.css?v=104">
+  <script defer src="https://cloud.umami.is/script.js?v=104" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+    <link rel="stylesheet" href="plugin.css?v=104">
+  <script defer src="https://cloud.umami.is/script.js?v=104" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+    <link rel="stylesheet" href="plugin.css?v=104">
+  <script defer src="https://cloud.umami.is/script.js?v=104" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+    <link rel="stylesheet" href="plugin.css?v=104">
+  <script defer src="https://cloud.umami.is/script.js?v=104" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <meta property="og:type" content="article">
   <meta property="og:locale" content="it_IT">
   <meta property="og:locale:alternate" content="en_GB">
   <meta property="og:site_name" content="LorFab Photos">
   <meta property="og:title" content="LorFab Photos — fotografia di viaggio e architettura">
-  <meta property="og:description" content="27 destinazioni fotografate da Fabrizio Lorenzetti: icone, luoghi della memoria e decadentismo.">
+  <meta property="og:description" content="Fotografie di viaggio di Fabrizio Lorenzetti: architettura, geometrie urbane, luoghi della memoria e decadentismo, da Petra a Sarajevo, senza filtri.">
   <meta property="og:url" content="https://lorfabphotos.com/">
   <meta property="og:image" content="https://lorfabphotos.com/hero/petra.jpg">
   <meta property="og:image:alt" content="Il Tesoro di Petra">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="LorFab Photos — fotografia di viaggio e architettura">
-  <meta name="twitter:description" content="27 destinazioni fotografate da Fabrizio Lorenzetti: icone, luoghi della memoria e decadentismo.">
+  <meta name="twitter:description" content="Fotografie di viaggio di Fabrizio Lorenzetti: architettura, geometrie urbane, luoghi della memoria e decadentismo, da Petra a Sarajevo, senza filtri.">
   <meta name="twitter:image" content="https://lorfabphotos.com/hero/petra.jpg">
   <meta name="twitter:image:alt" content="Il Tesoro di Petra">
   <meta name="pinterest-rich-pin" content="true">
@@ -180,8 +182,7 @@
 .cover-barcode b{display:block;margin-top:3px;font-size:8px;font-weight:700;letter-spacing:.3em;color:#111}
 @media(max-width:760px){.v7-hero{padding-top:64px;padding-left:12px;padding-right:12px}.cover-meta{justify-content:center;text-align:center;font-size:9.5px;letter-spacing:.18em}.cover-title{font-size:clamp(50px,15.6vw,84px);letter-spacing:0}.cover-sub{letter-spacing:.2em;font-size:11px}.cover-lines{grid-template-columns:1fr;gap:9px;margin-top:16px}.cover-lines>a{padding:10px 38px 10px 12px;font-size:12.5px}.cover-lines .line-2{transform:rotate(.7deg)}.cover-lines strong{font-size:26px;display:inline-block;margin:0 8px 0 0}.v7-frames{gap:0;padding:20px 2px 14px}.v7-frame{width:102%}.v7-frame:nth-child(1){grid-column:1/-1;transform:rotate(-1.6deg);margin:0 0 -12px;width:100%;z-index:2}.v7-frame:nth-child(1) .v7-photo{aspect-ratio:16/10}.v7-frame:nth-child(2){transform:rotate(2.4deg) translateY(6px);margin-right:-2%;z-index:3}.v7-frame:nth-child(3){transform:rotate(-2.4deg) translateY(6px);margin-left:-2%;z-index:1}.v7-frame:hover,.v7-frame:focus-within{transform:rotate(0deg) translateY(-4px) scale(1.02)}.cover-barcode i{width:80px;height:27px}.chapters-index{margin-top:24px;padding:18px 2px 2px}.chapters-label{letter-spacing:.24em}}
 @media(prefers-reduced-motion:reduce){.cover-title,.cover-lines>a,.v7-photo img{animation:none}.v7-frame,.cover-lines>a{transition:none}}
-</style>  <link rel="stylesheet" href="plugin.css">
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+</style>  <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/">
@@ -202,14 +203,14 @@
   </header>
 
   <section class="v7-hero" aria-label="I tre scatti più belli di Fabrizio Lorenzetti"><div class="cover-masthead"><div class="cover-meta"><span>Archivio fotografico</span><span>Dicembre 2026 · N. 01</span></div><p class="cover-title" aria-label="LORFAB">L<svg class="aperture-o" viewBox="0 0 24 24" role="img" aria-label="O" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="apertureGradient" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="24"><stop offset="18%" stop-color="#fffaf0"/><stop offset="52%" stop-color="#f3e3bd"/><stop offset="96%" stop-color="#e8a33d"/></linearGradient></defs><g fill="none" stroke="url(#apertureGradient)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="14.31" y1="8" x2="20.05" y2="17.94"/><line x1="9.69" y1="8" x2="21.17" y2="8"/><line x1="7.38" y1="12" x2="13.12" y2="2.06"/><line x1="9.69" y1="16" x2="3.95" y2="6.06"/><line x1="14.31" y1="16" x2="2.83" y2="16"/><line x1="16.62" y1="12" x2="10.88" y2="21.94"/></g></svg>RFAB</p><p class="cover-sub">Geometrie, luce e luoghi della memoria</p></div><div class="v7-frames">
-      <figure class="v7-frame"><a href="giordania.html" data-dest="giordania"><span class="v7-photo"><img src="hero/petra.jpg" alt="Tesoro di Petra scavato nella roccia rosa, colpito da un raggio di luce nel canyon" fetchpriority="high" decoding="async"></span><figcaption><strong>Petra</strong><span>Giordania</span></figcaption></a></figure>
-      <figure class="v7-frame"><a href="uzbekistan.html" data-dest="uzbekistan"><span class="v7-photo"><img src="hero/samarcanda.jpg" alt="Piazza del Registan a Samarcanda con madrasse turchesi e visitatori al tramonto" fetchpriority="high" decoding="async"></span><figcaption><strong>Samarcanda</strong><span>Uzbekistan</span></figcaption></a></figure>
-      <figure class="v7-frame"><a href="nosybe.html" data-dest="nosybe"><span class="v7-photo"><img src="hero/nosybe.jpg" alt="Lemure aggrappato a un tronco a Nosy Be mentre mangia, tra foglie illuminate dal sole" fetchpriority="high" decoding="async"></span><figcaption><strong>Nosy Be</strong><span>Madagascar</span></figcaption></a></figure>
+      <figure class="v7-frame"><a href="giordania.html" data-dest="giordania"><span class="v7-photo"><img src="hero/petra.jpg" alt="Tesoro di Petra scavato nella roccia rosa, colpito da un raggio di luce nel canyon" fetchpriority="high" decoding="async" width="1920" height="1280" srcset="hero/petra-900.webp 900w, hero/petra.jpg 1920w" sizes="(max-width: 760px) 100vw, 33vw"></span><figcaption><strong>Petra</strong><span>Giordania</span></figcaption></a></figure>
+      <figure class="v7-frame"><a href="uzbekistan.html" data-dest="uzbekistan"><span class="v7-photo"><img src="hero/samarcanda.jpg" alt="Piazza del Registan a Samarcanda con madrasse turchesi e visitatori al tramonto" fetchpriority="high" decoding="async" width="1920" height="1280" srcset="hero/samarcanda-900.webp 900w, hero/samarcanda.jpg 1920w" sizes="(max-width: 760px) 100vw, 33vw"></span><figcaption><strong>Samarcanda</strong><span>Uzbekistan</span></figcaption></a></figure>
+      <figure class="v7-frame"><a href="nosybe.html" data-dest="nosybe"><span class="v7-photo"><img src="hero/nosybe.jpg" alt="Lemure aggrappato a un tronco a Nosy Be mentre mangia, tra foglie illuminate dal sole" fetchpriority="high" decoding="async" width="1600" height="1067" srcset="hero/nosybe-900.webp 900w, hero/nosybe.jpg 1600w" sizes="(max-width: 760px) 100vw, 33vw"></span><figcaption><strong>Nosy Be</strong><span>Madagascar</span></figcaption></a></figure>
     </div>
     <nav class="chapters-index" aria-label="I tre capitoli dell'archivio"><p class="chapters-label">I tre capitoli</p><div class="cover-lines"><a class="line-1" href="#capitolo-icone"><strong>Le icone</strong>I luoghi simbolo dell'archivio</a><a class="line-2" href="#capitolo-memoria"><strong>Luoghi della memoria</strong>Srebrenica, Berlino, Auschwitz</a><a class="line-3" href="#capitolo-decadentismo"><strong>Decadentismo</strong>Tashkent, Yerevan, Pristina</a></div></nav>
         <div class="v7-hero-foot">
       <h1 class="hero-signature">Fabrizio Lorenzetti</h1>
-      <p>Fotografia di viaggio e architettura · 27 destinazioni, 15 paesi, 1.427 fotografie</p>
+      <p>Fotografia di viaggio e architettura · 27 destinazioni, 15 paesi, 1.454 fotografie</p>
     </div>
   <div class="cover-barcode-wrap"><span class="cover-barcode" aria-hidden="true"><i></i><b>LORFABPHOTOS.COM</b></span></div></section>
 
@@ -217,28 +218,28 @@
     <section class="v7-cat" id="capitolo-icone" aria-label="Le icone">
       <header><h2>Le icone</h2><p>Una selezione dall'archivio.</p></header>
       <div class="v7-thumbs">
-        <figure><a href="giordania.html" data-dest="giordania"><img src="hero/petra.jpg" alt="Tesoro di Petra scavato nella roccia rosa, colpito da un raggio di luce nel canyon" loading="lazy" decoding="async"><figcaption>Petra</figcaption></a></figure>
-        <figure><a href="uzbekistan.html" data-dest="uzbekistan"><img src="hero/samarcanda.jpg" alt="Piazza del Registan a Samarcanda con madrasse turchesi e visitatori al tramonto" loading="lazy" decoding="async"><figcaption>Samarcanda</figcaption></a></figure>
-        <figure><a href="istanbul.html" data-dest="istanbul"><img src="hero/istanbul.jpg" alt="Grande moschea ottomana a Istanbul con cupola e due minareti sotto un cielo azzurro" loading="lazy" decoding="async"><figcaption>Istanbul</figcaption></a></figure>
-        <figure><a href="atene.html" data-dest="atene"><img src="hero/atene.jpg" alt="Partenone sull&#x27;Acropoli di Atene, con le colonne dorate sotto un cielo carico di nuvole" loading="lazy" decoding="async"><figcaption>Atene</figcaption></a></figure>
-        <figure><a href="siviglia.html" data-dest="siviglia"><img src="hero/siviglia.jpg" alt="Ponte decorato sul canale di Plaza de España a Siviglia sotto un cielo azzurro intenso" loading="lazy" decoding="async"><figcaption>Siviglia</figcaption></a></figure>
+        <figure><a href="giordania.html" data-dest="giordania"><img src="hero/petra.jpg" alt="Tesoro di Petra scavato nella roccia rosa, colpito da un raggio di luce nel canyon" loading="lazy" decoding="async" width="1920" height="1280" srcset="hero/petra-900.webp 900w, hero/petra.jpg 1920w" sizes="(max-width: 760px) 100vw, 33vw"><figcaption>Petra</figcaption></a></figure>
+        <figure><a href="uzbekistan.html" data-dest="uzbekistan"><img src="hero/samarcanda.jpg" alt="Piazza del Registan a Samarcanda con madrasse turchesi e visitatori al tramonto" loading="lazy" decoding="async" width="1920" height="1280" srcset="hero/samarcanda-900.webp 900w, hero/samarcanda.jpg 1920w" sizes="(max-width: 760px) 100vw, 33vw"><figcaption>Samarcanda</figcaption></a></figure>
+        <figure><a href="istanbul.html" data-dest="istanbul"><img src="hero/istanbul.jpg" alt="Grande moschea ottomana a Istanbul con cupola e due minareti sotto un cielo azzurro" loading="lazy" decoding="async" width="1920" height="1280" srcset="hero/istanbul-900.webp 900w, hero/istanbul.jpg 1920w" sizes="(max-width: 760px) 100vw, 33vw"><figcaption>Istanbul</figcaption></a></figure>
+        <figure><a href="atene.html" data-dest="atene"><img src="hero/atene.jpg" alt="Partenone sull&#x27;Acropoli di Atene, con le colonne dorate sotto un cielo carico di nuvole" loading="lazy" decoding="async" width="1920" height="1280" srcset="hero/atene-900.webp 900w, hero/atene.jpg 1920w" sizes="(max-width: 760px) 100vw, 33vw"><figcaption>Atene</figcaption></a></figure>
+        <figure><a href="siviglia.html" data-dest="siviglia"><img src="hero/siviglia.jpg" alt="Ponte decorato sul canale di Plaza de España a Siviglia sotto un cielo azzurro intenso" loading="lazy" decoding="async" width="1920" height="1280" srcset="hero/siviglia-900.webp 900w, hero/siviglia.jpg 1920w" sizes="(max-width: 760px) 100vw, 33vw"><figcaption>Siviglia</figcaption></a></figure>
       </div>
     </section>
     <section class="v7-cat" id="capitolo-memoria" aria-label="Luoghi della memoria">
       <header><h2>Luoghi della memoria</h2><p>Una selezione dall'archivio.</p></header>
       <div class="v7-thumbs v7-thumbs--bw">
-        <figure><a href="sarajevo-srebrenica.html" data-dest="sarajevo-srebrenica"><img src="hero/srebrenica.jpg" alt="Lapidi bianche allineate sulla collina del memoriale di Srebrenica, in bianco e nero" loading="lazy" decoding="async"><figcaption>Srebrenica</figcaption></a></figure>
-        <figure><a href="berlino.html" data-dest="berlino"><img src="hero/berlino-memoriale.jpg" alt="Stele scure del Memoriale dell&#x27;Olocausto a Berlino viste dal basso contro il cielo nuvoloso" loading="lazy" decoding="async"><figcaption>Berlino</figcaption></a></figure>
-        <figure><a href="cracovia.html" data-dest="cracovia"><img src="hero/auschwitz.jpg" alt="Cancello di Auschwitz con la scritta Arbeit macht frei, in bianco e nero sotto le nuvole" loading="lazy" decoding="async"><figcaption>Auschwitz</figcaption></a></figure>
-        <figure><a href="cracovia.html" data-dest="cracovia"><img src="hero/birkenau.jpg" alt="Binari che conducono all&#x27;ingresso di Birkenau in bianco e nero, sotto un cielo nuvoloso" loading="lazy" decoding="async"><figcaption>Birkenau</figcaption></a></figure>
+        <figure><a href="sarajevo-srebrenica.html" data-dest="sarajevo-srebrenica"><img src="hero/srebrenica.jpg" alt="Lapidi bianche allineate sulla collina del memoriale di Srebrenica, in bianco e nero" loading="lazy" decoding="async" width="1600" height="1067" srcset="hero/srebrenica-900.webp 900w, hero/srebrenica.jpg 1600w" sizes="(max-width: 760px) 100vw, 33vw"><figcaption>Srebrenica</figcaption></a></figure>
+        <figure><a href="berlino.html" data-dest="berlino"><img src="hero/berlino-memoriale.jpg" alt="Stele scure del Memoriale dell&#x27;Olocausto a Berlino viste dal basso contro il cielo nuvoloso" loading="lazy" decoding="async" width="1600" height="1067" srcset="hero/berlino-memoriale-900.webp 900w, hero/berlino-memoriale.jpg 1600w" sizes="(max-width: 760px) 100vw, 33vw"><figcaption>Berlino</figcaption></a></figure>
+        <figure><a href="cracovia.html" data-dest="cracovia"><img src="hero/auschwitz.jpg" alt="Cancello di Auschwitz con la scritta Arbeit macht frei, in bianco e nero sotto le nuvole" loading="lazy" decoding="async" width="1600" height="1067" srcset="hero/auschwitz-900.webp 900w, hero/auschwitz.jpg 1600w" sizes="(max-width: 760px) 100vw, 33vw"><figcaption>Auschwitz</figcaption></a></figure>
+        <figure><a href="cracovia.html" data-dest="cracovia"><img src="hero/birkenau.jpg" alt="Binari che conducono all&#x27;ingresso di Birkenau in bianco e nero, sotto un cielo nuvoloso" loading="lazy" decoding="async" width="1600" height="1067" srcset="hero/birkenau-900.webp 900w, hero/birkenau.jpg 1600w" sizes="(max-width: 760px) 100vw, 33vw"><figcaption>Birkenau</figcaption></a></figure>
       </div>
     </section>
     <section class="v7-cat" id="capitolo-decadentismo" aria-label="Decadentismo">
       <header><h2>Decadentismo</h2><p>Cemento e brutalismo. Una selezione dall'archivio.</p></header>
       <div class="v7-thumbs">
-        <figure><a href="uzbekistan.html" data-dest="uzbekistan"><img src="hero/tashkent.jpg" alt="Hotel Uzbekistan a Tashkent in bianco e nero, con la facciata sovietica a griglia curva" loading="lazy" decoding="async"><figcaption>Tashkent</figcaption></a></figure>
-        <figure><a href="yerevan.html" data-dest="yerevan"><img src="hero/yerevan.jpg" alt="Facciata residenziale a Yerevan con balconi irregolari e pannelli colorati sotto il cielo blu" loading="lazy" decoding="async"><figcaption>Yerevan</figcaption></a></figure>
-        <figure><a href="pristina.html" data-dest="pristina"><img src="hero/pristina.jpg" alt="Biblioteca Nazionale del Kosovo a Pristina, con cupole e griglie metalliche sotto le nuvole" loading="lazy" decoding="async"><figcaption>Pristina</figcaption></a></figure>
+        <figure><a href="uzbekistan.html" data-dest="uzbekistan"><img src="hero/tashkent.jpg" alt="Hotel Uzbekistan a Tashkent in bianco e nero, con la facciata sovietica a griglia curva" loading="lazy" decoding="async" width="1600" height="1067" srcset="hero/tashkent-900.webp 900w, hero/tashkent.jpg 1600w" sizes="(max-width: 760px) 100vw, 33vw"><figcaption>Tashkent</figcaption></a></figure>
+        <figure><a href="yerevan.html" data-dest="yerevan"><img src="hero/yerevan.jpg" alt="Facciata residenziale a Yerevan con balconi irregolari e pannelli colorati sotto il cielo blu" loading="lazy" decoding="async" width="1600" height="1067" srcset="hero/yerevan-900.webp 900w, hero/yerevan.jpg 1600w" sizes="(max-width: 760px) 100vw, 33vw"><figcaption>Yerevan</figcaption></a></figure>
+        <figure><a href="pristina.html" data-dest="pristina"><img src="hero/pristina.jpg" alt="Biblioteca Nazionale del Kosovo a Pristina, con cupole e griglie metalliche sotto le nuvole" loading="lazy" decoding="async" width="1600" height="1067" srcset="hero/pristina-900.webp 900w, hero/pristina.jpg 1600w" sizes="(max-width: 760px) 100vw, 33vw"><figcaption>Pristina</figcaption></a></figure>
       </div>
     </section>
 
@@ -252,7 +253,7 @@
     </section>
 
     <section class="v7-flags" id="destinazioni" aria-label="Destinazioni">
-      <header><h2>Destinazioni</h2><p>27 destinazioni, 15 paesi, 1.427 fotografie. Tocca una città per aprire la galleria, o il globo in alto per il mappamondo.</p></header>
+      <header><h2>Destinazioni</h2><p>27 destinazioni, 15 paesi, 1.454 fotografie. Tocca una città per aprire la galleria, o il globo in alto per il mappamondo.</p></header>
       <ul class="destinations-list flags-gallery">
         <li class="flag-card"><a class="flag-frame flag-link" href="lodi.html" data-dest="lodi" aria-label="Apri Lodi (Italia)" title="Lodi"><img src="flags-forma/it.png" alt="Bandiera Italia nella forma del paese" width="480" height="300" loading="eager" decoding="async"></a><a class="flag-name" href="lodi.html">Italia</a><span class="flag-links"><a href="lodi.html">Lodi</a><a href="brescia.html">Brescia</a><a href="crespi.html">Crespi</a><a href="pizzighettone.html">Pizzighettone</a><a href="milano.html">Milano</a><a href="bozzola.html">Bozzola</a></span></li>
         <li class="flag-card"><a class="flag-frame flag-link" href="atene.html" data-dest="atene" aria-label="Apri Atene (Grecia)" title="Atene"><img src="flags-forma/gr.png" alt="Bandiera Grecia nella forma del paese" width="480" height="300" loading="eager" decoding="async"></a><a class="flag-name" href="atene.html">Grecia</a><span class="flag-links"><a href="atene.html">Atene</a><a href="corfu.html">Corfù</a><a href="naxos.html">Naxos</a><a href="rodi.html">Rodi</a><a href="paros.html">Paros</a></span></li>
@@ -278,17 +279,18 @@
     </section>  </main>
 
   <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Scrivimi su Instagram</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
-  <script src="plugin.js?v=103" defer></script>
-  <script src="plugin.js?v=103" defer></script>
-  <script src="plugin.js?v=103" defer></script>
-  <script src="plugin.js?v=103" defer></script>
-  <script src="plugin.js?v=103" defer></script>
-  <script src="plugin.js?v=103" defer></script>
-  <script src="plugin.js?v=103" defer></script>
-  <script src="plugin.js?v=103" defer></script>
-  <script src="plugin.js?v=103" defer></script>
-  <script src="plugin.js?v=103" defer></script>
-  <script src="plugin.js?v=103" defer></script>
+  <script src="plugin.js?v=104" defer></script>
+  <script src="plugin.js?v=104" defer></script>
+  <script src="plugin.js?v=104" defer></script>
+  <script src="plugin.js?v=104" defer></script>
+  <script src="plugin.js?v=104" defer></script>
+  <script src="plugin.js?v=104" defer></script>
+  <script src="plugin.js?v=104" defer></script>
+  <script src="plugin.js?v=104" defer></script>
+  <script src="plugin.js?v=104" defer></script>
+  <script src="plugin.js?v=104" defer></script>
+  <script src="plugin.js?v=104" defer></script>
+  <script src="plugin.js?v=104" defer></script>
 <script data-toolbar-v52>(function(){
 var groups=[].slice.call(document.querySelectorAll('.tb-group'));
 function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
@@ -299,6 +301,5 @@ groups.forEach(function(g){
 });
 document.addEventListener('click',function(e){if(!e.target.closest('.tb-group'))closeAll(null);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){var open=document.querySelector('.tb-group.open .tb-group-btn');closeAll(null);if(open)open.focus();}});
-})();</script>  <script src="plugin.js" defer></script>
-</body>
+})();</script></body>
 </html>

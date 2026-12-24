@@ -1,4 +1,4 @@
-/* LORFAB-PLUGIN v103 */
+/* LORFAB-PLUGIN v104 */
 (function(){
   var overlay=null,input=null,results=null,index=null,lastFocus=null;
   var EN=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);

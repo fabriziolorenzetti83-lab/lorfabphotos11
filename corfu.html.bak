@@ -12,11 +12,11 @@
   <meta property="og:title" content="Corfù in foto: Old Town veneziana e Paleokastritsa">
   <meta property="og:description" content="Fotografie di Corfù tra la Old Town veneziana, le Fortezze Vecchia e Nuova, il Liston, Paleokastritsa e le scogliere dello Ionio, tra storia e mare.">
   <meta property="og:url" content="https://lorfabphotos.com/corfu.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Corfù in foto: Old Town veneziana e Paleokastritsa">
   <meta name="twitter:description" content="Fotografie di Corfù tra la Old Town veneziana, le Fortezze Vecchia e Nuova, il Liston, Paleokastritsa e le scogliere dello Ionio, tra storia e mare.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR-900.webp",
         "https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR.jpg",
         "https://lorfabphotos.com/viaggi/corfu/_LFB4301-HDR.jpg",
         "https://lorfabphotos.com/viaggi/corfu/_LFB4304.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/corfu/_LFB4329.jpg",
         "https://lorfabphotos.com/viaggi/corfu/_LFB4330.jpg",
         "https://lorfabphotos.com/viaggi/corfu/_LFB4334-HDR.jpg",
-        "https://lorfabphotos.com/viaggi/corfu/_LFB4337.jpg",
-        "https://lorfabphotos.com/viaggi/corfu/_LFB4338.jpg"
+        "https://lorfabphotos.com/viaggi/corfu/_LFB4337.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Grecia · 2026</p>
     <h1 class="static-title">Corfù</h1>
     <p class="static-subtitle">Eredità veneziana, scogliere ioniche e la luce d&#x27;oro dell&#x27;Eptaneso</p>
-    <p class="static-meta">60 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">61 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Corf%C3%B9%2C%20Grecia" target="_blank" rel="noopener" aria-label="Apri Corfù su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/corfu/_LFB4298-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4298-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4298-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4298-HDR.jpg" alt="Tramonto sul mare a Benitses, Corfù" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/corfu/_LFB4298-HDR-900.webp" alt="Fotografia di copertina di Corfù, Grecia: Eredità veneziana, scogliere ioniche e la luce d&#x27;oro dell&#x27;Eptaneso" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Un itinerario fotografico nell&#x27;isola dello Ionio: la densità urbana e fortificata della Old Town veneziana, le coste scolpite di Paleokastritsa e i riflessi radenti sul mare.</p>
       <p>Corfù rappresenta una declinazione singolare della luce greca, dove l&#x27;impronta classica ed egea si fonde con l&#x27;eleganza neoclassica e le severe strutture difensive della Repubblica di Venezia. Il centro storico della città di Corfù, protetto dalla Fortezza Vecchia e dalla Fortezza Nuova, offre una fitta rete di vicoli lastricati (kantounia) e facciate dai toni ocra e terracotta che catturano la luce calda del pomeriggio.</p>
@@ -147,7 +147,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Corfù">
-      <figure><img src="viaggi/corfu/_LFB4298-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4298-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4298-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4298-HDR.jpg" alt="Tramonto sul mare a Benitses, Corfù" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/corfu/_LFB4298-HDR-900.webp" alt="geometrie e architettura a Corfù — fotografia 1 di 61 di Corfù, Grecia" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/corfu/_LFB4298-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4298-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4298-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4298-HDR.jpg" alt="Tramonto sul mare a Benitses, Corfù" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/corfu/_LFB4301-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4301-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4301-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4301-HDR.jpg" alt="Barca a vela al tramonto a Benitses, Corfù" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/corfu/_LFB4304.jpg" srcset="viaggi/corfu/webp/_LFB4304-800.webp 800w, viaggi/corfu/webp/_LFB4304-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4304.jpg" alt="Barche a vela al tramonto a Benitses, Corfù" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/corfu/_LFB4306-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4306-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4306-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4306-HDR.jpg" alt="Barche a vela al tramonto a Benitses, Corfù" loading="lazy" decoding="async"></figure>

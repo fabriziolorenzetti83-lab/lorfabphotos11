@@ -12,11 +12,11 @@
   <meta property="og:title" content="Bozzola in foto: frazione di Colli Verdi, Oltrepò | LORFAB">
   <meta property="og:description" content="Fotografie di Bozzola, frazione di Valverde nel comune di Colli Verdi, Oltrepò Pavese: poche case tra colline e silenzi, tra le valli del Tidone e del Nizza.">
   <meta property="og:url" content="https://lorfabphotos.com/bozzola.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/bozzola/IMG_4736.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/bozzola/IMG_4736-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Bozzola in foto: frazione di Colli Verdi, Oltrepò | LORFAB">
   <meta name="twitter:description" content="Fotografie di Bozzola, frazione di Valverde nel comune di Colli Verdi, Oltrepò Pavese: poche case tra colline e silenzi, tra le valli del Tidone e del Nizza.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/bozzola/IMG_4736.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/bozzola/IMG_4736-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/bozzola/IMG_4736-900.webp",
         "https://lorfabphotos.com/viaggi/bozzola/IMG_4736.jpg",
         "https://lorfabphotos.com/viaggi/bozzola/IMG_4745.jpg",
         "https://lorfabphotos.com/viaggi/bozzola/_LFB1338.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/bozzola/_LFB1443.jpg",
         "https://lorfabphotos.com/viaggi/bozzola/_LFB1470.jpg",
         "https://lorfabphotos.com/viaggi/bozzola/_LFB2429-HDR.jpg",
-        "https://lorfabphotos.com/viaggi/bozzola/_LFB2445-HDR.jpg",
-        "https://lorfabphotos.com/viaggi/bozzola/_LFB3232.jpg"
+        "https://lorfabphotos.com/viaggi/bozzola/_LFB2445-HDR.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Italia · 2023</p>
     <h1 class="static-title">Bozzola</h1>
     <p class="static-subtitle">Una frazione dell&#x27;Oltrepò, tra colline e silenzi</p>
-    <p class="static-meta">14 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">15 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Bozzola%2C%20Italia" target="_blank" rel="noopener" aria-label="Apri Bozzola su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/bozzola/IMG_4736.jpg" srcset="viaggi/bozzola/webp/IMG_4736-800.webp 800w, viaggi/bozzola/webp/IMG_4736-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/bozzola/IMG_4736.jpg" alt="Finestra aperta sulle colline dell’Oltrepò da Bozzola" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/bozzola/IMG_4736-900.webp" alt="Fotografia di copertina di Bozzola, Italia: Una frazione dell&#x27;Oltrepò, tra colline e silenzi" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Bozzola è una frazione di Valverde, nel comune di Colli Verdi, in provincia di Pavia. Siamo nell&#x27;Oltrepò Pavese, nella zona di transizione tra la collina e la montagna, tra le valli del Tidone e del Nizza: un pugno di case, strade che salgono e il paesaggio che si allarga a ogni curva.</p>
       <p>I luoghi così piccoli si fotografano senza fretta: non c&#x27;è un monumento da inquadrare, ma una somma di dettagli — i muri, i tetti, le geometrie delle case appoggiate alla collina e la luce che cambia con l&#x27;ora e con le stagioni. È lo stesso sguardo che attraversa tutto l&#x27;archivio, applicato a un borgo che quasi nessuno conosce.</p>
@@ -143,7 +143,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Bozzola">
-      <figure><img src="viaggi/bozzola/IMG_4736.jpg" srcset="viaggi/bozzola/webp/IMG_4736-800.webp 800w, viaggi/bozzola/webp/IMG_4736-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/bozzola/IMG_4736.jpg" alt="Finestra aperta sulle colline dell’Oltrepò da Bozzola" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/bozzola/IMG_4736-900.webp" alt="geometrie e architettura a Bozzola — fotografia 1 di 15 di Bozzola, Italia" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/bozzola/IMG_4736.jpg" srcset="viaggi/bozzola/webp/IMG_4736-800.webp 800w, viaggi/bozzola/webp/IMG_4736-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/bozzola/IMG_4736.jpg" alt="Finestra aperta sulle colline dell’Oltrepò da Bozzola" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/bozzola/IMG_4745.jpg" srcset="viaggi/bozzola/webp/IMG_4745-800.webp 800w, viaggi/bozzola/webp/IMG_4745-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/bozzola/IMG_4745.jpg" alt="Dettaglio di un trattore Fiat 455 C Super a Bozzola" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/bozzola/_LFB1338.jpg" srcset="viaggi/bozzola/webp/_LFB1338-800.webp 800w, viaggi/bozzola/webp/_LFB1338-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/bozzola/_LFB1338.jpg" alt="Casa in pietra di Bozzola di notte, in bianco e nero" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/bozzola/_LFB1346.jpg" srcset="viaggi/bozzola/webp/_LFB1346-800.webp 800w, viaggi/bozzola/webp/_LFB1346-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/bozzola/_LFB1346.jpg" alt="Calanchi di Rossone" loading="lazy" decoding="async"></figure>

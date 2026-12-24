@@ -12,11 +12,11 @@
   <meta property="og:title" content="Pristina brutalista: Biblioteca e Newborn | LORFAB">
   <meta property="og:description" content="Fotografie di Pristina tra Biblioteca Nazionale, monumento Newborn, Cattedrale Madre Teresa e architettura jugoslava: brutalismo e Balcani contemporanei.">
   <meta property="og:url" content="https://lorfabphotos.com/pristina.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/pristina/_LFB4187.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/pristina/_LFB4187-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pristina brutalista: Biblioteca e Newborn | LORFAB">
   <meta name="twitter:description" content="Fotografie di Pristina tra Biblioteca Nazionale, monumento Newborn, Cattedrale Madre Teresa e architettura jugoslava: brutalismo e Balcani contemporanei.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/pristina/_LFB4187.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/pristina/_LFB4187-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/pristina/_LFB4187-900.webp",
         "https://lorfabphotos.com/viaggi/pristina/_LFB4187.jpg",
         "https://lorfabphotos.com/viaggi/pristina/_LFB4188.jpg",
         "https://lorfabphotos.com/viaggi/pristina/_LFB4189.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/pristina/_LFB4199-HDR.jpg",
         "https://lorfabphotos.com/viaggi/pristina/_LFB4202-HDR.jpg",
         "https://lorfabphotos.com/viaggi/pristina/_LFB4205.jpg",
-        "https://lorfabphotos.com/viaggi/pristina/_LFB4208.jpg",
-        "https://lorfabphotos.com/viaggi/pristina/_LFB4209.jpg"
+        "https://lorfabphotos.com/viaggi/pristina/_LFB4208.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Kosovo · 2026</p>
     <h1 class="static-title">Pristina</h1>
     <p class="static-subtitle">Geometrie brutaliste, memoria post-bellica e l&#x27;energia dei Balcani</p>
-    <p class="static-meta">46 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">47 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Pristina%2C%20Kosovo" target="_blank" rel="noopener" aria-label="Apri Pristina su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/pristina/_LFB4187.jpg" srcset="viaggi/pristina/webp/_LFB4187-800.webp 800w, viaggi/pristina/webp/_LFB4187-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pristina/_LFB4187.jpg" alt="Monumento Heroinat con Grand Hotel Pristina sullo sfondo" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/pristina/_LFB4187-900.webp" alt="Fotografia di copertina di Pristina, Kosovo: Geometrie brutaliste, memoria post-bellica e l&#x27;energia dei Balcani" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>La capitale più giovane d&#x27;Europa: un&#x27;indagine visiva sulle architetture brutaliste jugoslave, sui vuoti urbani in trasformazione e sui segni indelebili della storia balcanica recente.</p>
       <p>Pristina è una città fuori dagli schemi convenzionali del turismo, un luogo autentico e spigoloso in cui l&#x27;energia della capitale più giovane d&#x27;Europa si scontra quotidianamente con le cicatrici della storia recente. Per la fotografia d&#x27;architettura e di ricerca urbana, è uno scenario di straordinario interesse visivo.</p>
@@ -147,7 +147,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Pristina">
-      <figure><img src="viaggi/pristina/_LFB4187.jpg" srcset="viaggi/pristina/webp/_LFB4187-800.webp 800w, viaggi/pristina/webp/_LFB4187-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pristina/_LFB4187.jpg" alt="Monumento Heroinat con Grand Hotel Pristina sullo sfondo" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/pristina/_LFB4187-900.webp" alt="geometrie e architettura a Pristina — fotografia 1 di 47 di Pristina, Kosovo" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/pristina/_LFB4187.jpg" srcset="viaggi/pristina/webp/_LFB4187-800.webp 800w, viaggi/pristina/webp/_LFB4187-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pristina/_LFB4187.jpg" alt="Monumento Heroinat con Grand Hotel Pristina sullo sfondo" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/pristina/_LFB4188.jpg" srcset="viaggi/pristina/webp/_LFB4188-800.webp 800w, viaggi/pristina/webp/_LFB4188-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pristina/_LFB4188.jpg" alt="Volto del monumento Heroinat a Pristina" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/pristina/_LFB4189.jpg" srcset="viaggi/pristina/webp/_LFB4189-800.webp 800w, viaggi/pristina/webp/_LFB4189-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pristina/_LFB4189.jpg" alt="Dettaglio del monumento Heroinat, medaglie" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/pristina/_LFB4191.jpg" srcset="viaggi/pristina/webp/_LFB4191-800.webp 800w, viaggi/pristina/webp/_LFB4191-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pristina/_LFB4191.jpg" alt="Monumento NEWBORN a Pristina" loading="lazy" decoding="async"></figure>

@@ -12,11 +12,11 @@
   <meta property="og:title" content="Giordania in foto: Amman, Petra, Wadi Rum e Mar Morto | LORFAB">
   <meta property="og:description" content="Fotografie della Giordania in quattro tappe: Amman, Petra con il Tesoro e il Siq, il deserto del Wadi Rum e la riva salina del Mar Morto.">
   <meta property="og:url" content="https://lorfabphotos.com/giordania.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/giordania/_LFB1985.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/giordania/_LFB1985-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Giordania in foto: Amman, Petra, Wadi Rum e Mar Morto | LORFAB">
   <meta name="twitter:description" content="Fotografie della Giordania in quattro tappe: Amman, Petra con il Tesoro e il Siq, il deserto del Wadi Rum e la riva salina del Mar Morto.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/giordania/_LFB1985.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/giordania/_LFB1985-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/giordania/_LFB1985-900.webp",
         "https://lorfabphotos.com/viaggi/giordania/_LFB1985.jpg",
         "https://lorfabphotos.com/viaggi/giordania/_LFB1986.jpg",
         "https://lorfabphotos.com/viaggi/giordania/_LFB1987-Pano.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/giordania/_LFB1997.jpg",
         "https://lorfabphotos.com/viaggi/giordania/_LFB1998.jpg",
         "https://lorfabphotos.com/viaggi/giordania/_LFB2000.jpg",
-        "https://lorfabphotos.com/viaggi/giordania/_LFB2003.jpg",
-        "https://lorfabphotos.com/viaggi/giordania/_LFB2004.jpg"
+        "https://lorfabphotos.com/viaggi/giordania/_LFB2003.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Giordania · 2024</p>
     <h1 class="static-title">Giordania</h1>
     <p class="static-subtitle">Da Amman a Petra, dal Wadi Rum al Mar Morto</p>
-    <p class="static-meta">98 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">99 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Giordania%2C%20Giordania" target="_blank" rel="noopener" aria-label="Apri Giordania su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/giordania/_LFB1985.jpg" srcset="viaggi/giordania/webp/_LFB1985-800.webp 800w, viaggi/giordania/webp/_LFB1985-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/giordania/_LFB1985.jpg" alt="Amman e il teatro romano in bianco e nero" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/giordania/_LFB1985-900.webp" alt="Fotografia di copertina di Giordania, Giordania: Da Amman a Petra, dal Wadi Rum al Mar Morto" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Un viaggio in quattro tappe: la pietra bianca di Amman, le meraviglie nabatee di Petra scavate nell&#x27;arenaria rosa, le distese marziane del Wadi Rum e la riva salina del Mar Morto.</p>
       <p>La Giordania è una terra in cui la geologia e l&#x27;ingegno umano hanno dato vita a paesaggi visivi senza eguali. L&#x27;esperienza di Petra, accessibile attraverso la stretta gola del Siq che culmina nella visione improvvisa e vertiginosa del Tesoro (Al-Khazneh), rappresenta una delle massime vette dell&#x27;architettura rupestre mondiale.</p>
@@ -147,7 +147,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Giordania">
-      <figure><img src="viaggi/giordania/_LFB1985.jpg" srcset="viaggi/giordania/webp/_LFB1985-800.webp 800w, viaggi/giordania/webp/_LFB1985-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/giordania/_LFB1985.jpg" alt="Amman e il teatro romano in bianco e nero" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/giordania/_LFB1985-900.webp" alt="geometrie e architettura a Giordania — fotografia 1 di 99 di Giordania, Giordania" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/giordania/_LFB1985.jpg" srcset="viaggi/giordania/webp/_LFB1985-800.webp 800w, viaggi/giordania/webp/_LFB1985-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/giordania/_LFB1985.jpg" alt="Amman e il teatro romano in bianco e nero" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/giordania/_LFB1986.jpg" srcset="viaggi/giordania/webp/_LFB1986-800.webp 800w, viaggi/giordania/webp/_LFB1986-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/giordania/_LFB1986.jpg" alt="Tempio di Ercole sulla Cittadella di Amman" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/giordania/_LFB1987-Pano.jpg" srcset="viaggi/giordania/webp/_LFB1987-Pano-800.webp 800w, viaggi/giordania/webp/_LFB1987-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/giordania/_LFB1987-Pano.jpg" alt="Panorama di Amman" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/giordania/_LFB1990-Modifica.jpg" srcset="viaggi/giordania/webp/_LFB1990-Modifica-800.webp 800w, viaggi/giordania/webp/_LFB1990-Modifica-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/giordania/_LFB1990-Modifica.jpg" alt="Tempio di Ercole ad Amman" loading="lazy" decoding="async"></figure>

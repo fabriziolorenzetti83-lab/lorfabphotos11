@@ -4,19 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Paros — fotografie di viaggio | LORFAB</title>
-  <meta name="description" content="Fotografie di Paros (Grecia, 2022) di Fabrizio Lorenzetti: 44 foto. Paros è una delle più grandi isole dell&#x27;arcipelago delle Cicladi, situata nel Mar Egeo, famosa…">
+  <meta name="description" content="Fotografie di Paros (Grecia, 2022) di Fabrizio Lorenzetti: 45 foto. Paros è una delle più grandi isole dell&#x27;arcipelago delle Cicladi, situata nel Mar Egeo, famosa…">
   <link rel="canonical" href="https://lorfabphotos.com/paros.html">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="it_IT">
   <meta property="og:site_name" content="LORFAB — Photography &amp; World Archive">
   <meta property="og:title" content="Paros — fotografie di viaggio | LORFAB">
-  <meta property="og:description" content="Fotografie di Paros (Grecia, 2022) di Fabrizio Lorenzetti: 44 foto. Paros è una delle più grandi isole dell&#x27;arcipelago delle Cicladi, situata nel Mar Egeo, famosa…">
+  <meta property="og:description" content="Fotografie di Paros (Grecia, 2022) di Fabrizio Lorenzetti: 45 foto. Paros è una delle più grandi isole dell&#x27;arcipelago delle Cicladi, situata nel Mar Egeo, famosa…">
   <meta property="og:url" content="https://lorfabphotos.com/paros.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/paros/IMG_4901.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/paros/IMG_4901-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Paros — fotografie di viaggio | LORFAB">
-  <meta name="twitter:description" content="Fotografie di Paros (Grecia, 2022) di Fabrizio Lorenzetti: 44 foto. Paros è una delle più grandi isole dell&#x27;arcipelago delle Cicladi, situata nel Mar Egeo, famosa…">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/paros/IMG_4901.jpg">
+  <meta name="twitter:description" content="Fotografie di Paros (Grecia, 2022) di Fabrizio Lorenzetti: 45 foto. Paros è una delle più grandi isole dell&#x27;arcipelago delle Cicladi, situata nel Mar Egeo, famosa…">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/paros/IMG_4901-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -26,7 +26,7 @@
       "@id": "https://lorfabphotos.com/paros.html#galleria",
       "name": "Fotografie di Paros",
       "url": "https://lorfabphotos.com/paros.html",
-      "description": "Fotografie di Paros (Grecia, 2022) di Fabrizio Lorenzetti: 44 foto. Paros è una delle più grandi isole dell'arcipelago delle Cicladi, situata nel Mar Egeo, famosa…",
+      "description": "Fotografie di Paros (Grecia, 2022) di Fabrizio Lorenzetti: 45 foto. Paros è una delle più grandi isole dell'arcipelago delle Cicladi, situata nel Mar Egeo, famosa…",
       "inLanguage": "it",
       "author": {
         "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti"
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/paros/IMG_4901-900.webp",
         "https://lorfabphotos.com/viaggi/paros/IMG_4901.jpg",
         "https://lorfabphotos.com/viaggi/paros/IMG_4905.jpg",
         "https://lorfabphotos.com/viaggi/paros/IMG_4906.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/paros/IMG_4936.jpg",
         "https://lorfabphotos.com/viaggi/paros/IMG_4939.jpg",
         "https://lorfabphotos.com/viaggi/paros/IMG_4941.jpg",
-        "https://lorfabphotos.com/viaggi/paros/IMG_4943.jpg",
-        "https://lorfabphotos.com/viaggi/paros/IMG_4944.jpg"
+        "https://lorfabphotos.com/viaggi/paros/IMG_4943.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Grecia · 2022</p>
     <h1 class="static-title">Paros</h1>
     <p class="static-subtitle">Tra i profili dell&#x27;isola e le geometrie di Paros</p>
-    <p class="static-meta">44 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">45 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Paros%2C%20Grecia" target="_blank" rel="noopener" aria-label="Apri Paros su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/paros/IMG_4901.jpg" srcset="viaggi/paros/webp/IMG_4901-800.webp 800w, viaggi/paros/webp/IMG_4901-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/paros/IMG_4901.jpg" alt="Chiesa di Paraportiani a Mykonos, scalo verso Paros" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/paros/IMG_4901-900.webp" alt="Fotografia di copertina di Paros, Grecia: Tra i profili dell&#x27;isola e le geometrie di Paros" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Paros è una delle più grandi isole dell&#x27;arcipelago delle Cicladi, situata nel Mar Egeo, famosa per una particolare varietà di marmo bianco (detta marmo pario) e per essere patria del poeta Archiloco. La lettura fotografica di Paros passa per i profili della costa e gli orizzonti aperti, cercando geometrie, luce e dettagli che raccontano il luogo.</p>
       <p>Dal punto di vista amministrativo costituisce un comune della periferia dell&#x27;Egeo Meridionale (unità periferica di Paro). La principale città è Paroikia.</p>
@@ -132,7 +132,8 @@
         <li>Luce e prospettive</li>
     </ul>
     <section class="static-gallery" aria-label="Galleria fotografica di Paros">
-      <figure><img src="viaggi/paros/IMG_4901.jpg" srcset="viaggi/paros/webp/IMG_4901-800.webp 800w, viaggi/paros/webp/IMG_4901-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/paros/IMG_4901.jpg" alt="Chiesa di Paraportiani a Mykonos, scalo verso Paros" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/paros/IMG_4901-900.webp" alt="Fotografia 1 di 45: Paros, Grecia, 2022" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/paros/IMG_4901.jpg" srcset="viaggi/paros/webp/IMG_4901-800.webp 800w, viaggi/paros/webp/IMG_4901-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/paros/IMG_4901.jpg" alt="Chiesa di Paraportiani a Mykonos, scalo verso Paros" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/paros/IMG_4905.jpg" srcset="viaggi/paros/webp/IMG_4905-800.webp 800w, viaggi/paros/webp/IMG_4905-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/paros/IMG_4905.jpg" alt="Vicolo bianco a Mykonos" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/paros/IMG_4906.jpg" srcset="viaggi/paros/webp/IMG_4906-800.webp 800w, viaggi/paros/webp/IMG_4906-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/paros/IMG_4906.jpg" alt="Candele in una chiesa a Mykonos" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/paros/IMG_4907.jpg" srcset="viaggi/paros/webp/IMG_4907-800.webp 800w, viaggi/paros/webp/IMG_4907-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/paros/IMG_4907.jpg" alt="Gatto sui gradini bianchi a Mykonos" loading="lazy" decoding="async"></figure>

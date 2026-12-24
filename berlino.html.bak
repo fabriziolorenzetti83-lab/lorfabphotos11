@@ -12,11 +12,11 @@
   <meta property="og:title" content="Berlino in foto: Isola dei Musei, Muro e Alexanderplatz">
   <meta property="og:description" content="Fotografie di Berlino tra la Porta di Brandeburgo, l&#x27;Isola dei Musei, Alexanderplatz, l&#x27;East Side Gallery e le architetture della Sprea e i vuoti urbani.">
   <meta property="og:url" content="https://lorfabphotos.com/berlino.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/berlino/IMG_4281.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/berlino/IMG_4281-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Berlino in foto: Isola dei Musei, Muro e Alexanderplatz">
   <meta name="twitter:description" content="Fotografie di Berlino tra la Porta di Brandeburgo, l&#x27;Isola dei Musei, Alexanderplatz, l&#x27;East Side Gallery e le architetture della Sprea e i vuoti urbani.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/berlino/IMG_4281.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/berlino/IMG_4281-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/berlino/IMG_4281-900.webp",
         "https://lorfabphotos.com/viaggi/berlino/IMG_4281.jpg",
         "https://lorfabphotos.com/viaggi/berlino/IMG_4285.jpg",
         "https://lorfabphotos.com/viaggi/berlino/IMG_4296.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/berlino/IMG_4323.jpg",
         "https://lorfabphotos.com/viaggi/berlino/IMG_4327.jpg",
         "https://lorfabphotos.com/viaggi/berlino/IMG_4328.jpg",
-        "https://lorfabphotos.com/viaggi/berlino/IMG_4340.jpg",
-        "https://lorfabphotos.com/viaggi/berlino/IMG_4358.jpg"
+        "https://lorfabphotos.com/viaggi/berlino/IMG_4340.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Germania · 2022</p>
     <h1 class="static-title">Berlino</h1>
     <p class="static-subtitle">Dal rigore prussiano al brutalismo della ricostruzione contemporanea</p>
-    <p class="static-meta">26 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">27 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Berlino%2C%20Germania" target="_blank" rel="noopener" aria-label="Apri Berlino su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/berlino/IMG_4281.jpg" srcset="viaggi/berlino/webp/IMG_4281-800.webp 800w, viaggi/berlino/webp/IMG_4281-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/berlino/IMG_4281.jpg" alt="Facciata del Duomo di Berlino" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/berlino/IMG_4281-900.webp" alt="Fotografia di copertina di Berlino, Germania: Dal rigore prussiano al brutalismo della ricostruzione contemporanea" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Una metropoli segnata dalle cicatrici del Novecento: il neoclassicismo dell&#x27;Isola dei Musei, le geometrie del modernismo tedesco e gli ampi vuoti urbani lungo il corso della Sprea.</p>
       <p>Berlino è una città che ha fatto della stratificazione storica la propria cifra estetica, dove i vuoti lasciati dal passato diventano spazi di sperimentazione architettonica. Fotografare la capitale tedesca significa confrontarsi con ampie prospettive orizzontali, volumi massicci in cemento a vista e superfici vetrate che riflettono il cielo del Nord.</p>
@@ -147,7 +147,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Berlino">
-      <figure><img src="viaggi/berlino/IMG_4281.jpg" srcset="viaggi/berlino/webp/IMG_4281-800.webp 800w, viaggi/berlino/webp/IMG_4281-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/berlino/IMG_4281.jpg" alt="Facciata del Duomo di Berlino" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/berlino/IMG_4281-900.webp" alt="geometrie e architettura a Berlino — fotografia 1 di 27 di Berlino, Germania" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/berlino/IMG_4281.jpg" srcset="viaggi/berlino/webp/IMG_4281-800.webp 800w, viaggi/berlino/webp/IMG_4281-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/berlino/IMG_4281.jpg" alt="Facciata del Duomo di Berlino" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/berlino/IMG_4285.jpg" srcset="viaggi/berlino/webp/IMG_4285-800.webp 800w, viaggi/berlino/webp/IMG_4285-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/berlino/IMG_4285.jpg" alt="Mosaico del Duomo di Berlino" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/berlino/IMG_4296.jpg" srcset="viaggi/berlino/webp/IMG_4296-800.webp 800w, viaggi/berlino/webp/IMG_4296-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/berlino/IMG_4296.jpg" alt="Fernsehturm, la torre della televisione di Berlino" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/berlino/IMG_4299.jpg" srcset="viaggi/berlino/webp/IMG_4299-800.webp 800w, viaggi/berlino/webp/IMG_4299-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/berlino/IMG_4299.jpg" alt="Orologio mondiale di Alexanderplatz con la Fernsehturm" loading="lazy" decoding="async"></figure>

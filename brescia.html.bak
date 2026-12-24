@@ -12,11 +12,11 @@
   <meta property="og:title" content="Brescia in foto: Foro romano, Santa Giulia e piazze | LORFAB">
   <meta property="og:description" content="Fotografie di Brescia di Fabrizio Lorenzetti: Capitolium e Foro romano, Santa Giulia, Piazza della Loggia, Duomo e stratificazioni di pietra antica.">
   <meta property="og:url" content="https://lorfabphotos.com/brescia.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/brescia/IMG_3896.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/brescia/IMG_3896-900.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Brescia in foto: Foro romano, Santa Giulia e piazze | LORFAB">
   <meta name="twitter:description" content="Fotografie di Brescia di Fabrizio Lorenzetti: Capitolium e Foro romano, Santa Giulia, Piazza della Loggia, Duomo e stratificazioni di pietra antica.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/brescia/IMG_3896.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/brescia/IMG_3896-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,6 +41,7 @@
         }
       },
       "image": [
+        "https://lorfabphotos.com/viaggi/brescia/IMG_3896-900.webp",
         "https://lorfabphotos.com/viaggi/brescia/IMG_3896.jpg",
         "https://lorfabphotos.com/viaggi/brescia/IMG_3899.jpg",
         "https://lorfabphotos.com/viaggi/brescia/IMG_3900.jpg",
@@ -51,8 +52,7 @@
         "https://lorfabphotos.com/viaggi/brescia/IMG_3929.jpg",
         "https://lorfabphotos.com/viaggi/brescia/IMG_3934.jpg",
         "https://lorfabphotos.com/viaggi/brescia/IMG_3935.jpg",
-        "https://lorfabphotos.com/viaggi/brescia/IMG_3936.jpg",
-        "https://lorfabphotos.com/viaggi/brescia/IMG_3938.jpg"
+        "https://lorfabphotos.com/viaggi/brescia/IMG_3936.jpg"
       ]
     },
     {
@@ -117,9 +117,9 @@
     <p class="static-kicker">Italia · 2022</p>
     <h1 class="static-title">Brescia</h1>
     <p class="static-subtitle">Tremila anni incastonati nella pietra</p>
-    <p class="static-meta">25 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">26 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Brescia%2C%20Italia" target="_blank" rel="noopener" aria-label="Apri Brescia su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/brescia/IMG_3896.jpg" srcset="viaggi/brescia/webp/IMG_3896-800.webp 800w, viaggi/brescia/webp/IMG_3896-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/brescia/IMG_3896.jpg" alt="Torre dell&#x27;Orologio e portici in Piazza della Loggia a Brescia" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/brescia/IMG_3896-900.webp" alt="Fotografia di copertina di Brescia, Italia: Tremila anni incastonati nella pietra" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Brescia, l&#x27;antica Brixia, conserva nel centro storico le tracce di oltre tremila anni di storia. La lettura fotografica passa per le pietre romane e longobarde incastonate nella città di oggi, tra piazze, portici e prospettive raccolte.</p>
       <p>L&#x27;area monumentale del Foro romano e il complesso di San Salvatore-Santa Giulia, patrimonio UNESCO, raccontano una città cresciuta per stratificazioni: templi e teatri antichi, monasteri longobardi, palazzi rinascimentali e piazze razionaliste convivono a pochi passi l&#x27;uno dall&#x27;altro.</p>
@@ -146,7 +146,8 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Brescia">
-      <figure><img src="viaggi/brescia/IMG_3896.jpg" srcset="viaggi/brescia/webp/IMG_3896-800.webp 800w, viaggi/brescia/webp/IMG_3896-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/brescia/IMG_3896.jpg" alt="Torre dell&#x27;Orologio e portici in Piazza della Loggia a Brescia" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/brescia/IMG_3896-900.webp" alt="geometrie e architettura a Brescia — fotografia 1 di 26 di Brescia, Italia" loading="eager" decoding="async"></figure>
+      <figure><img src="viaggi/brescia/IMG_3896.jpg" srcset="viaggi/brescia/webp/IMG_3896-800.webp 800w, viaggi/brescia/webp/IMG_3896-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/brescia/IMG_3896.jpg" alt="Torre dell&#x27;Orologio e portici in Piazza della Loggia a Brescia" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/brescia/IMG_3899.jpg" srcset="viaggi/brescia/webp/IMG_3899-800.webp 800w, viaggi/brescia/webp/IMG_3899-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/brescia/IMG_3899.jpg" alt="Orologio astronomico in Piazza della Loggia a Brescia" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/brescia/IMG_3900.jpg" srcset="viaggi/brescia/webp/IMG_3900-800.webp 800w, viaggi/brescia/webp/IMG_3900-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/brescia/IMG_3900.jpg" alt="Statua della Bella Italia a Brescia" loading="lazy" decoding="async"></figure>
       <figure><img src="viaggi/brescia/IMG_3904.jpg" srcset="viaggi/brescia/webp/IMG_3904-800.webp 800w, viaggi/brescia/webp/IMG_3904-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/brescia/IMG_3904.jpg" alt="Manifesto storico in Piazza della Loggia a Brescia" loading="lazy" decoding="async"></figure>
