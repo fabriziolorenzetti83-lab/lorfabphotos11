@@ -1,4 +1,4 @@
-/* LORFAB-PLUGIN v88 */
+/* LORFAB-PLUGIN v103 */
 (function(){
   var overlay=null,input=null,results=null,index=null,lastFocus=null;
   var EN=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);
@@ -381,7 +381,7 @@
     if(el.closest('.quiz-options,#quiz-options')||cls.indexOf('g-option')>-1)return 'pin';
     return 'pin';
   }
-  var SKIP='.toolbar-nav,.tb-menu,.lang-switch,.brand-logo,.share-row,.search-results,.cluster-list';
+  var SKIP='.toolbar-nav,.tb-menu,.lang-switch,.brand-logo,.share-row,.search-results,.cluster-list,.flag-name';
   function enhance(root){
     (root||document).querySelectorAll('a,button').forEach(function(el){
       if(el.dataset.uiIcon)return;
