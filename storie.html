@@ -2,7 +2,7 @@
 <title>Storie | LorFab Photos</title><meta name="description" content="Alcuni luoghi non si raccontano con una foto sola. Qui le immagini si mettono in fila, la voce le accompagna e la storia viene fuori piano.">
 <link rel="canonical" href="https://lorfabphotos.com/storie.html">
 <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/storie.html"><link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/stories.html">
-<link rel="stylesheet" href="style.css?v=108"><link rel="stylesheet" href="plugin.css?v=108"><link rel="stylesheet" href="esperienza.css?v=108">
+<link rel="stylesheet" href="style.css?v=109"><link rel="stylesheet" href="plugin.css?v=109"><link rel="stylesheet" href="esperienza.css?v=109">
 <link rel="icon" href="assets/logo-lorfab.png"><meta name="theme-color" content="#000000">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script><style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}
 .site-header{height:auto;min-height:64px;flex-wrap:wrap;row-gap:2px;padding-top:8px;padding-bottom:8px;box-sizing:border-box;max-width:100vw;overflow:visible}
@@ -32,41 +32,60 @@
 <style>
 .storie-wrap{max-width:980px;margin:0 auto;padding:0 20px 20px}
 .storie-kicker{color:#999;letter-spacing:.22em;text-transform:uppercase;font-size:12px;text-align:center}
-.storia{margin-top:36px;background:#141414;border:1px solid #222;border-radius:14px;overflow:hidden}
-.storia video{display:block;width:100%;aspect-ratio:16/9;background:#000}
-.storia-body{padding:26px}
-.storia-meta{color:#999;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
-.storia h2{font-family:Syne,sans-serif;font-size:clamp(30px,6vw,46px);margin:4px 0 12px}
-.storia p{color:#bbb;line-height:1.7}
-.storie-future{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
-.storie-card{border:1px dashed #333;border-radius:14px;padding:22px;background:#101010}
-.storie-card h3{font-family:Syne,sans-serif;margin:6px 0}
+.storie-index{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:30px 0 6px}
+.storie-index a{color:#f5f5f5;text-decoration:none;border:1px solid #333;border-radius:999px;padding:10px 16px;font-size:14px;font-weight:600;background:#141414}
+.storie-index a span{color:#999;margin-right:8px}
+.storia{margin-top:64px;background:#111;border:1px solid #2a2a2a;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.storia-head{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;background:#111}
+.storia-cover{display:block;width:100%;height:auto;aspect-ratio:900/506;object-fit:contain;background:#111}
+.storia-head-body{padding:32px 30px;display:flex;flex-direction:column;justify-content:center}
+.storia-num{font-family:Syne,sans-serif;color:#555;font-size:15px;letter-spacing:.3em}
+.storia-meta{color:#999;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:14px}
+.storia h2{font-family:Syne,sans-serif;font-size:clamp(30px,5vw,44px);line-height:1.05;margin:8px 0 14px}
+.storia-head-body p{color:#bbb;line-height:1.7;margin:0}
+.storia-player-wrap{border-top:1px solid #2a2a2a;padding:22px;background:#0d0d0d}
+.storia-player-label{display:flex;justify-content:space-between;align-items:center;color:#999;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin:0 2px 14px}
+.storia video{display:block;width:100%;aspect-ratio:16/9;background:#000;object-fit:contain;border:1px solid #333;border-radius:12px}
+.storie-divider{margin:84px 0 0;display:flex;align-items:center;gap:18px;color:#666}
+.storie-divider:before,.storie-divider:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#444,transparent)}
+.storie-divider span{font-size:12px;letter-spacing:.28em;text-transform:uppercase;white-space:nowrap}
+.storie-future-title{font-family:Syne,sans-serif;font-size:26px;margin:84px 0 18px}
+.storie-future{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.storie-card{border:1px dashed #333;border-radius:14px;padding:24px;background:#101010}
+.storie-card h3{font-family:Syne,sans-serif;margin:6px 0 8px;font-size:24px}
 .storie-card p{margin:0;font-size:14px;color:#bbb;line-height:1.6}
-.storie-ai-note{margin:34px 0 6px;text-align:center;color:#777;font-size:12px;letter-spacing:.04em}
-@media(max-width:640px){.storie-future{grid-template-columns:1fr}.storia-body{padding:20px}}
+.storie-ai-note{margin:40px 0 6px;text-align:center;color:#666;font-size:12px;letter-spacing:.04em}
+@media(max-width:700px){.storia-head{grid-template-columns:1fr}.storia-cover{height:auto;aspect-ratio:900/506}.storia-head-body{padding:24px 20px}.storia-player-wrap{padding:14px}.storie-future{grid-template-columns:1fr}.storie-divider{margin-top:64px}}
 </style>
 <div class="storie-wrap">
 <div class="storie-kicker">Fotografie, voce e memoria</div>
-<article class="storia">
-<video controls preload="none" poster="video/storie-sarajevo-copertina.jpg?v=108" aria-label="Guarda la storia: Sarajevo e Srebrenica">
-<source src="video/storie-sarajevo.mp4?v=108" type="video/mp4">
-</video>
-<div class="storia-body"><div class="storia-meta">Luoghi della memoria · Bosnia ed Erzegovina · 3:13</div>
-<h2>Sarajevo e Srebrenica</h2><p>Dal 1992 all'assedio, dalle Rose di Sarajevo al Tunnel della Speranza, fino alle lapidi bianche di Potočari. Trentuno fotografie, una voce e una città che continua a vivere. Senza dimenticare.</p></div></article>
-<article class="storia">
-<video controls preload="none" poster="video/storie-auschwitz-birkenau-copertina.jpg?v=108" aria-label="Guarda la storia: Auschwitz-Birkenau">
-<source src="video/storie-auschwitz-birkenau.mp4?v=108" type="video/mp4">
-</video>
-<div class="storia-body"><div class="storia-meta">Luoghi della memoria · Polonia · 3:03</div>
-<h2>Auschwitz-Birkenau</h2><p>Sedici fotografie scelte una a una: il cancello, il filo spinato, il muro delle esecuzioni, la Porta della Morte di Birkenau e l'ultimo vagone. Un luogo dove si fotografa in silenzio.</p></div></article>
+<div class="storie-index"><a href="#sarajevo"><span>01</span>Sarajevo e Srebrenica</a><a href="#auschwitz"><span>02</span>Auschwitz-Birkenau</a></div>
+<article class="storia" id="sarajevo">
+<div class="storia-head"><img class="storia-cover" src="video/storie-sarajevo-copertina.jpg?v=109" alt="Copertina Sarajevo e Srebrenica">
+<div class="storia-head-body"><div class="storia-num">STORIA 01</div><div class="storia-meta">Luoghi della memoria · Bosnia ed Erzegovina</div>
+<h2>Sarajevo e Srebrenica</h2><p>Dal 1992 all'assedio, dalle Rose di Sarajevo al Tunnel della Speranza, fino alle lapidi bianche di Potočari. Trentuno fotografie, una voce e una città che continua a vivere. Senza dimenticare.</p></div></div>
+<div class="storia-player-wrap"><div class="storia-player-label"><span>Guarda il video</span><span>3:13</span></div>
+<video controls preload="none" poster="video/storie-sarajevo-copertina.jpg?v=109" aria-label="Guarda la storia: Sarajevo e Srebrenica">
+<source src="video/storie-sarajevo.mp4?v=109" type="video/mp4">
+</video></div></article>
+<div class="storie-divider"><span>Fine della prima storia</span></div>
+<article class="storia" id="auschwitz">
+<div class="storia-head"><img class="storia-cover" src="video/storie-auschwitz-birkenau-copertina.jpg?v=109" alt="Copertina Auschwitz-Birkenau">
+<div class="storia-head-body"><div class="storia-num">STORIA 02</div><div class="storia-meta">Luoghi della memoria · Polonia</div>
+<h2>Auschwitz-Birkenau</h2><p>Sedici fotografie scelte una a una: il cancello, il filo spinato, il muro delle esecuzioni, la Porta della Morte di Birkenau e l'ultimo vagone. Un luogo dove si fotografa in silenzio.</p></div></div>
+<div class="storia-player-wrap"><div class="storia-player-label"><span>Guarda il video</span><span>3:44</span></div>
+<video controls preload="none" poster="video/storie-auschwitz-birkenau-copertina.jpg?v=109" aria-label="Guarda la storia: Auschwitz-Birkenau">
+<source src="video/storie-auschwitz-birkenau.mp4?v=109" type="video/mp4">
+</video></div></article>
+<h2 class="storie-future-title">In arrivo</h2>
 <section class="storie-future">
-<div class="storie-card"><div class="storia-meta">In arrivo</div><h3>Giordania</h3><p>La prossima storia: la Giordania.</p></div>
-<div class="storie-card"><div class="storia-meta">In arrivo</div><h3>Uzbekistan</h3><p>Poi l'Uzbekistan, tra Via della Seta e cemento sovietico.</p></div>
+<div class="storie-card"><div class="storia-meta">Prossima storia</div><h3>Giordania</h3><p>La prossima storia: la Giordania.</p></div>
+<div class="storie-card"><div class="storia-meta">Poi</div><h3>Uzbekistan</h3><p>Poi l'Uzbekistan, tra Via della Seta e cemento sovietico.</p></div>
 </section>
-<p class="storie-ai-note">Contenuto generato con il supporto dell'AI</p>
+<p class="storie-ai-note">Contenuti generati con il supporto dell'AI</p>
 </div></main>
 <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
-<script src="plugin.js?v=108" defer></script><script data-toolbar-v52>(function(){
+<script src="plugin.js?v=109" defer></script><script data-toolbar-v52>(function(){
 var groups=[].slice.call(document.querySelectorAll('.tb-group'));
 function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
 groups.forEach(function(g){
