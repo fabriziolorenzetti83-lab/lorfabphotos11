@@ -41,9 +41,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=102">
-  <link rel="stylesheet" href="../plugin.css?v=102">
-  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../style.css?v=107">
+  <link rel="stylesheet" href="../plugin.css?v=107">
+  <script defer src="https://cloud.umami.is/script.js?v=107" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/bio.html">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/bio.html">
@@ -215,7 +215,7 @@
   </main>
 
   <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="../assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Footer links"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
-  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=107" defer></script>
 <script data-toolbar-v52>(function(){
 var groups=[].slice.call(document.querySelectorAll('.tb-group'));
 function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
