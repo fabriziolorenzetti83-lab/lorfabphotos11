@@ -26,6 +26,8 @@
   <script defer src="https://cloud.umami.is/script.js?v=88" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <link rel="stylesheet" href="plugin.css?v=88">
   <script defer src="https://cloud.umami.is/script.js?v=88" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="plugin.css?v=88">
+  <script defer src="https://cloud.umami.is/script.js?v=88" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/privacy.html">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/privacy.html">
@@ -77,12 +79,23 @@
     <p>Per capire quali destinazioni vengono guardate di più uso <strong>Umami</strong>, uno strumento di statistiche che non usa cookie e non profila i visitatori: raccoglie solo dati aggregati e anonimi sulle pagine visitate e su azioni generiche (per esempio clic su Instagram, uso della ricerca o dei filtri), senza dati personali e senza il testo cercato.</p>
     <h2>Feed Instagram</h2>
     <p>In home mostro gli ultimi post di <strong>@lorfab_photos</strong> tramite il widget di <strong>Behold</strong>. Caricandolo, il browser contatta i server di Behold e di Instagram, che possono ricevere dati tecnici di connessione (come indirizzo IP e tipo di browser) e usare cookie o archiviazione locale secondo le rispettive informative. Non raccolgo io questi dati né li uso per profilazione.</p>
+    <h2>Hosting e dati tecnici</h2>
+    <p>Il sito è ospitato su <strong>GitHub Pages</strong>. Per erogare le pagine e proteggere il servizio, GitHub può registrare dati tecnici di connessione nei log del server (come indirizzo IP, data e ora della richiesta, pagina richiesta e tipo di browser), secondo la propria informativa. Non uso questi log per profilazione.</p>
+    <h2>Caratteri tipografici</h2>
+    <p>Le pagine caricano i caratteri Syne e Plus Jakarta Sans da <strong>Google Fonts</strong>: il browser contatta i server di Google, che possono ricevere dati tecnici di connessione (come indirizzo IP e tipo di browser) secondo la propria informativa.</p>
+    <h2>Base giuridica e conservazione</h2>
+    <p>Per la newsletter la base giuridica è il tuo <strong>consenso</strong>, che puoi revocare in qualsiasi momento disiscrivendoti: conservo il tuo indirizzo email solo finché resti iscritto, poi viene rimosso dalla lista. Per le statistiche anonime senza cookie, la sicurezza del sito e i log tecnici la base è il <strong>legittimo interesse</strong> a capire come viene usato il sito e a mantenerlo sicuro e funzionante.</p>
+    <h2>Cookie</h2>
+    <p>Questo sito usa solo <strong>cookie tecnici</strong> o archiviazione locale necessari al funzionamento (ad esempio per ricordare le preferenze di visualizzazione) e le statistiche Umami senza cookie: nessun cookie di profilazione o pubblicitario, per questo non c’è un banner di consenso. Fanno eccezione i servizi di terzi citati sopra (Brevo, Behold/Instagram), che possono usare cookie tecnici o di sicurezza secondo le rispettive informative.</p>
     <h2>I tuoi diritti</h2>
-    <p>Puoi chiedere accesso, rettifica, cancellazione, limitazione o opposizione al trattamento dei tuoi dati, nei casi previsti dal GDPR. Per esercitare questi diritti o per domande sulla privacy, contattami su Instagram: <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener">@lorfab_photos</a>.</p>
+    <p>Puoi chiedere accesso, rettifica, cancellazione, limitazione o opposizione al trattamento dei tuoi dati, nei casi previsti dal GDPR. Per esercitare questi diritti o per domande sulla privacy, contattami su Instagram: <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener">@lorfab_photos</a>. Se ritieni che il trattamento dei tuoi dati violi la normativa, puoi proporre reclamo al <strong>Garante per la protezione dei dati personali</strong> (www.garanteprivacy.it).</p>
+    <p style="opacity:.65;font-size:13px">Ultimo aggiornamento: 24 dicembre 2026.</p>
+
     <p><a href="index.html">← Torna alla home</a></p>
   </main>
   <script src="plugin.js?v=88" defer></script>
 <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Scrivimi su Instagram</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>  <script src="plugin.js?v=88" defer></script>
+  <script src="plugin.js?v=88" defer></script>
   <script src="plugin.js?v=88" defer></script>
   <script src="plugin.js?v=88" defer></script>
   <script src="plugin.js?v=88" defer></script>

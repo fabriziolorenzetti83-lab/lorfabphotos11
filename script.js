@@ -690,7 +690,7 @@
   // --- Mappa piatta (v77, decisione Fabrizio): niente globo 3D.
   /* v84-cork-map:start */
   // Lavagna di sughero con cornice nera e continenti neri
-  // (assets/mappa-sughero.svg?v=88 VETTORIALE nitida a ogni zoom,
+  // (assets/mappa-sughero.svg?v=98 VETTORIALE nitida a ogni zoom,
   // Natural Earth dominio pubblico, reticolo lat/lon ogni 15 gradi,
   // proiezione Web Mercator (Leaflet/Google) lat 80..-56:
   // stessa formula per basemap SVG e pin, verificata punto per punto.
@@ -758,7 +758,7 @@
     DOM.globeContainer.classList.add('flat-map');
     flatBoard = document.createElement('div');
     flatBoard.className = 'flat-board';
-    flatBoard.style.backgroundImage = `url("${BASE}assets/mappa-sughero.svg?v=88")`;
+    flatBoard.style.backgroundImage = `url("${BASE}assets/mappa-sughero.svg?v=98")`;
     DOM.globeContainer.appendChild(flatBoard);
     allMarkerData().forEach(d => flatBoard.appendChild(createFlatPin(d)));
     if (DOM.globeHint) {

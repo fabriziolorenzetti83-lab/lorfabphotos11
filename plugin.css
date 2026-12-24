@@ -1,4 +1,4 @@
-/* LORFAB-PLUGIN v88 */
+/* LORFAB-PLUGIN v103 */
 /* Plugin v40: ricerca, simili, condividi con icone, Instagram, bandierine lingua */
 .search-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;margin-left:6px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:transparent;color:inherit;cursor:pointer;vertical-align:middle}
 .search-btn:hover{border-color:rgba(255,255,255,.65)}
@@ -140,6 +140,10 @@ a.flag-name{text-decoration:none;border-bottom:1px solid transparent;transition:
 a.flag-name:hover,a.flag-name:focus-visible{color:#d8b36a;border-bottom-color:#d8b36a}
 .flag-frame.flag-link:focus-visible{outline:2px solid #d8b36a;outline-offset:4px}
 .flag-card:hover .flag-frame.flag-link{transform:translateY(-4px)}
+/* v100: niente cornice/pillola su immagine e nome stato (regola fallback destinazioni) */
+.destinations-list.flags-gallery li>a.flag-frame,.destinations-list.flags-gallery li>a.flag-name{border:none!important;background:transparent!important;box-shadow:none!important;padding:0!important;border-radius:0!important}
+.destinations-list.flags-gallery li>a.flag-name{display:inline-flex;justify-content:center}
+a.flag-name .ui-ico{display:none!important}
 /* Pulsante rotte sempre dentro il viewport */
 /* Marker globo: etichette leggibili, punti evidenti */
 .marker-label{background:rgba(10,13,18,.94)!important;border-color:rgba(255,255,255,.42)!important;font-size:11px!important;letter-spacing:.07em!important;padding:4px 8px!important}
