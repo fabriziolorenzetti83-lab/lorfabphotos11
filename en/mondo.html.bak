@@ -86,35 +86,36 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=105">
+  <link rel="stylesheet" href="../style.css?v=102">
   
   <!-- Globe.gl WebGL Library (Open Source, MIT) -->
   <script src="https://unpkg.com/globe.gl@2.32.1/dist/globe.gl.min.js"></script>
-  <link rel="stylesheet" href="../plugin.css?v=105">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <link rel="stylesheet" href="../esperienza.css?v=105">
-  <link rel="stylesheet" href="../plugin.css?v=105">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <link rel="stylesheet" href="../plugin.css?v=105">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <link rel="stylesheet" href="../plugin.css?v=105">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <link rel="stylesheet" href="../plugin.css?v=105">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <link rel="stylesheet" href="../plugin.css?v=105">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <link rel="stylesheet" href="../plugin.css?v=105">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <link rel="stylesheet" href="../plugin.css?v=105">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <link rel="stylesheet" href="../plugin.css?v=105">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <link rel="stylesheet" href="../plugin.css?v=105">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <link rel="stylesheet" href="../plugin.css?v=105">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
-  <link rel="stylesheet" href="../plugin.css?v=105">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../esperienza.css?v=102">
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/en/mondo.html">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/mondo.html">
@@ -127,7 +128,8 @@
   <meta name="apple-mobile-web-app-title" content="LorFab">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
-  <script defer src="https://cloud.umami.is/script.js?v=105" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="../plugin.css?v=102">
+  <script defer src="https://cloud.umami.is/script.js?v=102" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
 <style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}
 .site-header{height:auto;min-height:64px;flex-wrap:wrap;row-gap:2px;padding-top:8px;padding-bottom:8px;box-sizing:border-box;max-width:100vw;overflow:visible}
 .site-header nav,.v7-nav,.header-right{display:flex;flex-wrap:wrap;gap:2px 4px;justify-content:flex-end;align-items:center;min-width:0;max-width:100%}
@@ -221,7 +223,7 @@
         <li><a class="destination-card" href="milano.html" data-destination="milano" aria-label="Milan, Italy · 2022 · 56 photos: open the gallery"><span class="destination-thumb"><img data-src="viaggi/milano/IMG_3773.jpg" alt="Murales a Milano" loading="eager" decoding="async"><img class="destination-flag destination-flag-forma" data-src="../flags-forma/it.png" alt="Flag of Italy in the shape of the country" width="30" height="19" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Milan</span><span class="destination-meta">Italy · 2022 · 56 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
         <li><a class="destination-card" href="bozzola.html" data-destination="bozzola" aria-label="Bozzola, Italy · 2023 · 15 photos: open the gallery"><span class="destination-thumb"><img data-src="viaggi/bozzola/IMG_4736.jpg" alt="Finestra aperta sulle colline dell’Oltrepò da Bozzola" loading="eager" decoding="async"><img class="destination-flag destination-flag-forma" data-src="../flags-forma/it.png" alt="Flag of Italy in the shape of the country" width="30" height="19" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Bozzola</span><span class="destination-meta">Italy · 2023 · 15 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
         <li><a class="destination-card" href="naxos.html" data-destination="naxos" aria-label="Naxos, Greece · 2023 · 42 photos: open the gallery"><span class="destination-thumb"><img data-src="viaggi/naxos/_LFB1215-Pano.jpg" alt="Costa rocciosa e mare turchese a Naxos" loading="eager" decoding="async"><img class="destination-flag" data-src="../flags/gr.png" alt="Flag of Greece" width="20" height="14" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Naxos</span><span class="destination-meta">Greece · 2023 · 42 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
-        <li><a class="destination-card" href="rodi.html" data-destination="rodi" aria-label="Rhodes, Greece · 2024 · 63 photos: open the gallery"><span class="destination-thumb"><img data-src="viaggi/rodi/Citt%C3%A0.jpg" alt="Mura e minareto della città vecchia di Rodi" loading="eager" decoding="async"><img class="destination-flag" data-src="../flags/gr.png" alt="Flag of Greece" width="20" height="14" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Rhodes</span><span class="destination-meta">Greece · 2024 · 63 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
+        <li><a class="destination-card" href="rodi.html" data-destination="rodi" aria-label="Rhodes, Greece · 2024 · 63 photos: open the gallery"><span class="destination-thumb"><img data-src="viaggi/rodi/Citt%C3%A0.jpg" alt="Cover photograph: Rhodes, Grecia, 2024" loading="eager" decoding="async"><img class="destination-flag" data-src="../flags/gr.png" alt="Flag of Greece" width="20" height="14" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Rhodes</span><span class="destination-meta">Greece · 2024 · 63 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
         <li><a class="destination-card" href="paros.html" data-destination="paros" aria-label="Paros, Greece · 2022 · 45 photos: open the gallery"><span class="destination-thumb"><img data-src="viaggi/paros/IMG_4901.jpg" alt="Chiesa di Paraportiani a Mykonos, scalo verso Paros" loading="eager" decoding="async"><img class="destination-flag" data-src="../flags/gr.png" alt="Flag of Greece" width="20" height="14" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Paros</span><span class="destination-meta">Greece · 2022 · 45 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
         <li><a class="destination-card" href="maiorca.html" data-destination="maiorca" aria-label="Majorca, Spain · 2023 · 25 photos: open the gallery"><span class="destination-thumb"><img data-src="viaggi/maiorca/_LFB1507.jpg" alt="Mura e albero a Palma di Maiorca" loading="eager" decoding="async"><img class="destination-flag" data-src="../flags/es.png" alt="Flag of Spain" width="20" height="14" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Majorca</span><span class="destination-meta">Spain · 2023 · 25 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
     </ul>
@@ -325,19 +327,20 @@
   <div class="toast-container" id="toast-container" aria-live="polite"></div>
 
   <!-- Main JavaScript Application -->
-  <script src="../script.js?v=105"></script>
-  <script src="../plugin.js?v=105" defer></script>
-  <script src="../plugin.js?v=105" defer></script>
-  <script src="../plugin.js?v=105" defer></script>
-  <script src="../plugin.js?v=105" defer></script>
-  <script src="../plugin.js?v=105" defer></script>
-  <script src="../plugin.js?v=105" defer></script>
-  <script src="../plugin.js?v=105" defer></script>
-  <script src="../plugin.js?v=105" defer></script>
-  <script src="../plugin.js?v=105" defer></script>
-  <script src="../plugin.js?v=105" defer></script>
-  <script src="../plugin.js?v=105" defer></script>
-  <script src="../plugin.js?v=105" defer></script>
+  <script src="../script.js?v=102"></script>
+  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=102" defer></script>
+  <script src="../plugin.js?v=102" defer></script>
 <script data-toolbar-v52>(function(){
 var groups=[].slice.call(document.querySelectorAll('.tb-group'));
 function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
