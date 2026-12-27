@@ -4,19 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Naxos — fotografie di viaggio | LORFAB</title>
-  <meta name="description" content="Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 42 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…">
+  <meta name="description" content="Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 41 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…">
   <link rel="canonical" href="https://lorfabphotos.com/naxos.html">
-  <meta property="og:type" content="article">
-  <meta property="og:locale" content="it_IT">
-  <meta property="og:site_name" content="LORFAB — Photography &amp; World Archive">
-  <meta property="og:title" content="Naxos — fotografie di viaggio | LORFAB">
-  <meta property="og:description" content="Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 42 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…">
-  <meta property="og:url" content="https://lorfabphotos.com/naxos.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano-900.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Naxos — fotografie di viaggio | LORFAB">
-  <meta name="twitter:description" content="Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 42 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -26,7 +15,7 @@
       "@id": "https://lorfabphotos.com/naxos.html#galleria",
       "name": "Fotografie di Naxos",
       "url": "https://lorfabphotos.com/naxos.html",
-      "description": "Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 42 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…",
+      "description": "Fotografie di Naxos (Grecia, 2023) di Fabrizio Lorenzetti: 41 foto. Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La…",
       "inLanguage": "it",
       "author": {
         "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti"
@@ -41,7 +30,6 @@
         }
       },
       "image": [
-        "https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano-900.webp",
         "https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano.jpg",
         "https://lorfabphotos.com/viaggi/naxos/_LFB1218.jpg",
         "https://lorfabphotos.com/viaggi/naxos/_LFB1219.jpg",
@@ -52,8 +40,748 @@
         "https://lorfabphotos.com/viaggi/naxos/_LFB1235.jpg",
         "https://lorfabphotos.com/viaggi/naxos/_LFB1236.jpg",
         "https://lorfabphotos.com/viaggi/naxos/_LFB1237.jpg",
-        "https://lorfabphotos.com/viaggi/naxos/_LFB1240.jpg"
+        "https://lorfabphotos.com/viaggi/naxos/_LFB1240.jpg",
+        "https://lorfabphotos.com/viaggi/naxos/_LFB1241.jpg"
       ]
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Costa rocciosa e mare turchese a Naxos",
+      "caption": "Costa rocciosa e mare turchese a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1218.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Chiesetta bianca a Naxos",
+      "caption": "Chiesetta bianca a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1219.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Chiesetta bianca a Naxos",
+      "caption": "Chiesetta bianca a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1231.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Murale con occhio nell'hotel abbandonato di Alyko",
+      "caption": "Murale con occhio nell'hotel abbandonato di Alyko",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1232.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Interno dell'hotel abbandonato di Alyko",
+      "caption": "Interno dell'hotel abbandonato di Alyko",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1233.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Finestre sul mare nell'hotel abbandonato di Alyko",
+      "caption": "Finestre sul mare nell'hotel abbandonato di Alyko",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1234.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Murale nell'hotel abbandonato di Alyko",
+      "caption": "Murale nell'hotel abbandonato di Alyko",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1235.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Murale blu nell'hotel abbandonato di Alyko",
+      "caption": "Murale blu nell'hotel abbandonato di Alyko",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1236.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Murale con volto di donna ad Alyko",
+      "caption": "Murale con volto di donna ad Alyko",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1237.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Hotel abbandonato di Alyko tra la vegetazione",
+      "caption": "Hotel abbandonato di Alyko tra la vegetazione",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1240.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Interno con finestra sul mare ad Alyko",
+      "caption": "Interno con finestra sul mare ad Alyko",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1241.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Stanze abbandonate ad Alyko",
+      "caption": "Stanze abbandonate ad Alyko",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1243.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Vasca con graffiti nell'hotel abbandonato di Alyko",
+      "caption": "Vasca con graffiti nell'hotel abbandonato di Alyko",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1244.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Porta con graffiti ad Alyko",
+      "caption": "Porta con graffiti ad Alyko",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1245.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Finestra sul mare ad Alyko",
+      "caption": "Finestra sul mare ad Alyko",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1246.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Arco verso la spiaggia ad Alyko",
+      "caption": "Arco verso la spiaggia ad Alyko",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1247.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Hotel abbandonato di Alyko sulla costa",
+      "caption": "Hotel abbandonato di Alyko sulla costa",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1248-Pano.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Costa rocciosa di Naxos",
+      "caption": "Costa rocciosa di Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1252.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Hotel abbandonato di Alyko da lontano",
+      "caption": "Hotel abbandonato di Alyko da lontano",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1254.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Portara di Naxos in controluce",
+      "caption": "Portara di Naxos in controluce",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1256.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Portara, porta del tempio di Apollo a Naxos",
+      "caption": "Portara, porta del tempio di Apollo a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1257.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Portara di Naxos",
+      "caption": "Portara di Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1259.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Portara di Naxos dal basso",
+      "caption": "Portara di Naxos dal basso",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1261.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Molo verso la Portara di Naxos",
+      "caption": "Molo verso la Portara di Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1263.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Chora di Naxos dal mare",
+      "caption": "Chora di Naxos dal mare",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1265.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Porta verde in un vicolo bianco di Naxos",
+      "caption": "Porta verde in un vicolo bianco di Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1266.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Case bianche nella Chora di Naxos",
+      "caption": "Case bianche nella Chora di Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1267.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Case bianche nella Chora di Naxos",
+      "caption": "Case bianche nella Chora di Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1268.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Gatto in un locale a Naxos",
+      "caption": "Gatto in un locale a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1270.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Sedie blu e gatto a Naxos",
+      "caption": "Sedie blu e gatto a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1271.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Bouganville rosa a Naxos",
+      "caption": "Bouganville rosa a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1272.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Gatto nero a Naxos",
+      "caption": "Gatto nero a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1273.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Scalinata in pietra nella Chora di Naxos",
+      "caption": "Scalinata in pietra nella Chora di Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1274.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Gattino nero accanto a un vaso a Naxos",
+      "caption": "Gattino nero accanto a un vaso a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1275.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Gatto nero a Naxos",
+      "caption": "Gatto nero a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1278.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Kouros sdraiato tra gli alberi a Naxos",
+      "caption": "Kouros sdraiato tra gli alberi a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1281.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Tramonto sul mare a Naxos",
+      "caption": "Tramonto sul mare a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1282.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Tramonto dorato sul mare a Naxos",
+      "caption": "Tramonto dorato sul mare a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1283.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Tramonto rosso sul mare a Naxos",
+      "caption": "Tramonto rosso sul mare a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1284.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Gabbiano in riva al mare a Naxos",
+      "caption": "Gabbiano in riva al mare a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/naxos/_LFB1292.jpg",
+      "url": "https://lorfabphotos.com/naxos.html",
+      "name": "Crepuscolo sul mare a Naxos",
+      "caption": "Crepuscolo sul mare a Naxos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
     },
     {
       "@type": "BreadcrumbList",
@@ -78,9 +806,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="plugin.css">
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="style.css?v=110">
+  <link rel="stylesheet" href="plugin.css?v=110">
+  <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/naxos.html">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/naxos.html">
@@ -93,21 +821,59 @@
   <meta name="apple-mobile-web-app-title" content="LorFab">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
-</head>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:site_name" content="LorFab Photos">
+  <meta property="og:title" content="Naxos in foto | LorFab Photos">
+  <meta property="og:description" content="Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La lettura fotografica di Naxos passa per le tracce antiche incastonate nella città di oggi, cercando…">
+  <meta property="og:url" content="https://lorfabphotos.com/naxos.html">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Naxos, Grecia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Naxos in foto | LorFab Photos">
+  <meta name="twitter:description" content="Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La lettura fotografica di Naxos passa per le tracce antiche incastonate nella città di oggi, cercando…">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/naxos/_LFB1215-Pano-og.jpg">
+  <meta name="twitter:image:alt" content="Naxos, Grecia">
+  <meta name="pinterest-rich-pin" content="true">
+  <!-- v41:preload -->
+  <link rel="preload" as="image" href="viaggi/naxos/webp/_LFB1215-Pano-1600.webp" fetchpriority="high">
+  <!-- /v41:preload -->
+  <link rel="stylesheet" href="esperienza.css?v=110">
+<style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}
+.site-header{height:auto;min-height:64px;flex-wrap:wrap;row-gap:2px;padding-top:8px;padding-bottom:8px;box-sizing:border-box;max-width:100vw;overflow:visible}
+.site-header nav,.v7-nav,.header-right{display:flex;flex-wrap:wrap;gap:2px 4px;justify-content:flex-end;align-items:center;min-width:0;max-width:100%}
+.site-header .nav-link,.v7-nav .nav-link{font-size:11px;letter-spacing:.08em;padding:7px 8px;min-height:38px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:none;border:0;cursor:pointer;color:inherit;font-family:inherit;text-transform:uppercase}
+.tb-ico{width:16px;height:16px;flex:0 0 auto}
+.tb-chev{width:11px;height:11px;flex:0 0 auto;transition:transform .18s ease}
+.tb-group{position:relative;display:inline-flex;padding-bottom:10px;margin-bottom:-10px}
+.tb-group.open .tb-chev{transform:rotate(180deg)}
+.tb-group-btn.tb-active,.site-header .nav-link[aria-current="page"]{color:#fff}
+.tb-group.open .tb-group-btn{color:#fff;background:rgba(255,255,255,.08);border-radius:9px}
+.tb-menu{position:absolute;top:100%;left:0;min-width:224px;background:#0a0a0a;border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 6px 6px;display:none;flex-direction:column;z-index:1300;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.tb-menu::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
+.tb-group.open .tb-menu{display:flex;animation:tbDrop .16s ease}
+@keyframes tbDrop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.tb-menu a{display:flex;align-items:center;gap:10px;padding:12px;border-radius:9px;color:rgba(255,255,255,.88);font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.tb-menu a:hover,.tb-menu a:focus-visible{background:rgba(255,255,255,.09);color:#fff}
+.tb-menu a[aria-current="page"]{background:rgba(255,255,255,.12);color:#fff}
+.site-header .lang-switch{display:inline-flex;gap:6px;align-items:center}
+.footer-copy{font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.55);margin-left:auto;white-space:nowrap}
+@media(max-width:760px){html{scroll-padding-top:165px}section[id],main [id]{scroll-margin-top:165px}.site-header{padding-left:10px;padding-right:10px}.brand-sub{display:none}.site-header nav,.v7-nav,.header-right{justify-content:flex-start;width:100%}.site-header .nav-link,.v7-nav .nav-link{font-size:10px;letter-spacing:.04em;padding:6px 6px;min-height:36px}.tb-group{padding-bottom:0;margin-bottom:0}.tb-group.open{flex:1 1 100%;flex-direction:column;align-items:stretch}.tb-menu{position:static;min-width:0;width:100%;box-sizing:border-box;margin:2px 0 6px;padding:6px;box-shadow:none}.tb-menu::before{display:none}.tb-menu a{padding:12px}.footer-copy{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.tb-group.open .tb-menu{animation:none}.tb-chev{transition:none}}
+</style></head>
 <body class="static-page">
   <header class="site-header">
     <div class="header-left">
-      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true">
+      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true" decoding="async" loading="lazy">
         <span class="brand-title">LORFAB</span>
         <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
       </a>
     </div>
-    <nav class="header-right">
-      <a href="index.html" class="nav-link">HOME</a>
-      <a href="mondo.html" class="nav-link">MAPPAMONDO</a>
-      <a href="https://www.instagram.com/lorfab_photos" class="nav-link" target="_blank" rel="noopener">INSTAGRAM</a>
-      <a href="bio.html" class="nav-link">BIO</a>
-    <button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true" loading="eager" decoding="async">IT</span><a class="lang-item" href="en/naxos.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true" loading="eager" decoding="async">EN</a></span></nav>
+    <nav class="header-right toolbar-nav" aria-label="Navigazione principale"><a href="index.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>HOME</a><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-esplora"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>ESPLORA<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-esplora" role="menu"><a href="mondo.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Le mie puntine</a><a href="index.html#destinazioni" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Destinazioni</a><a href="diari.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Diari di viaggio</a><a href="storie.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 6 3.5-6 3.5z"/></svg>Storie</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-interattivo"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>INTERATTIVO<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-interattivo" role="menu"><a href="esperienza.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c3-3 6-3 9 0s6 3 9 0"/><path d="M2 14c3-3 6-3 9 0s6 3 9 0"/><path d="M2 20c3-3 6-3 9 0s6 3 9 0"/></svg>Immergiti</a><a href="giochi.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 4.9 6.2l-.7 2.6a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-1.9 2a2.5 2.5 0 0 1-4.3-1.2l-.7-2.6A5 5 0 0 1 7 8z"/><path d="M7.5 11v4M5.5 13h4"/><circle cx="16" cy="11.5" r=".7" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.7" r=".7" fill="currentColor" stroke="none"/></svg>Giochi</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-segui"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0V12a10 10 0 1 0-4 8"/></svg>SEGUIMI<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-segui" role="menu"><a href="instagram.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="index.html#newsletter" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Newsletter</a></div></div><a href="bio.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-3.8 3.9-6 8-6s7.4 2.2 8 6"/></svg>BIO</a><button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true">IT</span><a class="lang-item" href="en/naxos.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true">EN</a></span></nav>
   </header>
 
   <main class="static-main">
@@ -117,9 +883,9 @@
     <p class="static-kicker">Grecia · 2023</p>
     <h1 class="static-title">Naxos</h1>
     <p class="static-subtitle">Tra le tracce antiche e i profili dell&#x27;isola</p>
-    <p class="static-meta">42 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">41 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Naxos%2C%20Grecia" target="_blank" rel="noopener" aria-label="Apri Naxos su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/naxos/_LFB1215-Pano-900.webp" alt="Fotografia di copertina di Naxos, Grecia: Tra le tracce antiche e i profili dell&#x27;isola" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/naxos/_LFB1215-Pano.jpg" srcset="viaggi/naxos/webp/_LFB1215-Pano-800.webp 800w, viaggi/naxos/webp/_LFB1215-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1215-Pano.jpg" alt="Costa rocciosa e mare turchese a Naxos" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Naxos è la più grande (428 km²) delle Cicladi, isole della Grecia situate nel Mar Egeo. La lettura fotografica di Naxos passa per le tracce antiche incastonate nella città di oggi, cercando geometrie, luce e dettagli che raccontano il luogo.</p>
       <p>Faceva parte della Prefettura delle Cicladi e attualmente fa parte dell’unità periferica di Nasso che fa a sua volta parte della Periferia dell&#x27;Egeo Meridionale. I più importanti villaggi sono Filoti, Apeiranthos, Tragea, Koronos, Sangri e Apollonas.</p>
@@ -132,51 +898,51 @@
         <li>Naxos, Egeo Meridionale, Grecia</li>
     </ul>
     <section class="static-gallery" aria-label="Galleria fotografica di Naxos">
-      <figure><img src="viaggi/naxos/_LFB1215-Pano-900.webp" alt="Fotografia 1 di 42: Naxos, Grecia, 2023" loading="eager" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1215-Pano.jpg" srcset="viaggi/naxos/webp/_LFB1215-Pano-800.webp 800w, viaggi/naxos/webp/_LFB1215-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1215-Pano.jpg" alt="Costa rocciosa e mare turchese a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1218.jpg" srcset="viaggi/naxos/webp/_LFB1218-800.webp 800w, viaggi/naxos/webp/_LFB1218-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1218.jpg" alt="Chiesetta bianca a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1219.jpg" srcset="viaggi/naxos/webp/_LFB1219-800.webp 800w, viaggi/naxos/webp/_LFB1219-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1219.jpg" alt="Chiesetta bianca a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1231.jpg" srcset="viaggi/naxos/webp/_LFB1231-800.webp 800w, viaggi/naxos/webp/_LFB1231-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1231.jpg" alt="Murale con occhio nell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1232.jpg" srcset="viaggi/naxos/webp/_LFB1232-800.webp 800w, viaggi/naxos/webp/_LFB1232-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1232.jpg" alt="Interno dell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1233.jpg" srcset="viaggi/naxos/webp/_LFB1233-800.webp 800w, viaggi/naxos/webp/_LFB1233-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1233.jpg" alt="Finestre sul mare nell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1234.jpg" srcset="viaggi/naxos/webp/_LFB1234-800.webp 800w, viaggi/naxos/webp/_LFB1234-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1234.jpg" alt="Murale nell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1235.jpg" srcset="viaggi/naxos/webp/_LFB1235-800.webp 800w, viaggi/naxos/webp/_LFB1235-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1235.jpg" alt="Murale blu nell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1236.jpg" srcset="viaggi/naxos/webp/_LFB1236-800.webp 800w, viaggi/naxos/webp/_LFB1236-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1236.jpg" alt="Murale con volto di donna ad Alyko" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1237.jpg" srcset="viaggi/naxos/webp/_LFB1237-800.webp 800w, viaggi/naxos/webp/_LFB1237-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1237.jpg" alt="Hotel abbandonato di Alyko tra la vegetazione" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1240.jpg" srcset="viaggi/naxos/webp/_LFB1240-800.webp 800w, viaggi/naxos/webp/_LFB1240-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1240.jpg" alt="Interno con finestra sul mare ad Alyko" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1241.jpg" srcset="viaggi/naxos/webp/_LFB1241-800.webp 800w, viaggi/naxos/webp/_LFB1241-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1241.jpg" alt="Stanze abbandonate ad Alyko" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1243.jpg" srcset="viaggi/naxos/webp/_LFB1243-800.webp 800w, viaggi/naxos/webp/_LFB1243-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1243.jpg" alt="Vasca con graffiti nell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1244.jpg" srcset="viaggi/naxos/webp/_LFB1244-800.webp 800w, viaggi/naxos/webp/_LFB1244-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1244.jpg" alt="Porta con graffiti ad Alyko" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1245.jpg" srcset="viaggi/naxos/webp/_LFB1245-800.webp 800w, viaggi/naxos/webp/_LFB1245-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1245.jpg" alt="Finestra sul mare ad Alyko" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1246.jpg" srcset="viaggi/naxos/webp/_LFB1246-800.webp 800w, viaggi/naxos/webp/_LFB1246-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1246.jpg" alt="Arco verso la spiaggia ad Alyko" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1247.jpg" srcset="viaggi/naxos/webp/_LFB1247-800.webp 800w, viaggi/naxos/webp/_LFB1247-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1247.jpg" alt="Hotel abbandonato di Alyko sulla costa" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1248-Pano.jpg" srcset="viaggi/naxos/webp/_LFB1248-Pano-800.webp 800w, viaggi/naxos/webp/_LFB1248-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1248-Pano.jpg" alt="Costa rocciosa di Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1252.jpg" srcset="viaggi/naxos/webp/_LFB1252-800.webp 800w, viaggi/naxos/webp/_LFB1252-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1252.jpg" alt="Hotel abbandonato di Alyko da lontano" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1254.jpg" srcset="viaggi/naxos/webp/_LFB1254-800.webp 800w, viaggi/naxos/webp/_LFB1254-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1254.jpg" alt="Portara di Naxos in controluce" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1256.jpg" srcset="viaggi/naxos/webp/_LFB1256-800.webp 800w, viaggi/naxos/webp/_LFB1256-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1256.jpg" alt="Portara, porta del tempio di Apollo a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1257.jpg" srcset="viaggi/naxos/webp/_LFB1257-800.webp 800w, viaggi/naxos/webp/_LFB1257-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1257.jpg" alt="Portara di Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1259.jpg" srcset="viaggi/naxos/webp/_LFB1259-800.webp 800w, viaggi/naxos/webp/_LFB1259-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1259.jpg" alt="Portara di Naxos dal basso" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1261.jpg" srcset="viaggi/naxos/webp/_LFB1261-800.webp 800w, viaggi/naxos/webp/_LFB1261-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1261.jpg" alt="Molo verso la Portara di Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1263.jpg" srcset="viaggi/naxos/webp/_LFB1263-800.webp 800w, viaggi/naxos/webp/_LFB1263-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1263.jpg" alt="Chora di Naxos dal mare" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1265.jpg" srcset="viaggi/naxos/webp/_LFB1265-800.webp 800w, viaggi/naxos/webp/_LFB1265-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1265.jpg" alt="Porta verde in un vicolo bianco di Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1266.jpg" srcset="viaggi/naxos/webp/_LFB1266-800.webp 800w, viaggi/naxos/webp/_LFB1266-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1266.jpg" alt="Case bianche nella Chora di Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1267.jpg" srcset="viaggi/naxos/webp/_LFB1267-800.webp 800w, viaggi/naxos/webp/_LFB1267-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1267.jpg" alt="Case bianche nella Chora di Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1268.jpg" srcset="viaggi/naxos/webp/_LFB1268-800.webp 800w, viaggi/naxos/webp/_LFB1268-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1268.jpg" alt="Gatto in un locale a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1270.jpg" srcset="viaggi/naxos/webp/_LFB1270-800.webp 800w, viaggi/naxos/webp/_LFB1270-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1270.jpg" alt="Sedie blu e gatto a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1271.jpg" srcset="viaggi/naxos/webp/_LFB1271-800.webp 800w, viaggi/naxos/webp/_LFB1271-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1271.jpg" alt="Bouganville rosa a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1272.jpg" srcset="viaggi/naxos/webp/_LFB1272-800.webp 800w, viaggi/naxos/webp/_LFB1272-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1272.jpg" alt="Gatto nero a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1273.jpg" srcset="viaggi/naxos/webp/_LFB1273-800.webp 800w, viaggi/naxos/webp/_LFB1273-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1273.jpg" alt="Scalinata in pietra nella Chora di Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1274.jpg" srcset="viaggi/naxos/webp/_LFB1274-800.webp 800w, viaggi/naxos/webp/_LFB1274-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1274.jpg" alt="Gattino nero accanto a un vaso a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1275.jpg" srcset="viaggi/naxos/webp/_LFB1275-800.webp 800w, viaggi/naxos/webp/_LFB1275-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1275.jpg" alt="Gatto nero a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1278.jpg" srcset="viaggi/naxos/webp/_LFB1278-800.webp 800w, viaggi/naxos/webp/_LFB1278-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1278.jpg" alt="Kouros sdraiato tra gli alberi a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1281.jpg" srcset="viaggi/naxos/webp/_LFB1281-800.webp 800w, viaggi/naxos/webp/_LFB1281-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1281.jpg" alt="Tramonto sul mare a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1282.jpg" srcset="viaggi/naxos/webp/_LFB1282-800.webp 800w, viaggi/naxos/webp/_LFB1282-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1282.jpg" alt="Tramonto dorato sul mare a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1283.jpg" srcset="viaggi/naxos/webp/_LFB1283-800.webp 800w, viaggi/naxos/webp/_LFB1283-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1283.jpg" alt="Tramonto rosso sul mare a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1284.jpg" srcset="viaggi/naxos/webp/_LFB1284-800.webp 800w, viaggi/naxos/webp/_LFB1284-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1284.jpg" alt="Gabbiano in riva al mare a Naxos" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/naxos/_LFB1292.jpg" srcset="viaggi/naxos/webp/_LFB1292-800.webp 800w, viaggi/naxos/webp/_LFB1292-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1292.jpg" alt="Crepuscolo sul mare a Naxos" loading="lazy" decoding="async"></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1215-Pano-800.avif 800w, viaggi/naxos/avif/_LFB1215-Pano-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1215-Pano.jpg" srcset="viaggi/naxos/webp/_LFB1215-Pano-800.webp 800w, viaggi/naxos/webp/_LFB1215-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1215-Pano.jpg" alt="Costa rocciosa e mare turchese a Naxos" loading="eager" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/400 s · ISO 80</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1218-800.avif 800w, viaggi/naxos/avif/_LFB1218-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1218.jpg" srcset="viaggi/naxos/webp/_LFB1218-800.webp 800w, viaggi/naxos/webp/_LFB1218-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1218.jpg" alt="Chiesetta bianca a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/400 s · ISO 80</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1219-800.avif 800w, viaggi/naxos/avif/_LFB1219-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1219.jpg" srcset="viaggi/naxos/webp/_LFB1219-800.webp 800w, viaggi/naxos/webp/_LFB1219-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1219.jpg" alt="Chiesetta bianca a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 28 mm · f/8 · 1/400 s · ISO 80</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1231-800.avif 800w, viaggi/naxos/avif/_LFB1231-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1231.jpg" srcset="viaggi/naxos/webp/_LFB1231-800.webp 800w, viaggi/naxos/webp/_LFB1231-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1231.jpg" alt="Murale con occhio nell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 34 mm · f/8 · 1/100 s · ISO 80</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1232-800.avif 800w, viaggi/naxos/avif/_LFB1232-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1232.jpg" srcset="viaggi/naxos/webp/_LFB1232-800.webp 800w, viaggi/naxos/webp/_LFB1232-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1232.jpg" alt="Interno dell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 34 mm · f/8 · 1/125 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1233-800.avif 800w, viaggi/naxos/avif/_LFB1233-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1233.jpg" srcset="viaggi/naxos/webp/_LFB1233-800.webp 800w, viaggi/naxos/webp/_LFB1233-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1233.jpg" alt="Finestre sul mare nell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 27 mm · f/8 · 1/125 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1234-800.avif 800w, viaggi/naxos/avif/_LFB1234-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1234.jpg" srcset="viaggi/naxos/webp/_LFB1234-800.webp 800w, viaggi/naxos/webp/_LFB1234-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1234.jpg" alt="Murale nell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 27 mm · f/8 · 1/500 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1235-800.avif 800w, viaggi/naxos/avif/_LFB1235-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1235.jpg" srcset="viaggi/naxos/webp/_LFB1235-800.webp 800w, viaggi/naxos/webp/_LFB1235-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1235.jpg" alt="Murale blu nell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 27 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1236-800.avif 800w, viaggi/naxos/avif/_LFB1236-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1236.jpg" srcset="viaggi/naxos/webp/_LFB1236-800.webp 800w, viaggi/naxos/webp/_LFB1236-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1236.jpg" alt="Murale con volto di donna ad Alyko" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 27 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1237-800.avif 800w, viaggi/naxos/avif/_LFB1237-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1237.jpg" srcset="viaggi/naxos/webp/_LFB1237-800.webp 800w, viaggi/naxos/webp/_LFB1237-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1237.jpg" alt="Hotel abbandonato di Alyko tra la vegetazione" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 45 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1240-800.avif 800w, viaggi/naxos/avif/_LFB1240-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1240.jpg" srcset="viaggi/naxos/webp/_LFB1240-800.webp 800w, viaggi/naxos/webp/_LFB1240-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1240.jpg" alt="Interno con finestra sul mare ad Alyko" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 320</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1241-800.avif 800w, viaggi/naxos/avif/_LFB1241-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1241.jpg" srcset="viaggi/naxos/webp/_LFB1241-800.webp 800w, viaggi/naxos/webp/_LFB1241-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1241.jpg" alt="Stanze abbandonate ad Alyko" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 320</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1243-800.avif 800w, viaggi/naxos/avif/_LFB1243-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1243.jpg" srcset="viaggi/naxos/webp/_LFB1243-800.webp 800w, viaggi/naxos/webp/_LFB1243-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1243.jpg" alt="Vasca con graffiti nell&#x27;hotel abbandonato di Alyko" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/160 s · ISO 500</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1244-800.avif 800w, viaggi/naxos/avif/_LFB1244-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1244.jpg" srcset="viaggi/naxos/webp/_LFB1244-800.webp 800w, viaggi/naxos/webp/_LFB1244-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1244.jpg" alt="Porta con graffiti ad Alyko" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1245-800.avif 800w, viaggi/naxos/avif/_LFB1245-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1245.jpg" srcset="viaggi/naxos/webp/_LFB1245-800.webp 800w, viaggi/naxos/webp/_LFB1245-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1245.jpg" alt="Finestra sul mare ad Alyko" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 43 mm · f/8 · 1/320 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1246-800.avif 800w, viaggi/naxos/avif/_LFB1246-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1246.jpg" srcset="viaggi/naxos/webp/_LFB1246-800.webp 800w, viaggi/naxos/webp/_LFB1246-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1246.jpg" alt="Arco verso la spiaggia ad Alyko" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1247-800.avif 800w, viaggi/naxos/avif/_LFB1247-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1247.jpg" srcset="viaggi/naxos/webp/_LFB1247-800.webp 800w, viaggi/naxos/webp/_LFB1247-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1247.jpg" alt="Hotel abbandonato di Alyko sulla costa" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1248-Pano-800.avif 800w, viaggi/naxos/avif/_LFB1248-Pano-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1248-Pano.jpg" srcset="viaggi/naxos/webp/_LFB1248-Pano-800.webp 800w, viaggi/naxos/webp/_LFB1248-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1248-Pano.jpg" alt="Costa rocciosa di Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1252-800.avif 800w, viaggi/naxos/avif/_LFB1252-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1252.jpg" srcset="viaggi/naxos/webp/_LFB1252-800.webp 800w, viaggi/naxos/webp/_LFB1252-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1252.jpg" alt="Hotel abbandonato di Alyko da lontano" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1254-800.avif 800w, viaggi/naxos/avif/_LFB1254-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1254.jpg" srcset="viaggi/naxos/webp/_LFB1254-800.webp 800w, viaggi/naxos/webp/_LFB1254-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1254.jpg" alt="Portara di Naxos in controluce" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 25 mm · f/22 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1256-800.avif 800w, viaggi/naxos/avif/_LFB1256-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1256.jpg" srcset="viaggi/naxos/webp/_LFB1256-800.webp 800w, viaggi/naxos/webp/_LFB1256-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1256.jpg" alt="Portara, porta del tempio di Apollo a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1257-800.avif 800w, viaggi/naxos/avif/_LFB1257-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1257.jpg" srcset="viaggi/naxos/webp/_LFB1257-800.webp 800w, viaggi/naxos/webp/_LFB1257-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1257.jpg" alt="Portara di Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 28 mm · f/8 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1259-800.avif 800w, viaggi/naxos/avif/_LFB1259-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1259.jpg" srcset="viaggi/naxos/webp/_LFB1259-800.webp 800w, viaggi/naxos/webp/_LFB1259-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1259.jpg" alt="Portara di Naxos dal basso" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1261-800.avif 800w, viaggi/naxos/avif/_LFB1261-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1261.jpg" srcset="viaggi/naxos/webp/_LFB1261-800.webp 800w, viaggi/naxos/webp/_LFB1261-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1261.jpg" alt="Molo verso la Portara di Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 37 mm · f/8 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1263-800.avif 800w, viaggi/naxos/avif/_LFB1263-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1263.jpg" srcset="viaggi/naxos/webp/_LFB1263-800.webp 800w, viaggi/naxos/webp/_LFB1263-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1263.jpg" alt="Chora di Naxos dal mare" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 26 mm · f/8 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1265-800.avif 800w, viaggi/naxos/avif/_LFB1265-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1265.jpg" srcset="viaggi/naxos/webp/_LFB1265-800.webp 800w, viaggi/naxos/webp/_LFB1265-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1265.jpg" alt="Porta verde in un vicolo bianco di Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/160 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1266-800.avif 800w, viaggi/naxos/avif/_LFB1266-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1266.jpg" srcset="viaggi/naxos/webp/_LFB1266-800.webp 800w, viaggi/naxos/webp/_LFB1266-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1266.jpg" alt="Case bianche nella Chora di Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/160 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1267-800.avif 800w, viaggi/naxos/avif/_LFB1267-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1267.jpg" srcset="viaggi/naxos/webp/_LFB1267-800.webp 800w, viaggi/naxos/webp/_LFB1267-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1267.jpg" alt="Case bianche nella Chora di Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 27 mm · f/8 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1268-800.avif 800w, viaggi/naxos/avif/_LFB1268-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1268.jpg" srcset="viaggi/naxos/webp/_LFB1268-800.webp 800w, viaggi/naxos/webp/_LFB1268-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1268.jpg" alt="Gatto in un locale a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 62 mm · f/8 · 1/200 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1270-800.avif 800w, viaggi/naxos/avif/_LFB1270-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1270.jpg" srcset="viaggi/naxos/webp/_LFB1270-800.webp 800w, viaggi/naxos/webp/_LFB1270-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1270.jpg" alt="Sedie blu e gatto a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 68 mm · f/8 · 1/640 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1271-800.avif 800w, viaggi/naxos/avif/_LFB1271-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1271.jpg" srcset="viaggi/naxos/webp/_LFB1271-800.webp 800w, viaggi/naxos/webp/_LFB1271-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1271.jpg" alt="Bouganville rosa a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 30 mm · f/8 · 1/250 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1272-800.avif 800w, viaggi/naxos/avif/_LFB1272-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1272.jpg" srcset="viaggi/naxos/webp/_LFB1272-800.webp 800w, viaggi/naxos/webp/_LFB1272-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1272.jpg" alt="Gatto nero a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 30 mm · f/8 · 1/125 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1273-800.avif 800w, viaggi/naxos/avif/_LFB1273-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1273.jpg" srcset="viaggi/naxos/webp/_LFB1273-800.webp 800w, viaggi/naxos/webp/_LFB1273-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1273.jpg" alt="Scalinata in pietra nella Chora di Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 31 mm · f/8 · 1/125 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1274-800.avif 800w, viaggi/naxos/avif/_LFB1274-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1274.jpg" srcset="viaggi/naxos/webp/_LFB1274-800.webp 800w, viaggi/naxos/webp/_LFB1274-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1274.jpg" alt="Gattino nero accanto a un vaso a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 30 mm · f/8 · 1/125 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1275-800.avif 800w, viaggi/naxos/avif/_LFB1275-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1275.jpg" srcset="viaggi/naxos/webp/_LFB1275-800.webp 800w, viaggi/naxos/webp/_LFB1275-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1275.jpg" alt="Gatto nero a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/125 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1278-800.avif 800w, viaggi/naxos/avif/_LFB1278-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1278.jpg" srcset="viaggi/naxos/webp/_LFB1278-800.webp 800w, viaggi/naxos/webp/_LFB1278-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1278.jpg" alt="Kouros sdraiato tra gli alberi a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5 · 1/200 s · ISO 800</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1281-800.avif 800w, viaggi/naxos/avif/_LFB1281-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1281.jpg" srcset="viaggi/naxos/webp/_LFB1281-800.webp 800w, viaggi/naxos/webp/_LFB1281-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1281.jpg" alt="Tramonto sul mare a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 51 mm · f/22 · 1/200 s · ISO 320</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1282-800.avif 800w, viaggi/naxos/avif/_LFB1282-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1282.jpg" srcset="viaggi/naxos/webp/_LFB1282-800.webp 800w, viaggi/naxos/webp/_LFB1282-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1282.jpg" alt="Tramonto dorato sul mare a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 39 mm · f/16 · 1/125 s · ISO 320</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1283-800.avif 800w, viaggi/naxos/avif/_LFB1283-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1283.jpg" srcset="viaggi/naxos/webp/_LFB1283-800.webp 800w, viaggi/naxos/webp/_LFB1283-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1283.jpg" alt="Tramonto rosso sul mare a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 44 mm · f/16 · 1/125 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1284-800.avif 800w, viaggi/naxos/avif/_LFB1284-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1284.jpg" srcset="viaggi/naxos/webp/_LFB1284-800.webp 800w, viaggi/naxos/webp/_LFB1284-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1284.jpg" alt="Gabbiano in riva al mare a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 70 mm · f/6.3 · 1/200 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/naxos/avif/_LFB1292-800.avif 800w, viaggi/naxos/avif/_LFB1292-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/naxos/_LFB1292.jpg" srcset="viaggi/naxos/webp/_LFB1292-800.webp 800w, viaggi/naxos/webp/_LFB1292-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/naxos/_LFB1292.jpg" alt="Crepuscolo sul mare a Naxos" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/13 · 1/20 s · ISO 200</figcaption></figure>
     </section>
 
     <!-- plugin-v35: condividi -->
+<!-- v44:esperienza-dest --><nav class="exp-nav" aria-label="Immergiti nelle foto"><a href="esperienza.html?dest=naxos#post">Cartolina</a><a href="esperienza.html?dest=naxos#audio">Ascolta</a><a href="esperienza.html?dest=naxos#detail">Dettaglio nascosto</a></nav><!-- /v44:esperienza-dest -->
     <div class="share-row" aria-label="Condividi questa pagina">
       <span class="share-label">Condividi</span>
       <a class="share-whatsapp" href="https://wa.me/?text=Naxos%2C%20Grecia%20%E2%80%94%20fotografie%20su%20LorFab%20Photos%20https%3A%2F%2Florfabphotos.com%2Fnaxos.html" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.2A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.9"/><path transform="translate(6.1 6.1) scale(.49)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2Z"/></svg><span class="share-text">WhatsApp</span></a>
@@ -190,9 +956,9 @@
     <section class="similar" aria-label="Destinazioni simili">
       <h2>Destinazioni simili</h2>
       <div class="similar-grid">
-        <a class="similar-card" href="paros.html"><img src="viaggi/paros/IMG_4901.jpg" alt="Paros" loading="lazy"><div><strong>Paros</strong><span>Grecia · 2022</span></div></a>
-        <a class="similar-card" href="rodi.html"><img src="viaggi/rodi/Città.jpg" alt="Rodi" loading="lazy"><div><strong>Rodi</strong><span>Grecia · 2024</span></div></a>
-        <a class="similar-card" href="corfu.html"><img src="viaggi/corfu/_LFB4298-HDR.jpg" alt="Mare calmo a Corfù al tramonto, barca a vela lontana e profili di montagne sull&#x27;orizzonte rosato" loading="lazy"><div><strong>Corfù</strong><span>Grecia · 2026</span></div></a>
+        <a class="similar-card" href="paros.html"><img src="viaggi/paros/IMG_4901.jpg" alt="Paros" loading="lazy" decoding="async"><div><strong>Paros</strong><span>Grecia · 2022</span></div></a>
+        <a class="similar-card" href="rodi.html"><img src="viaggi/rodi/Città.jpg" alt="Rodi" loading="lazy" decoding="async"><div><strong>Rodi</strong><span>Grecia · 2024</span></div></a>
+        <a class="similar-card" href="corfu.html"><img src="viaggi/corfu/_LFB4298-HDR.jpg" alt="Mare calmo a Corfù al tramonto, barca a vela lontana e profili di montagne sull&#x27;orizzonte rosato" loading="lazy" decoding="async"><div><strong>Corfù</strong><span>Grecia · 2026</span></div></a>
       </div>
     </section>
     <!-- /plugin-v35: simili -->
@@ -227,9 +993,19 @@
         <li><a href="maiorca.html">Maiorca <span>Spagna · 2023</span></a></li>
       </ul>
     </section>
-    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Scrivimi su Instagram</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© LorFab Photos</span></footer>
+    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
   </main>
   <script src="lightbox.js" defer></script>
-  <script src="plugin.js" defer></script>
-</body>
+  <script src="plugin.js?v=110" defer></script>
+<script data-toolbar-v52>(function(){
+var groups=[].slice.call(document.querySelectorAll('.tb-group'));
+function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
+groups.forEach(function(g){
+ var btn=g.querySelector('.tb-group-btn');if(!btn)return;
+ btn.addEventListener('click',function(e){e.stopPropagation();var open=g.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');if(open)closeAll(g);});
+ g.querySelectorAll('.tb-menu a').forEach(function(a){a.addEventListener('click',function(){closeAll(null);});});
+});
+document.addEventListener('click',function(e){if(!e.target.closest('.tb-group'))closeAll(null);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var open=document.querySelector('.tb-group.open .tb-group-btn');closeAll(null);if(open)open.focus();}});
+})();</script></body>
 </html>

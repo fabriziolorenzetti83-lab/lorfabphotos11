@@ -248,6 +248,18 @@ body.globe-active .globe-hint{color:#f3e5c8;text-shadow:0 2px 8px rgba(0,0,0,.8)
 .flat-label{z-index:4}
 .flat-pin.label-collided .flat-leader{opacity:0}
 #globe-container[data-clusters="clustered"] .flat-pin-clustered .flat-leader{opacity:0}
+
+/* v112: mappa per paesi, pin con SOLO bandiera vera, niente
+   etichette/numerini sulla lavagna; elenco paesi sotto la mappa. */
+.flat-pin{width:38px;height:34px}
+.flat-flag-pin{display:block;width:34px;height:24px;object-fit:cover;border:2px solid #fff;border-radius:3px;box-shadow:0 4px 10px rgba(40,20,5,.55);margin:0 auto}
+.flat-pin::after{content:"";position:absolute;left:50%;bottom:0;width:7px;height:7px;transform:translateX(-50%);border-radius:50%;background:#241708;box-shadow:0 0 0 2px rgba(255,250,240,.85)}
+.flat-pin:hover .flat-flag-pin,.flat-pin.selected .flat-flag-pin{outline:3px solid #e8b33d;transform:translateY(-2px) scale(1.08)}
+.country-list{position:relative;z-index:5;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:14px 12px 22px;background:#0a0a0a}
+.country-chip{display:inline-flex;align-items:center;gap:7px;background:#171717;color:#f5f5f5;border:1px solid #333;border-radius:999px;padding:7px 13px 7px 8px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.country-chip img{width:24px;height:16px;object-fit:cover;border-radius:2px}
+.country-chip:hover,.country-chip.selected{border-color:#e8b33d;color:#e8b33d}
+@media(max-width:760px){.flat-pin{width:32px;height:30px}.flat-flag-pin{width:28px;height:20px}}
 /* v93: anteprima didascalia al passaggio del mouse in galleria.
    Sta qui dentro perche' plugin.css viene riscritto a ogni
    rigenerazione: cosi' l'anteprima non si perde piu'. */

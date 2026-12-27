@@ -6,17 +6,6 @@
   <title>Pizzighettone in foto: mura, bastioni e Adda | LORFAB</title>
   <meta name="description" content="Fotografie di Pizzighettone, borgo fortificato sull&#x27;Adda in provincia di Cremona: mura, bastioni, Torre del Guado, casematte e luce di pianura.">
   <link rel="canonical" href="https://lorfabphotos.com/pizzighettone.html">
-  <meta property="og:type" content="article">
-  <meta property="og:locale" content="it_IT">
-  <meta property="og:site_name" content="LORFAB — Photography &amp; World Archive">
-  <meta property="og:title" content="Pizzighettone in foto: mura, bastioni e Adda | LORFAB">
-  <meta property="og:description" content="Fotografie di Pizzighettone, borgo fortificato sull&#x27;Adda in provincia di Cremona: mura, bastioni, Torre del Guado, casematte e luce di pianura.">
-  <meta property="og:url" content="https://lorfabphotos.com/pizzighettone.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047-900.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Pizzighettone in foto: mura, bastioni e Adda | LORFAB">
-  <meta name="twitter:description" content="Fotografie di Pizzighettone, borgo fortificato sull&#x27;Adda in provincia di Cremona: mura, bastioni, Torre del Guado, casematte e luce di pianura.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,7 +30,6 @@
         }
       },
       "image": [
-        "https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047-900.webp",
         "https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047.jpg",
         "https://lorfabphotos.com/viaggi/pizzighettone/IMG_6064.jpg",
         "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0958.jpg",
@@ -52,8 +40,748 @@
         "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0965.jpg",
         "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0967.jpg",
         "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0968.jpg",
-        "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0970.jpg"
+        "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0970.jpg",
+        "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0971.jpg"
       ]
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Papavero rosso su una pietra a Pizzighettone",
+      "caption": "Papavero rosso su una pietra a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/IMG_6064.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Fiore viola a Pizzighettone",
+      "caption": "Fiore viola a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0958.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Porta delle mura di Pizzighettone",
+      "caption": "Porta delle mura di Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0959.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Finestra con inferriata nelle mura di Pizzighettone",
+      "caption": "Finestra con inferriata nelle mura di Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0960.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Bastioni e fossato di Pizzighettone",
+      "caption": "Bastioni e fossato di Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0961.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Scalinata tra le mura di Pizzighettone",
+      "caption": "Scalinata tra le mura di Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0962.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Portico voltato a Pizzighettone",
+      "caption": "Portico voltato a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0965.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Facciata in mattoni a Pizzighettone, in bianco e nero",
+      "caption": "Facciata in mattoni a Pizzighettone, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0967.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Portico giallo a Pizzighettone",
+      "caption": "Portico giallo a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0968.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Volta affrescata della chiesa parrocchiale di San Bassiano a Pizzighettone",
+      "caption": "Volta affrescata della chiesa parrocchiale di San Bassiano a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0970.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Organo della chiesa parrocchiale di San Bassiano a Pizzighettone",
+      "caption": "Organo della chiesa parrocchiale di San Bassiano a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0971.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Crocifissione affrescata nella chiesa parrocchiale di San Bassiano",
+      "caption": "Crocifissione affrescata nella chiesa parrocchiale di San Bassiano",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0974.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Finestra verde su facciata rosa a Pizzighettone",
+      "caption": "Finestra verde su facciata rosa a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0976.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Palazzi in piazza a Pizzighettone",
+      "caption": "Palazzi in piazza a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0977.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Palazzo rosa con portici a Pizzighettone",
+      "caption": "Palazzo rosa con portici a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0978.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Facciata rosa a Pizzighettone",
+      "caption": "Facciata rosa a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0981.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Garitta sulle mura di Pizzighettone",
+      "caption": "Garitta sulle mura di Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0984.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Papavero tra i mattoni a Pizzighettone",
+      "caption": "Papavero tra i mattoni a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0988.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Campanile della chiesa parrocchiale di San Pietro a Pizzighettone",
+      "caption": "Campanile della chiesa parrocchiale di San Pietro a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0989.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Facciata affrescata della chiesa parrocchiale di San Pietro a Pizzighettone",
+      "caption": "Facciata affrescata della chiesa parrocchiale di San Pietro a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0990.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Chiesa parrocchiale di San Pietro a Pizzighettone",
+      "caption": "Chiesa parrocchiale di San Pietro a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0991.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Porta in pietra a Pizzighettone, in bianco e nero",
+      "caption": "Porta in pietra a Pizzighettone, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0992.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Chiesa parrocchiale di San Pietro e campanile a Pizzighettone",
+      "caption": "Chiesa parrocchiale di San Pietro e campanile a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0995.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Galleria voltata nelle mura di Pizzighettone",
+      "caption": "Galleria voltata nelle mura di Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB0999.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Casematte nelle mura di Pizzighettone",
+      "caption": "Casematte nelle mura di Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1001.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Margherite davanti alle mura di Pizzighettone",
+      "caption": "Margherite davanti alle mura di Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1002.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Sommità della chiesa parrocchiale di San Pietro a Pizzighettone",
+      "caption": "Sommità della chiesa parrocchiale di San Pietro a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1005.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Ponte ferroviario in ferro sull'Adda a Pizzighettone",
+      "caption": "Ponte ferroviario in ferro sull'Adda a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1006.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Binari verso il ponte sull'Adda a Pizzighettone",
+      "caption": "Binari verso il ponte sull'Adda a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1007.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Ponte in ferro sull'Adda a Pizzighettone",
+      "caption": "Ponte in ferro sull'Adda a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1010.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Struttura del ponte in ferro a Pizzighettone",
+      "caption": "Struttura del ponte in ferro a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1011.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Specchio stradale e cielo a Pizzighettone",
+      "caption": "Specchio stradale e cielo a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1012.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Campo arato nella campagna di Pizzighettone",
+      "caption": "Campo arato nella campagna di Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1014-Pano.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Campo arato panoramico a Pizzighettone",
+      "caption": "Campo arato panoramico a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1014.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Campo arato a Pizzighettone",
+      "caption": "Campo arato a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1015.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Campo arato a Pizzighettone",
+      "caption": "Campo arato a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1016.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Campo arato a Pizzighettone",
+      "caption": "Campo arato a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1017.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Campo arato con albero a Pizzighettone",
+      "caption": "Campo arato con albero a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1018.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Campo arato con ombra di albero a Pizzighettone",
+      "caption": "Campo arato con ombra di albero a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1020.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Sedia bianca sull'Adda a Pizzighettone",
+      "caption": "Sedia bianca sull'Adda a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/pizzighettone/_LFB1023.jpg",
+      "url": "https://lorfabphotos.com/pizzighettone.html",
+      "name": "Barca da lavoro in disuso sull'Adda a Pizzighettone",
+      "caption": "Barca da lavoro in disuso sull'Adda a Pizzighettone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
     },
     {
       "@type": "BreadcrumbList",
@@ -78,9 +806,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="plugin.css">
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="style.css?v=110">
+  <link rel="stylesheet" href="plugin.css?v=110">
+  <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/pizzighettone.html">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/pizzighettone.html">
@@ -93,21 +821,59 @@
   <meta name="apple-mobile-web-app-title" content="LorFab">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
-</head>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:site_name" content="LorFab Photos">
+  <meta property="og:title" content="Pizzighettone in foto: mura, bastioni e Adda | LORFAB">
+  <meta property="og:description" content="Fotografie di Pizzighettone, borgo fortificato sull&#x27;Adda in provincia di Cremona: mura, bastioni, Torre del Guado, casematte e luce di pianura.">
+  <meta property="og:url" content="https://lorfabphotos.com/pizzighettone.html">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Papavero rosso in primo piano su una pietra ruvida a Pizzighettone, nella luce del sole">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pizzighettone in foto: mura, bastioni e Adda | LORFAB">
+  <meta name="twitter:description" content="Fotografie di Pizzighettone, borgo fortificato sull&#x27;Adda in provincia di Cremona: mura, bastioni, Torre del Guado, casematte e luce di pianura.">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/pizzighettone/IMG_6047-og.jpg">
+  <meta name="twitter:image:alt" content="Papavero rosso in primo piano su una pietra ruvida a Pizzighettone, nella luce del sole">
+  <meta name="pinterest-rich-pin" content="true">
+  <!-- v41:preload -->
+  <link rel="preload" as="image" href="viaggi/pizzighettone/webp/IMG_6047-1600.webp" fetchpriority="high">
+  <!-- /v41:preload -->
+  <link rel="stylesheet" href="esperienza.css?v=110">
+<style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}
+.site-header{height:auto;min-height:64px;flex-wrap:wrap;row-gap:2px;padding-top:8px;padding-bottom:8px;box-sizing:border-box;max-width:100vw;overflow:visible}
+.site-header nav,.v7-nav,.header-right{display:flex;flex-wrap:wrap;gap:2px 4px;justify-content:flex-end;align-items:center;min-width:0;max-width:100%}
+.site-header .nav-link,.v7-nav .nav-link{font-size:11px;letter-spacing:.08em;padding:7px 8px;min-height:38px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:none;border:0;cursor:pointer;color:inherit;font-family:inherit;text-transform:uppercase}
+.tb-ico{width:16px;height:16px;flex:0 0 auto}
+.tb-chev{width:11px;height:11px;flex:0 0 auto;transition:transform .18s ease}
+.tb-group{position:relative;display:inline-flex;padding-bottom:10px;margin-bottom:-10px}
+.tb-group.open .tb-chev{transform:rotate(180deg)}
+.tb-group-btn.tb-active,.site-header .nav-link[aria-current="page"]{color:#fff}
+.tb-group.open .tb-group-btn{color:#fff;background:rgba(255,255,255,.08);border-radius:9px}
+.tb-menu{position:absolute;top:100%;left:0;min-width:224px;background:#0a0a0a;border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 6px 6px;display:none;flex-direction:column;z-index:1300;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.tb-menu::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
+.tb-group.open .tb-menu{display:flex;animation:tbDrop .16s ease}
+@keyframes tbDrop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.tb-menu a{display:flex;align-items:center;gap:10px;padding:12px;border-radius:9px;color:rgba(255,255,255,.88);font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.tb-menu a:hover,.tb-menu a:focus-visible{background:rgba(255,255,255,.09);color:#fff}
+.tb-menu a[aria-current="page"]{background:rgba(255,255,255,.12);color:#fff}
+.site-header .lang-switch{display:inline-flex;gap:6px;align-items:center}
+.footer-copy{font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.55);margin-left:auto;white-space:nowrap}
+@media(max-width:760px){html{scroll-padding-top:165px}section[id],main [id]{scroll-margin-top:165px}.site-header{padding-left:10px;padding-right:10px}.brand-sub{display:none}.site-header nav,.v7-nav,.header-right{justify-content:flex-start;width:100%}.site-header .nav-link,.v7-nav .nav-link{font-size:10px;letter-spacing:.04em;padding:6px 6px;min-height:36px}.tb-group{padding-bottom:0;margin-bottom:0}.tb-group.open{flex:1 1 100%;flex-direction:column;align-items:stretch}.tb-menu{position:static;min-width:0;width:100%;box-sizing:border-box;margin:2px 0 6px;padding:6px;box-shadow:none}.tb-menu::before{display:none}.tb-menu a{padding:12px}.footer-copy{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.tb-group.open .tb-menu{animation:none}.tb-chev{transition:none}}
+</style></head>
 <body class="static-page">
   <header class="site-header">
     <div class="header-left">
-      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true">
+      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true" decoding="async" loading="lazy">
         <span class="brand-title">LORFAB</span>
         <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
       </a>
     </div>
-    <nav class="header-right">
-      <a href="index.html" class="nav-link">HOME</a>
-      <a href="mondo.html" class="nav-link">MAPPAMONDO</a>
-      <a href="https://www.instagram.com/lorfab_photos" class="nav-link" target="_blank" rel="noopener">INSTAGRAM</a>
-      <a href="bio.html" class="nav-link">BIO</a>
-    <button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true" loading="eager" decoding="async">IT</span><a class="lang-item" href="en/pizzighettone.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true" loading="eager" decoding="async">EN</a></span></nav>
+    <nav class="header-right toolbar-nav" aria-label="Navigazione principale"><a href="index.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>HOME</a><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-esplora"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>ESPLORA<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-esplora" role="menu"><a href="mondo.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Le mie puntine</a><a href="index.html#destinazioni" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Destinazioni</a><a href="diari.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Diari di viaggio</a><a href="storie.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 6 3.5-6 3.5z"/></svg>Storie</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-interattivo"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>INTERATTIVO<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-interattivo" role="menu"><a href="esperienza.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c3-3 6-3 9 0s6 3 9 0"/><path d="M2 14c3-3 6-3 9 0s6 3 9 0"/><path d="M2 20c3-3 6-3 9 0s6 3 9 0"/></svg>Immergiti</a><a href="giochi.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 4.9 6.2l-.7 2.6a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-1.9 2a2.5 2.5 0 0 1-4.3-1.2l-.7-2.6A5 5 0 0 1 7 8z"/><path d="M7.5 11v4M5.5 13h4"/><circle cx="16" cy="11.5" r=".7" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.7" r=".7" fill="currentColor" stroke="none"/></svg>Giochi</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-segui"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0V12a10 10 0 1 0-4 8"/></svg>SEGUIMI<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-segui" role="menu"><a href="instagram.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="index.html#newsletter" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Newsletter</a></div></div><a href="bio.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-3.8 3.9-6 8-6s7.4 2.2 8 6"/></svg>BIO</a><button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true">IT</span><a class="lang-item" href="en/pizzighettone.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true">EN</a></span></nav>
   </header>
 
   <main class="static-main">
@@ -117,9 +883,9 @@
     <p class="static-kicker">Italia · 2023</p>
     <h1 class="static-title">Pizzighettone</h1>
     <p class="static-subtitle">Mura e bastioni sulle rive dell&#x27;Adda</p>
-    <p class="static-meta">42 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">41 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Pizzighettone%2C%20Italia" target="_blank" rel="noopener" aria-label="Apri Pizzighettone su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/pizzighettone/IMG_6047-900.webp" alt="Fotografia di copertina di Pizzighettone, Italia: Mura e bastioni sulle rive dell&#x27;Adda" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/pizzighettone/IMG_6047.jpg" srcset="viaggi/pizzighettone/webp/IMG_6047-800.webp 800w, viaggi/pizzighettone/webp/IMG_6047-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/IMG_6047.jpg" alt="Papavero rosso su una pietra a Pizzighettone" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Pizzighettone è un borgo fortificato della provincia di Cremona, cresciuto sulle due rive dell&#x27;Adda. La lettura fotografica passa per la cerchia muraria, i bastioni e la luce del fiume che divide e unisce le due sponde.</p>
       <p>Fondato dai cremonesi nel 1133 e conteso per secoli tra Milano e Cremona, Pizzighettone conserva una possente cinta muraria e un sistema di difese bastionate sulle due rive dell&#x27;Adda: un insediamento fortificato attraversato dal fiume, raro in Lombardia.</p>
@@ -145,51 +911,51 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Pizzighettone">
-      <figure><img src="viaggi/pizzighettone/IMG_6047-900.webp" alt="geometrie e architettura a Pizzighettone — fotografia 1 di 42 di Pizzighettone, Italia" loading="eager" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/IMG_6047.jpg" srcset="viaggi/pizzighettone/webp/IMG_6047-800.webp 800w, viaggi/pizzighettone/webp/IMG_6047-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/IMG_6047.jpg" alt="Papavero rosso su una pietra a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/IMG_6064.jpg" srcset="viaggi/pizzighettone/webp/IMG_6064-800.webp 800w, viaggi/pizzighettone/webp/IMG_6064-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/IMG_6064.jpg" alt="Fiore viola a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0958.jpg" srcset="viaggi/pizzighettone/webp/_LFB0958-800.webp 800w, viaggi/pizzighettone/webp/_LFB0958-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0958.jpg" alt="Porta delle mura di Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0959.jpg" srcset="viaggi/pizzighettone/webp/_LFB0959-800.webp 800w, viaggi/pizzighettone/webp/_LFB0959-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0959.jpg" alt="Finestra con inferriata nelle mura di Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0960.jpg" srcset="viaggi/pizzighettone/webp/_LFB0960-800.webp 800w, viaggi/pizzighettone/webp/_LFB0960-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0960.jpg" alt="Bastioni e fossato di Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0961.jpg" srcset="viaggi/pizzighettone/webp/_LFB0961-800.webp 800w, viaggi/pizzighettone/webp/_LFB0961-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0961.jpg" alt="Scalinata tra le mura di Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0962.jpg" srcset="viaggi/pizzighettone/webp/_LFB0962-800.webp 800w, viaggi/pizzighettone/webp/_LFB0962-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0962.jpg" alt="Portico voltato a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0965.jpg" srcset="viaggi/pizzighettone/webp/_LFB0965-800.webp 800w, viaggi/pizzighettone/webp/_LFB0965-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0965.jpg" alt="Facciata in mattoni a Pizzighettone, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0967.jpg" srcset="viaggi/pizzighettone/webp/_LFB0967-800.webp 800w, viaggi/pizzighettone/webp/_LFB0967-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0967.jpg" alt="Portico giallo a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0968.jpg" srcset="viaggi/pizzighettone/webp/_LFB0968-800.webp 800w, viaggi/pizzighettone/webp/_LFB0968-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0968.jpg" alt="Volta affrescata della chiesa parrocchiale di San Bassiano a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0970.jpg" srcset="viaggi/pizzighettone/webp/_LFB0970-800.webp 800w, viaggi/pizzighettone/webp/_LFB0970-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0970.jpg" alt="Organo della chiesa parrocchiale di San Bassiano a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0971.jpg" srcset="viaggi/pizzighettone/webp/_LFB0971-800.webp 800w, viaggi/pizzighettone/webp/_LFB0971-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0971.jpg" alt="Crocifissione affrescata nella chiesa parrocchiale di San Bassiano" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0974.jpg" srcset="viaggi/pizzighettone/webp/_LFB0974-800.webp 800w, viaggi/pizzighettone/webp/_LFB0974-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0974.jpg" alt="Finestra verde su facciata rosa a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0976.jpg" srcset="viaggi/pizzighettone/webp/_LFB0976-800.webp 800w, viaggi/pizzighettone/webp/_LFB0976-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0976.jpg" alt="Palazzi in piazza a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0977.jpg" srcset="viaggi/pizzighettone/webp/_LFB0977-800.webp 800w, viaggi/pizzighettone/webp/_LFB0977-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0977.jpg" alt="Palazzo rosa con portici a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0978.jpg" srcset="viaggi/pizzighettone/webp/_LFB0978-800.webp 800w, viaggi/pizzighettone/webp/_LFB0978-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0978.jpg" alt="Facciata rosa a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0981.jpg" srcset="viaggi/pizzighettone/webp/_LFB0981-800.webp 800w, viaggi/pizzighettone/webp/_LFB0981-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0981.jpg" alt="Garitta sulle mura di Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0984.jpg" srcset="viaggi/pizzighettone/webp/_LFB0984-800.webp 800w, viaggi/pizzighettone/webp/_LFB0984-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0984.jpg" alt="Papavero tra i mattoni a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0988.jpg" srcset="viaggi/pizzighettone/webp/_LFB0988-800.webp 800w, viaggi/pizzighettone/webp/_LFB0988-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0988.jpg" alt="Campanile della chiesa parrocchiale di San Pietro a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0989.jpg" srcset="viaggi/pizzighettone/webp/_LFB0989-800.webp 800w, viaggi/pizzighettone/webp/_LFB0989-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0989.jpg" alt="Facciata affrescata della chiesa parrocchiale di San Pietro a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0990.jpg" srcset="viaggi/pizzighettone/webp/_LFB0990-800.webp 800w, viaggi/pizzighettone/webp/_LFB0990-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0990.jpg" alt="Chiesa parrocchiale di San Pietro a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0991.jpg" srcset="viaggi/pizzighettone/webp/_LFB0991-800.webp 800w, viaggi/pizzighettone/webp/_LFB0991-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0991.jpg" alt="Porta in pietra a Pizzighettone, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0992.jpg" srcset="viaggi/pizzighettone/webp/_LFB0992-800.webp 800w, viaggi/pizzighettone/webp/_LFB0992-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0992.jpg" alt="Chiesa parrocchiale di San Pietro e campanile a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0995.jpg" srcset="viaggi/pizzighettone/webp/_LFB0995-800.webp 800w, viaggi/pizzighettone/webp/_LFB0995-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0995.jpg" alt="Galleria voltata nelle mura di Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB0999.jpg" srcset="viaggi/pizzighettone/webp/_LFB0999-800.webp 800w, viaggi/pizzighettone/webp/_LFB0999-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0999.jpg" alt="Casematte nelle mura di Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1001.jpg" srcset="viaggi/pizzighettone/webp/_LFB1001-800.webp 800w, viaggi/pizzighettone/webp/_LFB1001-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1001.jpg" alt="Margherite davanti alle mura di Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1002.jpg" srcset="viaggi/pizzighettone/webp/_LFB1002-800.webp 800w, viaggi/pizzighettone/webp/_LFB1002-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1002.jpg" alt="Sommità della chiesa parrocchiale di San Pietro a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1005.jpg" srcset="viaggi/pizzighettone/webp/_LFB1005-800.webp 800w, viaggi/pizzighettone/webp/_LFB1005-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1005.jpg" alt="Ponte ferroviario in ferro sull&#x27;Adda a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1006.jpg" srcset="viaggi/pizzighettone/webp/_LFB1006-800.webp 800w, viaggi/pizzighettone/webp/_LFB1006-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1006.jpg" alt="Binari verso il ponte sull&#x27;Adda a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1007.jpg" srcset="viaggi/pizzighettone/webp/_LFB1007-800.webp 800w, viaggi/pizzighettone/webp/_LFB1007-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1007.jpg" alt="Ponte in ferro sull&#x27;Adda a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1010.jpg" srcset="viaggi/pizzighettone/webp/_LFB1010-800.webp 800w, viaggi/pizzighettone/webp/_LFB1010-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1010.jpg" alt="Struttura del ponte in ferro a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1011.jpg" srcset="viaggi/pizzighettone/webp/_LFB1011-800.webp 800w, viaggi/pizzighettone/webp/_LFB1011-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1011.jpg" alt="Specchio stradale e cielo a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1012.jpg" srcset="viaggi/pizzighettone/webp/_LFB1012-800.webp 800w, viaggi/pizzighettone/webp/_LFB1012-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1012.jpg" alt="Campo arato nella campagna di Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1014-Pano.jpg" srcset="viaggi/pizzighettone/webp/_LFB1014-Pano-800.webp 800w, viaggi/pizzighettone/webp/_LFB1014-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1014-Pano.jpg" alt="Campo arato panoramico a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1014.jpg" srcset="viaggi/pizzighettone/webp/_LFB1014-800.webp 800w, viaggi/pizzighettone/webp/_LFB1014-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1014.jpg" alt="Campo arato a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1015.jpg" srcset="viaggi/pizzighettone/webp/_LFB1015-800.webp 800w, viaggi/pizzighettone/webp/_LFB1015-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1015.jpg" alt="Campo arato a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1016.jpg" srcset="viaggi/pizzighettone/webp/_LFB1016-800.webp 800w, viaggi/pizzighettone/webp/_LFB1016-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1016.jpg" alt="Campo arato a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1017.jpg" srcset="viaggi/pizzighettone/webp/_LFB1017-800.webp 800w, viaggi/pizzighettone/webp/_LFB1017-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1017.jpg" alt="Campo arato con albero a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1018.jpg" srcset="viaggi/pizzighettone/webp/_LFB1018-800.webp 800w, viaggi/pizzighettone/webp/_LFB1018-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1018.jpg" alt="Campo arato con ombra di albero a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1020.jpg" srcset="viaggi/pizzighettone/webp/_LFB1020-800.webp 800w, viaggi/pizzighettone/webp/_LFB1020-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1020.jpg" alt="Sedia bianca sull&#x27;Adda a Pizzighettone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/pizzighettone/_LFB1023.jpg" srcset="viaggi/pizzighettone/webp/_LFB1023-800.webp 800w, viaggi/pizzighettone/webp/_LFB1023-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1023.jpg" alt="Barca da lavoro in disuso sull&#x27;Adda a Pizzighettone" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/pizzighettone/IMG_6047.jpg" srcset="viaggi/pizzighettone/webp/IMG_6047-800.webp 800w, viaggi/pizzighettone/webp/IMG_6047-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/IMG_6047.jpg" alt="Papavero rosso su una pietra a Pizzighettone" loading="eager" decoding="async"><figcaption class="exif">Canon EOS 6D Mark II · EF100mm f/2.8L Macro IS USM · 100 mm · f/7.1 · 1/320 s · ISO 250</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/IMG_6064.jpg" srcset="viaggi/pizzighettone/webp/IMG_6064-800.webp 800w, viaggi/pizzighettone/webp/IMG_6064-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/IMG_6064.jpg" alt="Fiore viola a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">Canon EOS 6D Mark II · EF100mm f/2.8L Macro IS USM · 100 mm · f/5.6 · 1/400 s · ISO 250</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0958.jpg" srcset="viaggi/pizzighettone/webp/_LFB0958-800.webp 800w, viaggi/pizzighettone/webp/_LFB0958-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0958.jpg" alt="Porta delle mura di Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/200 s · ISO 200</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0959.jpg" srcset="viaggi/pizzighettone/webp/_LFB0959-800.webp 800w, viaggi/pizzighettone/webp/_LFB0959-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0959.jpg" alt="Finestra con inferriata nelle mura di Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/125 s · ISO 400</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0960.jpg" srcset="viaggi/pizzighettone/webp/_LFB0960-800.webp 800w, viaggi/pizzighettone/webp/_LFB0960-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0960.jpg" alt="Bastioni e fossato di Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 160</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0961.jpg" srcset="viaggi/pizzighettone/webp/_LFB0961-800.webp 800w, viaggi/pizzighettone/webp/_LFB0961-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0961.jpg" alt="Scalinata tra le mura di Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/160 s · ISO 400</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0962.jpg" srcset="viaggi/pizzighettone/webp/_LFB0962-800.webp 800w, viaggi/pizzighettone/webp/_LFB0962-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0962.jpg" alt="Portico voltato a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5.6 · 1/200 s · ISO 400</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0965.jpg" srcset="viaggi/pizzighettone/webp/_LFB0965-800.webp 800w, viaggi/pizzighettone/webp/_LFB0965-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0965.jpg" alt="Facciata in mattoni a Pizzighettone, in bianco e nero" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/400 s · ISO 160</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0967.jpg" srcset="viaggi/pizzighettone/webp/_LFB0967-800.webp 800w, viaggi/pizzighettone/webp/_LFB0967-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0967.jpg" alt="Portico giallo a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/160 s · ISO 250</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0968.jpg" srcset="viaggi/pizzighettone/webp/_LFB0968-800.webp 800w, viaggi/pizzighettone/webp/_LFB0968-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0968.jpg" alt="Volta affrescata della chiesa parrocchiale di San Bassiano a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5 · 1/160 s · ISO 1000</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0970.jpg" srcset="viaggi/pizzighettone/webp/_LFB0970-800.webp 800w, viaggi/pizzighettone/webp/_LFB0970-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0970.jpg" alt="Organo della chiesa parrocchiale di San Bassiano a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/4 · 1/250 s · ISO 2500</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0971.jpg" srcset="viaggi/pizzighettone/webp/_LFB0971-800.webp 800w, viaggi/pizzighettone/webp/_LFB0971-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0971.jpg" alt="Crocifissione affrescata nella chiesa parrocchiale di San Bassiano" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 41 mm · f/4 · 1/125 s · ISO 640</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0974.jpg" srcset="viaggi/pizzighettone/webp/_LFB0974-800.webp 800w, viaggi/pizzighettone/webp/_LFB0974-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0974.jpg" alt="Finestra verde su facciata rosa a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0976.jpg" srcset="viaggi/pizzighettone/webp/_LFB0976-800.webp 800w, viaggi/pizzighettone/webp/_LFB0976-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0976.jpg" alt="Palazzi in piazza a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 29 mm · f/8 · 1/320 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0977.jpg" srcset="viaggi/pizzighettone/webp/_LFB0977-800.webp 800w, viaggi/pizzighettone/webp/_LFB0977-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0977.jpg" alt="Palazzo rosa con portici a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0978.jpg" srcset="viaggi/pizzighettone/webp/_LFB0978-800.webp 800w, viaggi/pizzighettone/webp/_LFB0978-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0978.jpg" alt="Facciata rosa a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 28 mm · f/8 · 1/320 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0981.jpg" srcset="viaggi/pizzighettone/webp/_LFB0981-800.webp 800w, viaggi/pizzighettone/webp/_LFB0981-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0981.jpg" alt="Garitta sulle mura di Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 70 mm · f/7.1 · 1/200 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0984.jpg" srcset="viaggi/pizzighettone/webp/_LFB0984-800.webp 800w, viaggi/pizzighettone/webp/_LFB0984-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0984.jpg" alt="Papavero tra i mattoni a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 70 mm · f/4 · 1/2000 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0988.jpg" srcset="viaggi/pizzighettone/webp/_LFB0988-800.webp 800w, viaggi/pizzighettone/webp/_LFB0988-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0988.jpg" alt="Campanile della chiesa parrocchiale di San Pietro a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/4 · 1/1000 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0989.jpg" srcset="viaggi/pizzighettone/webp/_LFB0989-800.webp 800w, viaggi/pizzighettone/webp/_LFB0989-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0989.jpg" alt="Facciata affrescata della chiesa parrocchiale di San Pietro a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 41 mm · f/4 · 1/1000 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0990.jpg" srcset="viaggi/pizzighettone/webp/_LFB0990-800.webp 800w, viaggi/pizzighettone/webp/_LFB0990-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0990.jpg" alt="Chiesa parrocchiale di San Pietro a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 28 mm · f/4 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0991.jpg" srcset="viaggi/pizzighettone/webp/_LFB0991-800.webp 800w, viaggi/pizzighettone/webp/_LFB0991-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0991.jpg" alt="Porta in pietra a Pizzighettone, in bianco e nero" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/200 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0992.jpg" srcset="viaggi/pizzighettone/webp/_LFB0992-800.webp 800w, viaggi/pizzighettone/webp/_LFB0992-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0992.jpg" alt="Chiesa parrocchiale di San Pietro e campanile a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 31 mm · f/8 · 1/200 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0995.jpg" srcset="viaggi/pizzighettone/webp/_LFB0995-800.webp 800w, viaggi/pizzighettone/webp/_LFB0995-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0995.jpg" alt="Galleria voltata nelle mura di Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/6.3 · 1/125 s · ISO 640</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB0999.jpg" srcset="viaggi/pizzighettone/webp/_LFB0999-800.webp 800w, viaggi/pizzighettone/webp/_LFB0999-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB0999.jpg" alt="Casematte nelle mura di Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 160</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1001.jpg" srcset="viaggi/pizzighettone/webp/_LFB1001-800.webp 800w, viaggi/pizzighettone/webp/_LFB1001-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1001.jpg" alt="Margherite davanti alle mura di Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/500 s · ISO 160</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1002.jpg" srcset="viaggi/pizzighettone/webp/_LFB1002-800.webp 800w, viaggi/pizzighettone/webp/_LFB1002-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1002.jpg" alt="Sommità della chiesa parrocchiale di San Pietro a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 64 mm · f/8 · 1/500 s · ISO 160</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1005.jpg" srcset="viaggi/pizzighettone/webp/_LFB1005-800.webp 800w, viaggi/pizzighettone/webp/_LFB1005-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1005.jpg" alt="Ponte ferroviario in ferro sull&#x27;Adda a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 51 mm · f/8 · 1/160 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1006.jpg" srcset="viaggi/pizzighettone/webp/_LFB1006-800.webp 800w, viaggi/pizzighettone/webp/_LFB1006-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1006.jpg" alt="Binari verso il ponte sull&#x27;Adda a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/160 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1007.jpg" srcset="viaggi/pizzighettone/webp/_LFB1007-800.webp 800w, viaggi/pizzighettone/webp/_LFB1007-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1007.jpg" alt="Ponte in ferro sull&#x27;Adda a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1010.jpg" srcset="viaggi/pizzighettone/webp/_LFB1010-800.webp 800w, viaggi/pizzighettone/webp/_LFB1010-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1010.jpg" alt="Struttura del ponte in ferro a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 29 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1011.jpg" srcset="viaggi/pizzighettone/webp/_LFB1011-800.webp 800w, viaggi/pizzighettone/webp/_LFB1011-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1011.jpg" alt="Specchio stradale e cielo a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1012.jpg" srcset="viaggi/pizzighettone/webp/_LFB1012-800.webp 800w, viaggi/pizzighettone/webp/_LFB1012-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1012.jpg" alt="Campo arato nella campagna di Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 53 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1014-Pano.jpg" srcset="viaggi/pizzighettone/webp/_LFB1014-Pano-800.webp 800w, viaggi/pizzighettone/webp/_LFB1014-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1014-Pano.jpg" alt="Campo arato panoramico a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1014.jpg" srcset="viaggi/pizzighettone/webp/_LFB1014-800.webp 800w, viaggi/pizzighettone/webp/_LFB1014-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1014.jpg" alt="Campo arato a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1015.jpg" srcset="viaggi/pizzighettone/webp/_LFB1015-800.webp 800w, viaggi/pizzighettone/webp/_LFB1015-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1015.jpg" alt="Campo arato a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1016.jpg" srcset="viaggi/pizzighettone/webp/_LFB1016-800.webp 800w, viaggi/pizzighettone/webp/_LFB1016-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1016.jpg" alt="Campo arato a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1017.jpg" srcset="viaggi/pizzighettone/webp/_LFB1017-800.webp 800w, viaggi/pizzighettone/webp/_LFB1017-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1017.jpg" alt="Campo arato con albero a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 29 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1018.jpg" srcset="viaggi/pizzighettone/webp/_LFB1018-800.webp 800w, viaggi/pizzighettone/webp/_LFB1018-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1018.jpg" alt="Campo arato con ombra di albero a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 29 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1020.jpg" srcset="viaggi/pizzighettone/webp/_LFB1020-800.webp 800w, viaggi/pizzighettone/webp/_LFB1020-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1020.jpg" alt="Sedia bianca sull&#x27;Adda a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 33 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/pizzighettone/_LFB1023.jpg" srcset="viaggi/pizzighettone/webp/_LFB1023-800.webp 800w, viaggi/pizzighettone/webp/_LFB1023-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/pizzighettone/_LFB1023.jpg" alt="Barca da lavoro in disuso sull&#x27;Adda a Pizzighettone" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/400 s · ISO 100</figcaption></figure>
     </section>
 
     <!-- plugin-v35: condividi -->
+<!-- v44:esperienza-dest --><nav class="exp-nav" aria-label="Immergiti nelle foto"><a href="esperienza.html?dest=pizzighettone#post">Cartolina</a><a href="esperienza.html?dest=pizzighettone#audio">Ascolta</a><a href="esperienza.html?dest=pizzighettone#detail">Dettaglio nascosto</a></nav><!-- /v44:esperienza-dest -->
     <div class="share-row" aria-label="Condividi questa pagina">
       <span class="share-label">Condividi</span>
       <a class="share-whatsapp" href="https://wa.me/?text=Pizzighettone%2C%20Italia%20%E2%80%94%20fotografie%20su%20LorFab%20Photos%20https%3A%2F%2Florfabphotos.com%2Fpizzighettone.html" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.2A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.9"/><path transform="translate(6.1 6.1) scale(.49)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2Z"/></svg><span class="share-text">WhatsApp</span></a>
@@ -203,9 +969,9 @@
     <section class="similar" aria-label="Destinazioni simili">
       <h2>Destinazioni simili</h2>
       <div class="similar-grid">
-        <a class="similar-card" href="brescia.html"><img src="viaggi/brescia/IMG_3896.jpg" alt="Torre dell&#x27;Orologio e portici in Piazza della Loggia a Brescia sotto un cielo azzurro" loading="lazy"><div><strong>Brescia</strong><span>Italia · 2022</span></div></a>
-        <a class="similar-card" href="crespi.html"><img src="viaggi/crespi/_LFB1947.jpg" alt="Ponte ad arco sul fiume a Crespi d&#x27;Adda, tra rapide, rocce e alberi invernali spogli" loading="lazy"><div><strong>Crespi</strong><span>Italia · 2024</span></div></a>
-        <a class="similar-card" href="bozzola.html"><img src="viaggi/bozzola/IMG_4736.jpg" alt="Finestra aperta sulle colline verdi dell&#x27;Oltrepò Pavese viste da Bozzola, frazione di Valverde" loading="lazy"><div><strong>Bozzola</strong><span>Italia · 2023</span></div></a>
+        <a class="similar-card" href="brescia.html"><img src="viaggi/brescia/IMG_3896.jpg" alt="Torre dell&#x27;Orologio e portici in Piazza della Loggia a Brescia sotto un cielo azzurro" loading="lazy" decoding="async"><div><strong>Brescia</strong><span>Italia · 2022</span></div></a>
+        <a class="similar-card" href="crespi.html"><img src="viaggi/crespi/_LFB1947.jpg" alt="Ponte ad arco sul fiume a Crespi d&#x27;Adda, tra rapide, rocce e alberi invernali spogli" loading="lazy" decoding="async"><div><strong>Crespi</strong><span>Italia · 2024</span></div></a>
+        <a class="similar-card" href="bozzola.html"><img src="viaggi/bozzola/IMG_4736.jpg" alt="Finestra aperta sulle colline verdi dell&#x27;Oltrepò Pavese viste da Bozzola, frazione di Valverde" loading="lazy" decoding="async"><div><strong>Bozzola</strong><span>Italia · 2023</span></div></a>
       </div>
     </section>
     <!-- /plugin-v35: simili -->
@@ -240,9 +1006,19 @@
         <li><a href="maiorca.html">Maiorca <span>Spagna · 2023</span></a></li>
       </ul>
     </section>
-    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Scrivimi su Instagram</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© LorFab Photos</span></footer>
+    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
   </main>
   <script src="lightbox.js" defer></script>
-  <script src="plugin.js" defer></script>
-</body>
+  <script src="plugin.js?v=110" defer></script>
+<script data-toolbar-v52>(function(){
+var groups=[].slice.call(document.querySelectorAll('.tb-group'));
+function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
+groups.forEach(function(g){
+ var btn=g.querySelector('.tb-group-btn');if(!btn)return;
+ btn.addEventListener('click',function(e){e.stopPropagation();var open=g.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');if(open)closeAll(g);});
+ g.querySelectorAll('.tb-menu a').forEach(function(a){a.addEventListener('click',function(){closeAll(null);});});
+});
+document.addEventListener('click',function(e){if(!e.target.closest('.tb-group'))closeAll(null);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var open=document.querySelector('.tb-group.open .tb-group-btn');closeAll(null);if(open)open.focus();}});
+})();</script></body>
 </html>

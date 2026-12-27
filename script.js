@@ -688,7 +688,7 @@
 
 
   // --- Mappa piatta (v77, decisione Fabrizio): niente globo 3D.
-  /* v84-cork-map:start */
+  /* v112-cork-map:start */
   // Lavagna di sughero con cornice nera e continenti neri
   // (assets/mappa-sughero.svg?v=98 VETTORIALE nitida a ogni zoom,
   // Natural Earth dominio pubblico, reticolo lat/lon ogni 15 gradi,
@@ -760,12 +760,13 @@
     flatBoard.className = 'flat-board';
     flatBoard.style.backgroundImage = `url("${BASE}assets/mappa-sughero.svg?v=98")`;
     DOM.globeContainer.appendChild(flatBoard);
-    allMarkerData().forEach(d => flatBoard.appendChild(createFlatPin(d)));
+    countryGroups().forEach(d => flatBoard.appendChild(createFlatPin(d)));
+    buildCountryList();
     if (DOM.globeHint) {
       const span = DOM.globeHint.querySelector('span') || DOM.globeHint;
       span.textContent = IS_EN
-        ? 'TAP A PIN, OR A NUMBERED PIN FOR THE LIST OF PLACES'
-        : 'TOCCA UNA PUNTINA, O UN PIN CON NUMERINO PER L\u2019ELENCO DEI LUOGHI';
+        ? 'TAP A FLAG FOR THE LIST OF PLACES'
+        : 'TOCCA UNA BANDIERA PER L\u2019ELENCO DEI LUOGHI';
     }
     if (DOM.btnGlobePause) DOM.btnGlobePause.hidden = true;
     if (DOM.statusLabel) DOM.statusLabel.textContent = IS_EN ? 'MY PINS' : 'LE MIE PUNTINE';
@@ -773,45 +774,66 @@
     window.addEventListener('resize', () => setFlatView(state.flatView || 'mondo', true));
   }
 
-  function createFlatPin(d) {
-    const pin = document.createElement('button');
-    pin.type = 'button';
-    pin.className = 'flat-pin' + (d.cluster ? ' flat-pin-cluster' : '')
-      + (d.casa ? ' flat-pin-casa' : '')
-      + (!d.cluster && clusteredPlaceIds().has(d.id) ? ' flat-pin-clustered' : '');
-    const pos = flatXY(d.lat, d.lng);
-    pin.style.left = pos.x + '%';
-    pin.style.top = pos.y + '%';
-    pin.style.setProperty('--pin-color', pinColor(d.id));
-    const off = FLAT_LABEL_OFFSETS[d.id] || [0, 0];
-    pin.dataset.baseDx = off[0];
-    pin.dataset.baseDy = off[1];
-    setLabelOffset(pin, off[0], off[1]);
-    pin.style.setProperty('--label-rot', ((pinColor(d.id).charCodeAt(1) % 5) - 2) + 'deg');
-    pin.dataset.id = d.id;
-    pin.dataset.priority = d.cluster ? 90 : (d.casa ? 70 : 40 + Math.min(20, (d.photoCount || 0) / 10));
-    const label = d.cluster ? paeseDi(d).toUpperCase()
-      : (d.casa ? (IS_EN ? 'LODI \u00b7 HOME' : 'LODI \u00b7 CASA')
-        : (IS_EN ? (MAP_LABEL_EN[d.id] || titoloDi(d).toUpperCase()) : (d.label || d.titolo.toUpperCase())));
-    const code = (d.codice_paese || '').toLowerCase();
-    const flag = d.casa
-      ? `<img class="flat-flag" src="${BASE}assets/bandiera-lodi.svg" alt="" loading="lazy" decoding="async" onerror="this.remove()">`
-      : (code ? `<img class="flat-flag" src="${BASE}flags/${code}.png" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : '');
-    pin.setAttribute('aria-label', d.cluster
-      ? (IS_EN ? `${paeseDi(d)}: ${d.places.length} places. Open the list` : `${d.paese}: ${d.places.length} luoghi. Apri l'elenco`)
-      : (IS_EN ? `Open ${titoloDi(d)}` : `Apri ${d.titolo}`));
-    pin.innerHTML =
-      `<span class="flat-label">${flag}<span>${label}</span>`
-      + (d.cluster ? `<span class="flat-count">${d.places.length}</span>` : '')
-      + '</span>'
-      + '<span class="flat-leader" aria-hidden="true"></span>'
-      + '<span class="pushpin" aria-hidden="true"><span class="pushpin-needle"></span><span class="pushpin-head"></span></span>';
-    pin.addEventListener('click', () => {
-      state.lastMarkerClickTime = Date.now();
-      document.querySelectorAll('.flat-pin').forEach(n =>
-        n.classList.toggle('selected', n.dataset.id === d.id));
-      if (d.cluster) openClusterPanel(d); else selectTrip(d);
+  function countryGroups() {
+    const byCountry = new Map();
+    allMarkerData().filter(d => !d.cluster && d.paese).forEach(d => {
+      if (!byCountry.has(d.paese)) byCountry.set(d.paese, []);
+      byCountry.get(d.paese).push(d);
     });
+    const med = a => { const s=[...a].sort((x,y)=>x-y); return s[Math.floor(s.length/2)]; };
+    // Piccoli scostamenti Europa per non coprire le bandiere vicine.
+    const NUDGE = { gb:[-1.5,1], de:[1,1.2], cz:[2.2,-.6], pl:[3.4,1.4],
+      ba:[-1.2,-1], xk:[1.6,-1.6], gr:[2.6,-2.2], tr:[3.2,.4], es:[-1.6,-.8], it:[.4,.8] };
+    return [...byCountry.entries()].map(([paese, places]) => {
+      const ordered=[...places].sort((a,b)=>(b.casa?1:0)-(a.casa?1:0));
+      const code=(ordered[0].codice_paese||'').toLowerCase();
+      const n=NUDGE[code]||[0,0];
+      return { cluster:true, id:'cluster-'+(code||paese.toLowerCase()),
+        titolo:paese, paese, codice_paese:ordered[0].codice_paese,
+        places:ordered, lat:med(ordered.map(p=>p.lat))+n[1],
+        lng:med(ordered.map(p=>p.lng))+n[0] };
+    }).sort((a,b)=>paeseDi(a).localeCompare(paeseDi(b)));
+  }
+
+  function buildCountryList() {
+    document.querySelectorAll('.country-list').forEach(n=>n.remove());
+    const list=document.createElement('nav');
+    list.className='country-list';
+    list.setAttribute('aria-label', IS_EN ? 'Countries' : 'Paesi');
+    countryGroups().forEach(d=>{
+      const code=(d.codice_paese||'').toLowerCase();
+      const chip=document.createElement('button');
+      chip.type='button'; chip.className='country-chip'; chip.dataset.id=d.id;
+      chip.innerHTML=(code?`<img src="${BASE}flags/${code}.png" alt="" loading="lazy" onerror="this.remove()">`:'')
+        +`<span>${paeseDi(d)}</span>`;
+      chip.addEventListener('click',()=>openCountry(d));
+      list.appendChild(chip);
+    });
+    const main=document.querySelector('main');
+    if (main) main.after(list); else document.body.appendChild(list);
+  }
+
+  function openCountry(d) {
+    state.lastMarkerClickTime=Date.now();
+    document.querySelectorAll('.flat-pin,.country-chip').forEach(n=>
+      n.classList.toggle('selected', n.dataset.id===d.id));
+    if (d.places.length>1) openClusterPanel(d); else selectTrip(d.places[0]);
+  }
+
+  function createFlatPin(d) {
+    const pin=document.createElement('button');
+    pin.type='button'; pin.className='flat-pin flat-pin-country';
+    const pos=flatXY(d.lat,d.lng);
+    pin.style.left=pos.x+'%'; pin.style.top=pos.y+'%';
+    pin.dataset.id=d.id;
+    const code=(d.codice_paese||'').toLowerCase();
+    pin.setAttribute('aria-label', IS_EN
+      ? `${paeseDi(d)}: ${d.places.length} places. Open the list`
+      : `${d.paese}: ${d.places.length} luoghi. Apri l'elenco`);
+    pin.innerHTML=code
+      ? `<img class="flat-flag-pin" src="${BASE}flags/${code}.png" alt="" loading="lazy" decoding="async" onerror="this.remove()">`
+      : '';
+    pin.addEventListener('click',()=>openCountry(d));
     return pin;
   }
 
@@ -842,9 +864,8 @@
     flatBoard.style.setProperty('--pin-scale', String(view.pin || 1));
     // Mondo = cluster paese (>2 luoghi, numerino); ogni zoom
     // regione = destinazioni singole, mai cluster nascosti.
-    const expanded = name !== 'mondo';
-    state.clustersExpanded = expanded;
-    DOM.globeContainer.dataset.clusters = expanded ? 'expanded' : 'clustered';
+    state.clustersExpanded = false;
+    DOM.globeContainer.dataset.clusters = 'clustered';
     if (DOM.globeViews) {
       DOM.globeViews.querySelectorAll('button[data-view]').forEach(btn => {
         const active = btn.getAttribute('data-view') === name;
@@ -857,79 +878,13 @@
 
   function declutterFlatLabels() {
     if (!flatBoard) return;
-    const zoom = state.flatView && state.flatView !== 'mondo';
-    const items = [];
     flatBoard.querySelectorAll('.flat-pin').forEach(pin => {
-      const label = pin.querySelector('.flat-label');
-      const hiddenByCluster = zoom
-        ? pin.classList.contains('flat-pin-cluster')
-        : pin.classList.contains('flat-pin-clustered');
-      // Reset offset base prima di misurare.
-      setLabelOffset(pin, parseFloat(pin.dataset.baseDx || 0), parseFloat(pin.dataset.baseDy || 0));
-      pin.classList.remove('label-collided');
-      if (hiddenByCluster || !label) { pin.classList.add('flat-offscreen'); return; }
-      const r = pin.getBoundingClientRect();
-      const cx = (r.left + r.right) / 2, cy = (r.top + r.bottom) / 2;
-      const offscreen = zoom
-        ? (cx < -24 || cx > window.innerWidth + 24 || cy < 40 || cy > window.innerHeight + 24)
-        : (r.right < -70 || r.left > window.innerWidth + 70
-          || r.bottom < -70 || r.top > window.innerHeight + 70);
-      pin.classList.toggle('flat-offscreen', offscreen);
-      if (offscreen) return;
-      items.push({ pin, label,
-        dx: parseFloat(pin.dataset.baseDx || 0),
-        dy: parseFloat(pin.dataset.baseDy || 0),
-        priority: (pin.classList.contains('selected') ? 100 : 0)
-          + parseFloat(pin.dataset.priority || 40) });
-    });
-    if (!zoom) {
-      // Mondo: etichette declutterate per priorita' (cluster prima);
-      // il pin colorato resta sempre visibile e cliccabile.
-      const placed = [];
-      [...items].sort((a, b) => b.priority - a.priority).forEach(it => {
-        const r = it.label.getBoundingClientRect(), pad = 4;
-        const clash = placed.some(q => r.left - pad < q.right && r.right + pad > q.left
-          && r.top - pad < q.bottom && r.bottom + pad > q.top);
-        if (clash) it.pin.classList.add('label-collided'); else placed.push(r);
-      });
-      return;
-    }
-    // Zoom regione: NESSUNA etichetta nascosta. Posizionamento
-    // sequenziale per priorita': ogni etichetta prova offset a
-    // spirale attorno al pin finche' non tocca le gia' piazzate
-    // e resta in finestra.
-    const topMin = window.innerWidth < 760 ? 158 : 70;
-    const placed = [];
-    [...items].sort((a, b) => b.priority - a.priority).forEach(it => {
-      const r0 = it.label.getBoundingClientRect();
-      const candidates = [];
-      for (let ring = 0; ring <= 11; ring++) {
-        for (let gx = -ring; gx <= ring; gx++) {
-          for (let gy = -ring; gy <= ring; gy++) {
-            if (Math.max(Math.abs(gx), Math.abs(gy)) !== ring) continue;
-            candidates.push([gx * 15, gy * 13]);
-          }
-        }
-      }
-      let best = null;
-      for (const [ox, oy] of candidates) {
-        const r = { left: r0.left + ox, right: r0.right + ox,
-                    top: r0.top + oy, bottom: r0.bottom + oy };
-        if (r.left < 6 || r.right > window.innerWidth - 6
-            || r.top < topMin || r.bottom > window.innerHeight - 86) continue;
-        const pad = 9;
-        const clash = placed.some(q => r.left - pad < q.right && r.right + pad > q.left
-          && r.top - pad < q.bottom && r.bottom + pad > q.top);
-        if (!clash) { best = { ox, oy, r }; break; }
-        if (!best) best = { ox, oy, r };
-      }
-      if (!best) best = { ox: 0, oy: 0, r: r0 };
-      it.dx += best.ox; it.dy += best.oy;
-      setLabelOffset(it.pin, it.dx, it.dy);
-      placed.push(best.r);
+      const r=pin.getBoundingClientRect();
+      const off=r.right<-40||r.left>window.innerWidth+40||r.bottom<-40||r.top>window.innerHeight+40;
+      pin.classList.toggle('flat-offscreen', off);
     });
   }
-  /* v84-cork-map:end */
+  /* v112-cork-map:end */
 
   // --- 3D WebGL Globe Initialization (non usato da v77) (Globe.gl / Three.js) ---
   function initGlobe() {

@@ -6,17 +6,6 @@
   <title>Corfù in foto: Old Town veneziana e Paleokastritsa</title>
   <meta name="description" content="Fotografie di Corfù tra la Old Town veneziana, le Fortezze Vecchia e Nuova, il Liston, Paleokastritsa e le scogliere dello Ionio, tra storia e mare.">
   <link rel="canonical" href="https://lorfabphotos.com/corfu.html">
-  <meta property="og:type" content="article">
-  <meta property="og:locale" content="it_IT">
-  <meta property="og:site_name" content="LORFAB — Photography &amp; World Archive">
-  <meta property="og:title" content="Corfù in foto: Old Town veneziana e Paleokastritsa">
-  <meta property="og:description" content="Fotografie di Corfù tra la Old Town veneziana, le Fortezze Vecchia e Nuova, il Liston, Paleokastritsa e le scogliere dello Ionio, tra storia e mare.">
-  <meta property="og:url" content="https://lorfabphotos.com/corfu.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR-900.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Corfù in foto: Old Town veneziana e Paleokastritsa">
-  <meta name="twitter:description" content="Fotografie di Corfù tra la Old Town veneziana, le Fortezze Vecchia e Nuova, il Liston, Paleokastritsa e le scogliere dello Ionio, tra storia e mare.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,7 +30,6 @@
         }
       },
       "image": [
-        "https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR-900.webp",
         "https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR.jpg",
         "https://lorfabphotos.com/viaggi/corfu/_LFB4301-HDR.jpg",
         "https://lorfabphotos.com/viaggi/corfu/_LFB4304.jpg",
@@ -52,8 +40,1090 @@
         "https://lorfabphotos.com/viaggi/corfu/_LFB4329.jpg",
         "https://lorfabphotos.com/viaggi/corfu/_LFB4330.jpg",
         "https://lorfabphotos.com/viaggi/corfu/_LFB4334-HDR.jpg",
-        "https://lorfabphotos.com/viaggi/corfu/_LFB4337.jpg"
+        "https://lorfabphotos.com/viaggi/corfu/_LFB4337.jpg",
+        "https://lorfabphotos.com/viaggi/corfu/_LFB4338.jpg"
       ]
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Tramonto sul mare a Benitses, Corfù",
+      "caption": "Tramonto sul mare a Benitses, Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4301-HDR.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Barca a vela al tramonto a Benitses, Corfù",
+      "caption": "Barca a vela al tramonto a Benitses, Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4304.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Barche a vela al tramonto a Benitses, Corfù",
+      "caption": "Barche a vela al tramonto a Benitses, Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4306-HDR.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Barche a vela al tramonto a Benitses, Corfù",
+      "caption": "Barche a vela al tramonto a Benitses, Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4309.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Tramonto sul mare a Benitses, Corfù",
+      "caption": "Tramonto sul mare a Benitses, Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4311.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Aereo al tramonto a Benitses, Corfù",
+      "caption": "Aereo al tramonto a Benitses, Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4327.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Sole che tramonta sul mare a Benitses, Corfù",
+      "caption": "Sole che tramonta sul mare a Benitses, Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4329.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Tramonto dietro gli ombrelloni a Benitses, Corfù",
+      "caption": "Tramonto dietro gli ombrelloni a Benitses, Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4330.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Porta illuminata di notte a Benitses, Corfù",
+      "caption": "Porta illuminata di notte a Benitses, Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4334-HDR.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Palazzo Achilleion a Corfù",
+      "caption": "Palazzo Achilleion a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4337.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Vista sul mare dall'Achilleion di Corfù",
+      "caption": "Vista sul mare dall'Achilleion di Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4338.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Statua e facciata dell'Achilleion",
+      "caption": "Statua e facciata dell'Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4339.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Rilievo in pietra all'Achilleion, in bianco e nero",
+      "caption": "Rilievo in pietra all'Achilleion, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4340.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Statue nel giardino dell'Achilleion",
+      "caption": "Statue nel giardino dell'Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4341.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Portico dell'Achilleion dal basso",
+      "caption": "Portico dell'Achilleion dal basso",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4343.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Statua con lira all'Achilleion, in bianco e nero",
+      "caption": "Statua con lira all'Achilleion, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4344.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Colonne dell'Achilleion a Corfù",
+      "caption": "Colonne dell'Achilleion a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4348.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Statue nel giardino dell'Achilleion",
+      "caption": "Statue nel giardino dell'Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4349.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Facciata dell'Achilleion tra gli alberi",
+      "caption": "Facciata dell'Achilleion tra gli alberi",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4353-HDR.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Statua di Achille all'Achilleion",
+      "caption": "Statua di Achille all'Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4356-HDR.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Statua di Achille morente all'Achilleion",
+      "caption": "Statua di Achille morente all'Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4360.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Statua all'Achilleion di Corfù",
+      "caption": "Statua all'Achilleion di Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4361.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Statua di Atena tra le palme all'Achilleion",
+      "caption": "Statua di Atena tra le palme all'Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4362.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Statua di Atena all'Achilleion",
+      "caption": "Statua di Atena all'Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4367.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Statua di Atena all'Achilleion",
+      "caption": "Statua di Atena all'Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4368.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Statua di Atena tra gli alberi all'Achilleion",
+      "caption": "Statua di Atena tra gli alberi all'Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4369.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Statua di Atena all'Achilleion",
+      "caption": "Statua di Atena all'Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4370.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Costa di Corfù dall'alto",
+      "caption": "Costa di Corfù dall'alto",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4371.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Gatto nei giardini dell’Achilleion a Corfù",
+      "caption": "Gatto nei giardini dell’Achilleion a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4373.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Pergolato nel giardino dell'Achilleion",
+      "caption": "Pergolato nel giardino dell'Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4375.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Monastero di Vlacherna a Corfù",
+      "caption": "Monastero di Vlacherna a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4376.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Monastero di Vlacherna e pontile a Corfù",
+      "caption": "Monastero di Vlacherna e pontile a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4377.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Chiesa bianca di Vlacherna a Corfù",
+      "caption": "Chiesa bianca di Vlacherna a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4379.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Isola di Pontikonisi a Corfù",
+      "caption": "Isola di Pontikonisi a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4380.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Aereo sopra Corfù",
+      "caption": "Aereo sopra Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4381.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Gatto contro un muro bianco a Corfù",
+      "caption": "Gatto contro un muro bianco a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4383.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Chiesa di Vlacherna a Corfù",
+      "caption": "Chiesa di Vlacherna a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4384.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Campanile di Vlacherna tra gli alberi",
+      "caption": "Campanile di Vlacherna tra gli alberi",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4385.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Monastero di Vlacherna con aereo a Corfù",
+      "caption": "Monastero di Vlacherna con aereo a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4386.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Barca verso Pontikonisi a Corfù",
+      "caption": "Barca verso Pontikonisi a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4387.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Laguna e barche a Corfù",
+      "caption": "Laguna e barche a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4388.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Aereo sulla pista sul mare a Corfù",
+      "caption": "Aereo sulla pista sul mare a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4389.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Aereo in atterraggio a Corfù",
+      "caption": "Aereo in atterraggio a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4390.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Aereo in atterraggio a Corfù",
+      "caption": "Aereo in atterraggio a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4391-HDR.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Laguna e montagne a Corfù",
+      "caption": "Laguna e montagne a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4394.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Pista sul mare a Corfù",
+      "caption": "Pista sul mare a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4412.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Aereo in atterraggio visto da sotto a Corfù",
+      "caption": "Aereo in atterraggio visto da sotto a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4416.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Portici del Liston a Corfù",
+      "caption": "Portici del Liston a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4418.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Piccione bianco a Corfù",
+      "caption": "Piccione bianco a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4420.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Vicolo della città vecchia di Corfù",
+      "caption": "Vicolo della città vecchia di Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4421.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Palazzo giallo nella città vecchia di Corfù",
+      "caption": "Palazzo giallo nella città vecchia di Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4422.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Vicolo colorato della città vecchia di Corfù",
+      "caption": "Vicolo colorato della città vecchia di Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4423.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Fortezza Vecchia di Corfù",
+      "caption": "Fortezza Vecchia di Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4425.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Palazzi della città vecchia di Corfù",
+      "caption": "Palazzi della città vecchia di Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4427.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Facciate della città vecchia di Corfù",
+      "caption": "Facciate della città vecchia di Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4428.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Strada della città vecchia di Corfù",
+      "caption": "Strada della città vecchia di Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4432.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Fortezza Vecchia con aereo a Corfù",
+      "caption": "Fortezza Vecchia con aereo a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4439.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Luna sul mare a Corfù",
+      "caption": "Luna sul mare a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4440.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Luna tra le nuvole sul mare a Corfù",
+      "caption": "Luna tra le nuvole sul mare a Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4441.jpg",
+      "url": "https://lorfabphotos.com/corfu.html",
+      "name": "Luna e luci sul porto di Corfù",
+      "caption": "Luna e luci sul porto di Corfù",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
     },
     {
       "@type": "BreadcrumbList",
@@ -78,9 +1148,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="plugin.css">
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="style.css?v=110">
+  <link rel="stylesheet" href="plugin.css?v=110">
+  <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/corfu.html">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/corfu.html">
@@ -93,21 +1163,59 @@
   <meta name="apple-mobile-web-app-title" content="LorFab">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
-</head>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:site_name" content="LorFab Photos">
+  <meta property="og:title" content="Corfù in foto: Old Town veneziana e Paleokastritsa">
+  <meta property="og:description" content="Fotografie di Corfù tra la Old Town veneziana, le Fortezze Vecchia e Nuova, il Liston, Paleokastritsa e le scogliere dello Ionio, tra storia e mare.">
+  <meta property="og:url" content="https://lorfabphotos.com/corfu.html">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mare calmo a Corfù al tramonto, barca a vela lontana e profili di montagne sull&#x27;orizzonte rosato">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Corfù in foto: Old Town veneziana e Paleokastritsa">
+  <meta name="twitter:description" content="Fotografie di Corfù tra la Old Town veneziana, le Fortezze Vecchia e Nuova, il Liston, Paleokastritsa e le scogliere dello Ionio, tra storia e mare.">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR-og.jpg">
+  <meta name="twitter:image:alt" content="Mare calmo a Corfù al tramonto, barca a vela lontana e profili di montagne sull&#x27;orizzonte rosato">
+  <meta name="pinterest-rich-pin" content="true">
+  <!-- v41:preload -->
+  <link rel="preload" as="image" href="viaggi/corfu/webp/_LFB4298-HDR-1600.webp" fetchpriority="high">
+  <!-- /v41:preload -->
+  <link rel="stylesheet" href="esperienza.css?v=110">
+<style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}
+.site-header{height:auto;min-height:64px;flex-wrap:wrap;row-gap:2px;padding-top:8px;padding-bottom:8px;box-sizing:border-box;max-width:100vw;overflow:visible}
+.site-header nav,.v7-nav,.header-right{display:flex;flex-wrap:wrap;gap:2px 4px;justify-content:flex-end;align-items:center;min-width:0;max-width:100%}
+.site-header .nav-link,.v7-nav .nav-link{font-size:11px;letter-spacing:.08em;padding:7px 8px;min-height:38px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:none;border:0;cursor:pointer;color:inherit;font-family:inherit;text-transform:uppercase}
+.tb-ico{width:16px;height:16px;flex:0 0 auto}
+.tb-chev{width:11px;height:11px;flex:0 0 auto;transition:transform .18s ease}
+.tb-group{position:relative;display:inline-flex;padding-bottom:10px;margin-bottom:-10px}
+.tb-group.open .tb-chev{transform:rotate(180deg)}
+.tb-group-btn.tb-active,.site-header .nav-link[aria-current="page"]{color:#fff}
+.tb-group.open .tb-group-btn{color:#fff;background:rgba(255,255,255,.08);border-radius:9px}
+.tb-menu{position:absolute;top:100%;left:0;min-width:224px;background:#0a0a0a;border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 6px 6px;display:none;flex-direction:column;z-index:1300;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.tb-menu::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
+.tb-group.open .tb-menu{display:flex;animation:tbDrop .16s ease}
+@keyframes tbDrop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.tb-menu a{display:flex;align-items:center;gap:10px;padding:12px;border-radius:9px;color:rgba(255,255,255,.88);font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.tb-menu a:hover,.tb-menu a:focus-visible{background:rgba(255,255,255,.09);color:#fff}
+.tb-menu a[aria-current="page"]{background:rgba(255,255,255,.12);color:#fff}
+.site-header .lang-switch{display:inline-flex;gap:6px;align-items:center}
+.footer-copy{font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.55);margin-left:auto;white-space:nowrap}
+@media(max-width:760px){html{scroll-padding-top:165px}section[id],main [id]{scroll-margin-top:165px}.site-header{padding-left:10px;padding-right:10px}.brand-sub{display:none}.site-header nav,.v7-nav,.header-right{justify-content:flex-start;width:100%}.site-header .nav-link,.v7-nav .nav-link{font-size:10px;letter-spacing:.04em;padding:6px 6px;min-height:36px}.tb-group{padding-bottom:0;margin-bottom:0}.tb-group.open{flex:1 1 100%;flex-direction:column;align-items:stretch}.tb-menu{position:static;min-width:0;width:100%;box-sizing:border-box;margin:2px 0 6px;padding:6px;box-shadow:none}.tb-menu::before{display:none}.tb-menu a{padding:12px}.footer-copy{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.tb-group.open .tb-menu{animation:none}.tb-chev{transition:none}}
+</style></head>
 <body class="static-page">
   <header class="site-header">
     <div class="header-left">
-      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true">
+      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true" decoding="async" loading="lazy">
         <span class="brand-title">LORFAB</span>
         <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
       </a>
     </div>
-    <nav class="header-right">
-      <a href="index.html" class="nav-link">HOME</a>
-      <a href="mondo.html" class="nav-link">MAPPAMONDO</a>
-      <a href="https://www.instagram.com/lorfab_photos" class="nav-link" target="_blank" rel="noopener">INSTAGRAM</a>
-      <a href="bio.html" class="nav-link">BIO</a>
-    <button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true" loading="eager" decoding="async">IT</span><a class="lang-item" href="en/corfu.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true" loading="eager" decoding="async">EN</a></span></nav>
+    <nav class="header-right toolbar-nav" aria-label="Navigazione principale"><a href="index.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>HOME</a><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-esplora"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>ESPLORA<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-esplora" role="menu"><a href="mondo.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Le mie puntine</a><a href="index.html#destinazioni" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Destinazioni</a><a href="diari.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Diari di viaggio</a><a href="storie.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 6 3.5-6 3.5z"/></svg>Storie</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-interattivo"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>INTERATTIVO<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-interattivo" role="menu"><a href="esperienza.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c3-3 6-3 9 0s6 3 9 0"/><path d="M2 14c3-3 6-3 9 0s6 3 9 0"/><path d="M2 20c3-3 6-3 9 0s6 3 9 0"/></svg>Immergiti</a><a href="giochi.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 4.9 6.2l-.7 2.6a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-1.9 2a2.5 2.5 0 0 1-4.3-1.2l-.7-2.6A5 5 0 0 1 7 8z"/><path d="M7.5 11v4M5.5 13h4"/><circle cx="16" cy="11.5" r=".7" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.7" r=".7" fill="currentColor" stroke="none"/></svg>Giochi</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-segui"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0V12a10 10 0 1 0-4 8"/></svg>SEGUIMI<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-segui" role="menu"><a href="instagram.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="index.html#newsletter" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Newsletter</a></div></div><a href="bio.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-3.8 3.9-6 8-6s7.4 2.2 8 6"/></svg>BIO</a><button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true">IT</span><a class="lang-item" href="en/corfu.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true">EN</a></span></nav>
   </header>
 
   <main class="static-main">
@@ -117,9 +1225,9 @@
     <p class="static-kicker">Grecia · 2026</p>
     <h1 class="static-title">Corfù</h1>
     <p class="static-subtitle">Eredità veneziana, scogliere ioniche e la luce d&#x27;oro dell&#x27;Eptaneso</p>
-    <p class="static-meta">61 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">60 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Corf%C3%B9%2C%20Grecia" target="_blank" rel="noopener" aria-label="Apri Corfù su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/corfu/_LFB4298-HDR-900.webp" alt="Fotografia di copertina di Corfù, Grecia: Eredità veneziana, scogliere ioniche e la luce d&#x27;oro dell&#x27;Eptaneso" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/corfu/_LFB4298-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4298-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4298-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4298-HDR.jpg" alt="Tramonto sul mare a Benitses, Corfù" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Un itinerario fotografico nell&#x27;isola dello Ionio: la densità urbana e fortificata della Old Town veneziana, le coste scolpite di Paleokastritsa e i riflessi radenti sul mare.</p>
       <p>Corfù rappresenta una declinazione singolare della luce greca, dove l&#x27;impronta classica ed egea si fonde con l&#x27;eleganza neoclassica e le severe strutture difensive della Repubblica di Venezia. Il centro storico della città di Corfù, protetto dalla Fortezza Vecchia e dalla Fortezza Nuova, offre una fitta rete di vicoli lastricati (kantounia) e facciate dai toni ocra e terracotta che catturano la luce calda del pomeriggio.</p>
@@ -147,70 +1255,70 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Corfù">
-      <figure><img src="viaggi/corfu/_LFB4298-HDR-900.webp" alt="geometrie e architettura a Corfù — fotografia 1 di 61 di Corfù, Grecia" loading="eager" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4298-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4298-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4298-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4298-HDR.jpg" alt="Tramonto sul mare a Benitses, Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4301-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4301-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4301-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4301-HDR.jpg" alt="Barca a vela al tramonto a Benitses, Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4304.jpg" srcset="viaggi/corfu/webp/_LFB4304-800.webp 800w, viaggi/corfu/webp/_LFB4304-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4304.jpg" alt="Barche a vela al tramonto a Benitses, Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4306-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4306-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4306-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4306-HDR.jpg" alt="Barche a vela al tramonto a Benitses, Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4309.jpg" srcset="viaggi/corfu/webp/_LFB4309-800.webp 800w, viaggi/corfu/webp/_LFB4309-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4309.jpg" alt="Tramonto sul mare a Benitses, Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4311.jpg" srcset="viaggi/corfu/webp/_LFB4311-800.webp 800w, viaggi/corfu/webp/_LFB4311-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4311.jpg" alt="Aereo al tramonto a Benitses, Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4327.jpg" srcset="viaggi/corfu/webp/_LFB4327-800.webp 800w, viaggi/corfu/webp/_LFB4327-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4327.jpg" alt="Sole che tramonta sul mare a Benitses, Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4329.jpg" srcset="viaggi/corfu/webp/_LFB4329-800.webp 800w, viaggi/corfu/webp/_LFB4329-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4329.jpg" alt="Tramonto dietro gli ombrelloni a Benitses, Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4330.jpg" srcset="viaggi/corfu/webp/_LFB4330-800.webp 800w, viaggi/corfu/webp/_LFB4330-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4330.jpg" alt="Porta illuminata di notte a Benitses, Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4334-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4334-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4334-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4334-HDR.jpg" alt="Palazzo Achilleion a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4337.jpg" srcset="viaggi/corfu/webp/_LFB4337-800.webp 800w, viaggi/corfu/webp/_LFB4337-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4337.jpg" alt="Vista sul mare dall&#x27;Achilleion di Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4338.jpg" srcset="viaggi/corfu/webp/_LFB4338-800.webp 800w, viaggi/corfu/webp/_LFB4338-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4338.jpg" alt="Statua e facciata dell&#x27;Achilleion" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4339.jpg" srcset="viaggi/corfu/webp/_LFB4339-800.webp 800w, viaggi/corfu/webp/_LFB4339-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4339.jpg" alt="Rilievo in pietra all&#x27;Achilleion, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4340.jpg" srcset="viaggi/corfu/webp/_LFB4340-800.webp 800w, viaggi/corfu/webp/_LFB4340-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4340.jpg" alt="Statue nel giardino dell&#x27;Achilleion" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4341.jpg" srcset="viaggi/corfu/webp/_LFB4341-800.webp 800w, viaggi/corfu/webp/_LFB4341-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4341.jpg" alt="Portico dell&#x27;Achilleion dal basso" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4343.jpg" srcset="viaggi/corfu/webp/_LFB4343-800.webp 800w, viaggi/corfu/webp/_LFB4343-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4343.jpg" alt="Statua con lira all&#x27;Achilleion, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4344.jpg" srcset="viaggi/corfu/webp/_LFB4344-800.webp 800w, viaggi/corfu/webp/_LFB4344-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4344.jpg" alt="Colonne dell&#x27;Achilleion a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4348.jpg" srcset="viaggi/corfu/webp/_LFB4348-800.webp 800w, viaggi/corfu/webp/_LFB4348-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4348.jpg" alt="Statue nel giardino dell&#x27;Achilleion" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4349.jpg" srcset="viaggi/corfu/webp/_LFB4349-800.webp 800w, viaggi/corfu/webp/_LFB4349-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4349.jpg" alt="Facciata dell&#x27;Achilleion tra gli alberi" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4353-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4353-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4353-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4353-HDR.jpg" alt="Statua di Achille all&#x27;Achilleion" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4356-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4356-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4356-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4356-HDR.jpg" alt="Statua di Achille morente all&#x27;Achilleion" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4360.jpg" srcset="viaggi/corfu/webp/_LFB4360-800.webp 800w, viaggi/corfu/webp/_LFB4360-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4360.jpg" alt="Statua all&#x27;Achilleion di Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4361.jpg" srcset="viaggi/corfu/webp/_LFB4361-800.webp 800w, viaggi/corfu/webp/_LFB4361-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4361.jpg" alt="Statua di Atena tra le palme all&#x27;Achilleion" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4362.jpg" srcset="viaggi/corfu/webp/_LFB4362-800.webp 800w, viaggi/corfu/webp/_LFB4362-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4362.jpg" alt="Statua di Atena all&#x27;Achilleion" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4367.jpg" srcset="viaggi/corfu/webp/_LFB4367-800.webp 800w, viaggi/corfu/webp/_LFB4367-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4367.jpg" alt="Statua di Atena all&#x27;Achilleion" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4368.jpg" srcset="viaggi/corfu/webp/_LFB4368-800.webp 800w, viaggi/corfu/webp/_LFB4368-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4368.jpg" alt="Statua di Atena tra gli alberi all&#x27;Achilleion" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4369.jpg" srcset="viaggi/corfu/webp/_LFB4369-800.webp 800w, viaggi/corfu/webp/_LFB4369-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4369.jpg" alt="Statua di Atena all&#x27;Achilleion" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4370.jpg" srcset="viaggi/corfu/webp/_LFB4370-800.webp 800w, viaggi/corfu/webp/_LFB4370-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4370.jpg" alt="Costa di Corfù dall&#x27;alto" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4371.jpg" srcset="viaggi/corfu/webp/_LFB4371-800.webp 800w, viaggi/corfu/webp/_LFB4371-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4371.jpg" alt="Gatto nei giardini dell’Achilleion a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4373.jpg" srcset="viaggi/corfu/webp/_LFB4373-800.webp 800w, viaggi/corfu/webp/_LFB4373-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4373.jpg" alt="Pergolato nel giardino dell&#x27;Achilleion" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4375.jpg" srcset="viaggi/corfu/webp/_LFB4375-800.webp 800w, viaggi/corfu/webp/_LFB4375-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4375.jpg" alt="Monastero di Vlacherna a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4376.jpg" srcset="viaggi/corfu/webp/_LFB4376-800.webp 800w, viaggi/corfu/webp/_LFB4376-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4376.jpg" alt="Monastero di Vlacherna e pontile a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4377.jpg" srcset="viaggi/corfu/webp/_LFB4377-800.webp 800w, viaggi/corfu/webp/_LFB4377-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4377.jpg" alt="Chiesa bianca di Vlacherna a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4379.jpg" srcset="viaggi/corfu/webp/_LFB4379-800.webp 800w, viaggi/corfu/webp/_LFB4379-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4379.jpg" alt="Isola di Pontikonisi a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4380.jpg" srcset="viaggi/corfu/webp/_LFB4380-800.webp 800w, viaggi/corfu/webp/_LFB4380-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4380.jpg" alt="Aereo sopra Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4381.jpg" srcset="viaggi/corfu/webp/_LFB4381-800.webp 800w, viaggi/corfu/webp/_LFB4381-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4381.jpg" alt="Gatto contro un muro bianco a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4383.jpg" srcset="viaggi/corfu/webp/_LFB4383-800.webp 800w, viaggi/corfu/webp/_LFB4383-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4383.jpg" alt="Chiesa di Vlacherna a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4384.jpg" srcset="viaggi/corfu/webp/_LFB4384-800.webp 800w, viaggi/corfu/webp/_LFB4384-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4384.jpg" alt="Campanile di Vlacherna tra gli alberi" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4385.jpg" srcset="viaggi/corfu/webp/_LFB4385-800.webp 800w, viaggi/corfu/webp/_LFB4385-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4385.jpg" alt="Monastero di Vlacherna con aereo a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4386.jpg" srcset="viaggi/corfu/webp/_LFB4386-800.webp 800w, viaggi/corfu/webp/_LFB4386-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4386.jpg" alt="Barca verso Pontikonisi a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4387.jpg" srcset="viaggi/corfu/webp/_LFB4387-800.webp 800w, viaggi/corfu/webp/_LFB4387-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4387.jpg" alt="Laguna e barche a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4388.jpg" srcset="viaggi/corfu/webp/_LFB4388-800.webp 800w, viaggi/corfu/webp/_LFB4388-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4388.jpg" alt="Aereo sulla pista sul mare a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4389.jpg" srcset="viaggi/corfu/webp/_LFB4389-800.webp 800w, viaggi/corfu/webp/_LFB4389-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4389.jpg" alt="Aereo in atterraggio a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4390.jpg" srcset="viaggi/corfu/webp/_LFB4390-800.webp 800w, viaggi/corfu/webp/_LFB4390-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4390.jpg" alt="Aereo in atterraggio a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4391-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4391-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4391-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4391-HDR.jpg" alt="Laguna e montagne a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4394.jpg" srcset="viaggi/corfu/webp/_LFB4394-800.webp 800w, viaggi/corfu/webp/_LFB4394-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4394.jpg" alt="Pista sul mare a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4412.jpg" srcset="viaggi/corfu/webp/_LFB4412-800.webp 800w, viaggi/corfu/webp/_LFB4412-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4412.jpg" alt="Aereo in atterraggio visto da sotto a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4416.jpg" srcset="viaggi/corfu/webp/_LFB4416-800.webp 800w, viaggi/corfu/webp/_LFB4416-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4416.jpg" alt="Portici del Liston a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4418.jpg" srcset="viaggi/corfu/webp/_LFB4418-800.webp 800w, viaggi/corfu/webp/_LFB4418-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4418.jpg" alt="Piccione bianco a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4420.jpg" srcset="viaggi/corfu/webp/_LFB4420-800.webp 800w, viaggi/corfu/webp/_LFB4420-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4420.jpg" alt="Vicolo della città vecchia di Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4421.jpg" srcset="viaggi/corfu/webp/_LFB4421-800.webp 800w, viaggi/corfu/webp/_LFB4421-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4421.jpg" alt="Palazzo giallo nella città vecchia di Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4422.jpg" srcset="viaggi/corfu/webp/_LFB4422-800.webp 800w, viaggi/corfu/webp/_LFB4422-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4422.jpg" alt="Vicolo colorato della città vecchia di Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4423.jpg" srcset="viaggi/corfu/webp/_LFB4423-800.webp 800w, viaggi/corfu/webp/_LFB4423-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4423.jpg" alt="Fortezza Vecchia di Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4425.jpg" srcset="viaggi/corfu/webp/_LFB4425-800.webp 800w, viaggi/corfu/webp/_LFB4425-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4425.jpg" alt="Palazzi della città vecchia di Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4427.jpg" srcset="viaggi/corfu/webp/_LFB4427-800.webp 800w, viaggi/corfu/webp/_LFB4427-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4427.jpg" alt="Facciate della città vecchia di Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4428.jpg" srcset="viaggi/corfu/webp/_LFB4428-800.webp 800w, viaggi/corfu/webp/_LFB4428-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4428.jpg" alt="Strada della città vecchia di Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4432.jpg" srcset="viaggi/corfu/webp/_LFB4432-800.webp 800w, viaggi/corfu/webp/_LFB4432-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4432.jpg" alt="Fortezza Vecchia con aereo a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4439.jpg" srcset="viaggi/corfu/webp/_LFB4439-800.webp 800w, viaggi/corfu/webp/_LFB4439-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4439.jpg" alt="Luna sul mare a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4440.jpg" srcset="viaggi/corfu/webp/_LFB4440-800.webp 800w, viaggi/corfu/webp/_LFB4440-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4440.jpg" alt="Luna tra le nuvole sul mare a Corfù" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/corfu/_LFB4441.jpg" srcset="viaggi/corfu/webp/_LFB4441-800.webp 800w, viaggi/corfu/webp/_LFB4441-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4441.jpg" alt="Luna e luci sul porto di Corfù" loading="lazy" decoding="async"></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4298-HDR-800.avif 800w, viaggi/corfu/avif/_LFB4298-HDR-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4298-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4298-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4298-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4298-HDR.jpg" alt="Tramonto sul mare a Benitses, Corfù" loading="eager" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/6.3 · 1/250 s · ISO 250</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4301-HDR-800.avif 800w, viaggi/corfu/avif/_LFB4301-HDR-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4301-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4301-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4301-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4301-HDR.jpg" alt="Barca a vela al tramonto a Benitses, Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5.6 · 1/2000 s · ISO 250</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4304-800.avif 800w, viaggi/corfu/avif/_LFB4304-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4304.jpg" srcset="viaggi/corfu/webp/_LFB4304-800.webp 800w, viaggi/corfu/webp/_LFB4304-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4304.jpg" alt="Barche a vela al tramonto a Benitses, Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5.6 · 1/250 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4306-HDR-800.avif 800w, viaggi/corfu/avif/_LFB4306-HDR-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4306-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4306-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4306-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4306-HDR.jpg" alt="Barche a vela al tramonto a Benitses, Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 45 mm · f/7.1 · 1/250 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4309-800.avif 800w, viaggi/corfu/avif/_LFB4309-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4309.jpg" srcset="viaggi/corfu/webp/_LFB4309-800.webp 800w, viaggi/corfu/webp/_LFB4309-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4309.jpg" alt="Tramonto sul mare a Benitses, Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 29 mm · f/7.1 · 1/250 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4311-800.avif 800w, viaggi/corfu/avif/_LFB4311-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4311.jpg" srcset="viaggi/corfu/webp/_LFB4311-800.webp 800w, viaggi/corfu/webp/_LFB4311-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4311.jpg" alt="Aereo al tramonto a Benitses, Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 52 mm · f/7.1 · 1/250 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4327-800.avif 800w, viaggi/corfu/avif/_LFB4327-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4327.jpg" srcset="viaggi/corfu/webp/_LFB4327-800.webp 800w, viaggi/corfu/webp/_LFB4327-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4327.jpg" alt="Sole che tramonta sul mare a Benitses, Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 29 mm · f/13 · 1/200 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4329-800.avif 800w, viaggi/corfu/avif/_LFB4329-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4329.jpg" srcset="viaggi/corfu/webp/_LFB4329-800.webp 800w, viaggi/corfu/webp/_LFB4329-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4329.jpg" alt="Tramonto dietro gli ombrelloni a Benitses, Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 60 mm · f/13 · 1/200 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4330-800.avif 800w, viaggi/corfu/avif/_LFB4330-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4330.jpg" srcset="viaggi/corfu/webp/_LFB4330-800.webp 800w, viaggi/corfu/webp/_LFB4330-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4330.jpg" alt="Porta illuminata di notte a Benitses, Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/13 · 1/200 s · ISO 125</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4334-HDR-800.avif 800w, viaggi/corfu/avif/_LFB4334-HDR-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4334-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4334-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4334-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4334-HDR.jpg" alt="Palazzo Achilleion a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/2000 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4337-800.avif 800w, viaggi/corfu/avif/_LFB4337-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4337.jpg" srcset="viaggi/corfu/webp/_LFB4337-800.webp 800w, viaggi/corfu/webp/_LFB4337-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4337.jpg" alt="Vista sul mare dall&#x27;Achilleion di Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 43 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4338-800.avif 800w, viaggi/corfu/avif/_LFB4338-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4338.jpg" srcset="viaggi/corfu/webp/_LFB4338-800.webp 800w, viaggi/corfu/webp/_LFB4338-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4338.jpg" alt="Statua e facciata dell&#x27;Achilleion" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4339-800.avif 800w, viaggi/corfu/avif/_LFB4339-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4339.jpg" srcset="viaggi/corfu/webp/_LFB4339-800.webp 800w, viaggi/corfu/webp/_LFB4339-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4339.jpg" alt="Rilievo in pietra all&#x27;Achilleion, in bianco e nero" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 29 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4340-800.avif 800w, viaggi/corfu/avif/_LFB4340-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4340.jpg" srcset="viaggi/corfu/webp/_LFB4340-800.webp 800w, viaggi/corfu/webp/_LFB4340-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4340.jpg" alt="Statue nel giardino dell&#x27;Achilleion" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 31 mm · f/8 · 1/400 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4341-800.avif 800w, viaggi/corfu/avif/_LFB4341-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4341.jpg" srcset="viaggi/corfu/webp/_LFB4341-800.webp 800w, viaggi/corfu/webp/_LFB4341-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4341.jpg" alt="Portico dell&#x27;Achilleion dal basso" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/400 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4343-800.avif 800w, viaggi/corfu/avif/_LFB4343-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4343.jpg" srcset="viaggi/corfu/webp/_LFB4343-800.webp 800w, viaggi/corfu/webp/_LFB4343-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4343.jpg" alt="Statua con lira all&#x27;Achilleion, in bianco e nero" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 34 mm · f/4 · 1/400 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4344-800.avif 800w, viaggi/corfu/avif/_LFB4344-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4344.jpg" srcset="viaggi/corfu/webp/_LFB4344-800.webp 800w, viaggi/corfu/webp/_LFB4344-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4344.jpg" alt="Colonne dell&#x27;Achilleion a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 53 mm · f/7.1 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4348-800.avif 800w, viaggi/corfu/avif/_LFB4348-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4348.jpg" srcset="viaggi/corfu/webp/_LFB4348-800.webp 800w, viaggi/corfu/webp/_LFB4348-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4348.jpg" alt="Statue nel giardino dell&#x27;Achilleion" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 37 mm · f/7.1 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4349-800.avif 800w, viaggi/corfu/avif/_LFB4349-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4349.jpg" srcset="viaggi/corfu/webp/_LFB4349-800.webp 800w, viaggi/corfu/webp/_LFB4349-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4349.jpg" alt="Facciata dell&#x27;Achilleion tra gli alberi" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 33 mm · f/7.1 · 1/400 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4353-HDR-800.avif 800w, viaggi/corfu/avif/_LFB4353-HDR-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4353-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4353-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4353-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4353-HDR.jpg" alt="Statua di Achille all&#x27;Achilleion" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 30 mm · f/7.1 · 1/2000 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4356-HDR-800.avif 800w, viaggi/corfu/avif/_LFB4356-HDR-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4356-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4356-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4356-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4356-HDR.jpg" alt="Statua di Achille morente all&#x27;Achilleion" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/4 · 1/5000 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4360-800.avif 800w, viaggi/corfu/avif/_LFB4360-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4360.jpg" srcset="viaggi/corfu/webp/_LFB4360-800.webp 800w, viaggi/corfu/webp/_LFB4360-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4360.jpg" alt="Statua all&#x27;Achilleion di Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/4 · 1/640 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4361-800.avif 800w, viaggi/corfu/avif/_LFB4361-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4361.jpg" srcset="viaggi/corfu/webp/_LFB4361-800.webp 800w, viaggi/corfu/webp/_LFB4361-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4361.jpg" alt="Statua di Atena tra le palme all&#x27;Achilleion" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 47 mm · f/4 · 1/640 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4362-800.avif 800w, viaggi/corfu/avif/_LFB4362-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4362.jpg" srcset="viaggi/corfu/webp/_LFB4362-800.webp 800w, viaggi/corfu/webp/_LFB4362-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4362.jpg" alt="Statua di Atena all&#x27;Achilleion" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 29 mm · f/4.5 · 1/640 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4367-800.avif 800w, viaggi/corfu/avif/_LFB4367-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4367.jpg" srcset="viaggi/corfu/webp/_LFB4367-800.webp 800w, viaggi/corfu/webp/_LFB4367-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4367.jpg" alt="Statua di Atena all&#x27;Achilleion" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/4 · 1/800 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4368-800.avif 800w, viaggi/corfu/avif/_LFB4368-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4368.jpg" srcset="viaggi/corfu/webp/_LFB4368-800.webp 800w, viaggi/corfu/webp/_LFB4368-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4368.jpg" alt="Statua di Atena tra gli alberi all&#x27;Achilleion" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 28 mm · f/6.3 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4369-800.avif 800w, viaggi/corfu/avif/_LFB4369-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4369.jpg" srcset="viaggi/corfu/webp/_LFB4369-800.webp 800w, viaggi/corfu/webp/_LFB4369-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4369.jpg" alt="Statua di Atena all&#x27;Achilleion" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 67 mm · f/6.3 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4370-800.avif 800w, viaggi/corfu/avif/_LFB4370-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4370.jpg" srcset="viaggi/corfu/webp/_LFB4370-800.webp 800w, viaggi/corfu/webp/_LFB4370-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4370.jpg" alt="Costa di Corfù dall&#x27;alto" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 70 mm · f/9 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4371-800.avif 800w, viaggi/corfu/avif/_LFB4371-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4371.jpg" srcset="viaggi/corfu/webp/_LFB4371-800.webp 800w, viaggi/corfu/webp/_LFB4371-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4371.jpg" alt="Gatto nei giardini dell’Achilleion a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 70 mm · f/4 · 1/250 s · ISO 250</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4373-800.avif 800w, viaggi/corfu/avif/_LFB4373-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4373.jpg" srcset="viaggi/corfu/webp/_LFB4373-800.webp 800w, viaggi/corfu/webp/_LFB4373-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4373.jpg" alt="Pergolato nel giardino dell&#x27;Achilleion" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 29 mm · f/8 · 1/250 s · ISO 250</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4375-800.avif 800w, viaggi/corfu/avif/_LFB4375-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4375.jpg" srcset="viaggi/corfu/webp/_LFB4375-800.webp 800w, viaggi/corfu/webp/_LFB4375-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4375.jpg" alt="Monastero di Vlacherna a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 43 mm · f/5 · 1/1000 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4376-800.avif 800w, viaggi/corfu/avif/_LFB4376-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4376.jpg" srcset="viaggi/corfu/webp/_LFB4376-800.webp 800w, viaggi/corfu/webp/_LFB4376-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4376.jpg" alt="Monastero di Vlacherna e pontile a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 45 mm · f/8 · 1/500 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4377-800.avif 800w, viaggi/corfu/avif/_LFB4377-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4377.jpg" srcset="viaggi/corfu/webp/_LFB4377-800.webp 800w, viaggi/corfu/webp/_LFB4377-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4377.jpg" alt="Chiesa bianca di Vlacherna a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/500 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4379-800.avif 800w, viaggi/corfu/avif/_LFB4379-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4379.jpg" srcset="viaggi/corfu/webp/_LFB4379-800.webp 800w, viaggi/corfu/webp/_LFB4379-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4379.jpg" alt="Isola di Pontikonisi a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 60 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4380-800.avif 800w, viaggi/corfu/avif/_LFB4380-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4380.jpg" srcset="viaggi/corfu/webp/_LFB4380-800.webp 800w, viaggi/corfu/webp/_LFB4380-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4380.jpg" alt="Aereo sopra Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 63 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4381-800.avif 800w, viaggi/corfu/avif/_LFB4381-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4381.jpg" srcset="viaggi/corfu/webp/_LFB4381-800.webp 800w, viaggi/corfu/webp/_LFB4381-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4381.jpg" alt="Gatto contro un muro bianco a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/4 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4383-800.avif 800w, viaggi/corfu/avif/_LFB4383-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4383.jpg" srcset="viaggi/corfu/webp/_LFB4383-800.webp 800w, viaggi/corfu/webp/_LFB4383-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4383.jpg" alt="Chiesa di Vlacherna a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4384-800.avif 800w, viaggi/corfu/avif/_LFB4384-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4384.jpg" srcset="viaggi/corfu/webp/_LFB4384-800.webp 800w, viaggi/corfu/webp/_LFB4384-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4384.jpg" alt="Campanile di Vlacherna tra gli alberi" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 27 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4385-800.avif 800w, viaggi/corfu/avif/_LFB4385-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4385.jpg" srcset="viaggi/corfu/webp/_LFB4385-800.webp 800w, viaggi/corfu/webp/_LFB4385-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4385.jpg" alt="Monastero di Vlacherna con aereo a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 61 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4386-800.avif 800w, viaggi/corfu/avif/_LFB4386-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4386.jpg" srcset="viaggi/corfu/webp/_LFB4386-800.webp 800w, viaggi/corfu/webp/_LFB4386-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4386.jpg" alt="Barca verso Pontikonisi a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 41 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4387-800.avif 800w, viaggi/corfu/avif/_LFB4387-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4387.jpg" srcset="viaggi/corfu/webp/_LFB4387-800.webp 800w, viaggi/corfu/webp/_LFB4387-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4387.jpg" alt="Laguna e barche a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4388-800.avif 800w, viaggi/corfu/avif/_LFB4388-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4388.jpg" srcset="viaggi/corfu/webp/_LFB4388-800.webp 800w, viaggi/corfu/webp/_LFB4388-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4388.jpg" alt="Aereo sulla pista sul mare a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 51 mm · f/8 · 1/640 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4389-800.avif 800w, viaggi/corfu/avif/_LFB4389-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4389.jpg" srcset="viaggi/corfu/webp/_LFB4389-800.webp 800w, viaggi/corfu/webp/_LFB4389-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4389.jpg" alt="Aereo in atterraggio a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 46 mm · f/8 · 1/400 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4390-800.avif 800w, viaggi/corfu/avif/_LFB4390-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4390.jpg" srcset="viaggi/corfu/webp/_LFB4390-800.webp 800w, viaggi/corfu/webp/_LFB4390-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4390.jpg" alt="Aereo in atterraggio a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 58 mm · f/8 · 1/400 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4391-HDR-800.avif 800w, viaggi/corfu/avif/_LFB4391-HDR-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4391-HDR.jpg" srcset="viaggi/corfu/webp/_LFB4391-HDR-800.webp 800w, viaggi/corfu/webp/_LFB4391-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4391-HDR.jpg" alt="Laguna e montagne a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 51 mm · f/8 · 1/3200 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4394-800.avif 800w, viaggi/corfu/avif/_LFB4394-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4394.jpg" srcset="viaggi/corfu/webp/_LFB4394-800.webp 800w, viaggi/corfu/webp/_LFB4394-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4394.jpg" alt="Pista sul mare a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 51 mm · f/8 · 1/400 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4412-800.avif 800w, viaggi/corfu/avif/_LFB4412-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4412.jpg" srcset="viaggi/corfu/webp/_LFB4412-800.webp 800w, viaggi/corfu/webp/_LFB4412-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4412.jpg" alt="Aereo in atterraggio visto da sotto a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 50 mm · f/8 · 1/400 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4416-800.avif 800w, viaggi/corfu/avif/_LFB4416-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4416.jpg" srcset="viaggi/corfu/webp/_LFB4416-800.webp 800w, viaggi/corfu/webp/_LFB4416-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4416.jpg" alt="Portici del Liston a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 31 mm · f/6.3 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4418-800.avif 800w, viaggi/corfu/avif/_LFB4418-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4418.jpg" srcset="viaggi/corfu/webp/_LFB4418-800.webp 800w, viaggi/corfu/webp/_LFB4418-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4418.jpg" alt="Piccione bianco a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 70 mm · f/4 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4420-800.avif 800w, viaggi/corfu/avif/_LFB4420-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4420.jpg" srcset="viaggi/corfu/webp/_LFB4420-800.webp 800w, viaggi/corfu/webp/_LFB4420-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4420.jpg" alt="Vicolo della città vecchia di Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 27 mm · f/7.1 · 1/250 s · ISO 320</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4421-800.avif 800w, viaggi/corfu/avif/_LFB4421-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4421.jpg" srcset="viaggi/corfu/webp/_LFB4421-800.webp 800w, viaggi/corfu/webp/_LFB4421-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4421.jpg" alt="Palazzo giallo nella città vecchia di Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4422-800.avif 800w, viaggi/corfu/avif/_LFB4422-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4422.jpg" srcset="viaggi/corfu/webp/_LFB4422-800.webp 800w, viaggi/corfu/webp/_LFB4422-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4422.jpg" alt="Vicolo colorato della città vecchia di Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 31 mm · f/5 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4423-800.avif 800w, viaggi/corfu/avif/_LFB4423-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4423.jpg" srcset="viaggi/corfu/webp/_LFB4423-800.webp 800w, viaggi/corfu/webp/_LFB4423-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4423.jpg" alt="Fortezza Vecchia di Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 53 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4425-800.avif 800w, viaggi/corfu/avif/_LFB4425-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4425.jpg" srcset="viaggi/corfu/webp/_LFB4425-800.webp 800w, viaggi/corfu/webp/_LFB4425-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4425.jpg" alt="Palazzi della città vecchia di Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/6.3 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4427-800.avif 800w, viaggi/corfu/avif/_LFB4427-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4427.jpg" srcset="viaggi/corfu/webp/_LFB4427-800.webp 800w, viaggi/corfu/webp/_LFB4427-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4427.jpg" alt="Facciate della città vecchia di Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 53 mm · f/4.5 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4428-800.avif 800w, viaggi/corfu/avif/_LFB4428-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4428.jpg" srcset="viaggi/corfu/webp/_LFB4428-800.webp 800w, viaggi/corfu/webp/_LFB4428-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4428.jpg" alt="Strada della città vecchia di Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 33 mm · f/8 · 1/320 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4432-800.avif 800w, viaggi/corfu/avif/_LFB4432-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4432.jpg" srcset="viaggi/corfu/webp/_LFB4432-800.webp 800w, viaggi/corfu/webp/_LFB4432-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4432.jpg" alt="Fortezza Vecchia con aereo a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 58 mm · f/7.1 · 1/400 s · ISO 250</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4439-800.avif 800w, viaggi/corfu/avif/_LFB4439-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4439.jpg" srcset="viaggi/corfu/webp/_LFB4439-800.webp 800w, viaggi/corfu/webp/_LFB4439-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4439.jpg" alt="Luna sul mare a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 49 mm · f/7.1 · 20 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4440-800.avif 800w, viaggi/corfu/avif/_LFB4440-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4440.jpg" srcset="viaggi/corfu/webp/_LFB4440-800.webp 800w, viaggi/corfu/webp/_LFB4440-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4440.jpg" alt="Luna tra le nuvole sul mare a Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 33 mm · f/7.1 · 15 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/corfu/avif/_LFB4441-800.avif 800w, viaggi/corfu/avif/_LFB4441-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/corfu/_LFB4441.jpg" srcset="viaggi/corfu/webp/_LFB4441-800.webp 800w, viaggi/corfu/webp/_LFB4441-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/corfu/_LFB4441.jpg" alt="Luna e luci sul porto di Corfù" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 46 mm · f/7.1 · 15 s · ISO 100</figcaption></figure>
     </section>
 
     <!-- plugin-v35: condividi -->
+<!-- v44:esperienza-dest --><nav class="exp-nav" aria-label="Immergiti nelle foto"><a href="esperienza.html?dest=corfu#post">Cartolina</a><a href="esperienza.html?dest=corfu#audio">Ascolta</a><a href="esperienza.html?dest=corfu#detail">Dettaglio nascosto</a></nav><!-- /v44:esperienza-dest -->
     <div class="share-row" aria-label="Condividi questa pagina">
       <span class="share-label">Condividi</span>
       <a class="share-whatsapp" href="https://wa.me/?text=Corf%C3%B9%2C%20Grecia%20%E2%80%94%20fotografie%20su%20LorFab%20Photos%20https%3A%2F%2Florfabphotos.com%2Fcorfu.html" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.2A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.9"/><path transform="translate(6.1 6.1) scale(.49)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2Z"/></svg><span class="share-text">WhatsApp</span></a>
@@ -224,9 +1332,9 @@
     <section class="similar" aria-label="Destinazioni simili">
       <h2>Destinazioni simili</h2>
       <div class="similar-grid">
-        <a class="similar-card" href="atene.html"><img src="viaggi/atene/_LFB2467.jpg" alt="Arco di Adriano ad Atene tra traffico, moto e auto, sotto cavi elettrici e cielo grigio percorso da nuvole" loading="lazy"><div><strong>Atene</strong><span>Grecia · 2024</span></div></a>
-        <a class="similar-card" href="naxos.html"><img src="viaggi/naxos/_LFB1215-Pano.jpg" alt="Naxos" loading="lazy"><div><strong>Naxos</strong><span>Grecia · 2023</span></div></a>
-        <a class="similar-card" href="rodi.html"><img src="viaggi/rodi/Città.jpg" alt="Rodi" loading="lazy"><div><strong>Rodi</strong><span>Grecia · 2024</span></div></a>
+        <a class="similar-card" href="atene.html"><img src="viaggi/atene/_LFB2467.jpg" alt="Arco di Adriano ad Atene tra traffico, moto e auto, sotto cavi elettrici e cielo grigio percorso da nuvole" loading="lazy" decoding="async"><div><strong>Atene</strong><span>Grecia · 2024</span></div></a>
+        <a class="similar-card" href="naxos.html"><img src="viaggi/naxos/_LFB1215-Pano.jpg" alt="Naxos" loading="lazy" decoding="async"><div><strong>Naxos</strong><span>Grecia · 2023</span></div></a>
+        <a class="similar-card" href="paros.html"><img src="viaggi/paros/IMG_4901.jpg" alt="Paros" loading="lazy" decoding="async"><div><strong>Paros</strong><span>Grecia · 2022</span></div></a>
       </div>
     </section>
     <!-- /plugin-v35: simili -->
@@ -261,9 +1369,19 @@
         <li><a href="maiorca.html">Maiorca <span>Spagna · 2023</span></a></li>
       </ul>
     </section>
-    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Scrivimi su Instagram</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© LorFab Photos</span></footer>
+    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
   </main>
   <script src="lightbox.js" defer></script>
-  <script src="plugin.js" defer></script>
-</body>
+  <script src="plugin.js?v=110" defer></script>
+<script data-toolbar-v52>(function(){
+var groups=[].slice.call(document.querySelectorAll('.tb-group'));
+function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
+groups.forEach(function(g){
+ var btn=g.querySelector('.tb-group-btn');if(!btn)return;
+ btn.addEventListener('click',function(e){e.stopPropagation();var open=g.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');if(open)closeAll(g);});
+ g.querySelectorAll('.tb-menu a').forEach(function(a){a.addEventListener('click',function(){closeAll(null);});});
+});
+document.addEventListener('click',function(e){if(!e.target.closest('.tb-group'))closeAll(null);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var open=document.querySelector('.tb-group.open .tb-group-btn');closeAll(null);if(open)open.focus();}});
+})();</script></body>
 </html>

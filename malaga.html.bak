@@ -6,17 +6,6 @@
   <title>Malaga in foto: Alcazaba, Gibralfaro e Muelle Uno</title>
   <meta name="description" content="Fotografie di Malaga tra l&#x27;Alcazaba, il Castello di Gibralfaro, la Cattedrale, il Teatro Romano, Calle Larios e il porto Muelle Uno sul Mediterraneo.">
   <link rel="canonical" href="https://lorfabphotos.com/malaga.html">
-  <meta property="og:type" content="article">
-  <meta property="og:locale" content="it_IT">
-  <meta property="og:site_name" content="LORFAB — Photography &amp; World Archive">
-  <meta property="og:title" content="Malaga in foto: Alcazaba, Gibralfaro e Muelle Uno">
-  <meta property="og:description" content="Fotografie di Malaga tra l&#x27;Alcazaba, il Castello di Gibralfaro, la Cattedrale, il Teatro Romano, Calle Larios e il porto Muelle Uno sul Mediterraneo.">
-  <meta property="og:url" content="https://lorfabphotos.com/malaga.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/malaga/_LFB4467-900.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Malaga in foto: Alcazaba, Gibralfaro e Muelle Uno">
-  <meta name="twitter:description" content="Fotografie di Malaga tra l&#x27;Alcazaba, il Castello di Gibralfaro, la Cattedrale, il Teatro Romano, Calle Larios e il porto Muelle Uno sul Mediterraneo.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/malaga/_LFB4467-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,7 +30,6 @@
         }
       },
       "image": [
-        "https://lorfabphotos.com/viaggi/malaga/_LFB4467-900.webp",
         "https://lorfabphotos.com/viaggi/malaga/_LFB4467.jpg",
         "https://lorfabphotos.com/viaggi/malaga/_LFB4468.jpg",
         "https://lorfabphotos.com/viaggi/malaga/_LFB4469.jpg",
@@ -52,8 +40,1234 @@
         "https://lorfabphotos.com/viaggi/malaga/_LFB4476.jpg",
         "https://lorfabphotos.com/viaggi/malaga/_LFB4477.jpg",
         "https://lorfabphotos.com/viaggi/malaga/_LFB4480.jpg",
-        "https://lorfabphotos.com/viaggi/malaga/_LFB4481.jpg"
+        "https://lorfabphotos.com/viaggi/malaga/_LFB4481.jpg",
+        "https://lorfabphotos.com/viaggi/malaga/_LFB4482.jpg"
       ]
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4467.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Mercato di Atarazanas a Malaga",
+      "caption": "Mercato di Atarazanas a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4468.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Fuente de Génova a Malaga",
+      "caption": "Fuente de Génova a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4469.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Fuente de Génova tra le palme a Malaga",
+      "caption": "Fuente de Génova tra le palme a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4471.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Santuario de la Victoria a Malaga",
+      "caption": "Santuario de la Victoria a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4472.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Campanile del Santuario de la Victoria a Malaga",
+      "caption": "Campanile del Santuario de la Victoria a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4473.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Mercato de Salamanca a Malaga",
+      "caption": "Mercato de Salamanca a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4475.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Stadio La Rosaleda a Malaga",
+      "caption": "Stadio La Rosaleda a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4476.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Chiesa del Sacro Cuore a Malaga",
+      "caption": "Chiesa del Sacro Cuore a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4477.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Murale su un palazzo a Malaga",
+      "caption": "Murale su un palazzo a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4480.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Leone in pietra della Cattedrale di Malaga",
+      "caption": "Leone in pietra della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4481.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Leone in pietra della Cattedrale di Malaga",
+      "caption": "Leone in pietra della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4482.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Cattedrale di Malaga",
+      "caption": "Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4485.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Alcazaba e Teatro Romano di Malaga",
+      "caption": "Alcazaba e Teatro Romano di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4487-Stampa-2.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Panorama di Malaga dall'Alcazaba",
+      "caption": "Panorama di Malaga dall'Alcazaba",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4488.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Porto di Malaga dall'Alcazaba",
+      "caption": "Porto di Malaga dall'Alcazaba",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4489.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Arco dell'Alcazaba di Malaga",
+      "caption": "Arco dell'Alcazaba di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4490.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Nicchia decorata nell'Alcazaba di Malaga",
+      "caption": "Nicchia decorata nell'Alcazaba di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4491.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Colonne nell'Alcazaba di Malaga",
+      "caption": "Colonne nell'Alcazaba di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4493.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Mura dell'Alcazaba di Malaga",
+      "caption": "Mura dell'Alcazaba di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4494.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Archi a ferro di cavallo nell'Alcazaba",
+      "caption": "Archi a ferro di cavallo nell'Alcazaba",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4496.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Archi nell'Alcazaba di Malaga",
+      "caption": "Archi nell'Alcazaba di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4498.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Cortile dell'Alcazaba di Malaga",
+      "caption": "Cortile dell'Alcazaba di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4500.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Finestra ad arco nell'Alcazaba",
+      "caption": "Finestra ad arco nell'Alcazaba",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4501.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Porta in legno nell'Alcazaba di Malaga",
+      "caption": "Porta in legno nell'Alcazaba di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4504.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Passaggio in pietra nell'Alcazaba",
+      "caption": "Passaggio in pietra nell'Alcazaba",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4505.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Fontana nel giardino dell'Alcazaba",
+      "caption": "Fontana nel giardino dell'Alcazaba",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4506.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Sentiero in ciottoli nell'Alcazaba",
+      "caption": "Sentiero in ciottoli nell'Alcazaba",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4507.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Giardino con fontana nell'Alcazaba",
+      "caption": "Giardino con fontana nell'Alcazaba",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4508.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Fontana nei giardini dell'Alcazaba",
+      "caption": "Fontana nei giardini dell'Alcazaba",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4509.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Torre dell'Alcazaba di Malaga",
+      "caption": "Torre dell'Alcazaba di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4511.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Arco in mattoni nell'Alcazaba",
+      "caption": "Arco in mattoni nell'Alcazaba",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4512-Stampa-2.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Croce in controluce a Malaga",
+      "caption": "Croce in controluce a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4513.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Teatro Romano e Alcazaba di Malaga",
+      "caption": "Teatro Romano e Alcazaba di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4514.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Gradinate del Teatro Romano di Malaga",
+      "caption": "Gradinate del Teatro Romano di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4515.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Fontana e palazzo a Malaga",
+      "caption": "Fontana e palazzo a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4517.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Interno della Cattedrale di Malaga",
+      "caption": "Interno della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4518.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Volte della Cattedrale di Malaga",
+      "caption": "Volte della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4519.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Interno dorato della Cattedrale di Malaga",
+      "caption": "Interno dorato della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4520.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Volta decorata della Cattedrale di Malaga",
+      "caption": "Volta decorata della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4521.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Vetrate della Cattedrale di Malaga",
+      "caption": "Vetrate della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4522.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Colonne della Cattedrale di Malaga",
+      "caption": "Colonne della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4523.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Crocifisso nella Cattedrale di Malaga",
+      "caption": "Crocifisso nella Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4525.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Altare maggiore della Cattedrale di Malaga",
+      "caption": "Altare maggiore della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4526.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Statua dorata nella Cattedrale di Malaga",
+      "caption": "Statua dorata nella Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4527.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Vetrate della Cattedrale di Malaga",
+      "caption": "Vetrate della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4528.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Coro della Cattedrale di Malaga",
+      "caption": "Coro della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4529.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Altare scolpito nella Cattedrale di Malaga",
+      "caption": "Altare scolpito nella Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4530.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Pala d'altare nella Cattedrale di Malaga",
+      "caption": "Pala d'altare nella Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4531.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Coro in legno della Cattedrale di Malaga",
+      "caption": "Coro in legno della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4533.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Cupola interna della Cattedrale di Malaga",
+      "caption": "Cupola interna della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4534.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Interno della Cattedrale di Malaga",
+      "caption": "Interno della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4535.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Organo della Cattedrale di Malaga",
+      "caption": "Organo della Cattedrale di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4536.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Murale su un palazzo a Malaga",
+      "caption": "Murale su un palazzo a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4539.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Monumento a Torrijos a Malaga",
+      "caption": "Monumento a Torrijos a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4540.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Facciata di un palazzo a Malaga",
+      "caption": "Facciata di un palazzo a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4541.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Cimitero inglese di Malaga",
+      "caption": "Cimitero inglese di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4543.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Croci nel cimitero inglese di Malaga",
+      "caption": "Croci nel cimitero inglese di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4544.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Lapide nel cimitero inglese di Malaga",
+      "caption": "Lapide nel cimitero inglese di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4545.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Lapide nel cimitero inglese di Malaga",
+      "caption": "Lapide nel cimitero inglese di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4546.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Statua e lapide nel cimitero inglese",
+      "caption": "Statua e lapide nel cimitero inglese",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4547.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Angelo con croce nel cimitero inglese, in bianco e nero",
+      "caption": "Angelo con croce nel cimitero inglese, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4549.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Lapide nel cimitero inglese, in bianco e nero",
+      "caption": "Lapide nel cimitero inglese, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4550.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Croci nel cimitero inglese, in bianco e nero",
+      "caption": "Croci nel cimitero inglese, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4551.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Croci tra la vegetazione nel cimitero inglese",
+      "caption": "Croci tra la vegetazione nel cimitero inglese",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4553.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Croci nel cimitero inglese, in bianco e nero",
+      "caption": "Croci nel cimitero inglese, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4555.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Ingresso del cimitero inglese di Malaga",
+      "caption": "Ingresso del cimitero inglese di Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4556-HDR.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Scritta Malaga a Playa de la Malagueta",
+      "caption": "Scritta Malaga a Playa de la Malagueta",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/malaga/_LFB4562-HDR.jpg",
+      "url": "https://lorfabphotos.com/malaga.html",
+      "name": "Palazzo con bandiera spagnola a Malaga",
+      "caption": "Palazzo con bandiera spagnola a Malaga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
     },
     {
       "@type": "BreadcrumbList",
@@ -78,9 +1292,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="plugin.css">
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="style.css?v=110">
+  <link rel="stylesheet" href="plugin.css?v=110">
+  <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/malaga.html">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/malaga.html">
@@ -93,21 +1307,59 @@
   <meta name="apple-mobile-web-app-title" content="LorFab">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
-</head>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:site_name" content="LorFab Photos">
+  <meta property="og:title" content="Malaga in foto: Alcazaba, Gibralfaro e Muelle Uno">
+  <meta property="og:description" content="Fotografie di Malaga tra l&#x27;Alcazaba, il Castello di Gibralfaro, la Cattedrale, il Teatro Romano, Calle Larios e il porto Muelle Uno sul Mediterraneo.">
+  <meta property="og:url" content="https://lorfabphotos.com/malaga.html">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/malaga/_LFB4467-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Grande vetrata colorata del mercato centrale di Malaga, tra facciate in mattoni e cielo azzurro">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Malaga in foto: Alcazaba, Gibralfaro e Muelle Uno">
+  <meta name="twitter:description" content="Fotografie di Malaga tra l&#x27;Alcazaba, il Castello di Gibralfaro, la Cattedrale, il Teatro Romano, Calle Larios e il porto Muelle Uno sul Mediterraneo.">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/malaga/_LFB4467-og.jpg">
+  <meta name="twitter:image:alt" content="Grande vetrata colorata del mercato centrale di Malaga, tra facciate in mattoni e cielo azzurro">
+  <meta name="pinterest-rich-pin" content="true">
+  <!-- v41:preload -->
+  <link rel="preload" as="image" href="viaggi/malaga/webp/_LFB4467-1600.webp" fetchpriority="high">
+  <!-- /v41:preload -->
+  <link rel="stylesheet" href="esperienza.css?v=110">
+<style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}
+.site-header{height:auto;min-height:64px;flex-wrap:wrap;row-gap:2px;padding-top:8px;padding-bottom:8px;box-sizing:border-box;max-width:100vw;overflow:visible}
+.site-header nav,.v7-nav,.header-right{display:flex;flex-wrap:wrap;gap:2px 4px;justify-content:flex-end;align-items:center;min-width:0;max-width:100%}
+.site-header .nav-link,.v7-nav .nav-link{font-size:11px;letter-spacing:.08em;padding:7px 8px;min-height:38px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:none;border:0;cursor:pointer;color:inherit;font-family:inherit;text-transform:uppercase}
+.tb-ico{width:16px;height:16px;flex:0 0 auto}
+.tb-chev{width:11px;height:11px;flex:0 0 auto;transition:transform .18s ease}
+.tb-group{position:relative;display:inline-flex;padding-bottom:10px;margin-bottom:-10px}
+.tb-group.open .tb-chev{transform:rotate(180deg)}
+.tb-group-btn.tb-active,.site-header .nav-link[aria-current="page"]{color:#fff}
+.tb-group.open .tb-group-btn{color:#fff;background:rgba(255,255,255,.08);border-radius:9px}
+.tb-menu{position:absolute;top:100%;left:0;min-width:224px;background:#0a0a0a;border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 6px 6px;display:none;flex-direction:column;z-index:1300;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.tb-menu::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
+.tb-group.open .tb-menu{display:flex;animation:tbDrop .16s ease}
+@keyframes tbDrop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.tb-menu a{display:flex;align-items:center;gap:10px;padding:12px;border-radius:9px;color:rgba(255,255,255,.88);font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.tb-menu a:hover,.tb-menu a:focus-visible{background:rgba(255,255,255,.09);color:#fff}
+.tb-menu a[aria-current="page"]{background:rgba(255,255,255,.12);color:#fff}
+.site-header .lang-switch{display:inline-flex;gap:6px;align-items:center}
+.footer-copy{font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.55);margin-left:auto;white-space:nowrap}
+@media(max-width:760px){html{scroll-padding-top:165px}section[id],main [id]{scroll-margin-top:165px}.site-header{padding-left:10px;padding-right:10px}.brand-sub{display:none}.site-header nav,.v7-nav,.header-right{justify-content:flex-start;width:100%}.site-header .nav-link,.v7-nav .nav-link{font-size:10px;letter-spacing:.04em;padding:6px 6px;min-height:36px}.tb-group{padding-bottom:0;margin-bottom:0}.tb-group.open{flex:1 1 100%;flex-direction:column;align-items:stretch}.tb-menu{position:static;min-width:0;width:100%;box-sizing:border-box;margin:2px 0 6px;padding:6px;box-shadow:none}.tb-menu::before{display:none}.tb-menu a{padding:12px}.footer-copy{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.tb-group.open .tb-menu{animation:none}.tb-chev{transition:none}}
+</style></head>
 <body class="static-page">
   <header class="site-header">
     <div class="header-left">
-      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true">
+      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true" decoding="async" loading="lazy">
         <span class="brand-title">LORFAB</span>
         <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
       </a>
     </div>
-    <nav class="header-right">
-      <a href="index.html" class="nav-link">HOME</a>
-      <a href="mondo.html" class="nav-link">MAPPAMONDO</a>
-      <a href="https://www.instagram.com/lorfab_photos" class="nav-link" target="_blank" rel="noopener">INSTAGRAM</a>
-      <a href="bio.html" class="nav-link">BIO</a>
-    <button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true" loading="eager" decoding="async">IT</span><a class="lang-item" href="en/malaga.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true" loading="eager" decoding="async">EN</a></span></nav>
+    <nav class="header-right toolbar-nav" aria-label="Navigazione principale"><a href="index.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>HOME</a><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-esplora"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>ESPLORA<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-esplora" role="menu"><a href="mondo.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Le mie puntine</a><a href="index.html#destinazioni" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Destinazioni</a><a href="diari.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Diari di viaggio</a><a href="storie.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 6 3.5-6 3.5z"/></svg>Storie</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-interattivo"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>INTERATTIVO<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-interattivo" role="menu"><a href="esperienza.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c3-3 6-3 9 0s6 3 9 0"/><path d="M2 14c3-3 6-3 9 0s6 3 9 0"/><path d="M2 20c3-3 6-3 9 0s6 3 9 0"/></svg>Immergiti</a><a href="giochi.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 4.9 6.2l-.7 2.6a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-1.9 2a2.5 2.5 0 0 1-4.3-1.2l-.7-2.6A5 5 0 0 1 7 8z"/><path d="M7.5 11v4M5.5 13h4"/><circle cx="16" cy="11.5" r=".7" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.7" r=".7" fill="currentColor" stroke="none"/></svg>Giochi</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-segui"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0V12a10 10 0 1 0-4 8"/></svg>SEGUIMI<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-segui" role="menu"><a href="instagram.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="index.html#newsletter" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Newsletter</a></div></div><a href="bio.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-3.8 3.9-6 8-6s7.4 2.2 8 6"/></svg>BIO</a><button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true">IT</span><a class="lang-item" href="en/malaga.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true">EN</a></span></nav>
   </header>
 
   <main class="static-main">
@@ -117,9 +1369,9 @@
     <p class="static-kicker">Spagna · 2026</p>
     <h1 class="static-title">Malaga</h1>
     <p class="static-subtitle">Tra la monumentalità moresca e il fermento della Costa del Sol</p>
-    <p class="static-meta">69 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">68 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Malaga%2C%20Spagna" target="_blank" rel="noopener" aria-label="Apri Malaga su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/malaga/_LFB4467-900.webp" alt="Fotografia di copertina di Malaga, Spagna: Tra la monumentalità moresca e il fermento della Costa del Sol" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/malaga/_LFB4467.jpg" srcset="viaggi/malaga/webp/_LFB4467-800.webp 800w, viaggi/malaga/webp/_LFB4467-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4467.jpg" alt="Mercato di Atarazanas a Malaga" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>La perla luminosa dell&#x27;Andalusia marittima: il rosso mattone dell&#x27;Alcazaba, le suggestioni romane del Teatro e il bianco abbagliante della luce andalusa riflessa sul Mediterraneo.</p>
       <p>Malaga è una vibrante metropoli di mare che unisce secoli di stratificazione fenicia, romana e moresca a una modernità culturale effervescente. Fotografare la città andalusa significa catturare la luce dorata del Mediterraneo che si riflette sulle facciate storiche e scolpisce i volumi imponenti della Gibralfaro e dell&#x27;Alcazaba.</p>
@@ -147,78 +1399,78 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Malaga">
-      <figure><img src="viaggi/malaga/_LFB4467-900.webp" alt="geometrie e architettura a Malaga — fotografia 1 di 69 di Malaga, Spagna" loading="eager" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4467.jpg" srcset="viaggi/malaga/webp/_LFB4467-800.webp 800w, viaggi/malaga/webp/_LFB4467-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4467.jpg" alt="Mercato di Atarazanas a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4468.jpg" srcset="viaggi/malaga/webp/_LFB4468-800.webp 800w, viaggi/malaga/webp/_LFB4468-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4468.jpg" alt="Fuente de Génova a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4469.jpg" srcset="viaggi/malaga/webp/_LFB4469-800.webp 800w, viaggi/malaga/webp/_LFB4469-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4469.jpg" alt="Fuente de Génova tra le palme a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4471.jpg" srcset="viaggi/malaga/webp/_LFB4471-800.webp 800w, viaggi/malaga/webp/_LFB4471-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4471.jpg" alt="Santuario de la Victoria a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4472.jpg" srcset="viaggi/malaga/webp/_LFB4472-800.webp 800w, viaggi/malaga/webp/_LFB4472-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4472.jpg" alt="Campanile del Santuario de la Victoria a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4473.jpg" srcset="viaggi/malaga/webp/_LFB4473-800.webp 800w, viaggi/malaga/webp/_LFB4473-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4473.jpg" alt="Mercato de Salamanca a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4475.jpg" srcset="viaggi/malaga/webp/_LFB4475-800.webp 800w, viaggi/malaga/webp/_LFB4475-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4475.jpg" alt="Stadio La Rosaleda a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4476.jpg" srcset="viaggi/malaga/webp/_LFB4476-800.webp 800w, viaggi/malaga/webp/_LFB4476-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4476.jpg" alt="Chiesa del Sacro Cuore a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4477.jpg" srcset="viaggi/malaga/webp/_LFB4477-800.webp 800w, viaggi/malaga/webp/_LFB4477-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4477.jpg" alt="Murale su un palazzo a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4480.jpg" srcset="viaggi/malaga/webp/_LFB4480-800.webp 800w, viaggi/malaga/webp/_LFB4480-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4480.jpg" alt="Leone in pietra della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4481.jpg" srcset="viaggi/malaga/webp/_LFB4481-800.webp 800w, viaggi/malaga/webp/_LFB4481-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4481.jpg" alt="Leone in pietra della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4482.jpg" srcset="viaggi/malaga/webp/_LFB4482-800.webp 800w, viaggi/malaga/webp/_LFB4482-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4482.jpg" alt="Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4485.jpg" srcset="viaggi/malaga/webp/_LFB4485-800.webp 800w, viaggi/malaga/webp/_LFB4485-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4485.jpg" alt="Alcazaba e Teatro Romano di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4487-Stampa-2.jpg" srcset="viaggi/malaga/webp/_LFB4487-Stampa-2-800.webp 800w, viaggi/malaga/webp/_LFB4487-Stampa-2-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4487-Stampa-2.jpg" alt="Panorama di Malaga dall&#x27;Alcazaba" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4488.jpg" srcset="viaggi/malaga/webp/_LFB4488-800.webp 800w, viaggi/malaga/webp/_LFB4488-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4488.jpg" alt="Porto di Malaga dall&#x27;Alcazaba" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4489.jpg" srcset="viaggi/malaga/webp/_LFB4489-800.webp 800w, viaggi/malaga/webp/_LFB4489-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4489.jpg" alt="Arco dell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4490.jpg" srcset="viaggi/malaga/webp/_LFB4490-800.webp 800w, viaggi/malaga/webp/_LFB4490-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4490.jpg" alt="Nicchia decorata nell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4491.jpg" srcset="viaggi/malaga/webp/_LFB4491-800.webp 800w, viaggi/malaga/webp/_LFB4491-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4491.jpg" alt="Colonne nell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4493.jpg" srcset="viaggi/malaga/webp/_LFB4493-800.webp 800w, viaggi/malaga/webp/_LFB4493-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4493.jpg" alt="Mura dell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4494.jpg" srcset="viaggi/malaga/webp/_LFB4494-800.webp 800w, viaggi/malaga/webp/_LFB4494-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4494.jpg" alt="Archi a ferro di cavallo nell&#x27;Alcazaba" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4496.jpg" srcset="viaggi/malaga/webp/_LFB4496-800.webp 800w, viaggi/malaga/webp/_LFB4496-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4496.jpg" alt="Archi nell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4498.jpg" srcset="viaggi/malaga/webp/_LFB4498-800.webp 800w, viaggi/malaga/webp/_LFB4498-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4498.jpg" alt="Cortile dell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4500.jpg" srcset="viaggi/malaga/webp/_LFB4500-800.webp 800w, viaggi/malaga/webp/_LFB4500-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4500.jpg" alt="Finestra ad arco nell&#x27;Alcazaba" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4501.jpg" srcset="viaggi/malaga/webp/_LFB4501-800.webp 800w, viaggi/malaga/webp/_LFB4501-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4501.jpg" alt="Porta in legno nell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4504.jpg" srcset="viaggi/malaga/webp/_LFB4504-800.webp 800w, viaggi/malaga/webp/_LFB4504-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4504.jpg" alt="Passaggio in pietra nell&#x27;Alcazaba" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4505.jpg" srcset="viaggi/malaga/webp/_LFB4505-800.webp 800w, viaggi/malaga/webp/_LFB4505-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4505.jpg" alt="Fontana nel giardino dell&#x27;Alcazaba" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4506.jpg" srcset="viaggi/malaga/webp/_LFB4506-800.webp 800w, viaggi/malaga/webp/_LFB4506-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4506.jpg" alt="Sentiero in ciottoli nell&#x27;Alcazaba" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4507.jpg" srcset="viaggi/malaga/webp/_LFB4507-800.webp 800w, viaggi/malaga/webp/_LFB4507-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4507.jpg" alt="Giardino con fontana nell&#x27;Alcazaba" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4508.jpg" srcset="viaggi/malaga/webp/_LFB4508-800.webp 800w, viaggi/malaga/webp/_LFB4508-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4508.jpg" alt="Fontana nei giardini dell&#x27;Alcazaba" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4509.jpg" srcset="viaggi/malaga/webp/_LFB4509-800.webp 800w, viaggi/malaga/webp/_LFB4509-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4509.jpg" alt="Torre dell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4511.jpg" srcset="viaggi/malaga/webp/_LFB4511-800.webp 800w, viaggi/malaga/webp/_LFB4511-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4511.jpg" alt="Arco in mattoni nell&#x27;Alcazaba" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4512-Stampa-2.jpg" srcset="viaggi/malaga/webp/_LFB4512-Stampa-2-800.webp 800w, viaggi/malaga/webp/_LFB4512-Stampa-2-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4512-Stampa-2.jpg" alt="Croce in controluce a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4513.jpg" srcset="viaggi/malaga/webp/_LFB4513-800.webp 800w, viaggi/malaga/webp/_LFB4513-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4513.jpg" alt="Teatro Romano e Alcazaba di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4514.jpg" srcset="viaggi/malaga/webp/_LFB4514-800.webp 800w, viaggi/malaga/webp/_LFB4514-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4514.jpg" alt="Gradinate del Teatro Romano di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4515.jpg" srcset="viaggi/malaga/webp/_LFB4515-800.webp 800w, viaggi/malaga/webp/_LFB4515-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4515.jpg" alt="Fontana e palazzo a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4517.jpg" srcset="viaggi/malaga/webp/_LFB4517-800.webp 800w, viaggi/malaga/webp/_LFB4517-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4517.jpg" alt="Interno della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4518.jpg" srcset="viaggi/malaga/webp/_LFB4518-800.webp 800w, viaggi/malaga/webp/_LFB4518-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4518.jpg" alt="Volte della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4519.jpg" srcset="viaggi/malaga/webp/_LFB4519-800.webp 800w, viaggi/malaga/webp/_LFB4519-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4519.jpg" alt="Interno dorato della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4520.jpg" srcset="viaggi/malaga/webp/_LFB4520-800.webp 800w, viaggi/malaga/webp/_LFB4520-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4520.jpg" alt="Volta decorata della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4521.jpg" srcset="viaggi/malaga/webp/_LFB4521-800.webp 800w, viaggi/malaga/webp/_LFB4521-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4521.jpg" alt="Vetrate della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4522.jpg" srcset="viaggi/malaga/webp/_LFB4522-800.webp 800w, viaggi/malaga/webp/_LFB4522-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4522.jpg" alt="Colonne della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4523.jpg" srcset="viaggi/malaga/webp/_LFB4523-800.webp 800w, viaggi/malaga/webp/_LFB4523-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4523.jpg" alt="Crocifisso nella Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4525.jpg" srcset="viaggi/malaga/webp/_LFB4525-800.webp 800w, viaggi/malaga/webp/_LFB4525-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4525.jpg" alt="Altare maggiore della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4526.jpg" srcset="viaggi/malaga/webp/_LFB4526-800.webp 800w, viaggi/malaga/webp/_LFB4526-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4526.jpg" alt="Statua dorata nella Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4527.jpg" srcset="viaggi/malaga/webp/_LFB4527-800.webp 800w, viaggi/malaga/webp/_LFB4527-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4527.jpg" alt="Vetrate della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4528.jpg" srcset="viaggi/malaga/webp/_LFB4528-800.webp 800w, viaggi/malaga/webp/_LFB4528-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4528.jpg" alt="Coro della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4529.jpg" srcset="viaggi/malaga/webp/_LFB4529-800.webp 800w, viaggi/malaga/webp/_LFB4529-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4529.jpg" alt="Altare scolpito nella Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4530.jpg" srcset="viaggi/malaga/webp/_LFB4530-800.webp 800w, viaggi/malaga/webp/_LFB4530-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4530.jpg" alt="Pala d&#x27;altare nella Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4531.jpg" srcset="viaggi/malaga/webp/_LFB4531-800.webp 800w, viaggi/malaga/webp/_LFB4531-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4531.jpg" alt="Coro in legno della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4533.jpg" srcset="viaggi/malaga/webp/_LFB4533-800.webp 800w, viaggi/malaga/webp/_LFB4533-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4533.jpg" alt="Cupola interna della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4534.jpg" srcset="viaggi/malaga/webp/_LFB4534-800.webp 800w, viaggi/malaga/webp/_LFB4534-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4534.jpg" alt="Interno della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4535.jpg" srcset="viaggi/malaga/webp/_LFB4535-800.webp 800w, viaggi/malaga/webp/_LFB4535-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4535.jpg" alt="Organo della Cattedrale di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4536.jpg" srcset="viaggi/malaga/webp/_LFB4536-800.webp 800w, viaggi/malaga/webp/_LFB4536-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4536.jpg" alt="Murale su un palazzo a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4539.jpg" srcset="viaggi/malaga/webp/_LFB4539-800.webp 800w, viaggi/malaga/webp/_LFB4539-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4539.jpg" alt="Monumento a Torrijos a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4540.jpg" srcset="viaggi/malaga/webp/_LFB4540-800.webp 800w, viaggi/malaga/webp/_LFB4540-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4540.jpg" alt="Facciata di un palazzo a Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4541.jpg" srcset="viaggi/malaga/webp/_LFB4541-800.webp 800w, viaggi/malaga/webp/_LFB4541-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4541.jpg" alt="Cimitero inglese di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4543.jpg" srcset="viaggi/malaga/webp/_LFB4543-800.webp 800w, viaggi/malaga/webp/_LFB4543-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4543.jpg" alt="Croci nel cimitero inglese di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4544.jpg" srcset="viaggi/malaga/webp/_LFB4544-800.webp 800w, viaggi/malaga/webp/_LFB4544-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4544.jpg" alt="Lapide nel cimitero inglese di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4545.jpg" srcset="viaggi/malaga/webp/_LFB4545-800.webp 800w, viaggi/malaga/webp/_LFB4545-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4545.jpg" alt="Lapide nel cimitero inglese di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4546.jpg" srcset="viaggi/malaga/webp/_LFB4546-800.webp 800w, viaggi/malaga/webp/_LFB4546-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4546.jpg" alt="Statua e lapide nel cimitero inglese" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4547.jpg" srcset="viaggi/malaga/webp/_LFB4547-800.webp 800w, viaggi/malaga/webp/_LFB4547-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4547.jpg" alt="Angelo con croce nel cimitero inglese, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4549.jpg" srcset="viaggi/malaga/webp/_LFB4549-800.webp 800w, viaggi/malaga/webp/_LFB4549-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4549.jpg" alt="Lapide nel cimitero inglese, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4550.jpg" srcset="viaggi/malaga/webp/_LFB4550-800.webp 800w, viaggi/malaga/webp/_LFB4550-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4550.jpg" alt="Croci nel cimitero inglese, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4551.jpg" srcset="viaggi/malaga/webp/_LFB4551-800.webp 800w, viaggi/malaga/webp/_LFB4551-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4551.jpg" alt="Croci tra la vegetazione nel cimitero inglese" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4553.jpg" srcset="viaggi/malaga/webp/_LFB4553-800.webp 800w, viaggi/malaga/webp/_LFB4553-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4553.jpg" alt="Croci nel cimitero inglese, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4555.jpg" srcset="viaggi/malaga/webp/_LFB4555-800.webp 800w, viaggi/malaga/webp/_LFB4555-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4555.jpg" alt="Ingresso del cimitero inglese di Malaga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4556-HDR.jpg" srcset="viaggi/malaga/webp/_LFB4556-HDR-800.webp 800w, viaggi/malaga/webp/_LFB4556-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4556-HDR.jpg" alt="Scritta Malaga a Playa de la Malagueta" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/malaga/_LFB4562-HDR.jpg" srcset="viaggi/malaga/webp/_LFB4562-HDR-800.webp 800w, viaggi/malaga/webp/_LFB4562-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4562-HDR.jpg" alt="Palazzo con bandiera spagnola a Malaga" loading="lazy" decoding="async"></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4467-800.avif 800w, viaggi/malaga/avif/_LFB4467-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4467.jpg" srcset="viaggi/malaga/webp/_LFB4467-800.webp 800w, viaggi/malaga/webp/_LFB4467-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4467.jpg" alt="Mercato di Atarazanas a Malaga" loading="eager" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 29 mm · f/5.6 · 1/250 s · ISO 250</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4468-800.avif 800w, viaggi/malaga/avif/_LFB4468-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4468.jpg" srcset="viaggi/malaga/webp/_LFB4468-800.webp 800w, viaggi/malaga/webp/_LFB4468-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4468.jpg" alt="Fuente de Génova a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5.6 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4469-800.avif 800w, viaggi/malaga/avif/_LFB4469-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4469.jpg" srcset="viaggi/malaga/webp/_LFB4469-800.webp 800w, viaggi/malaga/webp/_LFB4469-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4469.jpg" alt="Fuente de Génova tra le palme a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 60 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4471-800.avif 800w, viaggi/malaga/avif/_LFB4471-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4471.jpg" srcset="viaggi/malaga/webp/_LFB4471-800.webp 800w, viaggi/malaga/webp/_LFB4471-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4471.jpg" alt="Santuario de la Victoria a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4472-800.avif 800w, viaggi/malaga/avif/_LFB4472-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4472.jpg" srcset="viaggi/malaga/webp/_LFB4472-800.webp 800w, viaggi/malaga/webp/_LFB4472-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4472.jpg" alt="Campanile del Santuario de la Victoria a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 26 mm · f/22 · 1/250 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4473-800.avif 800w, viaggi/malaga/avif/_LFB4473-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4473.jpg" srcset="viaggi/malaga/webp/_LFB4473-800.webp 800w, viaggi/malaga/webp/_LFB4473-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4473.jpg" alt="Mercato de Salamanca a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4475-800.avif 800w, viaggi/malaga/avif/_LFB4475-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4475.jpg" srcset="viaggi/malaga/webp/_LFB4475-800.webp 800w, viaggi/malaga/webp/_LFB4475-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4475.jpg" alt="Stadio La Rosaleda a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 32 mm · f/7.1 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4476-800.avif 800w, viaggi/malaga/avif/_LFB4476-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4476.jpg" srcset="viaggi/malaga/webp/_LFB4476-800.webp 800w, viaggi/malaga/webp/_LFB4476-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4476.jpg" alt="Chiesa del Sacro Cuore a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 28 mm · f/7.1 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4477-800.avif 800w, viaggi/malaga/avif/_LFB4477-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4477.jpg" srcset="viaggi/malaga/webp/_LFB4477-800.webp 800w, viaggi/malaga/webp/_LFB4477-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4477.jpg" alt="Murale su un palazzo a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 30 mm · f/5 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4480-800.avif 800w, viaggi/malaga/avif/_LFB4480-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4480.jpg" srcset="viaggi/malaga/webp/_LFB4480-800.webp 800w, viaggi/malaga/webp/_LFB4480-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4480.jpg" alt="Leone in pietra della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 41 mm · f/6.3 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4481-800.avif 800w, viaggi/malaga/avif/_LFB4481-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4481.jpg" srcset="viaggi/malaga/webp/_LFB4481-800.webp 800w, viaggi/malaga/webp/_LFB4481-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4481.jpg" alt="Leone in pietra della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 31 mm · f/5 · 1/400 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4482-800.avif 800w, viaggi/malaga/avif/_LFB4482-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4482.jpg" srcset="viaggi/malaga/webp/_LFB4482-800.webp 800w, viaggi/malaga/webp/_LFB4482-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4482.jpg" alt="Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4485-800.avif 800w, viaggi/malaga/avif/_LFB4485-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4485.jpg" srcset="viaggi/malaga/webp/_LFB4485-800.webp 800w, viaggi/malaga/webp/_LFB4485-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4485.jpg" alt="Alcazaba e Teatro Romano di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4487-Stampa-2-800.avif 800w, viaggi/malaga/avif/_LFB4487-Stampa-2-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4487-Stampa-2.jpg" srcset="viaggi/malaga/webp/_LFB4487-Stampa-2-800.webp 800w, viaggi/malaga/webp/_LFB4487-Stampa-2-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4487-Stampa-2.jpg" alt="Panorama di Malaga dall&#x27;Alcazaba" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 46 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4488-800.avif 800w, viaggi/malaga/avif/_LFB4488-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4488.jpg" srcset="viaggi/malaga/webp/_LFB4488-800.webp 800w, viaggi/malaga/webp/_LFB4488-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4488.jpg" alt="Porto di Malaga dall&#x27;Alcazaba" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 48 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4489-800.avif 800w, viaggi/malaga/avif/_LFB4489-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4489.jpg" srcset="viaggi/malaga/webp/_LFB4489-800.webp 800w, viaggi/malaga/webp/_LFB4489-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4489.jpg" alt="Arco dell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4490-800.avif 800w, viaggi/malaga/avif/_LFB4490-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4490.jpg" srcset="viaggi/malaga/webp/_LFB4490-800.webp 800w, viaggi/malaga/webp/_LFB4490-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4490.jpg" alt="Nicchia decorata nell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/4.5 · 1/250 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4491-800.avif 800w, viaggi/malaga/avif/_LFB4491-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4491.jpg" srcset="viaggi/malaga/webp/_LFB4491-800.webp 800w, viaggi/malaga/webp/_LFB4491-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4491.jpg" alt="Colonne nell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/4.5 · 1/250 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4493-800.avif 800w, viaggi/malaga/avif/_LFB4493-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4493.jpg" srcset="viaggi/malaga/webp/_LFB4493-800.webp 800w, viaggi/malaga/webp/_LFB4493-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4493.jpg" alt="Mura dell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4494-800.avif 800w, viaggi/malaga/avif/_LFB4494-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4494.jpg" srcset="viaggi/malaga/webp/_LFB4494-800.webp 800w, viaggi/malaga/webp/_LFB4494-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4494.jpg" alt="Archi a ferro di cavallo nell&#x27;Alcazaba" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/6.3 · 1/250 s · ISO 250</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4496-800.avif 800w, viaggi/malaga/avif/_LFB4496-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4496.jpg" srcset="viaggi/malaga/webp/_LFB4496-800.webp 800w, viaggi/malaga/webp/_LFB4496-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4496.jpg" alt="Archi nell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 30 mm · f/6.3 · 1/250 s · ISO 250</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4498-800.avif 800w, viaggi/malaga/avif/_LFB4498-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4498.jpg" srcset="viaggi/malaga/webp/_LFB4498-800.webp 800w, viaggi/malaga/webp/_LFB4498-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4498.jpg" alt="Cortile dell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/7.1 · 1/250 s · ISO 160</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4500-800.avif 800w, viaggi/malaga/avif/_LFB4500-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4500.jpg" srcset="viaggi/malaga/webp/_LFB4500-800.webp 800w, viaggi/malaga/webp/_LFB4500-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4500.jpg" alt="Finestra ad arco nell&#x27;Alcazaba" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5.6 · 1/250 s · ISO 1000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4501-800.avif 800w, viaggi/malaga/avif/_LFB4501-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4501.jpg" srcset="viaggi/malaga/webp/_LFB4501-800.webp 800w, viaggi/malaga/webp/_LFB4501-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4501.jpg" alt="Porta in legno nell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/9 · 1/500 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4504-800.avif 800w, viaggi/malaga/avif/_LFB4504-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4504.jpg" srcset="viaggi/malaga/webp/_LFB4504-800.webp 800w, viaggi/malaga/webp/_LFB4504-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4504.jpg" alt="Passaggio in pietra nell&#x27;Alcazaba" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5.6 · 1/250 s · ISO 1250</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4505-800.avif 800w, viaggi/malaga/avif/_LFB4505-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4505.jpg" srcset="viaggi/malaga/webp/_LFB4505-800.webp 800w, viaggi/malaga/webp/_LFB4505-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4505.jpg" alt="Fontana nel giardino dell&#x27;Alcazaba" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 29 mm · f/5.6 · 1/250 s · ISO 1250</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4506-800.avif 800w, viaggi/malaga/avif/_LFB4506-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4506.jpg" srcset="viaggi/malaga/webp/_LFB4506-800.webp 800w, viaggi/malaga/webp/_LFB4506-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4506.jpg" alt="Sentiero in ciottoli nell&#x27;Alcazaba" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/10 · 1/250 s · ISO 80</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4507-800.avif 800w, viaggi/malaga/avif/_LFB4507-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4507.jpg" srcset="viaggi/malaga/webp/_LFB4507-800.webp 800w, viaggi/malaga/webp/_LFB4507-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4507.jpg" alt="Giardino con fontana nell&#x27;Alcazaba" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 44 mm · f/5 · 1/250 s · ISO 200</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4508-800.avif 800w, viaggi/malaga/avif/_LFB4508-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4508.jpg" srcset="viaggi/malaga/webp/_LFB4508-800.webp 800w, viaggi/malaga/webp/_LFB4508-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4508.jpg" alt="Fontana nei giardini dell&#x27;Alcazaba" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5 · 1/250 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4509-800.avif 800w, viaggi/malaga/avif/_LFB4509-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4509.jpg" srcset="viaggi/malaga/webp/_LFB4509-800.webp 800w, viaggi/malaga/webp/_LFB4509-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4509.jpg" alt="Torre dell&#x27;Alcazaba di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 33 mm · f/6.3 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4511-800.avif 800w, viaggi/malaga/avif/_LFB4511-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4511.jpg" srcset="viaggi/malaga/webp/_LFB4511-800.webp 800w, viaggi/malaga/webp/_LFB4511-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4511.jpg" alt="Arco in mattoni nell&#x27;Alcazaba" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5 · 1/250 s · ISO 400</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4512-Stampa-2-800.avif 800w, viaggi/malaga/avif/_LFB4512-Stampa-2-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4512-Stampa-2.jpg" srcset="viaggi/malaga/webp/_LFB4512-Stampa-2-800.webp 800w, viaggi/malaga/webp/_LFB4512-Stampa-2-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4512-Stampa-2.jpg" alt="Croce in controluce a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/22 · 1/250 s · ISO 250</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4513-800.avif 800w, viaggi/malaga/avif/_LFB4513-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4513.jpg" srcset="viaggi/malaga/webp/_LFB4513-800.webp 800w, viaggi/malaga/webp/_LFB4513-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4513.jpg" alt="Teatro Romano e Alcazaba di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4514-800.avif 800w, viaggi/malaga/avif/_LFB4514-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4514.jpg" srcset="viaggi/malaga/webp/_LFB4514-800.webp 800w, viaggi/malaga/webp/_LFB4514-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4514.jpg" alt="Gradinate del Teatro Romano di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 55 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4515-800.avif 800w, viaggi/malaga/avif/_LFB4515-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4515.jpg" srcset="viaggi/malaga/webp/_LFB4515-800.webp 800w, viaggi/malaga/webp/_LFB4515-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4515.jpg" alt="Fontana e palazzo a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 41 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4517-800.avif 800w, viaggi/malaga/avif/_LFB4517-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4517.jpg" srcset="viaggi/malaga/webp/_LFB4517-800.webp 800w, viaggi/malaga/webp/_LFB4517-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4517.jpg" alt="Interno della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 35 mm · f/5.6 · 1/200 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4518-800.avif 800w, viaggi/malaga/avif/_LFB4518-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4518.jpg" srcset="viaggi/malaga/webp/_LFB4518-800.webp 800w, viaggi/malaga/webp/_LFB4518-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4518.jpg" alt="Volte della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5.6 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4519-800.avif 800w, viaggi/malaga/avif/_LFB4519-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4519.jpg" srcset="viaggi/malaga/webp/_LFB4519-800.webp 800w, viaggi/malaga/webp/_LFB4519-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4519.jpg" alt="Interno dorato della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 68 mm · f/5.6 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4520-800.avif 800w, viaggi/malaga/avif/_LFB4520-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4520.jpg" srcset="viaggi/malaga/webp/_LFB4520-800.webp 800w, viaggi/malaga/webp/_LFB4520-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4520.jpg" alt="Volta decorata della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 43 mm · f/5.6 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4521-800.avif 800w, viaggi/malaga/avif/_LFB4521-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4521.jpg" srcset="viaggi/malaga/webp/_LFB4521-800.webp 800w, viaggi/malaga/webp/_LFB4521-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4521.jpg" alt="Vetrate della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 63 mm · f/6.3 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4522-800.avif 800w, viaggi/malaga/avif/_LFB4522-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4522.jpg" srcset="viaggi/malaga/webp/_LFB4522-800.webp 800w, viaggi/malaga/webp/_LFB4522-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4522.jpg" alt="Colonne della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/6.3 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4523-800.avif 800w, viaggi/malaga/avif/_LFB4523-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4523.jpg" srcset="viaggi/malaga/webp/_LFB4523-800.webp 800w, viaggi/malaga/webp/_LFB4523-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4523.jpg" alt="Crocifisso nella Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 40 mm · f/4 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4525-800.avif 800w, viaggi/malaga/avif/_LFB4525-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4525.jpg" srcset="viaggi/malaga/webp/_LFB4525-800.webp 800w, viaggi/malaga/webp/_LFB4525-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4525.jpg" alt="Altare maggiore della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5.6 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4526-800.avif 800w, viaggi/malaga/avif/_LFB4526-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4526.jpg" srcset="viaggi/malaga/webp/_LFB4526-800.webp 800w, viaggi/malaga/webp/_LFB4526-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4526.jpg" alt="Statua dorata nella Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 55 mm · f/5.6 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4527-800.avif 800w, viaggi/malaga/avif/_LFB4527-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4527.jpg" srcset="viaggi/malaga/webp/_LFB4527-800.webp 800w, viaggi/malaga/webp/_LFB4527-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4527.jpg" alt="Vetrate della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 66 mm · f/11 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4528-800.avif 800w, viaggi/malaga/avif/_LFB4528-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4528.jpg" srcset="viaggi/malaga/webp/_LFB4528-800.webp 800w, viaggi/malaga/webp/_LFB4528-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4528.jpg" alt="Coro della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5.6 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4529-800.avif 800w, viaggi/malaga/avif/_LFB4529-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4529.jpg" srcset="viaggi/malaga/webp/_LFB4529-800.webp 800w, viaggi/malaga/webp/_LFB4529-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4529.jpg" alt="Altare scolpito nella Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 31 mm · f/4 · 1/250 s · ISO 5000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4530-800.avif 800w, viaggi/malaga/avif/_LFB4530-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4530.jpg" srcset="viaggi/malaga/webp/_LFB4530-800.webp 800w, viaggi/malaga/webp/_LFB4530-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4530.jpg" alt="Pala d&#x27;altare nella Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 41 mm · f/4 · 1/250 s · ISO 5000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4531-800.avif 800w, viaggi/malaga/avif/_LFB4531-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4531.jpg" srcset="viaggi/malaga/webp/_LFB4531-800.webp 800w, viaggi/malaga/webp/_LFB4531-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4531.jpg" alt="Coro in legno della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/4 · 1/250 s · ISO 5000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4533-800.avif 800w, viaggi/malaga/avif/_LFB4533-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4533.jpg" srcset="viaggi/malaga/webp/_LFB4533-800.webp 800w, viaggi/malaga/webp/_LFB4533-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4533.jpg" alt="Cupola interna della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 46 mm · f/4 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4534-800.avif 800w, viaggi/malaga/avif/_LFB4534-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4534.jpg" srcset="viaggi/malaga/webp/_LFB4534-800.webp 800w, viaggi/malaga/webp/_LFB4534-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4534.jpg" alt="Interno della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/4 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4535-800.avif 800w, viaggi/malaga/avif/_LFB4535-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4535.jpg" srcset="viaggi/malaga/webp/_LFB4535-800.webp 800w, viaggi/malaga/webp/_LFB4535-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4535.jpg" alt="Organo della Cattedrale di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/4 · 1/250 s · ISO 10000</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4536-800.avif 800w, viaggi/malaga/avif/_LFB4536-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4536.jpg" srcset="viaggi/malaga/webp/_LFB4536-800.webp 800w, viaggi/malaga/webp/_LFB4536-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4536.jpg" alt="Murale su un palazzo a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 32 mm · f/5.6 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4539-800.avif 800w, viaggi/malaga/avif/_LFB4539-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4539.jpg" srcset="viaggi/malaga/webp/_LFB4539-800.webp 800w, viaggi/malaga/webp/_LFB4539-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4539.jpg" alt="Monumento a Torrijos a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4540-800.avif 800w, viaggi/malaga/avif/_LFB4540-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4540.jpg" srcset="viaggi/malaga/webp/_LFB4540-800.webp 800w, viaggi/malaga/webp/_LFB4540-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4540.jpg" alt="Facciata di un palazzo a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 43 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4541-800.avif 800w, viaggi/malaga/avif/_LFB4541-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4541.jpg" srcset="viaggi/malaga/webp/_LFB4541-800.webp 800w, viaggi/malaga/webp/_LFB4541-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4541.jpg" alt="Cimitero inglese di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4543-800.avif 800w, viaggi/malaga/avif/_LFB4543-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4543.jpg" srcset="viaggi/malaga/webp/_LFB4543-800.webp 800w, viaggi/malaga/webp/_LFB4543-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4543.jpg" alt="Croci nel cimitero inglese di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 65 mm · f/4 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4544-800.avif 800w, viaggi/malaga/avif/_LFB4544-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4544.jpg" srcset="viaggi/malaga/webp/_LFB4544-800.webp 800w, viaggi/malaga/webp/_LFB4544-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4544.jpg" alt="Lapide nel cimitero inglese di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 70 mm · f/4 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4545-800.avif 800w, viaggi/malaga/avif/_LFB4545-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4545.jpg" srcset="viaggi/malaga/webp/_LFB4545-800.webp 800w, viaggi/malaga/webp/_LFB4545-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4545.jpg" alt="Lapide nel cimitero inglese di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 70 mm · f/4 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4546-800.avif 800w, viaggi/malaga/avif/_LFB4546-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4546.jpg" srcset="viaggi/malaga/webp/_LFB4546-800.webp 800w, viaggi/malaga/webp/_LFB4546-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4546.jpg" alt="Statua e lapide nel cimitero inglese" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 26 mm · f/4 · 1/500 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4547-800.avif 800w, viaggi/malaga/avif/_LFB4547-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4547.jpg" srcset="viaggi/malaga/webp/_LFB4547-800.webp 800w, viaggi/malaga/webp/_LFB4547-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4547.jpg" alt="Angelo con croce nel cimitero inglese, in bianco e nero" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 34 mm · f/7.1 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4549-800.avif 800w, viaggi/malaga/avif/_LFB4549-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4549.jpg" srcset="viaggi/malaga/webp/_LFB4549-800.webp 800w, viaggi/malaga/webp/_LFB4549-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4549.jpg" alt="Lapide nel cimitero inglese, in bianco e nero" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4550-800.avif 800w, viaggi/malaga/avif/_LFB4550-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4550.jpg" srcset="viaggi/malaga/webp/_LFB4550-800.webp 800w, viaggi/malaga/webp/_LFB4550-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4550.jpg" alt="Croci nel cimitero inglese, in bianco e nero" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4551-800.avif 800w, viaggi/malaga/avif/_LFB4551-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4551.jpg" srcset="viaggi/malaga/webp/_LFB4551-800.webp 800w, viaggi/malaga/webp/_LFB4551-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4551.jpg" alt="Croci tra la vegetazione nel cimitero inglese" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4553-800.avif 800w, viaggi/malaga/avif/_LFB4553-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4553.jpg" srcset="viaggi/malaga/webp/_LFB4553-800.webp 800w, viaggi/malaga/webp/_LFB4553-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4553.jpg" alt="Croci nel cimitero inglese, in bianco e nero" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 39 mm · f/5 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4555-800.avif 800w, viaggi/malaga/avif/_LFB4555-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4555.jpg" srcset="viaggi/malaga/webp/_LFB4555-800.webp 800w, viaggi/malaga/webp/_LFB4555-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4555.jpg" alt="Ingresso del cimitero inglese di Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 33 mm · f/7.1 · 1/250 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4556-HDR-800.avif 800w, viaggi/malaga/avif/_LFB4556-HDR-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4556-HDR.jpg" srcset="viaggi/malaga/webp/_LFB4556-HDR-800.webp 800w, viaggi/malaga/webp/_LFB4556-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4556-HDR.jpg" alt="Scritta Malaga a Playa de la Malagueta" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 29 mm · f/13 · 1/2000 s · ISO 100</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/malaga/avif/_LFB4562-HDR-800.avif 800w, viaggi/malaga/avif/_LFB4562-HDR-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/malaga/_LFB4562-HDR.jpg" srcset="viaggi/malaga/webp/_LFB4562-HDR-800.webp 800w, viaggi/malaga/webp/_LFB4562-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/malaga/_LFB4562-HDR.jpg" alt="Palazzo con bandiera spagnola a Malaga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 44 mm · f/13 · 1/2000 s · ISO 100</figcaption></figure>
     </section>
 
     <!-- plugin-v35: condividi -->
+<!-- v44:esperienza-dest --><nav class="exp-nav" aria-label="Immergiti nelle foto"><a href="esperienza.html?dest=malaga#post">Cartolina</a><a href="esperienza.html?dest=malaga#audio">Ascolta</a><a href="esperienza.html?dest=malaga#detail">Dettaglio nascosto</a></nav><!-- /v44:esperienza-dest -->
     <div class="share-row" aria-label="Condividi questa pagina">
       <span class="share-label">Condividi</span>
       <a class="share-whatsapp" href="https://wa.me/?text=Malaga%2C%20Spagna%20%E2%80%94%20fotografie%20su%20LorFab%20Photos%20https%3A%2F%2Florfabphotos.com%2Fmalaga.html" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.2A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.9"/><path transform="translate(6.1 6.1) scale(.49)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2Z"/></svg><span class="share-text">WhatsApp</span></a>
@@ -232,9 +1484,9 @@
     <section class="similar" aria-label="Destinazioni simili">
       <h2>Destinazioni simili</h2>
       <div class="similar-grid">
-        <a class="similar-card" href="granada.html"><img src="viaggi/granada/IMG_1000.jpg" alt="Tre archi decorati dell&#x27;Alhambra aperti su giardini, cipressi e palazzi di Granada in lontananza" loading="lazy"><div><strong>Granada</strong><span>Spagna · 2018</span></div></a>
-        <a class="similar-card" href="siviglia.html"><img src="viaggi/siviglia/Alcazar/Alcazar (1).jpg" alt="Torre campanaria oltre le mura merlate dell&#x27;Alcázar di Siviglia, aranci e facciate bianche in primo piano" loading="lazy"><div><strong>Siviglia</strong><span>Spagna · 2023</span></div></a>
-        <a class="similar-card" href="lanzarote.html"><img src="viaggi/lanzarote/_LFB3039.jpg" alt="Salvagente su palo rosso in un campo di lava nera a Lanzarote, sabbia chiara e nuvole sopra l&#x27;oceano" loading="lazy"><div><strong>Lanzarote</strong><span>Spagna · 2025</span></div></a>
+        <a class="similar-card" href="granada.html"><img src="viaggi/granada/IMG_1000.jpg" alt="Tre archi decorati dell&#x27;Alhambra aperti su giardini, cipressi e palazzi di Granada in lontananza" loading="lazy" decoding="async"><div><strong>Granada</strong><span>Spagna · 2018</span></div></a>
+        <a class="similar-card" href="siviglia.html"><img src="viaggi/siviglia/Alcazar/Alcazar (1).jpg" alt="Torre campanaria oltre le mura merlate dell&#x27;Alcázar di Siviglia, aranci e facciate bianche in primo piano" loading="lazy" decoding="async"><div><strong>Siviglia</strong><span>Spagna · 2023</span></div></a>
+        <a class="similar-card" href="lanzarote.html"><img src="viaggi/lanzarote/_LFB3039.jpg" alt="Salvagente su palo rosso in un campo di lava nera a Lanzarote, sabbia chiara e nuvole sopra l&#x27;oceano" loading="lazy" decoding="async"><div><strong>Lanzarote</strong><span>Spagna · 2025</span></div></a>
       </div>
     </section>
     <!-- /plugin-v35: simili -->
@@ -269,9 +1521,19 @@
         <li><a href="maiorca.html">Maiorca <span>Spagna · 2023</span></a></li>
       </ul>
     </section>
-    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Scrivimi su Instagram</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© LorFab Photos</span></footer>
+    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
   </main>
   <script src="lightbox.js" defer></script>
-  <script src="plugin.js" defer></script>
-</body>
+  <script src="plugin.js?v=110" defer></script>
+<script data-toolbar-v52>(function(){
+var groups=[].slice.call(document.querySelectorAll('.tb-group'));
+function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
+groups.forEach(function(g){
+ var btn=g.querySelector('.tb-group-btn');if(!btn)return;
+ btn.addEventListener('click',function(e){e.stopPropagation();var open=g.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');if(open)closeAll(g);});
+ g.querySelectorAll('.tb-menu a').forEach(function(a){a.addEventListener('click',function(){closeAll(null);});});
+});
+document.addEventListener('click',function(e){if(!e.target.closest('.tb-group'))closeAll(null);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var open=document.querySelector('.tb-group.open .tb-group-btn');closeAll(null);if(open)open.focus();}});
+})();</script></body>
 </html>

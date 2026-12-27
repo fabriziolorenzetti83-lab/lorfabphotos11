@@ -2,6 +2,23 @@
 <title>Travel diaries | LorFab Photos</title><meta name="description" content="One diary for every destination: preview it or download the PDF.">
 <link rel="canonical" href="https://lorfabphotos.com/en/travel-diaries.html">
 <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/diari.html"><link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/travel-diaries.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:site_name" content="LorFab Photos">
+  <meta property="og:title" content="Travel diaries | LorFab Photos">
+  <meta property="og:description" content="One diary for every destination: preview it or download the PDF.">
+  <meta property="og:url" content="https://lorfabphotos.com/en/travel-diaries.html">
+  <meta property="og:image" content="https://lorfabphotos.com/hero/samarcanda-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Registan Square in Samarkand with turquoise madrasas at sunset">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Travel diaries | LorFab Photos">
+  <meta name="twitter:description" content="One diary for every destination: preview it or download the PDF.">
+  <meta name="twitter:image" content="https://lorfabphotos.com/hero/samarcanda-og.jpg">
+  <meta name="twitter:image:alt" content="Registan Square in Samarkand with turquoise madrasas at sunset">
 <link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../plugin.css"><link rel="stylesheet" href="../esperienza.css">
 <link rel="icon" href="../assets/logo-lorfab.png"><meta name="theme-color" content="#000000">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script><style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}

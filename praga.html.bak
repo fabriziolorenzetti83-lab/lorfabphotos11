@@ -6,17 +6,6 @@
   <title>Praga: Ponte Carlo, Castello e Malá Strana | LORFAB</title>
   <meta name="description" content="Fotografie di Praga tra Ponte Carlo, Castello, Cattedrale di San Vito, Malá Strana e Orologio Astronomico: torri gotiche e riflessi sulla Moldava.">
   <link rel="canonical" href="https://lorfabphotos.com/praga.html">
-  <meta property="og:type" content="article">
-  <meta property="og:locale" content="it_IT">
-  <meta property="og:site_name" content="LORFAB — Photography &amp; World Archive">
-  <meta property="og:title" content="Praga: Ponte Carlo, Castello e Malá Strana | LORFAB">
-  <meta property="og:description" content="Fotografie di Praga tra Ponte Carlo, Castello, Cattedrale di San Vito, Malá Strana e Orologio Astronomico: torri gotiche e riflessi sulla Moldava.">
-  <meta property="og:url" content="https://lorfabphotos.com/praga.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/praga/_LFB3333-900.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Praga: Ponte Carlo, Castello e Malá Strana | LORFAB">
-  <meta name="twitter:description" content="Fotografie di Praga tra Ponte Carlo, Castello, Cattedrale di San Vito, Malá Strana e Orologio Astronomico: torri gotiche e riflessi sulla Moldava.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/praga/_LFB3333-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,7 +30,6 @@
         }
       },
       "image": [
-        "https://lorfabphotos.com/viaggi/praga/_LFB3333-900.webp",
         "https://lorfabphotos.com/viaggi/praga/_LFB3333.jpg",
         "https://lorfabphotos.com/viaggi/praga/_LFB3334.jpg",
         "https://lorfabphotos.com/viaggi/praga/castello%20%281%29.jpg",
@@ -52,8 +40,1738 @@
         "https://lorfabphotos.com/viaggi/praga/castello%20%2814%29.jpg",
         "https://lorfabphotos.com/viaggi/praga/castello%20%2815%29.jpg",
         "https://lorfabphotos.com/viaggi/praga/castello%20%2816%29.jpg",
-        "https://lorfabphotos.com/viaggi/praga/castello%20%2817%29.jpg"
+        "https://lorfabphotos.com/viaggi/praga/castello%20%2817%29.jpg",
+        "https://lorfabphotos.com/viaggi/praga/castello%20%2818%29.jpg"
       ]
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/_LFB3333.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Castello di Praga dalla Moldava",
+      "caption": "Castello di Praga dalla Moldava",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/_LFB3334.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Metronomo di Letná a Praga",
+      "caption": "Metronomo di Letná a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%281%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Vicolo del Castello di Praga",
+      "caption": "Vicolo del Castello di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2810%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Vetrata della Cattedrale di San Vito a Praga",
+      "caption": "Vetrata della Cattedrale di San Vito a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2811%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Pulpito della Cattedrale di San Vito",
+      "caption": "Pulpito della Cattedrale di San Vito",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2812%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Stella dorata nella Cattedrale di San Vito",
+      "caption": "Stella dorata nella Cattedrale di San Vito",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2813%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Vetrata gotica multicolore all'interno della Cattedrale di San Vito a Praga, incorniciata da archi e pietra in ombra",
+      "caption": "Vetrata gotica multicolore all'interno della Cattedrale di San Vito a Praga, incorniciata da archi e pietra in ombra",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2814%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Volte della Cattedrale di San Vito",
+      "caption": "Volte della Cattedrale di San Vito",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2815%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Gargolle della Cattedrale di San Vito",
+      "caption": "Gargolle della Cattedrale di San Vito",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2816%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Porta in pietra della Cattedrale di San Vito",
+      "caption": "Porta in pietra della Cattedrale di San Vito",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2817%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Dettaglio dorato della Cattedrale di San Vito",
+      "caption": "Dettaglio dorato della Cattedrale di San Vito",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2818%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Panorama di Praga dal Castello",
+      "caption": "Panorama di Praga dal Castello",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2819%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Tetti di Praga dal Castello",
+      "caption": "Tetti di Praga dal Castello",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%282%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Laboratorio alchemico al Castello di Praga",
+      "caption": "Laboratorio alchemico al Castello di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%283%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Laboratorio alchemico al Castello di Praga",
+      "caption": "Laboratorio alchemico al Castello di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%284%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Mosaico del Giudizio Universale a San Vito",
+      "caption": "Mosaico del Giudizio Universale a San Vito",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%285%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Vetrata rosa della Cattedrale di San Vito",
+      "caption": "Vetrata rosa della Cattedrale di San Vito",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%286%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Vetrata rosa della Cattedrale di San Vito",
+      "caption": "Vetrata rosa della Cattedrale di San Vito",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%287%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Vetrata colorata della Cattedrale di San Vito",
+      "caption": "Vetrata colorata della Cattedrale di San Vito",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%288%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Navata della Cattedrale di San Vito",
+      "caption": "Navata della Cattedrale di San Vito",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%289%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Interno della Cattedrale di San Vito con rosone",
+      "caption": "Interno della Cattedrale di San Vito con rosone",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%281%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Mostra al Castello di Praga",
+      "caption": "Mostra al Castello di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2810%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Canale Čertovka a Praga",
+      "caption": "Canale Čertovka a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2811%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Statua sul Ponte Carlo a Praga, in bianco e nero",
+      "caption": "Statua sul Ponte Carlo a Praga, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2812%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Arco e stemmi del Ponte Carlo a Praga",
+      "caption": "Arco e stemmi del Ponte Carlo a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2813%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Piccioni su un cornicione a Praga",
+      "caption": "Piccioni su un cornicione a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2814%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Statua sul Ponte Carlo a Praga",
+      "caption": "Statua sul Ponte Carlo a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2815%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Statua sul Ponte Carlo, in bianco e nero",
+      "caption": "Statua sul Ponte Carlo, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2816%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Statua di Carlo IV a Praga",
+      "caption": "Statua di Carlo IV a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2817%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Statua di Freud a Praga",
+      "caption": "Statua di Freud a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2818%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Casa Municipale di Praga",
+      "caption": "Casa Municipale di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2819%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Torre delle Polveri a Praga",
+      "caption": "Torre delle Polveri a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%282%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Stella rossa e statua di Marx al Museo del Comunismo a Praga, con le scritte Dream / Reality / Nightmare",
+      "caption": "Stella rossa e statua di Marx al Museo del Comunismo a Praga, con le scritte Dream / Reality / Nightmare",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2820%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Madonna nera in una nicchia a Praga",
+      "caption": "Madonna nera in una nicchia a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2821%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Orologio Astronomico di Praga",
+      "caption": "Orologio Astronomico di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2822%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Monumento a Jan Hus in Piazza della Città Vecchia",
+      "caption": "Monumento a Jan Hus in Piazza della Città Vecchia",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2823%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Monumento a Jan Hus a Praga",
+      "caption": "Monumento a Jan Hus a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2824%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Chiesa di Týn e monumento a Jan Hus",
+      "caption": "Chiesa di Týn e monumento a Jan Hus",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2825%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Ponte Carlo e Castello di Praga all'alba",
+      "caption": "Ponte Carlo e Castello di Praga all'alba",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2826%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Ponte Carlo e Castello di Praga",
+      "caption": "Ponte Carlo e Castello di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2827%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Statua della Pietà sul Ponte Carlo",
+      "caption": "Statua della Pietà sul Ponte Carlo",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2828%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Statua della Madonna sul Ponte Carlo",
+      "caption": "Statua della Madonna sul Ponte Carlo",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2829%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Alba sul Ponte Carlo a Praga",
+      "caption": "Alba sul Ponte Carlo a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%283%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Palazzi colorati a Praga",
+      "caption": "Palazzi colorati a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2830%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Alba sul Ponte Carlo a Praga",
+      "caption": "Alba sul Ponte Carlo a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2831%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Ponte Carlo all'alba a Praga",
+      "caption": "Ponte Carlo all'alba a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2832%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Statua della Pietà sul Ponte Carlo",
+      "caption": "Statua della Pietà sul Ponte Carlo",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2833%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Statua della Pietà sul Ponte Carlo",
+      "caption": "Statua della Pietà sul Ponte Carlo",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2834%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Statue sul Ponte Carlo, in bianco e nero",
+      "caption": "Statue sul Ponte Carlo, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2835%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Ponte Carlo a Praga all'alba, selciato vuoto tra statue barocche, torri e cupole verso l'orizzonte dorato",
+      "caption": "Ponte Carlo a Praga all'alba, selciato vuoto tra statue barocche, torri e cupole verso l'orizzonte dorato",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2836%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Vaso in pietra sul Ponte Carlo",
+      "caption": "Vaso in pietra sul Ponte Carlo",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2837%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Casa con balcone fiorito a Praga",
+      "caption": "Casa con balcone fiorito a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2838%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Torri del Ponte Carlo a Praga",
+      "caption": "Torri del Ponte Carlo a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2839%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Ponte Carlo verso la Città Vecchia",
+      "caption": "Ponte Carlo verso la Città Vecchia",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%284%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Piazza della Città Vecchia di notte a Praga",
+      "caption": "Piazza della Città Vecchia di notte a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2840%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Statua sul Ponte Carlo a Praga",
+      "caption": "Statua sul Ponte Carlo a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2841%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Ponte Carlo all'alba a Praga",
+      "caption": "Ponte Carlo all'alba a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2842%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Crocifisso sul Ponte Carlo, in bianco e nero",
+      "caption": "Crocifisso sul Ponte Carlo, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2843%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Strada della Città Vecchia di Praga",
+      "caption": "Strada della Città Vecchia di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2844%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Orologio Astronomico e Chiesa di Týn al crepuscolo",
+      "caption": "Orologio Astronomico e Chiesa di Týn al crepuscolo",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2845%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Orologio Astronomico di Praga al crepuscolo",
+      "caption": "Orologio Astronomico di Praga al crepuscolo",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2846%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Piazza della Città Vecchia al crepuscolo",
+      "caption": "Piazza della Città Vecchia al crepuscolo",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2847%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "1942, memoriale a Praga",
+      "caption": "1942, memoriale a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2848%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Cripta di Cirillo e Metodio a Praga, assediata dopo l'attentato a Heydrich, con pannello «Věrni zůstali» e piccola finestra in alto",
+      "caption": "Cripta di Cirillo e Metodio a Praga, assediata dopo l'attentato a Heydrich, con pannello «Věrni zůstali» e piccola finestra in alto",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2849%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Casa Danzante di Praga con torre di vetro curva accanto a edifici storici, sotto nuvole bianche e cielo azzurro",
+      "caption": "Casa Danzante di Praga con torre di vetro curva accanto a edifici storici, sotto nuvole bianche e cielo azzurro",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2850%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Moldava e Castello di Praga",
+      "caption": "Moldava e Castello di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2851%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Testa di Kafka a Praga",
+      "caption": "Testa di Kafka a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2852%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Uomo appeso di David Černý a Praga",
+      "caption": "Uomo appeso di David Černý a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2853%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Uomo appeso di David Černý a Praga",
+      "caption": "Uomo appeso di David Černý a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2854%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Panorama di Praga",
+      "caption": "Panorama di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2855%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Negozio al Museo del Comunismo di Praga",
+      "caption": "Negozio al Museo del Comunismo di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2856%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Cartello Pozor al Museo del Comunismo",
+      "caption": "Cartello Pozor al Museo del Comunismo",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%286%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Torri del Ponte Carlo di notte",
+      "caption": "Torri del Ponte Carlo di notte",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%287%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Torre del Ponte Carlo di notte",
+      "caption": "Torre del Ponte Carlo di notte",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%288%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Torre del Ponte Carlo a Praga illuminata di notte, con statua dorata in primo piano contro il cielo nero",
+      "caption": "Torre del Ponte Carlo a Praga illuminata di notte, con statua dorata in primo piano contro il cielo nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%289%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Statue del monumento a Jan Hus",
+      "caption": "Statue del monumento a Jan Hus",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%281%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Interno della Sinagoga Spagnola a Praga",
+      "caption": "Interno della Sinagoga Spagnola a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2810%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Nomi delle vittime nella Sinagoga Pinkas",
+      "caption": "Nomi delle vittime nella Sinagoga Pinkas",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2811%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Lapidi del Vecchio Cimitero Ebraico di Praga",
+      "caption": "Lapidi del Vecchio Cimitero Ebraico di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2812%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Lapidi del Vecchio Cimitero Ebraico di Praga",
+      "caption": "Lapidi del Vecchio Cimitero Ebraico di Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2813%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Lapidi nell'erba del cimitero ebraico",
+      "caption": "Lapidi nell'erba del cimitero ebraico",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2814%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Lapidi del Vecchio Cimitero Ebraico",
+      "caption": "Lapidi del Vecchio Cimitero Ebraico",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2815%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Lapidi tra gli alberi del cimitero ebraico",
+      "caption": "Lapidi tra gli alberi del cimitero ebraico",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2816%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Lapidi affollate del cimitero ebraico",
+      "caption": "Lapidi affollate del cimitero ebraico",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2817%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Lapidi del Vecchio Cimitero Ebraico",
+      "caption": "Lapidi del Vecchio Cimitero Ebraico",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2818%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Vecchio Cimitero Ebraico in bianco e nero",
+      "caption": "Vecchio Cimitero Ebraico in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2819%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Leone in pietra a Praga, in bianco e nero",
+      "caption": "Leone in pietra a Praga, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%282%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Interno della Sinagoga Spagnola a Praga",
+      "caption": "Interno della Sinagoga Spagnola a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2820%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Facciata a timpano di una sinagoga del quartiere ebraico di Praga, con stella di David e tetto di tegole",
+      "caption": "Facciata a timpano di una sinagoga del quartiere ebraico di Praga, con stella di David e tetto di tegole",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%283%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Cupola decorata della Sinagoga Spagnola",
+      "caption": "Cupola decorata della Sinagoga Spagnola",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%284%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Cupola dorata della Sinagoga Spagnola",
+      "caption": "Cupola dorata della Sinagoga Spagnola",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%285%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Cupola dorata della Sinagoga Spagnola",
+      "caption": "Cupola dorata della Sinagoga Spagnola",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%286%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Vetrata della Sinagoga Spagnola",
+      "caption": "Vetrata della Sinagoga Spagnola",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%287%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Interno della Sinagoga Spagnola a Praga",
+      "caption": "Interno della Sinagoga Spagnola a Praga",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%288%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Cupola e lampadario della Sinagoga Spagnola",
+      "caption": "Cupola e lampadario della Sinagoga Spagnola",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%289%29.jpg",
+      "url": "https://lorfabphotos.com/praga.html",
+      "name": "Nomi delle vittime nella Sinagoga Pinkas",
+      "caption": "Nomi delle vittime nella Sinagoga Pinkas",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
     },
     {
       "@type": "BreadcrumbList",
@@ -78,9 +1796,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="plugin.css">
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="style.css?v=110">
+  <link rel="stylesheet" href="plugin.css?v=110">
+  <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/praga.html">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/praga.html">
@@ -93,21 +1811,59 @@
   <meta name="apple-mobile-web-app-title" content="LorFab">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
-</head>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:site_name" content="LorFab Photos">
+  <meta property="og:title" content="Praga: Ponte Carlo, Castello e Malá Strana | LORFAB">
+  <meta property="og:description" content="Fotografie di Praga tra Ponte Carlo, Castello, Cattedrale di San Vito, Malá Strana e Orologio Astronomico: torri gotiche e riflessi sulla Moldava.">
+  <meta property="og:url" content="https://lorfabphotos.com/praga.html">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/praga/_LFB3333-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Castello di Praga e cattedrale di San Vito sopra la Moldava, tra tetti rossi, alberi verdi e cielo coperto">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Praga: Ponte Carlo, Castello e Malá Strana | LORFAB">
+  <meta name="twitter:description" content="Fotografie di Praga tra Ponte Carlo, Castello, Cattedrale di San Vito, Malá Strana e Orologio Astronomico: torri gotiche e riflessi sulla Moldava.">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/praga/_LFB3333-og.jpg">
+  <meta name="twitter:image:alt" content="Castello di Praga e cattedrale di San Vito sopra la Moldava, tra tetti rossi, alberi verdi e cielo coperto">
+  <meta name="pinterest-rich-pin" content="true">
+  <!-- v41:preload -->
+  <link rel="preload" as="image" href="viaggi/praga/webp/_LFB3333-1600.webp" fetchpriority="high">
+  <!-- /v41:preload -->
+  <link rel="stylesheet" href="esperienza.css?v=110">
+<style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}
+.site-header{height:auto;min-height:64px;flex-wrap:wrap;row-gap:2px;padding-top:8px;padding-bottom:8px;box-sizing:border-box;max-width:100vw;overflow:visible}
+.site-header nav,.v7-nav,.header-right{display:flex;flex-wrap:wrap;gap:2px 4px;justify-content:flex-end;align-items:center;min-width:0;max-width:100%}
+.site-header .nav-link,.v7-nav .nav-link{font-size:11px;letter-spacing:.08em;padding:7px 8px;min-height:38px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:none;border:0;cursor:pointer;color:inherit;font-family:inherit;text-transform:uppercase}
+.tb-ico{width:16px;height:16px;flex:0 0 auto}
+.tb-chev{width:11px;height:11px;flex:0 0 auto;transition:transform .18s ease}
+.tb-group{position:relative;display:inline-flex;padding-bottom:10px;margin-bottom:-10px}
+.tb-group.open .tb-chev{transform:rotate(180deg)}
+.tb-group-btn.tb-active,.site-header .nav-link[aria-current="page"]{color:#fff}
+.tb-group.open .tb-group-btn{color:#fff;background:rgba(255,255,255,.08);border-radius:9px}
+.tb-menu{position:absolute;top:100%;left:0;min-width:224px;background:#0a0a0a;border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 6px 6px;display:none;flex-direction:column;z-index:1300;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.tb-menu::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
+.tb-group.open .tb-menu{display:flex;animation:tbDrop .16s ease}
+@keyframes tbDrop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.tb-menu a{display:flex;align-items:center;gap:10px;padding:12px;border-radius:9px;color:rgba(255,255,255,.88);font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.tb-menu a:hover,.tb-menu a:focus-visible{background:rgba(255,255,255,.09);color:#fff}
+.tb-menu a[aria-current="page"]{background:rgba(255,255,255,.12);color:#fff}
+.site-header .lang-switch{display:inline-flex;gap:6px;align-items:center}
+.footer-copy{font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.55);margin-left:auto;white-space:nowrap}
+@media(max-width:760px){html{scroll-padding-top:165px}section[id],main [id]{scroll-margin-top:165px}.site-header{padding-left:10px;padding-right:10px}.brand-sub{display:none}.site-header nav,.v7-nav,.header-right{justify-content:flex-start;width:100%}.site-header .nav-link,.v7-nav .nav-link{font-size:10px;letter-spacing:.04em;padding:6px 6px;min-height:36px}.tb-group{padding-bottom:0;margin-bottom:0}.tb-group.open{flex:1 1 100%;flex-direction:column;align-items:stretch}.tb-menu{position:static;min-width:0;width:100%;box-sizing:border-box;margin:2px 0 6px;padding:6px;box-shadow:none}.tb-menu::before{display:none}.tb-menu a{padding:12px}.footer-copy{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.tb-group.open .tb-menu{animation:none}.tb-chev{transition:none}}
+</style></head>
 <body class="static-page">
   <header class="site-header">
     <div class="header-left">
-      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true">
+      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true" decoding="async" loading="lazy">
         <span class="brand-title">LORFAB</span>
         <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
       </a>
     </div>
-    <nav class="header-right">
-      <a href="index.html" class="nav-link">HOME</a>
-      <a href="mondo.html" class="nav-link">MAPPAMONDO</a>
-      <a href="https://www.instagram.com/lorfab_photos" class="nav-link" target="_blank" rel="noopener">INSTAGRAM</a>
-      <a href="bio.html" class="nav-link">BIO</a>
-    <button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true" loading="eager" decoding="async">IT</span><a class="lang-item" href="en/praga.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true" loading="eager" decoding="async">EN</a></span></nav>
+    <nav class="header-right toolbar-nav" aria-label="Navigazione principale"><a href="index.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>HOME</a><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-esplora"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>ESPLORA<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-esplora" role="menu"><a href="mondo.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Le mie puntine</a><a href="index.html#destinazioni" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Destinazioni</a><a href="diari.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Diari di viaggio</a><a href="storie.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 6 3.5-6 3.5z"/></svg>Storie</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-interattivo"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>INTERATTIVO<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-interattivo" role="menu"><a href="esperienza.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c3-3 6-3 9 0s6 3 9 0"/><path d="M2 14c3-3 6-3 9 0s6 3 9 0"/><path d="M2 20c3-3 6-3 9 0s6 3 9 0"/></svg>Immergiti</a><a href="giochi.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 4.9 6.2l-.7 2.6a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-1.9 2a2.5 2.5 0 0 1-4.3-1.2l-.7-2.6A5 5 0 0 1 7 8z"/><path d="M7.5 11v4M5.5 13h4"/><circle cx="16" cy="11.5" r=".7" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.7" r=".7" fill="currentColor" stroke="none"/></svg>Giochi</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-segui"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0V12a10 10 0 1 0-4 8"/></svg>SEGUIMI<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-segui" role="menu"><a href="instagram.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="index.html#newsletter" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Newsletter</a></div></div><a href="bio.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-3.8 3.9-6 8-6s7.4 2.2 8 6"/></svg>BIO</a><button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true">IT</span><a class="lang-item" href="en/praga.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true">EN</a></span></nav>
   </header>
 
   <main class="static-main">
@@ -117,9 +1873,9 @@
     <p class="static-kicker">Repubblica Ceca · 2025</p>
     <h1 class="static-title">Praga</h1>
     <p class="static-subtitle">Torri gotiche, ponti di pietra e le prospettive barocche della Boemia</p>
-    <p class="static-meta">97 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">96 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Praga%2C%20Repubblica%20Ceca" target="_blank" rel="noopener" aria-label="Apri Praga su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/praga/_LFB3333-900.webp" alt="Fotografia di copertina di Praga, Repubblica Ceca: Torri gotiche, ponti di pietra e le prospettive barocche della Boemia" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/praga/_LFB3333.jpg" srcset="viaggi/praga/webp/_LFB3333-800.webp 800w, viaggi/praga/webp/_LFB3333-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/_LFB3333.jpg" alt="Castello di Praga dalla Moldava" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>La città delle cento torri: le sculture del Ponte Carlo, le geometrie del Castello di Praga e la densità architettonica di Malá Strana e Staré Město.</p>
       <p>Praga possiede un&#x27;aura architettonica tra le più scenografiche d&#x27;Europa. Attraversata dal corso serpeggiante della Moldava, la capitale boema è un teatro di pietra in cui il gotico più acuminato incontra il barocco più opulento e le raffinatezze moderniste del primo Novecento.</p>
@@ -147,106 +1903,106 @@
       </ul>
     </section>
     <section class="static-gallery" aria-label="Galleria fotografica di Praga">
-      <figure><img src="viaggi/praga/_LFB3333-900.webp" alt="geometrie e architettura a Praga — fotografia 1 di 97 di Praga, Repubblica Ceca" loading="eager" decoding="async"></figure>
-      <figure><img src="viaggi/praga/_LFB3333.jpg" srcset="viaggi/praga/webp/_LFB3333-800.webp 800w, viaggi/praga/webp/_LFB3333-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/_LFB3333.jpg" alt="Castello di Praga dalla Moldava" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/_LFB3334.jpg" srcset="viaggi/praga/webp/_LFB3334-800.webp 800w, viaggi/praga/webp/_LFB3334-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/_LFB3334.jpg" alt="Metronomo di Letná a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%281%29.jpg" srcset="viaggi/praga/webp/castello%20%281%29-800.webp 800w, viaggi/praga/webp/castello%20%281%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%281%29.jpg" alt="Vicolo del Castello di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%2810%29.jpg" srcset="viaggi/praga/webp/castello%20%2810%29-800.webp 800w, viaggi/praga/webp/castello%20%2810%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2810%29.jpg" alt="Vetrata della Cattedrale di San Vito a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%2811%29.jpg" srcset="viaggi/praga/webp/castello%20%2811%29-800.webp 800w, viaggi/praga/webp/castello%20%2811%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2811%29.jpg" alt="Pulpito della Cattedrale di San Vito" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%2812%29.jpg" srcset="viaggi/praga/webp/castello%20%2812%29-800.webp 800w, viaggi/praga/webp/castello%20%2812%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2812%29.jpg" alt="Stella dorata nella Cattedrale di San Vito" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%2813%29.jpg" srcset="viaggi/praga/webp/castello%20%2813%29-800.webp 800w, viaggi/praga/webp/castello%20%2813%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2813%29.jpg" alt="Vetrata gotica multicolore all&#x27;interno della Cattedrale di San Vito a Praga, incorniciata da archi e pietra in ombra" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%2814%29.jpg" srcset="viaggi/praga/webp/castello%20%2814%29-800.webp 800w, viaggi/praga/webp/castello%20%2814%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2814%29.jpg" alt="Volte della Cattedrale di San Vito" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%2815%29.jpg" srcset="viaggi/praga/webp/castello%20%2815%29-800.webp 800w, viaggi/praga/webp/castello%20%2815%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2815%29.jpg" alt="Gargolle della Cattedrale di San Vito" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%2816%29.jpg" srcset="viaggi/praga/webp/castello%20%2816%29-800.webp 800w, viaggi/praga/webp/castello%20%2816%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2816%29.jpg" alt="Porta in pietra della Cattedrale di San Vito" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%2817%29.jpg" srcset="viaggi/praga/webp/castello%20%2817%29-800.webp 800w, viaggi/praga/webp/castello%20%2817%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2817%29.jpg" alt="Dettaglio dorato della Cattedrale di San Vito" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%2818%29.jpg" srcset="viaggi/praga/webp/castello%20%2818%29-800.webp 800w, viaggi/praga/webp/castello%20%2818%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2818%29.jpg" alt="Panorama di Praga dal Castello" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%2819%29.jpg" srcset="viaggi/praga/webp/castello%20%2819%29-800.webp 800w, viaggi/praga/webp/castello%20%2819%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2819%29.jpg" alt="Tetti di Praga dal Castello" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%282%29.jpg" srcset="viaggi/praga/webp/castello%20%282%29-800.webp 800w, viaggi/praga/webp/castello%20%282%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%282%29.jpg" alt="Laboratorio alchemico al Castello di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%283%29.jpg" srcset="viaggi/praga/webp/castello%20%283%29-800.webp 800w, viaggi/praga/webp/castello%20%283%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%283%29.jpg" alt="Laboratorio alchemico al Castello di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%284%29.jpg" srcset="viaggi/praga/webp/castello%20%284%29-800.webp 800w, viaggi/praga/webp/castello%20%284%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%284%29.jpg" alt="Mosaico del Giudizio Universale a San Vito" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%285%29.jpg" srcset="viaggi/praga/webp/castello%20%285%29-800.webp 800w, viaggi/praga/webp/castello%20%285%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%285%29.jpg" alt="Vetrata rosa della Cattedrale di San Vito" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%286%29.jpg" srcset="viaggi/praga/webp/castello%20%286%29-800.webp 800w, viaggi/praga/webp/castello%20%286%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%286%29.jpg" alt="Vetrata rosa della Cattedrale di San Vito" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%287%29.jpg" srcset="viaggi/praga/webp/castello%20%287%29-800.webp 800w, viaggi/praga/webp/castello%20%287%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%287%29.jpg" alt="Vetrata colorata della Cattedrale di San Vito" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%288%29.jpg" srcset="viaggi/praga/webp/castello%20%288%29-800.webp 800w, viaggi/praga/webp/castello%20%288%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%288%29.jpg" alt="Navata della Cattedrale di San Vito" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/castello%20%289%29.jpg" srcset="viaggi/praga/webp/castello%20%289%29-800.webp 800w, viaggi/praga/webp/castello%20%289%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%289%29.jpg" alt="Interno della Cattedrale di San Vito con rosone" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%281%29.jpg" srcset="viaggi/praga/webp/citta%20%281%29-800.webp 800w, viaggi/praga/webp/citta%20%281%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%281%29.jpg" alt="Mostra al Castello di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2810%29.jpg" srcset="viaggi/praga/webp/citta%20%2810%29-800.webp 800w, viaggi/praga/webp/citta%20%2810%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2810%29.jpg" alt="Canale Čertovka a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2811%29.jpg" srcset="viaggi/praga/webp/citta%20%2811%29-800.webp 800w, viaggi/praga/webp/citta%20%2811%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2811%29.jpg" alt="Statua sul Ponte Carlo a Praga, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2812%29.jpg" srcset="viaggi/praga/webp/citta%20%2812%29-800.webp 800w, viaggi/praga/webp/citta%20%2812%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2812%29.jpg" alt="Arco e stemmi del Ponte Carlo a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2813%29.jpg" srcset="viaggi/praga/webp/citta%20%2813%29-800.webp 800w, viaggi/praga/webp/citta%20%2813%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2813%29.jpg" alt="Piccioni su un cornicione a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2814%29.jpg" srcset="viaggi/praga/webp/citta%20%2814%29-800.webp 800w, viaggi/praga/webp/citta%20%2814%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2814%29.jpg" alt="Statua sul Ponte Carlo a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2815%29.jpg" srcset="viaggi/praga/webp/citta%20%2815%29-800.webp 800w, viaggi/praga/webp/citta%20%2815%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2815%29.jpg" alt="Statua sul Ponte Carlo, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2816%29.jpg" srcset="viaggi/praga/webp/citta%20%2816%29-800.webp 800w, viaggi/praga/webp/citta%20%2816%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2816%29.jpg" alt="Statua di Carlo IV a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2817%29.jpg" srcset="viaggi/praga/webp/citta%20%2817%29-800.webp 800w, viaggi/praga/webp/citta%20%2817%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2817%29.jpg" alt="Statua di Freud a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2818%29.jpg" srcset="viaggi/praga/webp/citta%20%2818%29-800.webp 800w, viaggi/praga/webp/citta%20%2818%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2818%29.jpg" alt="Casa Municipale di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2819%29.jpg" srcset="viaggi/praga/webp/citta%20%2819%29-800.webp 800w, viaggi/praga/webp/citta%20%2819%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2819%29.jpg" alt="Torre delle Polveri a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%282%29.jpg" srcset="viaggi/praga/webp/citta%20%282%29-800.webp 800w, viaggi/praga/webp/citta%20%282%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%282%29.jpg" alt="Stella rossa e statua di Marx al Museo del Comunismo a Praga, con le scritte Dream / Reality / Nightmare" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2820%29.jpg" srcset="viaggi/praga/webp/citta%20%2820%29-800.webp 800w, viaggi/praga/webp/citta%20%2820%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2820%29.jpg" alt="Madonna nera in una nicchia a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2821%29.jpg" srcset="viaggi/praga/webp/citta%20%2821%29-800.webp 800w, viaggi/praga/webp/citta%20%2821%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2821%29.jpg" alt="Orologio Astronomico di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2822%29.jpg" srcset="viaggi/praga/webp/citta%20%2822%29-800.webp 800w, viaggi/praga/webp/citta%20%2822%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2822%29.jpg" alt="Monumento a Jan Hus in Piazza della Città Vecchia" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2823%29.jpg" srcset="viaggi/praga/webp/citta%20%2823%29-800.webp 800w, viaggi/praga/webp/citta%20%2823%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2823%29.jpg" alt="Monumento a Jan Hus a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2824%29.jpg" srcset="viaggi/praga/webp/citta%20%2824%29-800.webp 800w, viaggi/praga/webp/citta%20%2824%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2824%29.jpg" alt="Chiesa di Týn e monumento a Jan Hus" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2825%29.jpg" srcset="viaggi/praga/webp/citta%20%2825%29-800.webp 800w, viaggi/praga/webp/citta%20%2825%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2825%29.jpg" alt="Ponte Carlo e Castello di Praga all&#x27;alba" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2826%29.jpg" srcset="viaggi/praga/webp/citta%20%2826%29-800.webp 800w, viaggi/praga/webp/citta%20%2826%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2826%29.jpg" alt="Ponte Carlo e Castello di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2827%29.jpg" srcset="viaggi/praga/webp/citta%20%2827%29-800.webp 800w, viaggi/praga/webp/citta%20%2827%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2827%29.jpg" alt="Statua della Pietà sul Ponte Carlo" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2828%29.jpg" srcset="viaggi/praga/webp/citta%20%2828%29-800.webp 800w, viaggi/praga/webp/citta%20%2828%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2828%29.jpg" alt="Statua della Madonna sul Ponte Carlo" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2829%29.jpg" srcset="viaggi/praga/webp/citta%20%2829%29-800.webp 800w, viaggi/praga/webp/citta%20%2829%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2829%29.jpg" alt="Alba sul Ponte Carlo a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%283%29.jpg" srcset="viaggi/praga/webp/citta%20%283%29-800.webp 800w, viaggi/praga/webp/citta%20%283%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%283%29.jpg" alt="Palazzi colorati a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2830%29.jpg" srcset="viaggi/praga/webp/citta%20%2830%29-800.webp 800w, viaggi/praga/webp/citta%20%2830%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2830%29.jpg" alt="Alba sul Ponte Carlo a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2831%29.jpg" srcset="viaggi/praga/webp/citta%20%2831%29-800.webp 800w, viaggi/praga/webp/citta%20%2831%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2831%29.jpg" alt="Ponte Carlo all&#x27;alba a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2832%29.jpg" srcset="viaggi/praga/webp/citta%20%2832%29-800.webp 800w, viaggi/praga/webp/citta%20%2832%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2832%29.jpg" alt="Statua della Pietà sul Ponte Carlo" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2833%29.jpg" srcset="viaggi/praga/webp/citta%20%2833%29-800.webp 800w, viaggi/praga/webp/citta%20%2833%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2833%29.jpg" alt="Statua della Pietà sul Ponte Carlo" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2834%29.jpg" srcset="viaggi/praga/webp/citta%20%2834%29-800.webp 800w, viaggi/praga/webp/citta%20%2834%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2834%29.jpg" alt="Statue sul Ponte Carlo, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2835%29.jpg" srcset="viaggi/praga/webp/citta%20%2835%29-800.webp 800w, viaggi/praga/webp/citta%20%2835%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2835%29.jpg" alt="Ponte Carlo a Praga all&#x27;alba, selciato vuoto tra statue barocche, torri e cupole verso l&#x27;orizzonte dorato" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2836%29.jpg" srcset="viaggi/praga/webp/citta%20%2836%29-800.webp 800w, viaggi/praga/webp/citta%20%2836%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2836%29.jpg" alt="Vaso in pietra sul Ponte Carlo" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2837%29.jpg" srcset="viaggi/praga/webp/citta%20%2837%29-800.webp 800w, viaggi/praga/webp/citta%20%2837%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2837%29.jpg" alt="Casa con balcone fiorito a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2838%29.jpg" srcset="viaggi/praga/webp/citta%20%2838%29-800.webp 800w, viaggi/praga/webp/citta%20%2838%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2838%29.jpg" alt="Torri del Ponte Carlo a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2839%29.jpg" srcset="viaggi/praga/webp/citta%20%2839%29-800.webp 800w, viaggi/praga/webp/citta%20%2839%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2839%29.jpg" alt="Ponte Carlo verso la Città Vecchia" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%284%29.jpg" srcset="viaggi/praga/webp/citta%20%284%29-800.webp 800w, viaggi/praga/webp/citta%20%284%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%284%29.jpg" alt="Piazza della Città Vecchia di notte a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2840%29.jpg" srcset="viaggi/praga/webp/citta%20%2840%29-800.webp 800w, viaggi/praga/webp/citta%20%2840%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2840%29.jpg" alt="Statua sul Ponte Carlo a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2841%29.jpg" srcset="viaggi/praga/webp/citta%20%2841%29-800.webp 800w, viaggi/praga/webp/citta%20%2841%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2841%29.jpg" alt="Ponte Carlo all&#x27;alba a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2842%29.jpg" srcset="viaggi/praga/webp/citta%20%2842%29-800.webp 800w, viaggi/praga/webp/citta%20%2842%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2842%29.jpg" alt="Crocifisso sul Ponte Carlo, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2843%29.jpg" srcset="viaggi/praga/webp/citta%20%2843%29-800.webp 800w, viaggi/praga/webp/citta%20%2843%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2843%29.jpg" alt="Strada della Città Vecchia di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2844%29.jpg" srcset="viaggi/praga/webp/citta%20%2844%29-800.webp 800w, viaggi/praga/webp/citta%20%2844%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2844%29.jpg" alt="Orologio Astronomico e Chiesa di Týn al crepuscolo" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2845%29.jpg" srcset="viaggi/praga/webp/citta%20%2845%29-800.webp 800w, viaggi/praga/webp/citta%20%2845%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2845%29.jpg" alt="Orologio Astronomico di Praga al crepuscolo" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2846%29.jpg" srcset="viaggi/praga/webp/citta%20%2846%29-800.webp 800w, viaggi/praga/webp/citta%20%2846%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2846%29.jpg" alt="Piazza della Città Vecchia al crepuscolo" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2847%29.jpg" srcset="viaggi/praga/webp/citta%20%2847%29-800.webp 800w, viaggi/praga/webp/citta%20%2847%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2847%29.jpg" alt="1942, memoriale a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2848%29.jpg" srcset="viaggi/praga/webp/citta%20%2848%29-800.webp 800w, viaggi/praga/webp/citta%20%2848%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2848%29.jpg" alt="Cripta di Cirillo e Metodio a Praga, assediata dopo l&#x27;attentato a Heydrich, con pannello «Věrni zůstali» e piccola finestra in alto" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2849%29.jpg" srcset="viaggi/praga/webp/citta%20%2849%29-800.webp 800w, viaggi/praga/webp/citta%20%2849%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2849%29.jpg" alt="Casa Danzante di Praga con torre di vetro curva accanto a edifici storici, sotto nuvole bianche e cielo azzurro" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2850%29.jpg" srcset="viaggi/praga/webp/citta%20%2850%29-800.webp 800w, viaggi/praga/webp/citta%20%2850%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2850%29.jpg" alt="Moldava e Castello di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2851%29.jpg" srcset="viaggi/praga/webp/citta%20%2851%29-800.webp 800w, viaggi/praga/webp/citta%20%2851%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2851%29.jpg" alt="Testa di Kafka a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2852%29.jpg" srcset="viaggi/praga/webp/citta%20%2852%29-800.webp 800w, viaggi/praga/webp/citta%20%2852%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2852%29.jpg" alt="Uomo appeso di David Černý a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2853%29.jpg" srcset="viaggi/praga/webp/citta%20%2853%29-800.webp 800w, viaggi/praga/webp/citta%20%2853%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2853%29.jpg" alt="Uomo appeso di David Černý a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2854%29.jpg" srcset="viaggi/praga/webp/citta%20%2854%29-800.webp 800w, viaggi/praga/webp/citta%20%2854%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2854%29.jpg" alt="Panorama di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2855%29.jpg" srcset="viaggi/praga/webp/citta%20%2855%29-800.webp 800w, viaggi/praga/webp/citta%20%2855%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2855%29.jpg" alt="Negozio al Museo del Comunismo di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%2856%29.jpg" srcset="viaggi/praga/webp/citta%20%2856%29-800.webp 800w, viaggi/praga/webp/citta%20%2856%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2856%29.jpg" alt="Cartello Pozor al Museo del Comunismo" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%286%29.jpg" srcset="viaggi/praga/webp/citta%20%286%29-800.webp 800w, viaggi/praga/webp/citta%20%286%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%286%29.jpg" alt="Torri del Ponte Carlo di notte" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%287%29.jpg" srcset="viaggi/praga/webp/citta%20%287%29-800.webp 800w, viaggi/praga/webp/citta%20%287%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%287%29.jpg" alt="Torre del Ponte Carlo di notte" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%288%29.jpg" srcset="viaggi/praga/webp/citta%20%288%29-800.webp 800w, viaggi/praga/webp/citta%20%288%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%288%29.jpg" alt="Torre del Ponte Carlo a Praga illuminata di notte, con statua dorata in primo piano contro il cielo nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/citta%20%289%29.jpg" srcset="viaggi/praga/webp/citta%20%289%29-800.webp 800w, viaggi/praga/webp/citta%20%289%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%289%29.jpg" alt="Statue del monumento a Jan Hus" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%281%29.jpg" srcset="viaggi/praga/webp/ebraico%20%281%29-800.webp 800w, viaggi/praga/webp/ebraico%20%281%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%281%29.jpg" alt="Interno della Sinagoga Spagnola a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%2810%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2810%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2810%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2810%29.jpg" alt="Nomi delle vittime nella Sinagoga Pinkas" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%2811%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2811%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2811%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2811%29.jpg" alt="Lapidi del Vecchio Cimitero Ebraico di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%2812%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2812%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2812%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2812%29.jpg" alt="Lapidi del Vecchio Cimitero Ebraico di Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%2813%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2813%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2813%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2813%29.jpg" alt="Lapidi nell&#x27;erba del cimitero ebraico" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%2814%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2814%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2814%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2814%29.jpg" alt="Lapidi del Vecchio Cimitero Ebraico" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%2815%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2815%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2815%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2815%29.jpg" alt="Lapidi tra gli alberi del cimitero ebraico" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%2816%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2816%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2816%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2816%29.jpg" alt="Lapidi affollate del cimitero ebraico" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%2817%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2817%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2817%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2817%29.jpg" alt="Lapidi del Vecchio Cimitero Ebraico" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%2818%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2818%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2818%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2818%29.jpg" alt="Vecchio Cimitero Ebraico in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%2819%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2819%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2819%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2819%29.jpg" alt="Leone in pietra a Praga, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%282%29.jpg" srcset="viaggi/praga/webp/ebraico%20%282%29-800.webp 800w, viaggi/praga/webp/ebraico%20%282%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%282%29.jpg" alt="Interno della Sinagoga Spagnola a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%2820%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2820%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2820%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2820%29.jpg" alt="Facciata a timpano di una sinagoga del quartiere ebraico di Praga, con stella di David e tetto di tegole" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%283%29.jpg" srcset="viaggi/praga/webp/ebraico%20%283%29-800.webp 800w, viaggi/praga/webp/ebraico%20%283%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%283%29.jpg" alt="Cupola decorata della Sinagoga Spagnola" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%284%29.jpg" srcset="viaggi/praga/webp/ebraico%20%284%29-800.webp 800w, viaggi/praga/webp/ebraico%20%284%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%284%29.jpg" alt="Cupola dorata della Sinagoga Spagnola" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%285%29.jpg" srcset="viaggi/praga/webp/ebraico%20%285%29-800.webp 800w, viaggi/praga/webp/ebraico%20%285%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%285%29.jpg" alt="Cupola dorata della Sinagoga Spagnola" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%286%29.jpg" srcset="viaggi/praga/webp/ebraico%20%286%29-800.webp 800w, viaggi/praga/webp/ebraico%20%286%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%286%29.jpg" alt="Vetrata della Sinagoga Spagnola" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%287%29.jpg" srcset="viaggi/praga/webp/ebraico%20%287%29-800.webp 800w, viaggi/praga/webp/ebraico%20%287%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%287%29.jpg" alt="Interno della Sinagoga Spagnola a Praga" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%288%29.jpg" srcset="viaggi/praga/webp/ebraico%20%288%29-800.webp 800w, viaggi/praga/webp/ebraico%20%288%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%288%29.jpg" alt="Cupola e lampadario della Sinagoga Spagnola" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/praga/ebraico%20%289%29.jpg" srcset="viaggi/praga/webp/ebraico%20%289%29-800.webp 800w, viaggi/praga/webp/ebraico%20%289%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%289%29.jpg" alt="Nomi delle vittime nella Sinagoga Pinkas" loading="lazy" decoding="async"></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/_LFB3333-800.avif 800w, viaggi/praga/avif/_LFB3333-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/_LFB3333.jpg" srcset="viaggi/praga/webp/_LFB3333-800.webp 800w, viaggi/praga/webp/_LFB3333-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/_LFB3333.jpg" alt="Castello di Praga dalla Moldava" loading="eager" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 68 mm · f/8 · 1/1000 s · ISO 640</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/_LFB3334-800.avif 800w, viaggi/praga/avif/_LFB3334-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/_LFB3334.jpg" srcset="viaggi/praga/webp/_LFB3334-800.webp 800w, viaggi/praga/webp/_LFB3334-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/_LFB3334.jpg" alt="Metronomo di Letná a Praga" loading="lazy" decoding="async"></picture><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 70 mm · f/8 · 1/1000 s · ISO 640</figcaption></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%281%29-800.avif 800w, viaggi/praga/avif/castello%20%281%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%281%29.jpg" srcset="viaggi/praga/webp/castello%20%281%29-800.webp 800w, viaggi/praga/webp/castello%20%281%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%281%29.jpg" alt="Vicolo del Castello di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%2810%29-800.avif 800w, viaggi/praga/avif/castello%20%2810%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%2810%29.jpg" srcset="viaggi/praga/webp/castello%20%2810%29-800.webp 800w, viaggi/praga/webp/castello%20%2810%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2810%29.jpg" alt="Vetrata della Cattedrale di San Vito a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%2811%29-800.avif 800w, viaggi/praga/avif/castello%20%2811%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%2811%29.jpg" srcset="viaggi/praga/webp/castello%20%2811%29-800.webp 800w, viaggi/praga/webp/castello%20%2811%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2811%29.jpg" alt="Pulpito della Cattedrale di San Vito" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%2812%29-800.avif 800w, viaggi/praga/avif/castello%20%2812%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%2812%29.jpg" srcset="viaggi/praga/webp/castello%20%2812%29-800.webp 800w, viaggi/praga/webp/castello%20%2812%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2812%29.jpg" alt="Stella dorata nella Cattedrale di San Vito" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%2813%29-800.avif 800w, viaggi/praga/avif/castello%20%2813%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%2813%29.jpg" srcset="viaggi/praga/webp/castello%20%2813%29-800.webp 800w, viaggi/praga/webp/castello%20%2813%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2813%29.jpg" alt="Vetrata gotica multicolore all&#x27;interno della Cattedrale di San Vito a Praga, incorniciata da archi e pietra in ombra" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%2814%29-800.avif 800w, viaggi/praga/avif/castello%20%2814%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%2814%29.jpg" srcset="viaggi/praga/webp/castello%20%2814%29-800.webp 800w, viaggi/praga/webp/castello%20%2814%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2814%29.jpg" alt="Volte della Cattedrale di San Vito" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%2815%29-800.avif 800w, viaggi/praga/avif/castello%20%2815%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%2815%29.jpg" srcset="viaggi/praga/webp/castello%20%2815%29-800.webp 800w, viaggi/praga/webp/castello%20%2815%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2815%29.jpg" alt="Gargolle della Cattedrale di San Vito" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%2816%29-800.avif 800w, viaggi/praga/avif/castello%20%2816%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%2816%29.jpg" srcset="viaggi/praga/webp/castello%20%2816%29-800.webp 800w, viaggi/praga/webp/castello%20%2816%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2816%29.jpg" alt="Porta in pietra della Cattedrale di San Vito" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%2817%29-800.avif 800w, viaggi/praga/avif/castello%20%2817%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%2817%29.jpg" srcset="viaggi/praga/webp/castello%20%2817%29-800.webp 800w, viaggi/praga/webp/castello%20%2817%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2817%29.jpg" alt="Dettaglio dorato della Cattedrale di San Vito" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%2818%29-800.avif 800w, viaggi/praga/avif/castello%20%2818%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%2818%29.jpg" srcset="viaggi/praga/webp/castello%20%2818%29-800.webp 800w, viaggi/praga/webp/castello%20%2818%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2818%29.jpg" alt="Panorama di Praga dal Castello" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%2819%29-800.avif 800w, viaggi/praga/avif/castello%20%2819%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%2819%29.jpg" srcset="viaggi/praga/webp/castello%20%2819%29-800.webp 800w, viaggi/praga/webp/castello%20%2819%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%2819%29.jpg" alt="Tetti di Praga dal Castello" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%282%29-800.avif 800w, viaggi/praga/avif/castello%20%282%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%282%29.jpg" srcset="viaggi/praga/webp/castello%20%282%29-800.webp 800w, viaggi/praga/webp/castello%20%282%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%282%29.jpg" alt="Laboratorio alchemico al Castello di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%283%29-800.avif 800w, viaggi/praga/avif/castello%20%283%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%283%29.jpg" srcset="viaggi/praga/webp/castello%20%283%29-800.webp 800w, viaggi/praga/webp/castello%20%283%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%283%29.jpg" alt="Laboratorio alchemico al Castello di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%284%29-800.avif 800w, viaggi/praga/avif/castello%20%284%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%284%29.jpg" srcset="viaggi/praga/webp/castello%20%284%29-800.webp 800w, viaggi/praga/webp/castello%20%284%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%284%29.jpg" alt="Mosaico del Giudizio Universale a San Vito" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%285%29-800.avif 800w, viaggi/praga/avif/castello%20%285%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%285%29.jpg" srcset="viaggi/praga/webp/castello%20%285%29-800.webp 800w, viaggi/praga/webp/castello%20%285%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%285%29.jpg" alt="Vetrata rosa della Cattedrale di San Vito" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%286%29-800.avif 800w, viaggi/praga/avif/castello%20%286%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%286%29.jpg" srcset="viaggi/praga/webp/castello%20%286%29-800.webp 800w, viaggi/praga/webp/castello%20%286%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%286%29.jpg" alt="Vetrata rosa della Cattedrale di San Vito" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%287%29-800.avif 800w, viaggi/praga/avif/castello%20%287%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%287%29.jpg" srcset="viaggi/praga/webp/castello%20%287%29-800.webp 800w, viaggi/praga/webp/castello%20%287%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%287%29.jpg" alt="Vetrata colorata della Cattedrale di San Vito" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%288%29-800.avif 800w, viaggi/praga/avif/castello%20%288%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%288%29.jpg" srcset="viaggi/praga/webp/castello%20%288%29-800.webp 800w, viaggi/praga/webp/castello%20%288%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%288%29.jpg" alt="Navata della Cattedrale di San Vito" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/castello%20%289%29-800.avif 800w, viaggi/praga/avif/castello%20%289%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/castello%20%289%29.jpg" srcset="viaggi/praga/webp/castello%20%289%29-800.webp 800w, viaggi/praga/webp/castello%20%289%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/castello%20%289%29.jpg" alt="Interno della Cattedrale di San Vito con rosone" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%281%29-800.avif 800w, viaggi/praga/avif/citta%20%281%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%281%29.jpg" srcset="viaggi/praga/webp/citta%20%281%29-800.webp 800w, viaggi/praga/webp/citta%20%281%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%281%29.jpg" alt="Mostra al Castello di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2810%29-800.avif 800w, viaggi/praga/avif/citta%20%2810%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2810%29.jpg" srcset="viaggi/praga/webp/citta%20%2810%29-800.webp 800w, viaggi/praga/webp/citta%20%2810%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2810%29.jpg" alt="Canale Čertovka a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2811%29-800.avif 800w, viaggi/praga/avif/citta%20%2811%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2811%29.jpg" srcset="viaggi/praga/webp/citta%20%2811%29-800.webp 800w, viaggi/praga/webp/citta%20%2811%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2811%29.jpg" alt="Statua sul Ponte Carlo a Praga, in bianco e nero" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2812%29-800.avif 800w, viaggi/praga/avif/citta%20%2812%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2812%29.jpg" srcset="viaggi/praga/webp/citta%20%2812%29-800.webp 800w, viaggi/praga/webp/citta%20%2812%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2812%29.jpg" alt="Arco e stemmi del Ponte Carlo a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2813%29-800.avif 800w, viaggi/praga/avif/citta%20%2813%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2813%29.jpg" srcset="viaggi/praga/webp/citta%20%2813%29-800.webp 800w, viaggi/praga/webp/citta%20%2813%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2813%29.jpg" alt="Piccioni su un cornicione a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2814%29-800.avif 800w, viaggi/praga/avif/citta%20%2814%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2814%29.jpg" srcset="viaggi/praga/webp/citta%20%2814%29-800.webp 800w, viaggi/praga/webp/citta%20%2814%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2814%29.jpg" alt="Statua sul Ponte Carlo a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2815%29-800.avif 800w, viaggi/praga/avif/citta%20%2815%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2815%29.jpg" srcset="viaggi/praga/webp/citta%20%2815%29-800.webp 800w, viaggi/praga/webp/citta%20%2815%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2815%29.jpg" alt="Statua sul Ponte Carlo, in bianco e nero" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2816%29-800.avif 800w, viaggi/praga/avif/citta%20%2816%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2816%29.jpg" srcset="viaggi/praga/webp/citta%20%2816%29-800.webp 800w, viaggi/praga/webp/citta%20%2816%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2816%29.jpg" alt="Statua di Carlo IV a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2817%29-800.avif 800w, viaggi/praga/avif/citta%20%2817%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2817%29.jpg" srcset="viaggi/praga/webp/citta%20%2817%29-800.webp 800w, viaggi/praga/webp/citta%20%2817%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2817%29.jpg" alt="Statua di Freud a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2818%29-800.avif 800w, viaggi/praga/avif/citta%20%2818%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2818%29.jpg" srcset="viaggi/praga/webp/citta%20%2818%29-800.webp 800w, viaggi/praga/webp/citta%20%2818%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2818%29.jpg" alt="Casa Municipale di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2819%29-800.avif 800w, viaggi/praga/avif/citta%20%2819%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2819%29.jpg" srcset="viaggi/praga/webp/citta%20%2819%29-800.webp 800w, viaggi/praga/webp/citta%20%2819%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2819%29.jpg" alt="Torre delle Polveri a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%282%29-800.avif 800w, viaggi/praga/avif/citta%20%282%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%282%29.jpg" srcset="viaggi/praga/webp/citta%20%282%29-800.webp 800w, viaggi/praga/webp/citta%20%282%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%282%29.jpg" alt="Stella rossa e statua di Marx al Museo del Comunismo a Praga, con le scritte Dream / Reality / Nightmare" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2820%29-800.avif 800w, viaggi/praga/avif/citta%20%2820%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2820%29.jpg" srcset="viaggi/praga/webp/citta%20%2820%29-800.webp 800w, viaggi/praga/webp/citta%20%2820%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2820%29.jpg" alt="Madonna nera in una nicchia a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2821%29-800.avif 800w, viaggi/praga/avif/citta%20%2821%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2821%29.jpg" srcset="viaggi/praga/webp/citta%20%2821%29-800.webp 800w, viaggi/praga/webp/citta%20%2821%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2821%29.jpg" alt="Orologio Astronomico di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2822%29-800.avif 800w, viaggi/praga/avif/citta%20%2822%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2822%29.jpg" srcset="viaggi/praga/webp/citta%20%2822%29-800.webp 800w, viaggi/praga/webp/citta%20%2822%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2822%29.jpg" alt="Monumento a Jan Hus in Piazza della Città Vecchia" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2823%29-800.avif 800w, viaggi/praga/avif/citta%20%2823%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2823%29.jpg" srcset="viaggi/praga/webp/citta%20%2823%29-800.webp 800w, viaggi/praga/webp/citta%20%2823%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2823%29.jpg" alt="Monumento a Jan Hus a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2824%29-800.avif 800w, viaggi/praga/avif/citta%20%2824%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2824%29.jpg" srcset="viaggi/praga/webp/citta%20%2824%29-800.webp 800w, viaggi/praga/webp/citta%20%2824%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2824%29.jpg" alt="Chiesa di Týn e monumento a Jan Hus" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2825%29-800.avif 800w, viaggi/praga/avif/citta%20%2825%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2825%29.jpg" srcset="viaggi/praga/webp/citta%20%2825%29-800.webp 800w, viaggi/praga/webp/citta%20%2825%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2825%29.jpg" alt="Ponte Carlo e Castello di Praga all&#x27;alba" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2826%29-800.avif 800w, viaggi/praga/avif/citta%20%2826%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2826%29.jpg" srcset="viaggi/praga/webp/citta%20%2826%29-800.webp 800w, viaggi/praga/webp/citta%20%2826%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2826%29.jpg" alt="Ponte Carlo e Castello di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2827%29-800.avif 800w, viaggi/praga/avif/citta%20%2827%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2827%29.jpg" srcset="viaggi/praga/webp/citta%20%2827%29-800.webp 800w, viaggi/praga/webp/citta%20%2827%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2827%29.jpg" alt="Statua della Pietà sul Ponte Carlo" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2828%29-800.avif 800w, viaggi/praga/avif/citta%20%2828%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2828%29.jpg" srcset="viaggi/praga/webp/citta%20%2828%29-800.webp 800w, viaggi/praga/webp/citta%20%2828%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2828%29.jpg" alt="Statua della Madonna sul Ponte Carlo" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2829%29-800.avif 800w, viaggi/praga/avif/citta%20%2829%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2829%29.jpg" srcset="viaggi/praga/webp/citta%20%2829%29-800.webp 800w, viaggi/praga/webp/citta%20%2829%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2829%29.jpg" alt="Alba sul Ponte Carlo a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%283%29-800.avif 800w, viaggi/praga/avif/citta%20%283%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%283%29.jpg" srcset="viaggi/praga/webp/citta%20%283%29-800.webp 800w, viaggi/praga/webp/citta%20%283%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%283%29.jpg" alt="Palazzi colorati a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2830%29-800.avif 800w, viaggi/praga/avif/citta%20%2830%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2830%29.jpg" srcset="viaggi/praga/webp/citta%20%2830%29-800.webp 800w, viaggi/praga/webp/citta%20%2830%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2830%29.jpg" alt="Alba sul Ponte Carlo a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2831%29-800.avif 800w, viaggi/praga/avif/citta%20%2831%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2831%29.jpg" srcset="viaggi/praga/webp/citta%20%2831%29-800.webp 800w, viaggi/praga/webp/citta%20%2831%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2831%29.jpg" alt="Ponte Carlo all&#x27;alba a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2832%29-800.avif 800w, viaggi/praga/avif/citta%20%2832%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2832%29.jpg" srcset="viaggi/praga/webp/citta%20%2832%29-800.webp 800w, viaggi/praga/webp/citta%20%2832%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2832%29.jpg" alt="Statua della Pietà sul Ponte Carlo" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2833%29-800.avif 800w, viaggi/praga/avif/citta%20%2833%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2833%29.jpg" srcset="viaggi/praga/webp/citta%20%2833%29-800.webp 800w, viaggi/praga/webp/citta%20%2833%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2833%29.jpg" alt="Statua della Pietà sul Ponte Carlo" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2834%29-800.avif 800w, viaggi/praga/avif/citta%20%2834%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2834%29.jpg" srcset="viaggi/praga/webp/citta%20%2834%29-800.webp 800w, viaggi/praga/webp/citta%20%2834%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2834%29.jpg" alt="Statue sul Ponte Carlo, in bianco e nero" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2835%29-800.avif 800w, viaggi/praga/avif/citta%20%2835%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2835%29.jpg" srcset="viaggi/praga/webp/citta%20%2835%29-800.webp 800w, viaggi/praga/webp/citta%20%2835%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2835%29.jpg" alt="Ponte Carlo a Praga all&#x27;alba, selciato vuoto tra statue barocche, torri e cupole verso l&#x27;orizzonte dorato" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2836%29-800.avif 800w, viaggi/praga/avif/citta%20%2836%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2836%29.jpg" srcset="viaggi/praga/webp/citta%20%2836%29-800.webp 800w, viaggi/praga/webp/citta%20%2836%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2836%29.jpg" alt="Vaso in pietra sul Ponte Carlo" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2837%29-800.avif 800w, viaggi/praga/avif/citta%20%2837%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2837%29.jpg" srcset="viaggi/praga/webp/citta%20%2837%29-800.webp 800w, viaggi/praga/webp/citta%20%2837%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2837%29.jpg" alt="Casa con balcone fiorito a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2838%29-800.avif 800w, viaggi/praga/avif/citta%20%2838%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2838%29.jpg" srcset="viaggi/praga/webp/citta%20%2838%29-800.webp 800w, viaggi/praga/webp/citta%20%2838%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2838%29.jpg" alt="Torri del Ponte Carlo a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2839%29-800.avif 800w, viaggi/praga/avif/citta%20%2839%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2839%29.jpg" srcset="viaggi/praga/webp/citta%20%2839%29-800.webp 800w, viaggi/praga/webp/citta%20%2839%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2839%29.jpg" alt="Ponte Carlo verso la Città Vecchia" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%284%29-800.avif 800w, viaggi/praga/avif/citta%20%284%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%284%29.jpg" srcset="viaggi/praga/webp/citta%20%284%29-800.webp 800w, viaggi/praga/webp/citta%20%284%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%284%29.jpg" alt="Piazza della Città Vecchia di notte a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2840%29-800.avif 800w, viaggi/praga/avif/citta%20%2840%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2840%29.jpg" srcset="viaggi/praga/webp/citta%20%2840%29-800.webp 800w, viaggi/praga/webp/citta%20%2840%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2840%29.jpg" alt="Statua sul Ponte Carlo a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2841%29-800.avif 800w, viaggi/praga/avif/citta%20%2841%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2841%29.jpg" srcset="viaggi/praga/webp/citta%20%2841%29-800.webp 800w, viaggi/praga/webp/citta%20%2841%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2841%29.jpg" alt="Ponte Carlo all&#x27;alba a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2842%29-800.avif 800w, viaggi/praga/avif/citta%20%2842%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2842%29.jpg" srcset="viaggi/praga/webp/citta%20%2842%29-800.webp 800w, viaggi/praga/webp/citta%20%2842%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2842%29.jpg" alt="Crocifisso sul Ponte Carlo, in bianco e nero" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2843%29-800.avif 800w, viaggi/praga/avif/citta%20%2843%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2843%29.jpg" srcset="viaggi/praga/webp/citta%20%2843%29-800.webp 800w, viaggi/praga/webp/citta%20%2843%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2843%29.jpg" alt="Strada della Città Vecchia di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2844%29-800.avif 800w, viaggi/praga/avif/citta%20%2844%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2844%29.jpg" srcset="viaggi/praga/webp/citta%20%2844%29-800.webp 800w, viaggi/praga/webp/citta%20%2844%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2844%29.jpg" alt="Orologio Astronomico e Chiesa di Týn al crepuscolo" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2845%29-800.avif 800w, viaggi/praga/avif/citta%20%2845%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2845%29.jpg" srcset="viaggi/praga/webp/citta%20%2845%29-800.webp 800w, viaggi/praga/webp/citta%20%2845%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2845%29.jpg" alt="Orologio Astronomico di Praga al crepuscolo" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2846%29-800.avif 800w, viaggi/praga/avif/citta%20%2846%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2846%29.jpg" srcset="viaggi/praga/webp/citta%20%2846%29-800.webp 800w, viaggi/praga/webp/citta%20%2846%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2846%29.jpg" alt="Piazza della Città Vecchia al crepuscolo" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2847%29-800.avif 800w, viaggi/praga/avif/citta%20%2847%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2847%29.jpg" srcset="viaggi/praga/webp/citta%20%2847%29-800.webp 800w, viaggi/praga/webp/citta%20%2847%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2847%29.jpg" alt="1942, memoriale a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2848%29-800.avif 800w, viaggi/praga/avif/citta%20%2848%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2848%29.jpg" srcset="viaggi/praga/webp/citta%20%2848%29-800.webp 800w, viaggi/praga/webp/citta%20%2848%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2848%29.jpg" alt="Cripta di Cirillo e Metodio a Praga, assediata dopo l&#x27;attentato a Heydrich, con pannello «Věrni zůstali» e piccola finestra in alto" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2849%29-800.avif 800w, viaggi/praga/avif/citta%20%2849%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2849%29.jpg" srcset="viaggi/praga/webp/citta%20%2849%29-800.webp 800w, viaggi/praga/webp/citta%20%2849%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2849%29.jpg" alt="Casa Danzante di Praga con torre di vetro curva accanto a edifici storici, sotto nuvole bianche e cielo azzurro" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2850%29-800.avif 800w, viaggi/praga/avif/citta%20%2850%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2850%29.jpg" srcset="viaggi/praga/webp/citta%20%2850%29-800.webp 800w, viaggi/praga/webp/citta%20%2850%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2850%29.jpg" alt="Moldava e Castello di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2851%29-800.avif 800w, viaggi/praga/avif/citta%20%2851%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2851%29.jpg" srcset="viaggi/praga/webp/citta%20%2851%29-800.webp 800w, viaggi/praga/webp/citta%20%2851%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2851%29.jpg" alt="Testa di Kafka a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2852%29-800.avif 800w, viaggi/praga/avif/citta%20%2852%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2852%29.jpg" srcset="viaggi/praga/webp/citta%20%2852%29-800.webp 800w, viaggi/praga/webp/citta%20%2852%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2852%29.jpg" alt="Uomo appeso di David Černý a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2853%29-800.avif 800w, viaggi/praga/avif/citta%20%2853%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2853%29.jpg" srcset="viaggi/praga/webp/citta%20%2853%29-800.webp 800w, viaggi/praga/webp/citta%20%2853%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2853%29.jpg" alt="Uomo appeso di David Černý a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2854%29-800.avif 800w, viaggi/praga/avif/citta%20%2854%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2854%29.jpg" srcset="viaggi/praga/webp/citta%20%2854%29-800.webp 800w, viaggi/praga/webp/citta%20%2854%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2854%29.jpg" alt="Panorama di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2855%29-800.avif 800w, viaggi/praga/avif/citta%20%2855%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2855%29.jpg" srcset="viaggi/praga/webp/citta%20%2855%29-800.webp 800w, viaggi/praga/webp/citta%20%2855%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2855%29.jpg" alt="Negozio al Museo del Comunismo di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%2856%29-800.avif 800w, viaggi/praga/avif/citta%20%2856%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%2856%29.jpg" srcset="viaggi/praga/webp/citta%20%2856%29-800.webp 800w, viaggi/praga/webp/citta%20%2856%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%2856%29.jpg" alt="Cartello Pozor al Museo del Comunismo" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%286%29-800.avif 800w, viaggi/praga/avif/citta%20%286%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%286%29.jpg" srcset="viaggi/praga/webp/citta%20%286%29-800.webp 800w, viaggi/praga/webp/citta%20%286%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%286%29.jpg" alt="Torri del Ponte Carlo di notte" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%287%29-800.avif 800w, viaggi/praga/avif/citta%20%287%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%287%29.jpg" srcset="viaggi/praga/webp/citta%20%287%29-800.webp 800w, viaggi/praga/webp/citta%20%287%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%287%29.jpg" alt="Torre del Ponte Carlo di notte" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%288%29-800.avif 800w, viaggi/praga/avif/citta%20%288%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%288%29.jpg" srcset="viaggi/praga/webp/citta%20%288%29-800.webp 800w, viaggi/praga/webp/citta%20%288%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%288%29.jpg" alt="Torre del Ponte Carlo a Praga illuminata di notte, con statua dorata in primo piano contro il cielo nero" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/citta%20%289%29-800.avif 800w, viaggi/praga/avif/citta%20%289%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/citta%20%289%29.jpg" srcset="viaggi/praga/webp/citta%20%289%29-800.webp 800w, viaggi/praga/webp/citta%20%289%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/citta%20%289%29.jpg" alt="Statue del monumento a Jan Hus" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%281%29-800.avif 800w, viaggi/praga/avif/ebraico%20%281%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%281%29.jpg" srcset="viaggi/praga/webp/ebraico%20%281%29-800.webp 800w, viaggi/praga/webp/ebraico%20%281%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%281%29.jpg" alt="Interno della Sinagoga Spagnola a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%2810%29-800.avif 800w, viaggi/praga/avif/ebraico%20%2810%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%2810%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2810%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2810%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2810%29.jpg" alt="Nomi delle vittime nella Sinagoga Pinkas" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%2811%29-800.avif 800w, viaggi/praga/avif/ebraico%20%2811%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%2811%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2811%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2811%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2811%29.jpg" alt="Lapidi del Vecchio Cimitero Ebraico di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%2812%29-800.avif 800w, viaggi/praga/avif/ebraico%20%2812%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%2812%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2812%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2812%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2812%29.jpg" alt="Lapidi del Vecchio Cimitero Ebraico di Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%2813%29-800.avif 800w, viaggi/praga/avif/ebraico%20%2813%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%2813%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2813%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2813%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2813%29.jpg" alt="Lapidi nell&#x27;erba del cimitero ebraico" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%2814%29-800.avif 800w, viaggi/praga/avif/ebraico%20%2814%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%2814%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2814%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2814%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2814%29.jpg" alt="Lapidi del Vecchio Cimitero Ebraico" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%2815%29-800.avif 800w, viaggi/praga/avif/ebraico%20%2815%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%2815%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2815%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2815%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2815%29.jpg" alt="Lapidi tra gli alberi del cimitero ebraico" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%2816%29-800.avif 800w, viaggi/praga/avif/ebraico%20%2816%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%2816%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2816%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2816%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2816%29.jpg" alt="Lapidi affollate del cimitero ebraico" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%2817%29-800.avif 800w, viaggi/praga/avif/ebraico%20%2817%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%2817%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2817%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2817%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2817%29.jpg" alt="Lapidi del Vecchio Cimitero Ebraico" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%2818%29-800.avif 800w, viaggi/praga/avif/ebraico%20%2818%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%2818%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2818%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2818%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2818%29.jpg" alt="Vecchio Cimitero Ebraico in bianco e nero" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%2819%29-800.avif 800w, viaggi/praga/avif/ebraico%20%2819%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%2819%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2819%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2819%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2819%29.jpg" alt="Leone in pietra a Praga, in bianco e nero" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%282%29-800.avif 800w, viaggi/praga/avif/ebraico%20%282%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%282%29.jpg" srcset="viaggi/praga/webp/ebraico%20%282%29-800.webp 800w, viaggi/praga/webp/ebraico%20%282%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%282%29.jpg" alt="Interno della Sinagoga Spagnola a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%2820%29-800.avif 800w, viaggi/praga/avif/ebraico%20%2820%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%2820%29.jpg" srcset="viaggi/praga/webp/ebraico%20%2820%29-800.webp 800w, viaggi/praga/webp/ebraico%20%2820%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%2820%29.jpg" alt="Facciata a timpano di una sinagoga del quartiere ebraico di Praga, con stella di David e tetto di tegole" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%283%29-800.avif 800w, viaggi/praga/avif/ebraico%20%283%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%283%29.jpg" srcset="viaggi/praga/webp/ebraico%20%283%29-800.webp 800w, viaggi/praga/webp/ebraico%20%283%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%283%29.jpg" alt="Cupola decorata della Sinagoga Spagnola" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%284%29-800.avif 800w, viaggi/praga/avif/ebraico%20%284%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%284%29.jpg" srcset="viaggi/praga/webp/ebraico%20%284%29-800.webp 800w, viaggi/praga/webp/ebraico%20%284%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%284%29.jpg" alt="Cupola dorata della Sinagoga Spagnola" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%285%29-800.avif 800w, viaggi/praga/avif/ebraico%20%285%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%285%29.jpg" srcset="viaggi/praga/webp/ebraico%20%285%29-800.webp 800w, viaggi/praga/webp/ebraico%20%285%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%285%29.jpg" alt="Cupola dorata della Sinagoga Spagnola" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%286%29-800.avif 800w, viaggi/praga/avif/ebraico%20%286%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%286%29.jpg" srcset="viaggi/praga/webp/ebraico%20%286%29-800.webp 800w, viaggi/praga/webp/ebraico%20%286%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%286%29.jpg" alt="Vetrata della Sinagoga Spagnola" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%287%29-800.avif 800w, viaggi/praga/avif/ebraico%20%287%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%287%29.jpg" srcset="viaggi/praga/webp/ebraico%20%287%29-800.webp 800w, viaggi/praga/webp/ebraico%20%287%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%287%29.jpg" alt="Interno della Sinagoga Spagnola a Praga" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%288%29-800.avif 800w, viaggi/praga/avif/ebraico%20%288%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%288%29.jpg" srcset="viaggi/praga/webp/ebraico%20%288%29-800.webp 800w, viaggi/praga/webp/ebraico%20%288%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%288%29.jpg" alt="Cupola e lampadario della Sinagoga Spagnola" loading="lazy" decoding="async"></picture></figure>
+      <figure><picture><source type="image/avif" srcset="viaggi/praga/avif/ebraico%20%289%29-800.avif 800w, viaggi/praga/avif/ebraico%20%289%29-1600.avif 1600w" sizes="(max-width: 640px) 100vw, 50vw"><img src="viaggi/praga/ebraico%20%289%29.jpg" srcset="viaggi/praga/webp/ebraico%20%289%29-800.webp 800w, viaggi/praga/webp/ebraico%20%289%29-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/praga/ebraico%20%289%29.jpg" alt="Nomi delle vittime nella Sinagoga Pinkas" loading="lazy" decoding="async"></picture></figure>
     </section>
 
     <!-- plugin-v35: condividi -->
+<!-- v44:esperienza-dest --><nav class="exp-nav" aria-label="Immergiti nelle foto"><a href="esperienza.html?dest=praga#post">Cartolina</a><a href="esperienza.html?dest=praga#audio">Ascolta</a><a href="esperienza.html?dest=praga#detail">Dettaglio nascosto</a></nav><!-- /v44:esperienza-dest -->
     <div class="share-row" aria-label="Condividi questa pagina">
       <span class="share-label">Condividi</span>
       <a class="share-whatsapp" href="https://wa.me/?text=Praga%2C%20Repubblica%20Ceca%20%E2%80%94%20fotografie%20su%20LorFab%20Photos%20https%3A%2F%2Florfabphotos.com%2Fpraga.html" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.2A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.9"/><path transform="translate(6.1 6.1) scale(.49)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2Z"/></svg><span class="share-text">WhatsApp</span></a>
@@ -260,9 +2016,9 @@
     <section class="similar" aria-label="Destinazioni simili">
       <h2>Destinazioni simili</h2>
       <div class="similar-grid">
-        <a class="similar-card" href="cracovia.html"><img src="viaggi/cracovia/_LFB1061.jpg" alt="Monumento con statue bronzee in primo piano e torri in mattoni della Basilica di Santa Maria a Cracovia" loading="lazy"><div><strong>Cracovia</strong><span>Polonia · 2023</span></div></a>
-        <a class="similar-card" href="yerevan.html"><img src="viaggi/yerevan/_LFB1584.jpg" alt="Yerevan di notte con edifici illuminati in collina e scie di luce delle auto sulla strada in basso" loading="lazy"><div><strong>Yerevan</strong><span>Armenia · 2023</span></div></a>
-        <a class="similar-card" href="brescia.html"><img src="viaggi/brescia/IMG_3896.jpg" alt="Torre dell&#x27;Orologio e portici in Piazza della Loggia a Brescia sotto un cielo azzurro" loading="lazy"><div><strong>Brescia</strong><span>Italia · 2022</span></div></a>
+        <a class="similar-card" href="cracovia.html"><img src="viaggi/cracovia/_LFB1061.jpg" alt="Monumento con statue bronzee in primo piano e torri in mattoni della Basilica di Santa Maria a Cracovia" loading="lazy" decoding="async"><div><strong>Cracovia</strong><span>Polonia · 2023</span></div></a>
+        <a class="similar-card" href="brescia.html"><img src="viaggi/brescia/IMG_3896.jpg" alt="Torre dell&#x27;Orologio e portici in Piazza della Loggia a Brescia sotto un cielo azzurro" loading="lazy" decoding="async"><div><strong>Brescia</strong><span>Italia · 2022</span></div></a>
+        <a class="similar-card" href="milano.html"><img src="viaggi/milano/IMG_3773.jpg" alt="Murale colorato con due ragazzi sulle facciate di Milano e la scritta Open your future" loading="lazy" decoding="async"><div><strong>Milano</strong><span>Italia · 2022</span></div></a>
       </div>
     </section>
     <!-- /plugin-v35: simili -->
@@ -297,9 +2053,19 @@
         <li><a href="maiorca.html">Maiorca <span>Spagna · 2023</span></a></li>
       </ul>
     </section>
-    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Scrivimi su Instagram</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© LorFab Photos</span></footer>
+    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
   </main>
   <script src="lightbox.js" defer></script>
-  <script src="plugin.js" defer></script>
-</body>
+  <script src="plugin.js?v=110" defer></script>
+<script data-toolbar-v52>(function(){
+var groups=[].slice.call(document.querySelectorAll('.tb-group'));
+function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
+groups.forEach(function(g){
+ var btn=g.querySelector('.tb-group-btn');if(!btn)return;
+ btn.addEventListener('click',function(e){e.stopPropagation();var open=g.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');if(open)closeAll(g);});
+ g.querySelectorAll('.tb-menu a').forEach(function(a){a.addEventListener('click',function(){closeAll(null);});});
+});
+document.addEventListener('click',function(e){if(!e.target.closest('.tb-group'))closeAll(null);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var open=document.querySelector('.tb-group.open .tb-group-btn');closeAll(null);if(open)open.focus();}});
+})();</script></body>
 </html>

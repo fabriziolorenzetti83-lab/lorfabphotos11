@@ -4,19 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Maiorca — fotografie di viaggio | LORFAB</title>
-  <meta name="description" content="Fotografie di Maiorca (Spagna, 2023) di Fabrizio Lorenzetti: 25 foto. Maiorca è un comune spagnolo, principale città dell&#x27;isola di Maiorca e capoluogo della…">
+  <meta name="description" content="Fotografie di Maiorca (Spagna, 2023) di Fabrizio Lorenzetti: 24 foto. Maiorca è un comune spagnolo, principale città dell&#x27;isola di Maiorca e capoluogo della…">
   <link rel="canonical" href="https://lorfabphotos.com/maiorca.html">
-  <meta property="og:type" content="article">
-  <meta property="og:locale" content="it_IT">
-  <meta property="og:site_name" content="LORFAB — Photography &amp; World Archive">
-  <meta property="og:title" content="Maiorca — fotografie di viaggio | LORFAB">
-  <meta property="og:description" content="Fotografie di Maiorca (Spagna, 2023) di Fabrizio Lorenzetti: 25 foto. Maiorca è un comune spagnolo, principale città dell&#x27;isola di Maiorca e capoluogo della…">
-  <meta property="og:url" content="https://lorfabphotos.com/maiorca.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/maiorca/_LFB1507-900.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Maiorca — fotografie di viaggio | LORFAB">
-  <meta name="twitter:description" content="Fotografie di Maiorca (Spagna, 2023) di Fabrizio Lorenzetti: 25 foto. Maiorca è un comune spagnolo, principale città dell&#x27;isola di Maiorca e capoluogo della…">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/maiorca/_LFB1507-900.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -26,7 +15,7 @@
       "@id": "https://lorfabphotos.com/maiorca.html#galleria",
       "name": "Fotografie di Maiorca",
       "url": "https://lorfabphotos.com/maiorca.html",
-      "description": "Fotografie di Maiorca (Spagna, 2023) di Fabrizio Lorenzetti: 25 foto. Maiorca è un comune spagnolo, principale città dell'isola di Maiorca e capoluogo della…",
+      "description": "Fotografie di Maiorca (Spagna, 2023) di Fabrizio Lorenzetti: 24 foto. Maiorca è un comune spagnolo, principale città dell'isola di Maiorca e capoluogo della…",
       "inLanguage": "it",
       "author": {
         "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti"
@@ -41,7 +30,6 @@
         }
       },
       "image": [
-        "https://lorfabphotos.com/viaggi/maiorca/_LFB1507-900.webp",
         "https://lorfabphotos.com/viaggi/maiorca/_LFB1507.jpg",
         "https://lorfabphotos.com/viaggi/maiorca/_LFB1510.jpg",
         "https://lorfabphotos.com/viaggi/maiorca/_LFB1514.jpg",
@@ -52,8 +40,442 @@
         "https://lorfabphotos.com/viaggi/maiorca/_LFB1522.jpg",
         "https://lorfabphotos.com/viaggi/maiorca/_LFB1523.jpg",
         "https://lorfabphotos.com/viaggi/maiorca/_LFB1525.jpg",
-        "https://lorfabphotos.com/viaggi/maiorca/_LFB1531-Pano.jpg"
+        "https://lorfabphotos.com/viaggi/maiorca/_LFB1531-Pano.jpg",
+        "https://lorfabphotos.com/viaggi/maiorca/_LFB1534.jpg"
       ]
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1507.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Mura e albero a Palma di Maiorca",
+      "caption": "Mura e albero a Palma di Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1510.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Faro sulla costa di Maiorca al tramonto",
+      "caption": "Faro sulla costa di Maiorca al tramonto",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1514.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Arco e lampione a Palma, in bianco e nero",
+      "caption": "Arco e lampione a Palma, in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1516-Pano.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Porto di Palma di Maiorca al crepuscolo",
+      "caption": "Porto di Palma di Maiorca al crepuscolo",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1519.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Portale gotico della cattedrale di Palma",
+      "caption": "Portale gotico della cattedrale di Palma",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1521%20-%20Copia.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Statua e bandiera spagnola a Maiorca",
+      "caption": "Statua e bandiera spagnola a Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1521.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Statua e bandiera spagnola a Maiorca",
+      "caption": "Statua e bandiera spagnola a Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1522.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Archi rampanti della cattedrale di Palma dal basso",
+      "caption": "Archi rampanti della cattedrale di Palma dal basso",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1523.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Faro bianco a Maiorca",
+      "caption": "Faro bianco a Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1525.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Costa rocciosa e mare a Maiorca",
+      "caption": "Costa rocciosa e mare a Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1531-Pano.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Panorama dell'interno di Maiorca verso il mare",
+      "caption": "Panorama dell'interno di Maiorca verso il mare",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1534.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Monumento sul Puig de Sant Salvador, Maiorca",
+      "caption": "Monumento sul Puig de Sant Salvador, Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1535-Pano.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Colline verdi dell'interno di Maiorca",
+      "caption": "Colline verdi dell'interno di Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1540.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Croce sulla collina tra gli alberi a Maiorca",
+      "caption": "Croce sulla collina tra gli alberi a Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1541.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Croce sul Puig de Sant Salvador e pianura di Maiorca",
+      "caption": "Croce sul Puig de Sant Salvador e pianura di Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1542.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Arco con croce e panorama dal Sant Salvador",
+      "caption": "Arco con croce e panorama dal Sant Salvador",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1543.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Arco con croce sul Sant Salvador, Maiorca",
+      "caption": "Arco con croce sul Sant Salvador, Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1544.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Collina con croce e pianura di Maiorca",
+      "caption": "Collina con croce e pianura di Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1546.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Monumento del Sant Salvador sopra la costa di Maiorca",
+      "caption": "Monumento del Sant Salvador sopra la costa di Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1555.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Cortile con colonne a Palma di Maiorca",
+      "caption": "Cortile con colonne a Palma di Maiorca",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1561.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Cattedrale di Palma in bianco e nero",
+      "caption": "Cattedrale di Palma in bianco e nero",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1566.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Facciata della cattedrale di Palma",
+      "caption": "Facciata della cattedrale di Palma",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1567.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Portale scolpito della cattedrale di Palma",
+      "caption": "Portale scolpito della cattedrale di Palma",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/maiorca/_LFB1578-Pano.jpg",
+      "url": "https://lorfabphotos.com/maiorca.html",
+      "name": "Cattedrale di Palma dalle mura sul mare",
+      "caption": "Cattedrale di Palma dalle mura sul mare",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2023 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/bio.html",
+      "encodingFormat": "image/jpeg"
     },
     {
       "@type": "BreadcrumbList",
@@ -78,9 +500,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="plugin.css">
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <link rel="stylesheet" href="style.css?v=110">
+  <link rel="stylesheet" href="plugin.css?v=110">
+  <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/maiorca.html">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/maiorca.html">
@@ -93,21 +515,59 @@
   <meta name="apple-mobile-web-app-title" content="LorFab">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
-</head>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:site_name" content="LorFab Photos">
+  <meta property="og:title" content="Maiorca in foto | LorFab Photos">
+  <meta property="og:description" content="Maiorca è un comune spagnolo, principale città dell&#x27;isola di Maiorca e capoluogo della comunità autonoma delle isole Baleari. La lettura fotografica di Maiorca passa per i profili della costa e gli…">
+  <meta property="og:url" content="https://lorfabphotos.com/maiorca.html">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/maiorca/_LFB1507-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Maiorca, Spagna">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Maiorca in foto | LorFab Photos">
+  <meta name="twitter:description" content="Maiorca è un comune spagnolo, principale città dell&#x27;isola di Maiorca e capoluogo della comunità autonoma delle isole Baleari. La lettura fotografica di Maiorca passa per i profili della costa e gli…">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/maiorca/_LFB1507-og.jpg">
+  <meta name="twitter:image:alt" content="Maiorca, Spagna">
+  <meta name="pinterest-rich-pin" content="true">
+  <!-- v41:preload -->
+  <link rel="preload" as="image" href="viaggi/maiorca/webp/_LFB1507-1600.webp" fetchpriority="high">
+  <!-- /v41:preload -->
+  <link rel="stylesheet" href="esperienza.css?v=110">
+<style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}
+.site-header{height:auto;min-height:64px;flex-wrap:wrap;row-gap:2px;padding-top:8px;padding-bottom:8px;box-sizing:border-box;max-width:100vw;overflow:visible}
+.site-header nav,.v7-nav,.header-right{display:flex;flex-wrap:wrap;gap:2px 4px;justify-content:flex-end;align-items:center;min-width:0;max-width:100%}
+.site-header .nav-link,.v7-nav .nav-link{font-size:11px;letter-spacing:.08em;padding:7px 8px;min-height:38px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;background:none;border:0;cursor:pointer;color:inherit;font-family:inherit;text-transform:uppercase}
+.tb-ico{width:16px;height:16px;flex:0 0 auto}
+.tb-chev{width:11px;height:11px;flex:0 0 auto;transition:transform .18s ease}
+.tb-group{position:relative;display:inline-flex;padding-bottom:10px;margin-bottom:-10px}
+.tb-group.open .tb-chev{transform:rotate(180deg)}
+.tb-group-btn.tb-active,.site-header .nav-link[aria-current="page"]{color:#fff}
+.tb-group.open .tb-group-btn{color:#fff;background:rgba(255,255,255,.08);border-radius:9px}
+.tb-menu{position:absolute;top:100%;left:0;min-width:224px;background:#0a0a0a;border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 6px 6px;display:none;flex-direction:column;z-index:1300;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.tb-menu::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
+.tb-group.open .tb-menu{display:flex;animation:tbDrop .16s ease}
+@keyframes tbDrop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.tb-menu a{display:flex;align-items:center;gap:10px;padding:12px;border-radius:9px;color:rgba(255,255,255,.88);font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.tb-menu a:hover,.tb-menu a:focus-visible{background:rgba(255,255,255,.09);color:#fff}
+.tb-menu a[aria-current="page"]{background:rgba(255,255,255,.12);color:#fff}
+.site-header .lang-switch{display:inline-flex;gap:6px;align-items:center}
+.footer-copy{font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.55);margin-left:auto;white-space:nowrap}
+@media(max-width:760px){html{scroll-padding-top:165px}section[id],main [id]{scroll-margin-top:165px}.site-header{padding-left:10px;padding-right:10px}.brand-sub{display:none}.site-header nav,.v7-nav,.header-right{justify-content:flex-start;width:100%}.site-header .nav-link,.v7-nav .nav-link{font-size:10px;letter-spacing:.04em;padding:6px 6px;min-height:36px}.tb-group{padding-bottom:0;margin-bottom:0}.tb-group.open{flex:1 1 100%;flex-direction:column;align-items:stretch}.tb-menu{position:static;min-width:0;width:100%;box-sizing:border-box;margin:2px 0 6px;padding:6px;box-shadow:none}.tb-menu::before{display:none}.tb-menu a{padding:12px}.footer-copy{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.tb-group.open .tb-menu{animation:none}.tb-chev{transition:none}}
+</style></head>
 <body class="static-page">
   <header class="site-header">
     <div class="header-left">
-      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true">
+      <a href="index.html" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true" decoding="async" loading="lazy">
         <span class="brand-title">LORFAB</span>
         <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
       </a>
     </div>
-    <nav class="header-right">
-      <a href="index.html" class="nav-link">HOME</a>
-      <a href="mondo.html" class="nav-link">MAPPAMONDO</a>
-      <a href="https://www.instagram.com/lorfab_photos" class="nav-link" target="_blank" rel="noopener">INSTAGRAM</a>
-      <a href="bio.html" class="nav-link">BIO</a>
-    <button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true" loading="eager" decoding="async">IT</span><a class="lang-item" href="en/maiorca.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true" loading="eager" decoding="async">EN</a></span></nav>
+    <nav class="header-right toolbar-nav" aria-label="Navigazione principale"><a href="index.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>HOME</a><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-esplora"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>ESPLORA<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-esplora" role="menu"><a href="mondo.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Le mie puntine</a><a href="index.html#destinazioni" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Destinazioni</a><a href="diari.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Diari di viaggio</a><a href="storie.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 6 3.5-6 3.5z"/></svg>Storie</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-interattivo"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>INTERATTIVO<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-interattivo" role="menu"><a href="esperienza.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c3-3 6-3 9 0s6 3 9 0"/><path d="M2 14c3-3 6-3 9 0s6 3 9 0"/><path d="M2 20c3-3 6-3 9 0s6 3 9 0"/></svg>Immergiti</a><a href="giochi.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a5 5 0 0 1 4.9 6.2l-.7 2.6a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-1.9 2a2.5 2.5 0 0 1-4.3-1.2l-.7-2.6A5 5 0 0 1 7 8z"/><path d="M7.5 11v4M5.5 13h4"/><circle cx="16" cy="11.5" r=".7" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.7" r=".7" fill="currentColor" stroke="none"/></svg>Giochi</a></div></div><div class="tb-group"><button type="button" class="nav-link tb-group-btn" aria-haspopup="true" aria-expanded="false" aria-controls="tb-segui"><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0V12a10 10 0 1 0-4 8"/></svg>SEGUIMI<svg class="tb-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="tb-menu" id="tb-segui" role="menu"><a href="instagram.html" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="index.html#newsletter" role="menuitem" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Newsletter</a></div></div><a href="bio.html" class="nav-link" data-toolbar-link><svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-3.8 3.9-6 8-6s7.4 2.2 8 6"/></svg>BIO</a><button type="button" class="search-btn" aria-label="Cerca luoghi e foto" title="Cerca luoghi e foto"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><span class="lang-switch" aria-label="Lingua"><span class="lang-item" aria-current="true" aria-label="Italiano, lingua corrente"><img class="lang-flag" src="flags/it.png" alt="" width="18" height="12" aria-hidden="true">IT</span><a class="lang-item" href="en/maiorca.html" hreflang="en" aria-label="English"><img class="lang-flag" src="flags/gb.png" alt="" width="18" height="12" aria-hidden="true">EN</a></span></nav>
   </header>
 
   <main class="static-main">
@@ -117,9 +577,9 @@
     <p class="static-kicker">Spagna · 2023</p>
     <h1 class="static-title">Maiorca</h1>
     <p class="static-subtitle">Tra i profili dell&#x27;isola e le geometrie di Maiorca</p>
-    <p class="static-meta">25 fotografie · Fabrizio Lorenzetti</p>
+    <p class="static-meta">24 fotografie · Fabrizio Lorenzetti</p>
     <p class="static-actions"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&query=Maiorca%2C%20Spagna" target="_blank" rel="noopener" aria-label="Apri Maiorca su Google Maps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Apri su Google Maps</span></a></p>
-    <img class="static-hero" src="viaggi/maiorca/_LFB1507-900.webp" alt="Fotografia di copertina di Maiorca, Spagna: Tra i profili dell&#x27;isola e le geometrie di Maiorca" loading="eager" decoding="async" fetchpriority="high">
+    <img class="static-hero" src="viaggi/maiorca/_LFB1507.jpg" srcset="viaggi/maiorca/webp/_LFB1507-800.webp 800w, viaggi/maiorca/webp/_LFB1507-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1507.jpg" alt="Mura e albero a Palma di Maiorca" loading="eager" decoding="async" fetchpriority="high">
     <section class="static-story">
       <p>Maiorca è un comune spagnolo, principale città dell&#x27;isola di Maiorca e capoluogo della comunità autonoma delle isole Baleari. La lettura fotografica di Maiorca passa per i profili della costa e gli orizzonti aperti, cercando geometrie, luce e dettagli che raccontano il luogo.</p>
       <p>Rappresenta uno dei principali centri turistici delle Baleari, apprezzato per le spiagge, i divertimenti e la vita notturna, con vari alberghi e villaggi turistici.</p>
@@ -132,34 +592,34 @@
         <li>Luce e prospettive</li>
     </ul>
     <section class="static-gallery" aria-label="Galleria fotografica di Maiorca">
-      <figure><img src="viaggi/maiorca/_LFB1507-900.webp" alt="Fotografia 1 di 25: Maiorca, Spagna, 2023" loading="eager" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1507.jpg" srcset="viaggi/maiorca/webp/_LFB1507-800.webp 800w, viaggi/maiorca/webp/_LFB1507-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1507.jpg" alt="Mura e albero a Palma di Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1510.jpg" srcset="viaggi/maiorca/webp/_LFB1510-800.webp 800w, viaggi/maiorca/webp/_LFB1510-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1510.jpg" alt="Faro sulla costa di Maiorca al tramonto" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1514.jpg" srcset="viaggi/maiorca/webp/_LFB1514-800.webp 800w, viaggi/maiorca/webp/_LFB1514-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1514.jpg" alt="Arco e lampione a Palma, in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1516-Pano.jpg" srcset="viaggi/maiorca/webp/_LFB1516-Pano-800.webp 800w, viaggi/maiorca/webp/_LFB1516-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1516-Pano.jpg" alt="Porto di Palma di Maiorca al crepuscolo" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1519.jpg" srcset="viaggi/maiorca/webp/_LFB1519-800.webp 800w, viaggi/maiorca/webp/_LFB1519-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1519.jpg" alt="Portale gotico della cattedrale di Palma" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/maiorca/_LFB1507.jpg" srcset="viaggi/maiorca/webp/_LFB1507-800.webp 800w, viaggi/maiorca/webp/_LFB1507-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1507.jpg" alt="Mura e albero a Palma di Maiorca" loading="eager" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/125 s · ISO 250</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1510.jpg" srcset="viaggi/maiorca/webp/_LFB1510-800.webp 800w, viaggi/maiorca/webp/_LFB1510-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1510.jpg" alt="Faro sulla costa di Maiorca al tramonto" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 50 mm · f/8 · 1/125 s · ISO 250</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1514.jpg" srcset="viaggi/maiorca/webp/_LFB1514-800.webp 800w, viaggi/maiorca/webp/_LFB1514-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1514.jpg" alt="Arco e lampione a Palma, in bianco e nero" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 51 mm · f/4 · 1/160 s · ISO 1600</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1516-Pano.jpg" srcset="viaggi/maiorca/webp/_LFB1516-Pano-800.webp 800w, viaggi/maiorca/webp/_LFB1516-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1516-Pano.jpg" alt="Porto di Palma di Maiorca al crepuscolo" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5.6 · 1/100 s · ISO 1600</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1519.jpg" srcset="viaggi/maiorca/webp/_LFB1519-800.webp 800w, viaggi/maiorca/webp/_LFB1519-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1519.jpg" alt="Portale gotico della cattedrale di Palma" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5.6 · 1/100 s · ISO 1600</figcaption></figure>
       <figure><img src="viaggi/maiorca/_LFB1521%20-%20Copia.jpg" srcset="viaggi/maiorca/webp/_LFB1521%20-%20Copia-800.webp 800w, viaggi/maiorca/webp/_LFB1521%20-%20Copia-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1521%20-%20Copia.jpg" alt="Statua e bandiera spagnola a Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1521.jpg" srcset="viaggi/maiorca/webp/_LFB1521-800.webp 800w, viaggi/maiorca/webp/_LFB1521-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1521.jpg" alt="Statua e bandiera spagnola a Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1522.jpg" srcset="viaggi/maiorca/webp/_LFB1522-800.webp 800w, viaggi/maiorca/webp/_LFB1522-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1522.jpg" alt="Archi rampanti della cattedrale di Palma dal basso" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1523.jpg" srcset="viaggi/maiorca/webp/_LFB1523-800.webp 800w, viaggi/maiorca/webp/_LFB1523-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1523.jpg" alt="Faro bianco a Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1525.jpg" srcset="viaggi/maiorca/webp/_LFB1525-800.webp 800w, viaggi/maiorca/webp/_LFB1525-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1525.jpg" alt="Costa rocciosa e mare a Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1531-Pano.jpg" srcset="viaggi/maiorca/webp/_LFB1531-Pano-800.webp 800w, viaggi/maiorca/webp/_LFB1531-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1531-Pano.jpg" alt="Panorama dell&#x27;interno di Maiorca verso il mare" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1534.jpg" srcset="viaggi/maiorca/webp/_LFB1534-800.webp 800w, viaggi/maiorca/webp/_LFB1534-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1534.jpg" alt="Monumento sul Puig de Sant Salvador, Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1535-Pano.jpg" srcset="viaggi/maiorca/webp/_LFB1535-Pano-800.webp 800w, viaggi/maiorca/webp/_LFB1535-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1535-Pano.jpg" alt="Colline verdi dell&#x27;interno di Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1540.jpg" srcset="viaggi/maiorca/webp/_LFB1540-800.webp 800w, viaggi/maiorca/webp/_LFB1540-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1540.jpg" alt="Croce sulla collina tra gli alberi a Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1541.jpg" srcset="viaggi/maiorca/webp/_LFB1541-800.webp 800w, viaggi/maiorca/webp/_LFB1541-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1541.jpg" alt="Croce sul Puig de Sant Salvador e pianura di Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1542.jpg" srcset="viaggi/maiorca/webp/_LFB1542-800.webp 800w, viaggi/maiorca/webp/_LFB1542-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1542.jpg" alt="Arco con croce e panorama dal Sant Salvador" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1543.jpg" srcset="viaggi/maiorca/webp/_LFB1543-800.webp 800w, viaggi/maiorca/webp/_LFB1543-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1543.jpg" alt="Arco con croce sul Sant Salvador, Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1544.jpg" srcset="viaggi/maiorca/webp/_LFB1544-800.webp 800w, viaggi/maiorca/webp/_LFB1544-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1544.jpg" alt="Collina con croce e pianura di Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1546.jpg" srcset="viaggi/maiorca/webp/_LFB1546-800.webp 800w, viaggi/maiorca/webp/_LFB1546-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1546.jpg" alt="Monumento del Sant Salvador sopra la costa di Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1555.jpg" srcset="viaggi/maiorca/webp/_LFB1555-800.webp 800w, viaggi/maiorca/webp/_LFB1555-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1555.jpg" alt="Cortile con colonne a Palma di Maiorca" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1561.jpg" srcset="viaggi/maiorca/webp/_LFB1561-800.webp 800w, viaggi/maiorca/webp/_LFB1561-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1561.jpg" alt="Cattedrale di Palma in bianco e nero" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1566.jpg" srcset="viaggi/maiorca/webp/_LFB1566-800.webp 800w, viaggi/maiorca/webp/_LFB1566-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1566.jpg" alt="Facciata della cattedrale di Palma" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1567.jpg" srcset="viaggi/maiorca/webp/_LFB1567-800.webp 800w, viaggi/maiorca/webp/_LFB1567-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1567.jpg" alt="Portale scolpito della cattedrale di Palma" loading="lazy" decoding="async"></figure>
-      <figure><img src="viaggi/maiorca/_LFB1578-Pano.jpg" srcset="viaggi/maiorca/webp/_LFB1578-Pano-800.webp 800w, viaggi/maiorca/webp/_LFB1578-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1578-Pano.jpg" alt="Cattedrale di Palma dalle mura sul mare" loading="lazy" decoding="async"></figure>
+      <figure><img src="viaggi/maiorca/_LFB1521.jpg" srcset="viaggi/maiorca/webp/_LFB1521-800.webp 800w, viaggi/maiorca/webp/_LFB1521-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1521.jpg" alt="Statua e bandiera spagnola a Maiorca" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 67 mm · f/5.6 · 1/100 s · ISO 2500</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1522.jpg" srcset="viaggi/maiorca/webp/_LFB1522-800.webp 800w, viaggi/maiorca/webp/_LFB1522-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1522.jpg" alt="Archi rampanti della cattedrale di Palma dal basso" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/5.6 · 1/100 s · ISO 2500</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1523.jpg" srcset="viaggi/maiorca/webp/_LFB1523-800.webp 800w, viaggi/maiorca/webp/_LFB1523-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1523.jpg" alt="Faro bianco a Maiorca" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/1250 s · ISO 250</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1525.jpg" srcset="viaggi/maiorca/webp/_LFB1525-800.webp 800w, viaggi/maiorca/webp/_LFB1525-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1525.jpg" alt="Costa rocciosa e mare a Maiorca" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/1250 s · ISO 250</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1531-Pano.jpg" srcset="viaggi/maiorca/webp/_LFB1531-Pano-800.webp 800w, viaggi/maiorca/webp/_LFB1531-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1531-Pano.jpg" alt="Panorama dell&#x27;interno di Maiorca verso il mare" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1534.jpg" srcset="viaggi/maiorca/webp/_LFB1534-800.webp 800w, viaggi/maiorca/webp/_LFB1534-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1534.jpg" alt="Monumento sul Puig de Sant Salvador, Maiorca" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1535-Pano.jpg" srcset="viaggi/maiorca/webp/_LFB1535-Pano-800.webp 800w, viaggi/maiorca/webp/_LFB1535-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1535-Pano.jpg" alt="Colline verdi dell&#x27;interno di Maiorca" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1540.jpg" srcset="viaggi/maiorca/webp/_LFB1540-800.webp 800w, viaggi/maiorca/webp/_LFB1540-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1540.jpg" alt="Croce sulla collina tra gli alberi a Maiorca" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 54 mm · f/6.3 · 1/250 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1541.jpg" srcset="viaggi/maiorca/webp/_LFB1541-800.webp 800w, viaggi/maiorca/webp/_LFB1541-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1541.jpg" alt="Croce sul Puig de Sant Salvador e pianura di Maiorca" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 49 mm · f/6.3 · 1/640 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1542.jpg" srcset="viaggi/maiorca/webp/_LFB1542-800.webp 800w, viaggi/maiorca/webp/_LFB1542-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1542.jpg" alt="Arco con croce e panorama dal Sant Salvador" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/6.3 · 1/250 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1543.jpg" srcset="viaggi/maiorca/webp/_LFB1543-800.webp 800w, viaggi/maiorca/webp/_LFB1543-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1543.jpg" alt="Arco con croce sul Sant Salvador, Maiorca" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 37 mm · f/6.3 · 1/250 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1544.jpg" srcset="viaggi/maiorca/webp/_LFB1544-800.webp 800w, viaggi/maiorca/webp/_LFB1544-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1544.jpg" alt="Collina con croce e pianura di Maiorca" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 41 mm · f/8 · 1/400 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1546.jpg" srcset="viaggi/maiorca/webp/_LFB1546-800.webp 800w, viaggi/maiorca/webp/_LFB1546-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1546.jpg" alt="Monumento del Sant Salvador sopra la costa di Maiorca" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 44 mm · f/8 · 1/400 s · ISO 125</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1555.jpg" srcset="viaggi/maiorca/webp/_LFB1555-800.webp 800w, viaggi/maiorca/webp/_LFB1555-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1555.jpg" alt="Cortile con colonne a Palma di Maiorca" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/100 s · ISO 100</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1561.jpg" srcset="viaggi/maiorca/webp/_LFB1561-800.webp 800w, viaggi/maiorca/webp/_LFB1561-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1561.jpg" alt="Cattedrale di Palma in bianco e nero" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/800 s · ISO 320</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1566.jpg" srcset="viaggi/maiorca/webp/_LFB1566-800.webp 800w, viaggi/maiorca/webp/_LFB1566-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1566.jpg" alt="Facciata della cattedrale di Palma" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 320</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1567.jpg" srcset="viaggi/maiorca/webp/_LFB1567-800.webp 800w, viaggi/maiorca/webp/_LFB1567-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1567.jpg" alt="Portale scolpito della cattedrale di Palma" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 36 mm · f/8 · 1/250 s · ISO 320</figcaption></figure>
+      <figure><img src="viaggi/maiorca/_LFB1578-Pano.jpg" srcset="viaggi/maiorca/webp/_LFB1578-Pano-800.webp 800w, viaggi/maiorca/webp/_LFB1578-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="viaggi/maiorca/_LFB1578-Pano.jpg" alt="Cattedrale di Palma dalle mura sul mare" loading="lazy" decoding="async"><figcaption class="exif">SONY ILCE-7M2 · FE 24-70mm F4 ZA OSS · 24 mm · f/8 · 1/250 s · ISO 250</figcaption></figure>
     </section>
 
     <!-- plugin-v35: condividi -->
+<!-- v44:esperienza-dest --><nav class="exp-nav" aria-label="Immergiti nelle foto"><a href="esperienza.html?dest=maiorca#post">Cartolina</a><a href="esperienza.html?dest=maiorca#audio">Ascolta</a><a href="esperienza.html?dest=maiorca#detail">Dettaglio nascosto</a></nav><!-- /v44:esperienza-dest -->
     <div class="share-row" aria-label="Condividi questa pagina">
       <span class="share-label">Condividi</span>
       <a class="share-whatsapp" href="https://wa.me/?text=Maiorca%2C%20Spagna%20%E2%80%94%20fotografie%20su%20LorFab%20Photos%20https%3A%2F%2Florfabphotos.com%2Fmaiorca.html" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.2A9.2 9.2 0 1 0 12 2.8Z" fill="none" stroke="currentColor" stroke-width="1.9"/><path transform="translate(6.1 6.1) scale(.49)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2Z"/></svg><span class="share-text">WhatsApp</span></a>
@@ -173,9 +633,9 @@
     <section class="similar" aria-label="Destinazioni simili">
       <h2>Destinazioni simili</h2>
       <div class="similar-grid">
-        <a class="similar-card" href="malaga.html"><img src="viaggi/malaga/_LFB4467.jpg" alt="Grande vetrata colorata del mercato centrale di Malaga, tra facciate in mattoni e cielo azzurro" loading="lazy"><div><strong>Malaga</strong><span>Spagna · 2026</span></div></a>
-        <a class="similar-card" href="rodi.html"><img src="viaggi/rodi/Città.jpg" alt="Rodi" loading="lazy"><div><strong>Rodi</strong><span>Grecia · 2024</span></div></a>
-        <a class="similar-card" href="paros.html"><img src="viaggi/paros/IMG_4901.jpg" alt="Paros" loading="lazy"><div><strong>Paros</strong><span>Grecia · 2022</span></div></a>
+        <a class="similar-card" href="granada.html"><img src="viaggi/granada/IMG_1000.jpg" alt="Tre archi decorati dell&#x27;Alhambra aperti su giardini, cipressi e palazzi di Granada in lontananza" loading="lazy" decoding="async"><div><strong>Granada</strong><span>Spagna · 2018</span></div></a>
+        <a class="similar-card" href="paros.html"><img src="viaggi/paros/IMG_4901.jpg" alt="Paros" loading="lazy" decoding="async"><div><strong>Paros</strong><span>Grecia · 2022</span></div></a>
+        <a class="similar-card" href="rodi.html"><img src="viaggi/rodi/Città.jpg" alt="Rodi" loading="lazy" decoding="async"><div><strong>Rodi</strong><span>Grecia · 2024</span></div></a>
       </div>
     </section>
     <!-- /plugin-v35: simili -->
@@ -210,9 +670,19 @@
         <li><a href="paros.html">Paros <span>Grecia · 2022</span></a></li>
       </ul>
     </section>
-    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Scrivimi su Instagram</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© LorFab Photos</span></footer>
+    <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" width="34" height="34" aria-hidden="true" decoding="async" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="index.html#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
   </main>
   <script src="lightbox.js" defer></script>
-  <script src="plugin.js" defer></script>
-</body>
+  <script src="plugin.js?v=110" defer></script>
+<script data-toolbar-v52>(function(){
+var groups=[].slice.call(document.querySelectorAll('.tb-group'));
+function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
+groups.forEach(function(g){
+ var btn=g.querySelector('.tb-group-btn');if(!btn)return;
+ btn.addEventListener('click',function(e){e.stopPropagation();var open=g.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');if(open)closeAll(g);});
+ g.querySelectorAll('.tb-menu a').forEach(function(a){a.addEventListener('click',function(){closeAll(null);});});
+});
+document.addEventListener('click',function(e){if(!e.target.closest('.tb-group'))closeAll(null);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var open=document.querySelector('.tb-group.open .tb-group-btn');closeAll(null);if(open)open.focus();}});
+})();</script></body>
 </html>
