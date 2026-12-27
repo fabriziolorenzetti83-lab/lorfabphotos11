@@ -102,6 +102,8 @@
   <script defer src="https://cloud.umami.is/script.js?v=115" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   
   <script defer src="https://cloud.umami.is/script.js?v=115" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  
+  <script defer src="https://cloud.umami.is/script.js?v=115" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/">
   <link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/">
@@ -217,7 +219,8 @@
     </div>
   <div class="cover-barcode-wrap"><span class="cover-barcode" aria-hidden="true"><i></i><b>LORFABPHOTOS.COM</b></span></div></section>
 
-  <main class="v7-main" id="categorie">
+  <!-- v116:esplora-home --><section class="esplora-home" aria-label="Esplora il sito"><style data-esplora-home-v116>.esplora-home{max-width:1100px;margin:26px auto 0;padding:0 18px}.esplora-home a{display:flex;gap:16px;align-items:center;justify-content:space-between;background:#151515;border:1px solid #2a2a2a;border-radius:20px;padding:20px 22px;color:#f5f5f5;text-decoration:none}.esplora-home strong{font-size:22px;display:block}.esplora-home span{color:#bbb;line-height:1.5}.esplora-home em{font-style:normal;font-weight:800;color:#d8b46a;white-space:nowrap}@media(max-width:560px){.esplora-home a{flex-direction:column;align-items:flex-start}}</style><a href="esplora.html"><span><strong>Non sai da dove iniziare?</strong><span>Destinazioni, Storie, Diari, geometrie, memoria e giochi: esplora tutto il sito in una mappa.</span></span><em>Esplora il sito →</em></a></section><!-- /v116:esplora-home -->
+<main class="v7-main" id="categorie">
     <section class="v7-cat" id="capitolo-icone" aria-label="Le icone">
       <header><h2>Le icone</h2><p>Una selezione dall'archivio.</p></header>
       <div class="v7-thumbs">
