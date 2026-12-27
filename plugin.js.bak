@@ -242,17 +242,19 @@
     var a=e.target.closest('[data-guida-pdf]');if(a)track(a.getAttribute('data-guida-pdf'),'scarica-diario');
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&viewer&&!viewer.hidden)closeViewer();});
-  /* Home: sezione diari prima della newsletter */
+  /* v118: Diari rimossi dalla home (restano pagina Diari e banner
+     sulle destinazioni). Su index nessuna sezione guide. */
   if(file==='index.html'||file===''||path===''||(EN&&(file==='en'||/\/en$/.test(path)))){
+    var oldSec=document.getElementById('guide-pdf');if(oldSec)oldSec.remove();
+    return;
     var news=document.getElementById('newsletter');
     var main=document.querySelector('main');
-    var oldSec=document.getElementById('guide-pdf');if(oldSec)oldSec.remove();
     if(main){
       var sec=document.createElement('section');
       sec.className='guide-pdf';sec.id='guide-pdf';
       sec.setAttribute('aria-label',T.aria);
       var cards=GUIDE.map(function(g){
-        var flag=g[2]?'<img src="'+prefix+'flags/'+g[2]+'.png" alt="" width="30" height="20" loading="lazy" style="border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25);vertical-align:-4px;margin-right:9px">':'';
+        var flag=g[0]==='lodi'?'<img src="'+prefix+'assets/bandiera-lodi.svg" alt="" width="30" height="20" loading="lazy" style="border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25);vertical-align:-4px;margin-right:9px">':g[2]?'<img src="'+prefix+'flags/'+g[2]+'.png" alt="" width="30" height="20" loading="lazy" style="border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25);vertical-align:-4px;margin-right:9px">':'';
         return '<div class="guida-card"><span class="guida-card-nome">'+flag+name(g)+'</span>'+actions(g[0])+'</div>';
       }).join('');
       sec.innerHTML='<p class="guide-pdf-eyebrow">'+(EN?'Follow my traces':'Segui le mie tracce')+'</p>'+
