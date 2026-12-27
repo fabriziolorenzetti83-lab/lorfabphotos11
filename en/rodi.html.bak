@@ -24,7 +24,1132 @@
   <link rel="stylesheet" href="../plugin.css?v=110">
   <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
     <link rel="stylesheet" href="../esperienza.css?v=110">
-    <meta property="og:type" content="article">
+  
+  <script type="application/ld+json" data-v113="imageobject">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Citt%C3%A0.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Walls and minaret of the old town of Rhodes",
+      "caption": "Walls and minaret of the old town of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/City.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "White alley in the city of Rhodes",
+      "caption": "White alley in the city of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Kameiros%20%281%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Coast and sea at Kameiros, Rhodes",
+      "caption": "Coast and sea at Kameiros, Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Kameiros%20%2810%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Ancient ruins of Kameiros in Rhodes",
+      "caption": "Ancient ruins of Kameiros in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Kameiros%20%282%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Ruins of Kameiros in Rhodes",
+      "caption": "Ruins of Kameiros in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Kameiros%20%283%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Stone detail at Kameiros",
+      "caption": "Stone detail at Kameiros",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Kameiros%20%284%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Ruins of Kameiros towards the sea",
+      "caption": "Ruins of Kameiros towards the sea",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Kameiros%20%285%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Ancient foundations at Kameiros",
+      "caption": "Ancient foundations at Kameiros",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Kameiros%20%286%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Ruins of Kameiros in Rhodes",
+      "caption": "Ruins of Kameiros in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Kameiros%20%287%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Coast of Kameiros in Rhodes",
+      "caption": "Coast of Kameiros in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Kameiros%20%288%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Ruins of Kameiros towards the sea",
+      "caption": "Ruins of Kameiros towards the sea",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Kameiros%20%289%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Ruins of Kameiros in Rhodes",
+      "caption": "Ruins of Kameiros in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Kameiros.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Columns of the temple of Kameiros",
+      "caption": "Columns of the temple of Kameiros",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Lindos%20%281%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Sailboat in the bay of Lindos",
+      "caption": "Sailboat in the bay of Lindos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Lindos%20%282%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Bay of Lindos in Rhodes",
+      "caption": "Bay of Lindos in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Lindos%20%283%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Lindos and its bay in Rhodes",
+      "caption": "Lindos and its bay in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Lindos%20%284%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Port and acropolis of Lindos",
+      "caption": "Port and acropolis of Lindos",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Lindos%20%285%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Acropolis of Lindos in Rhodes",
+      "caption": "Acropolis of Lindos in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Porto%20%281%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Stone wall in the city of Rhodes",
+      "caption": "Stone wall in the city of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Porto%20%282%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Flags over the port of Rhodes",
+      "caption": "Flags over the port of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Porto%20%283%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Fort of St Nicholas in the port of Rhodes",
+      "caption": "Fort of St Nicholas in the port of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Prasonisi%20%281%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Prasonisi beach in Rhodes",
+      "caption": "Prasonisi beach in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Prasonisi%20%2810%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Kitesurfing at Prasonisi, Rhodes",
+      "caption": "Kitesurfing at Prasonisi, Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Prasonisi%20%2811%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Prasonisi beach in Rhodes",
+      "caption": "Prasonisi beach in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Prasonisi%20%282%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Waves at Prasonisi, Rhodes",
+      "caption": "Waves at Prasonisi, Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Prasonisi%20%283%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Prasonisi beach in Rhodes",
+      "caption": "Prasonisi beach in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Prasonisi%20%284%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Kite on Prasonisi beach",
+      "caption": "Kite on Prasonisi beach",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Prasonisi%20%285%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Rippled sand at Prasonisi",
+      "caption": "Rippled sand at Prasonisi",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Prasonisi%20%286%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Prasonisi and the sea in Rhodes",
+      "caption": "Prasonisi and the sea in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Prasonisi%20%287%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Stone building at Prasonisi",
+      "caption": "Stone building at Prasonisi",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Prasonisi%20%288%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Prasonisi between vegetation and the sea",
+      "caption": "Prasonisi between vegetation and the sea",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Prasonisi%20%289%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Kitesurfing at Prasonisi, Rhodes",
+      "caption": "Kitesurfing at Prasonisi, Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20Porto%20%281%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Column of the Colossus of Rhodes in the port",
+      "caption": "Column of the Colossus of Rhodes in the port",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20Porto%20%2810%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Column of the Colossus of Rhodes in the port",
+      "caption": "Column of the Colossus of Rhodes in the port",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20Porto%20%2811%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Stone wall in the port of Rhodes",
+      "caption": "Stone wall in the port of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20Porto%20%2812%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Fort of St Nicholas in the port of Rhodes",
+      "caption": "Fort of St Nicholas in the port of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20Porto%20%282%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Fortress on the sea in the port of Rhodes",
+      "caption": "Fortress on the sea in the port of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20Porto%20%283%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Windmills in the port of Rhodes",
+      "caption": "Windmills in the port of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20Porto%20%284%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Black and white cat in Rhodes",
+      "caption": "Black and white cat in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20Porto%20%285%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Cat on a low wall in Rhodes",
+      "caption": "Cat on a low wall in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20Porto%20%286%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Flags over the port of Rhodes",
+      "caption": "Flags over the port of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20Porto%20%287%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Fort of St Nicholas in Rhodes",
+      "caption": "Fort of St Nicholas in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20Porto%20%288%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Lighthouse and walls of Rhodes",
+      "caption": "Lighthouse and walls of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20Porto%20%289%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Column of the Colossus of Rhodes in the port",
+      "caption": "Column of the Colossus of Rhodes in the port",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%281%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Gate in the walls of Rhodes",
+      "caption": "Gate in the walls of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%2810%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Orange cat in Rhodes",
+      "caption": "Orange cat in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%2811%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Gate and market in the old town of Rhodes",
+      "caption": "Gate and market in the old town of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%2812%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Towers of the Marine Gate of Rhodes",
+      "caption": "Towers of the Marine Gate of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%2813%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Window in the walls of Rhodes towards the sea",
+      "caption": "Window in the walls of Rhodes towards the sea",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%2814%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Window in the walls of Rhodes towards the port",
+      "caption": "Window in the walls of Rhodes towards the port",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%2815%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Walls of the old town of Rhodes",
+      "caption": "Walls of the old town of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%2816%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Gate in the walls of Rhodes",
+      "caption": "Gate in the walls of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%282%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Bridge and walls of Rhodes",
+      "caption": "Bridge and walls of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%283%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Red door of a church in Rhodes",
+      "caption": "Red door of a church in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%284%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Alley in the old town of Rhodes",
+      "caption": "Alley in the old town of Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%285%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Alley with a Greek flag in Rhodes",
+      "caption": "Alley with a Greek flag in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%286%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Minaret among the trees in Rhodes",
+      "caption": "Minaret among the trees in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%287%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Orange cat in the grass in Rhodes",
+      "caption": "Orange cat in the grass in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%288%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Cat under a car in Rhodes",
+      "caption": "Cat under a car in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0%20%289%29.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Black and white cat in Rhodes",
+      "caption": "Black and white cat in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/Rodi%20citt%C3%A0.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "White alley in Lindos, Rhodes",
+      "caption": "White alley in Lindos, Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/rodi/_LFB2265-HDR.jpg",
+      "url": "https://lorfabphotos.com/en/rodi.html",
+      "name": "Prasonisi beach in Rhodes",
+      "caption": "Prasonisi beach in Rhodes",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2024 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    }
+  ]
+}
+  </script>
+  <meta property="og:type" content="article">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="it_IT">
   <meta property="og:site_name" content="LorFab Photos">
@@ -151,11 +1276,13 @@
       <a class="share-pinterest" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Florfabphotos.com%2Fen%2Frodi.html&amp;media=https%3A%2F%2Florfabphotos.com%2Fviaggi%2Frodi%2FCitt%C3%A0.jpg&amp;description=Rodi%2C%20Grecia%20%E2%80%94%20photographs%20on%20LorFab%20Photos" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="#fff" d="M12.6 5.2c-2.9-.3-5.3 1.8-5.6 4.6-.2 1.8.6 3.4 2.1 4.3l.6-2.4c-.5-.4-.8-1.1-.7-1.8.2-1.7 1.6-2.9 3.4-2.7 1.5.2 2.5 1.3 2.3 2.9-.2 1.8-1.1 3.2-2.4 3-.6-.1-1-.6-.8-1.2l.6-2.1c.2-.6-.1-1.1-.7-1.1-.6-.1-1.1.4-1.2 1l-.2.8-1.5 6.2c-.1.6-.1 1.5.1 2.1l1.9-2.6c.3.4.9.8 1.5.8 2.1.2 3.9-1.6 4.2-4.1.3-2.4-1.2-4.4-3.6-4.7Z"/></svg><span class="share-text">Pinterest</span></a>
       <button type="button" class="share-copy" data-copy-link="https://lorfabphotos.com/en/rodi.html"><svg class="share-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span class="share-text">Copy link</span></button>
     </div>
+    <!-- v113:simili -->
     <section class="similar" aria-label="Similar destinations"><h2>Similar destinations</h2><div class="similar-grid">
+        <a class="similar-card" href="paros.html"><img src="../viaggi/paros/IMG_4901.jpg" srcset="../viaggi/paros/webp/IMG_4901-800.webp 800w, ../viaggi/paros/webp/IMG_4901-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/paros/IMG_4901.jpg" alt="Paros, Greece" loading="lazy" decoding="async"><div><strong>Paros</strong><span>Greece · 2022</span></div></a>
         <a class="similar-card" href="naxos.html"><img src="../viaggi/naxos/_LFB1215-Pano.jpg" srcset="../viaggi/naxos/webp/_LFB1215-Pano-800.webp 800w, ../viaggi/naxos/webp/_LFB1215-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/naxos/_LFB1215-Pano.jpg" alt="Naxos, Greece" loading="lazy" decoding="async"><div><strong>Naxos</strong><span>Greece · 2023</span></div></a>
-        <a class="similar-card" href="corfu.html"><img src="../viaggi/corfu/_LFB4298-HDR.jpg" srcset="../viaggi/corfu/webp/_LFB4298-HDR-800.webp 800w, ../viaggi/corfu/webp/_LFB4298-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/corfu/_LFB4298-HDR.jpg" alt="Corfu, Greece" loading="lazy" decoding="async"><div><strong>Corfu</strong><span>Greece · 2026</span></div></a>
         <a class="similar-card" href="atene.html"><img src="../viaggi/atene/_LFB2467.jpg" srcset="../viaggi/atene/webp/_LFB2467-800.webp 800w, ../viaggi/atene/webp/_LFB2467-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/atene/_LFB2467.jpg" alt="Athens, Greece" loading="lazy" decoding="async"><div><strong>Athens</strong><span>Greece · 2024</span></div></a>
       </div></section>
+    <!-- /v113:simili -->
     <section class="static-others"><h2>All destinations</h2><ul><li><a href="atene.html">Athens <span>Greece · 2024</span></a></li><li><a href="cracovia.html">Krakow <span>Poland · 2023</span></a></li><li><a href="giordania.html">Jordan <span>Jordan · 2024</span></a></li><li><a href="istanbul.html">Istanbul <span>Turkey · 2026</span></a></li><li><a href="praga.html">Prague <span>Czech Republic · 2025</span></a></li><li><a href="pristina.html">Pristina <span>Kosovo · 2026</span></a></li><li><a href="sarajevo-srebrenica.html">Sarajevo and Srebrenica <span>Bosnia and Herzegovina · 2024</span></a></li><li><a href="siviglia.html">Seville <span>Spain · 2023</span></a></li><li><a href="uzbekistan.html">Uzbekistan <span>Uzbekistan · 2026</span></a></li><li><a href="yerevan.html">Yerevan <span>Armenia · 2023</span></a></li><li><a href="lanzarote.html">Lanzarote <span>Spain · 2025</span></a></li><li><a href="corfu.html">Corfu <span>Greece · 2026</span></a></li><li><a href="malaga.html">Malaga <span>Spain · 2026</span></a></li><li><a href="londra.html">London <span>United Kingdom · 2022</span></a></li><li><a href="berlino.html">Berlin <span>Germany · 2022</span></a></li><li><a href="oman.html">Oman <span>Oman · 2019</span></a></li><li><a href="granada.html">Granada <span>Spain · 2018</span></a></li><li><a href="nosybe.html">Nosy Be <span>Madagascar · 2018</span></a></li><li><a href="brescia.html">Brescia <span>Italy · 2022</span></a></li><li><a href="crespi.html">Crespi d&#x27;Adda and Trezzo sull&#x27;Adda <span>Italy · 2024</span></a></li><li><a href="pizzighettone.html">Pizzighettone <span>Italy · 2023</span></a></li><li><a href="milano.html">Milan <span>Italy · 2022</span></a></li><li><a href="bozzola.html">Bozzola <span>Italy · 2023</span></a></li><li><a href="naxos.html">Naxos <span>Greece · 2023</span></a></li></ul></section>
   </main>
   <script src="../lightbox.js" defer></script>

@@ -24,7 +24,1096 @@
   <link rel="stylesheet" href="../plugin.css?v=110">
   <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
     <link rel="stylesheet" href="../esperienza.css?v=110">
-    <meta property="og:type" content="article">
+  
+  <script type="application/ld+json" data-v113="imageobject">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4298-HDR.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Sunset over the sea at Benitses, Corfu",
+      "caption": "Sunset over the sea at Benitses, Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4301-HDR.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Sailboat at sunset at Benitses, Corfu",
+      "caption": "Sailboat at sunset at Benitses, Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4304.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Sailboats at sunset at Benitses, Corfu",
+      "caption": "Sailboats at sunset at Benitses, Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4306-HDR.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Sailboats at sunset at Benitses, Corfu",
+      "caption": "Sailboats at sunset at Benitses, Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4309.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Sunset over the sea at Benitses, Corfu",
+      "caption": "Sunset over the sea at Benitses, Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4311.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Airplane at sunset at Benitses, Corfu",
+      "caption": "Airplane at sunset at Benitses, Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4327.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Sun setting over the sea at Benitses, Corfu",
+      "caption": "Sun setting over the sea at Benitses, Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4329.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Sunset behind the beach umbrellas at Benitses, Corfu",
+      "caption": "Sunset behind the beach umbrellas at Benitses, Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4330.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Door lit up at night at Benitses, Corfu",
+      "caption": "Door lit up at night at Benitses, Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4334-HDR.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Achilleion Palace in Corfu",
+      "caption": "Achilleion Palace in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4337.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "View over the sea from the Achilleion in Corfu",
+      "caption": "View over the sea from the Achilleion in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4338.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Statue and facade of the Achilleion",
+      "caption": "Statue and facade of the Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4339.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Stone relief at the Achilleion, in black and white",
+      "caption": "Stone relief at the Achilleion, in black and white",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4340.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Statues in the garden of the Achilleion",
+      "caption": "Statues in the garden of the Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4341.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Portico of the Achilleion from below",
+      "caption": "Portico of the Achilleion from below",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4343.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Statue with a lyre at the Achilleion, in black and white",
+      "caption": "Statue with a lyre at the Achilleion, in black and white",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4344.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Columns of the Achilleion in Corfu",
+      "caption": "Columns of the Achilleion in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4348.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Statues in the garden of the Achilleion",
+      "caption": "Statues in the garden of the Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4349.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Facade of the Achilleion among the trees",
+      "caption": "Facade of the Achilleion among the trees",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4353-HDR.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Statue of Achilles at the Achilleion",
+      "caption": "Statue of Achilles at the Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4356-HDR.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Statue of the dying Achilles at the Achilleion",
+      "caption": "Statue of the dying Achilles at the Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4360.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Statue at the Achilleion in Corfu",
+      "caption": "Statue at the Achilleion in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4361.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Statue of Athena among the palm trees at the Achilleion",
+      "caption": "Statue of Athena among the palm trees at the Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4362.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Statue of Athena at the Achilleion",
+      "caption": "Statue of Athena at the Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4367.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Statue of Athena at the Achilleion",
+      "caption": "Statue of Athena at the Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4368.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Statue of Athena among the trees at the Achilleion",
+      "caption": "Statue of Athena among the trees at the Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4369.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Statue of Athena at the Achilleion",
+      "caption": "Statue of Athena at the Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4370.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Coast of Corfu from above",
+      "caption": "Coast of Corfu from above",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4371.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Cat in the gardens of the Achilleion in Corfu",
+      "caption": "Cat in the gardens of the Achilleion in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4373.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Pergola in the garden of the Achilleion",
+      "caption": "Pergola in the garden of the Achilleion",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4375.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Vlacherna Monastery in Corfu",
+      "caption": "Vlacherna Monastery in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4376.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Vlacherna Monastery and jetty in Corfu",
+      "caption": "Vlacherna Monastery and jetty in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4377.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "White church of Vlacherna in Corfu",
+      "caption": "White church of Vlacherna in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4379.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Pontikonisi Island in Corfu",
+      "caption": "Pontikonisi Island in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4380.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Airplane over Corfu",
+      "caption": "Airplane over Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4381.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Cat against a white wall in Corfu",
+      "caption": "Cat against a white wall in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4383.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Church of Vlacherna in Corfu",
+      "caption": "Church of Vlacherna in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4384.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Bell tower of Vlacherna among the trees",
+      "caption": "Bell tower of Vlacherna among the trees",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4385.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Vlacherna Monastery with an airplane in Corfu",
+      "caption": "Vlacherna Monastery with an airplane in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4386.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Boat heading to Pontikonisi in Corfu",
+      "caption": "Boat heading to Pontikonisi in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4387.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Lagoon and boats in Corfu",
+      "caption": "Lagoon and boats in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4388.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Airplane on the runway over the sea in Corfu",
+      "caption": "Airplane on the runway over the sea in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4389.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Airplane landing in Corfu",
+      "caption": "Airplane landing in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4390.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Airplane landing in Corfu",
+      "caption": "Airplane landing in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4391-HDR.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Lagoon and mountains in Corfu",
+      "caption": "Lagoon and mountains in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4394.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Runway over the sea in Corfu",
+      "caption": "Runway over the sea in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4412.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Airplane landing seen from below in Corfu",
+      "caption": "Airplane landing seen from below in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4416.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Arcades of the Liston in Corfu",
+      "caption": "Arcades of the Liston in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4418.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "White pigeon in Corfu",
+      "caption": "White pigeon in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4420.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Alley in the old town of Corfu",
+      "caption": "Alley in the old town of Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4421.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Yellow building in the old town of Corfu",
+      "caption": "Yellow building in the old town of Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4422.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Colorful alley in the old town of Corfu",
+      "caption": "Colorful alley in the old town of Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4423.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Old Fortress of Corfu",
+      "caption": "Old Fortress of Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4425.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Buildings in the old town of Corfu",
+      "caption": "Buildings in the old town of Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4427.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Facades in the old town of Corfu",
+      "caption": "Facades in the old town of Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4428.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Street in the old town of Corfu",
+      "caption": "Street in the old town of Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4432.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Old Fortress with an airplane in Corfu",
+      "caption": "Old Fortress with an airplane in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4439.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Moon over the sea in Corfu",
+      "caption": "Moon over the sea in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4440.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Moon among the clouds over the sea in Corfu",
+      "caption": "Moon among the clouds over the sea in Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/corfu/_LFB4441.jpg",
+      "url": "https://lorfabphotos.com/en/corfu.html",
+      "name": "Moon and lights over the port of Corfu",
+      "caption": "Moon and lights over the port of Corfu",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2026 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    }
+  ]
+}
+  </script>
+  <meta property="og:type" content="article">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="it_IT">
   <meta property="og:site_name" content="LorFab Photos">
@@ -150,11 +1239,13 @@
       <a class="share-pinterest" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Florfabphotos.com%2Fen%2Fcorfu.html&amp;media=https%3A%2F%2Florfabphotos.com%2Fviaggi%2Fcorfu%2F_LFB4298-HDR.jpg&amp;description=Corfu%2C%20Greece%20%E2%80%94%20photographs%20on%20LorFab%20Photos" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="#fff" d="M12.6 5.2c-2.9-.3-5.3 1.8-5.6 4.6-.2 1.8.6 3.4 2.1 4.3l.6-2.4c-.5-.4-.8-1.1-.7-1.8.2-1.7 1.6-2.9 3.4-2.7 1.5.2 2.5 1.3 2.3 2.9-.2 1.8-1.1 3.2-2.4 3-.6-.1-1-.6-.8-1.2l.6-2.1c.2-.6-.1-1.1-.7-1.1-.6-.1-1.1.4-1.2 1l-.2.8-1.5 6.2c-.1.6-.1 1.5.1 2.1l1.9-2.6c.3.4.9.8 1.5.8 2.1.2 3.9-1.6 4.2-4.1.3-2.4-1.2-4.4-3.6-4.7Z"/></svg><span class="share-text">Pinterest</span></a>
       <button type="button" class="share-copy" data-copy-link="https://lorfabphotos.com/en/corfu.html"><svg class="share-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span class="share-text">Copy link</span></button>
     </div>
+    <!-- v113:simili -->
     <section class="similar" aria-label="Similar destinations"><h2>Similar destinations</h2><div class="similar-grid">
         <a class="similar-card" href="atene.html"><img src="../viaggi/atene/_LFB2467.jpg" srcset="../viaggi/atene/webp/_LFB2467-800.webp 800w, ../viaggi/atene/webp/_LFB2467-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/atene/_LFB2467.jpg" alt="Athens, Greece" loading="lazy" decoding="async"><div><strong>Athens</strong><span>Greece · 2024</span></div></a>
-        <a class="similar-card" href="cracovia.html"><img src="../viaggi/cracovia/_LFB1061.jpg" srcset="../viaggi/cracovia/webp/_LFB1061-800.webp 800w, ../viaggi/cracovia/webp/_LFB1061-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/cracovia/_LFB1061.jpg" alt="Krakow, Poland" loading="lazy" decoding="async"><div><strong>Krakow</strong><span>Poland · 2023</span></div></a>
-        <a class="similar-card" href="malaga.html"><img src="../viaggi/malaga/_LFB4467.jpg" srcset="../viaggi/malaga/webp/_LFB4467-800.webp 800w, ../viaggi/malaga/webp/_LFB4467-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/malaga/_LFB4467.jpg" alt="Malaga, Spain" loading="lazy" decoding="async"><div><strong>Malaga</strong><span>Spain · 2026</span></div></a>
+        <a class="similar-card" href="naxos.html"><img src="../viaggi/naxos/_LFB1215-Pano.jpg" srcset="../viaggi/naxos/webp/_LFB1215-Pano-800.webp 800w, ../viaggi/naxos/webp/_LFB1215-Pano-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/naxos/_LFB1215-Pano.jpg" alt="Naxos, Greece" loading="lazy" decoding="async"><div><strong>Naxos</strong><span>Greece · 2023</span></div></a>
+        <a class="similar-card" href="paros.html"><img src="../viaggi/paros/IMG_4901.jpg" srcset="../viaggi/paros/webp/IMG_4901-800.webp 800w, ../viaggi/paros/webp/IMG_4901-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/paros/IMG_4901.jpg" alt="Paros, Greece" loading="lazy" decoding="async"><div><strong>Paros</strong><span>Greece · 2022</span></div></a>
       </div></section>
+    <!-- /v113:simili -->
     <section class="static-others"><h2>All destinations</h2><ul><li><a href="atene.html">Athens <span>Greece · 2024</span></a></li><li><a href="cracovia.html">Krakow <span>Poland · 2023</span></a></li><li><a href="giordania.html">Jordan <span>Jordan · 2024</span></a></li><li><a href="istanbul.html">Istanbul <span>Turkey · 2026</span></a></li><li><a href="praga.html">Prague <span>Czech Republic · 2025</span></a></li><li><a href="pristina.html">Pristina <span>Kosovo · 2026</span></a></li><li><a href="sarajevo-srebrenica.html">Sarajevo and Srebrenica <span>Bosnia and Herzegovina · 2024</span></a></li><li><a href="siviglia.html">Seville <span>Spain · 2023</span></a></li><li><a href="uzbekistan.html">Uzbekistan <span>Uzbekistan · 2026</span></a></li><li><a href="yerevan.html">Yerevan <span>Armenia · 2023</span></a></li><li><a href="lanzarote.html">Lanzarote <span>Spain · 2025</span></a></li><li><a href="malaga.html">Malaga <span>Spain · 2026</span></a></li><li><a href="londra.html">London <span>United Kingdom · 2022</span></a></li><li><a href="berlino.html">Berlin <span>Germany · 2022</span></a></li><li><a href="oman.html">Oman <span>Oman · 2019</span></a></li><li><a href="granada.html">Granada <span>Spain · 2018</span></a></li><li><a href="nosybe.html">Nosy Be <span>Madagascar · 2018</span></a></li><li><a href="brescia.html">Brescia <span>Italy · 2022</span></a></li><li><a href="crespi.html">Crespi d&#x27;Adda and Trezzo sull&#x27;Adda <span>Italy · 2024</span></a></li><li><a href="pizzighettone.html">Pizzighettone <span>Italy · 2023</span></a></li><li><a href="milano.html">Milan <span>Italy · 2022</span></a></li><li><a href="bozzola.html">Bozzola <span>Italy · 2023</span></a></li></ul></section>
   </main>
   <script src="../lightbox.js" defer></script>

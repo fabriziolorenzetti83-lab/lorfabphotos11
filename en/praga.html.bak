@@ -24,7 +24,1744 @@
   <link rel="stylesheet" href="../plugin.css?v=110">
   <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
     <link rel="stylesheet" href="../esperienza.css?v=110">
-    <meta property="og:type" content="article">
+  
+  <script type="application/ld+json" data-v113="imageobject">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/_LFB3333.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Prague Castle from the Vltava",
+      "caption": "Prague Castle from the Vltava",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/_LFB3334.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Letná Metronome in Prague",
+      "caption": "Letná Metronome in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%281%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Alley at Prague Castle",
+      "caption": "Alley at Prague Castle",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%282%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Alchemist's laboratory at Prague Castle",
+      "caption": "Alchemist's laboratory at Prague Castle",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%283%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Alchemist's laboratory at Prague Castle",
+      "caption": "Alchemist's laboratory at Prague Castle",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%284%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Mosaic of the Last Judgment at St Vitus",
+      "caption": "Mosaic of the Last Judgment at St Vitus",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%285%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Pink stained-glass window of the St Vitus Cathedral",
+      "caption": "Pink stained-glass window of the St Vitus Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%286%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Pink stained-glass window of the St Vitus Cathedral",
+      "caption": "Pink stained-glass window of the St Vitus Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%287%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Coloured stained-glass window of the St Vitus Cathedral",
+      "caption": "Coloured stained-glass window of the St Vitus Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%288%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Nave of St Vitus Cathedral",
+      "caption": "Nave of St Vitus Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%289%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Interior of St Vitus Cathedral with rose window",
+      "caption": "Interior of St Vitus Cathedral with rose window",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2810%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Stained-glass window of the St Vitus Cathedral in Prague",
+      "caption": "Stained-glass window of the St Vitus Cathedral in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2811%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Pulpit of the St Vitus Cathedral",
+      "caption": "Pulpit of the St Vitus Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2812%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Golden star in St Vitus Cathedral",
+      "caption": "Golden star in St Vitus Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2813%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Stained-glass window of the St Vitus Cathedral",
+      "caption": "Stained-glass window of the St Vitus Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2814%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Vaults of St Vitus Cathedral",
+      "caption": "Vaults of St Vitus Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2815%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Gargoyles of the St Vitus Cathedral",
+      "caption": "Gargoyles of the St Vitus Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2816%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Stone door of St Vitus Cathedral",
+      "caption": "Stone door of St Vitus Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2817%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Golden detail of St Vitus Cathedral",
+      "caption": "Golden detail of St Vitus Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2818%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "View of Prague from the Castle",
+      "caption": "View of Prague from the Castle",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/castello%20%2819%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Roofs of Prague from the Castle",
+      "caption": "Roofs of Prague from the Castle",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%281%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Exhibition at Prague Castle",
+      "caption": "Exhibition at Prague Castle",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%282%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Red star at the Museum of Communism in Prague",
+      "caption": "Red star at the Museum of Communism in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%283%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Coloured buildings in Prague",
+      "caption": "Coloured buildings in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%284%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Old Town Square at night in Prague",
+      "caption": "Old Town Square at night in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%286%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Charles Bridge towers at night",
+      "caption": "Charles Bridge towers at night",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%287%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Charles Bridge tower at night",
+      "caption": "Charles Bridge tower at night",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%288%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Charles Bridge tower at night",
+      "caption": "Charles Bridge tower at night",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%289%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Statues of the Jan Hus Monument",
+      "caption": "Statues of the Jan Hus Monument",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2810%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Čertovka canal in Prague",
+      "caption": "Čertovka canal in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2811%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Statue on Charles Bridge in Prague, in black and white",
+      "caption": "Statue on Charles Bridge in Prague, in black and white",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2812%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Arch and coats of arms of Charles Bridge in Prague",
+      "caption": "Arch and coats of arms of Charles Bridge in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2813%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Pigeons on a cornice in Prague",
+      "caption": "Pigeons on a cornice in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2814%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Statue on Charles Bridge in Prague",
+      "caption": "Statue on Charles Bridge in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2815%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Statue on Charles Bridge, in black and white",
+      "caption": "Statue on Charles Bridge, in black and white",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2816%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Statue of Charles IV in Prague",
+      "caption": "Statue of Charles IV in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2817%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Statue of Freud in Prague",
+      "caption": "Statue of Freud in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2818%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Municipal House in Prague",
+      "caption": "Municipal House in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2819%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Powder Tower in Prague",
+      "caption": "Powder Tower in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2820%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Black Madonna in a niche in Prague",
+      "caption": "Black Madonna in a niche in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2821%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Prague Astronomical Clock",
+      "caption": "Prague Astronomical Clock",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2822%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Jan Hus Monument in Old Town Square",
+      "caption": "Jan Hus Monument in Old Town Square",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2823%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Jan Hus Monument in Prague",
+      "caption": "Jan Hus Monument in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2824%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Týn Church and Jan Hus Monument",
+      "caption": "Týn Church and Jan Hus Monument",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2825%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Charles Bridge and Prague Castle at dawn",
+      "caption": "Charles Bridge and Prague Castle at dawn",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2826%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Charles Bridge and Prague Castle",
+      "caption": "Charles Bridge and Prague Castle",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2827%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Pietà statues on Charles Bridge",
+      "caption": "Pietà statues on Charles Bridge",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2828%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Statue of the Madonna on Charles Bridge",
+      "caption": "Statue of the Madonna on Charles Bridge",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2829%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Dawn on Charles Bridge in Prague",
+      "caption": "Dawn on Charles Bridge in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2830%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Dawn on Charles Bridge in Prague",
+      "caption": "Dawn on Charles Bridge in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2831%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Charles Bridge at dawn in Prague",
+      "caption": "Charles Bridge at dawn in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2832%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Pietà statues on Charles Bridge",
+      "caption": "Pietà statues on Charles Bridge",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2833%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Pietà statues on Charles Bridge",
+      "caption": "Pietà statues on Charles Bridge",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2834%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Statues on Charles Bridge, in black and white",
+      "caption": "Statues on Charles Bridge, in black and white",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2835%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Charles Bridge at dawn in Prague",
+      "caption": "Charles Bridge at dawn in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2836%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Stone vase on Charles Bridge",
+      "caption": "Stone vase on Charles Bridge",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2837%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "House with a flower balcony in Prague",
+      "caption": "House with a flower balcony in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2838%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Charles Bridge towers in Prague",
+      "caption": "Charles Bridge towers in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2839%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Charles Bridge towards the Old Town",
+      "caption": "Charles Bridge towards the Old Town",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2840%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Statue on Charles Bridge in Prague",
+      "caption": "Statue on Charles Bridge in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2841%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Charles Bridge at dawn in Prague",
+      "caption": "Charles Bridge at dawn in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2842%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Crucifix on Charles Bridge, in black and white",
+      "caption": "Crucifix on Charles Bridge, in black and white",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2843%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Old Town street in Prague",
+      "caption": "Old Town street in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2844%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Astronomical Clock and Týn Church at dusk",
+      "caption": "Astronomical Clock and Týn Church at dusk",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2845%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Prague Astronomical Clock at dusk",
+      "caption": "Prague Astronomical Clock at dusk",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2846%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Old Town Square at dusk",
+      "caption": "Old Town Square at dusk",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2847%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "1942 memorial in Prague",
+      "caption": "1942 memorial in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2848%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Crypt of the Church of Saints Cyril and Methodius in Prague",
+      "caption": "Crypt of the Church of Saints Cyril and Methodius in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2849%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Dancing House in Prague",
+      "caption": "Dancing House in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2850%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Vltava and Prague Castle",
+      "caption": "Vltava and Prague Castle",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2851%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Kafka Head in Prague",
+      "caption": "Kafka Head in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2852%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Hanging Man by David Černý in Prague",
+      "caption": "Hanging Man by David Černý in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2853%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Hanging Man by David Černý in Prague",
+      "caption": "Hanging Man by David Černý in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2854%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "View of Prague",
+      "caption": "View of Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2855%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Shop at the Museum of Communism in Prague",
+      "caption": "Shop at the Museum of Communism in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/citta%20%2856%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Pozor sign at the Museum of Communism",
+      "caption": "Pozor sign at the Museum of Communism",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%281%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Interior of the Spanish Synagogue in Prague",
+      "caption": "Interior of the Spanish Synagogue in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%282%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Interior of the Spanish Synagogue in Prague",
+      "caption": "Interior of the Spanish Synagogue in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%283%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Decorated dome of the Spanish Synagogue",
+      "caption": "Decorated dome of the Spanish Synagogue",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%284%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Golden dome of the Spanish Synagogue",
+      "caption": "Golden dome of the Spanish Synagogue",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%285%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Golden dome of the Spanish Synagogue",
+      "caption": "Golden dome of the Spanish Synagogue",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%286%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Stained-glass window of the Spanish Synagogue",
+      "caption": "Stained-glass window of the Spanish Synagogue",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%287%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Interior of the Spanish Synagogue in Prague",
+      "caption": "Interior of the Spanish Synagogue in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%288%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Dome and chandelier of the Spanish Synagogue",
+      "caption": "Dome and chandelier of the Spanish Synagogue",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%289%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Names of the victims in the Pinkas Synagogue",
+      "caption": "Names of the victims in the Pinkas Synagogue",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2810%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Names of the victims in the Pinkas Synagogue",
+      "caption": "Names of the victims in the Pinkas Synagogue",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2811%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Gravestones in the Old Jewish Cemetery in Prague",
+      "caption": "Gravestones in the Old Jewish Cemetery in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2812%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Gravestones in the Old Jewish Cemetery in Prague",
+      "caption": "Gravestones in the Old Jewish Cemetery in Prague",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2813%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Gravestones in the grass of the Jewish cemetery",
+      "caption": "Gravestones in the grass of the Jewish cemetery",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2814%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Gravestones in the Old Jewish Cemetery",
+      "caption": "Gravestones in the Old Jewish Cemetery",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2815%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Gravestones among the trees of the Jewish cemetery",
+      "caption": "Gravestones among the trees of the Jewish cemetery",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2816%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Crowded gravestones in the Jewish cemetery",
+      "caption": "Crowded gravestones in the Jewish cemetery",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2817%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Gravestones in the Old Jewish Cemetery",
+      "caption": "Gravestones in the Old Jewish Cemetery",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2818%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Old Jewish Cemetery in black and white",
+      "caption": "Old Jewish Cemetery in black and white",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2819%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Stone lion in Prague, in black and white",
+      "caption": "Stone lion in Prague, in black and white",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/praga/ebraico%20%2820%29.jpg",
+      "url": "https://lorfabphotos.com/en/praga.html",
+      "name": "Façade of the Old-New Synagogue",
+      "caption": "Façade of the Old-New Synagogue",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2025 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    }
+  ]
+}
+  </script>
+  <meta property="og:type" content="article">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="it_IT">
   <meta property="og:site_name" content="LorFab Photos">
@@ -186,11 +1923,13 @@
       <a class="share-pinterest" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Florfabphotos.com%2Fen%2Fpraga.html&amp;media=https%3A%2F%2Florfabphotos.com%2Fviaggi%2Fpraga%2F_LFB3333.jpg&amp;description=Prague%2C%20Czech%20Republic%20%E2%80%94%20photographs%20on%20LorFab%20Photos" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="#fff" d="M12.6 5.2c-2.9-.3-5.3 1.8-5.6 4.6-.2 1.8.6 3.4 2.1 4.3l.6-2.4c-.5-.4-.8-1.1-.7-1.8.2-1.7 1.6-2.9 3.4-2.7 1.5.2 2.5 1.3 2.3 2.9-.2 1.8-1.1 3.2-2.4 3-.6-.1-1-.6-.8-1.2l.6-2.1c.2-.6-.1-1.1-.7-1.1-.6-.1-1.1.4-1.2 1l-.2.8-1.5 6.2c-.1.6-.1 1.5.1 2.1l1.9-2.6c.3.4.9.8 1.5.8 2.1.2 3.9-1.6 4.2-4.1.3-2.4-1.2-4.4-3.6-4.7Z"/></svg><span class="share-text">Pinterest</span></a>
       <button type="button" class="share-copy" data-copy-link="https://lorfabphotos.com/en/praga.html"><svg class="share-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span class="share-text">Copy link</span></button>
     </div>
+    <!-- v113:simili -->
     <section class="similar" aria-label="Similar destinations"><h2>Similar destinations</h2><div class="similar-grid">
         <a class="similar-card" href="cracovia.html"><img src="../viaggi/cracovia/_LFB1061.jpg" srcset="../viaggi/cracovia/webp/_LFB1061-800.webp 800w, ../viaggi/cracovia/webp/_LFB1061-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/cracovia/_LFB1061.jpg" alt="Krakow, Poland" loading="lazy" decoding="async"><div><strong>Krakow</strong><span>Poland · 2023</span></div></a>
-        <a class="similar-card" href="yerevan.html"><img src="../viaggi/yerevan/_LFB1584.jpg" srcset="../viaggi/yerevan/webp/_LFB1584-800.webp 800w, ../viaggi/yerevan/webp/_LFB1584-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/yerevan/_LFB1584.jpg" alt="Yerevan, Armenia" loading="lazy" decoding="async"><div><strong>Yerevan</strong><span>Armenia · 2023</span></div></a>
         <a class="similar-card" href="brescia.html"><img src="../viaggi/brescia/IMG_3896.jpg" srcset="../viaggi/brescia/webp/IMG_3896-800.webp 800w, ../viaggi/brescia/webp/IMG_3896-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/brescia/IMG_3896.jpg" alt="Brescia, Italy" loading="lazy" decoding="async"><div><strong>Brescia</strong><span>Italy · 2022</span></div></a>
+        <a class="similar-card" href="milano.html"><img src="../viaggi/milano/IMG_3773.jpg" srcset="../viaggi/milano/webp/IMG_3773-800.webp 800w, ../viaggi/milano/webp/IMG_3773-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/milano/IMG_3773.jpg" alt="Milan, Italy" loading="lazy" decoding="async"><div><strong>Milan</strong><span>Italy · 2022</span></div></a>
       </div></section>
+    <!-- /v113:simili -->
     <section class="static-others"><h2>All destinations</h2><ul><li><a href="atene.html">Athens <span>Greece · 2024</span></a></li><li><a href="cracovia.html">Krakow <span>Poland · 2023</span></a></li><li><a href="giordania.html">Jordan <span>Jordan · 2024</span></a></li><li><a href="istanbul.html">Istanbul <span>Turkey · 2026</span></a></li><li><a href="pristina.html">Pristina <span>Kosovo · 2026</span></a></li><li><a href="sarajevo-srebrenica.html">Sarajevo and Srebrenica <span>Bosnia and Herzegovina · 2024</span></a></li><li><a href="siviglia.html">Seville <span>Spain · 2023</span></a></li><li><a href="uzbekistan.html">Uzbekistan <span>Uzbekistan · 2026</span></a></li><li><a href="yerevan.html">Yerevan <span>Armenia · 2023</span></a></li><li><a href="lanzarote.html">Lanzarote <span>Spain · 2025</span></a></li><li><a href="corfu.html">Corfu <span>Greece · 2026</span></a></li><li><a href="malaga.html">Malaga <span>Spain · 2026</span></a></li><li><a href="londra.html">London <span>United Kingdom · 2022</span></a></li><li><a href="berlino.html">Berlin <span>Germany · 2022</span></a></li><li><a href="oman.html">Oman <span>Oman · 2019</span></a></li><li><a href="granada.html">Granada <span>Spain · 2018</span></a></li><li><a href="nosybe.html">Nosy Be <span>Madagascar · 2018</span></a></li><li><a href="brescia.html">Brescia <span>Italy · 2022</span></a></li><li><a href="crespi.html">Crespi d&#x27;Adda and Trezzo sull&#x27;Adda <span>Italy · 2024</span></a></li><li><a href="pizzighettone.html">Pizzighettone <span>Italy · 2023</span></a></li><li><a href="milano.html">Milan <span>Italy · 2022</span></a></li><li><a href="bozzola.html">Bozzola <span>Italy · 2023</span></a></li></ul></section>
   </main>
   <script src="../lightbox.js" defer></script>

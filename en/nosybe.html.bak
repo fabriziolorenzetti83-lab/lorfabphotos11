@@ -24,7 +24,394 @@
   <link rel="stylesheet" href="../plugin.css?v=110">
   <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
     <link rel="stylesheet" href="../esperienza.css?v=110">
-    <meta property="og:type" content="article">
+  
+  <script type="application/ld+json" data-v113="imageobject">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0101.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Lemur clinging to a trunk in Nosy Be",
+      "caption": "Lemur clinging to a trunk in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0240.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Beach and islets in Nosy Be at low tide",
+      "caption": "Beach and islets in Nosy Be at low tide",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0301.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Sunset over the islands from Mont Passot, Nosy Be",
+      "caption": "Sunset over the islands from Mont Passot, Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0307.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Sunset over the sea in Nosy Be",
+      "caption": "Sunset over the sea in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0393.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Lemur among the leaves in Nosy Be",
+      "caption": "Lemur among the leaves in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0404.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Small nocturnal lemur on a tree in Nosy Be",
+      "caption": "Small nocturnal lemur on a tree in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0446.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Setting sun over the sea in Nosy Be",
+      "caption": "Setting sun over the sea in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0458.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Boat at sunset on the sea in Nosy Be",
+      "caption": "Boat at sunset on the sea in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0475.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Golden clouds at sunset in Nosy Be",
+      "caption": "Golden clouds at sunset in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0535.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Sandbar of Nosy Iranja from above",
+      "caption": "Sandbar of Nosy Iranja from above",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0539.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Nosy Iranja and its sandbar",
+      "caption": "Nosy Iranja and its sandbar",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0582.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Orange chameleon among leaves in Nosy Be",
+      "caption": "Orange chameleon among leaves in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0584.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Green chameleon among branches in Nosy Be",
+      "caption": "Green chameleon among branches in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0587.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Abandoned dome houses in Hell-Ville, Nosy Be",
+      "caption": "Abandoned dome houses in Hell-Ville, Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0589.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Nosy Be beach at low tide",
+      "caption": "Nosy Be beach at low tide",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0679.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Lemurs among the trees in Nosy Be",
+      "caption": "Lemurs among the trees in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0736.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Black lemur sitting on a rock in Nosy Be",
+      "caption": "Black lemur sitting on a rock in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0739.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Black lemur among the leaves in Nosy Be",
+      "caption": "Black lemur among the leaves in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0763.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Fishing nets spread on the beach in Nosy Be",
+      "caption": "Fishing nets spread on the beach in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0813.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Pirogue on the beach in Nosy Be",
+      "caption": "Pirogue on the beach in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/nosybe/IMG_0817.jpg",
+      "url": "https://lorfabphotos.com/en/nosybe.html",
+      "name": "Large shell on the sand in Nosy Be",
+      "caption": "Large shell on the sand in Nosy Be",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    }
+  ]
+}
+  </script>
+  <meta property="og:type" content="article">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="it_IT">
   <meta property="og:site_name" content="LorFab Photos">
@@ -111,11 +498,13 @@
       <a class="share-pinterest" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Florfabphotos.com%2Fen%2Fnosybe.html&amp;media=https%3A%2F%2Florfabphotos.com%2Fviaggi%2Fnosybe%2FIMG_0101.jpg&amp;description=Nosy%20Be%2C%20Madagascar%20%E2%80%94%20photographs%20on%20LorFab%20Photos" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="#fff" d="M12.6 5.2c-2.9-.3-5.3 1.8-5.6 4.6-.2 1.8.6 3.4 2.1 4.3l.6-2.4c-.5-.4-.8-1.1-.7-1.8.2-1.7 1.6-2.9 3.4-2.7 1.5.2 2.5 1.3 2.3 2.9-.2 1.8-1.1 3.2-2.4 3-.6-.1-1-.6-.8-1.2l.6-2.1c.2-.6-.1-1.1-.7-1.1-.6-.1-1.1.4-1.2 1l-.2.8-1.5 6.2c-.1.6-.1 1.5.1 2.1l1.9-2.6c.3.4.9.8 1.5.8 2.1.2 3.9-1.6 4.2-4.1.3-2.4-1.2-4.4-3.6-4.7Z"/></svg><span class="share-text">Pinterest</span></a>
       <button type="button" class="share-copy" data-copy-link="https://lorfabphotos.com/en/nosybe.html"><svg class="share-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span class="share-text">Copy link</span></button>
     </div>
+    <!-- v113:simili -->
     <section class="similar" aria-label="Similar destinations"><h2>Similar destinations</h2><div class="similar-grid">
+        <a class="similar-card" href="oman.html"><img src="../viaggi/oman/00001408.jpg" srcset="../viaggi/oman/webp/00001408-800.webp 800w, ../viaggi/oman/webp/00001408-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/oman/00001408.jpg" alt="Oman, Oman" loading="lazy" decoding="async"><div><strong>Oman</strong><span>Oman · 2019</span></div></a>
         <a class="similar-card" href="berlino.html"><img src="../viaggi/berlino/IMG_4281.jpg" srcset="../viaggi/berlino/webp/IMG_4281-800.webp 800w, ../viaggi/berlino/webp/IMG_4281-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/berlino/IMG_4281.jpg" alt="Berlin, Germany" loading="lazy" decoding="async"><div><strong>Berlin</strong><span>Germany · 2022</span></div></a>
-        <a class="similar-card" href="istanbul.html"><img src="../viaggi/istanbul/Istanbul (1).jpg" srcset="../viaggi/istanbul/webp/Istanbul (1)-800.webp 800w, ../viaggi/istanbul/webp/Istanbul (1)-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/istanbul/Istanbul (1).jpg" alt="Istanbul, Turkey" loading="lazy" decoding="async"><div><strong>Istanbul</strong><span>Turkey · 2026</span></div></a>
-        <a class="similar-card" href="corfu.html"><img src="../viaggi/corfu/_LFB4298-HDR.jpg" srcset="../viaggi/corfu/webp/_LFB4298-HDR-800.webp 800w, ../viaggi/corfu/webp/_LFB4298-HDR-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/corfu/_LFB4298-HDR.jpg" alt="Corfu, Greece" loading="lazy" decoding="async"><div><strong>Corfu</strong><span>Greece · 2026</span></div></a>
+        <a class="similar-card" href="giordania.html"><img src="../viaggi/giordania/_LFB1985.jpg" srcset="../viaggi/giordania/webp/_LFB1985-800.webp 800w, ../viaggi/giordania/webp/_LFB1985-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/giordania/_LFB1985.jpg" alt="Jordan, Jordan" loading="lazy" decoding="async"><div><strong>Jordan</strong><span>Jordan · 2024</span></div></a>
       </div></section>
+    <!-- /v113:simili -->
     <section class="static-others"><h2>All destinations</h2><ul><li><a href="atene.html">Athens <span>Greece · 2024</span></a></li><li><a href="cracovia.html">Krakow <span>Poland · 2023</span></a></li><li><a href="giordania.html">Jordan <span>Jordan · 2024</span></a></li><li><a href="istanbul.html">Istanbul <span>Turkey · 2026</span></a></li><li><a href="praga.html">Prague <span>Czech Republic · 2025</span></a></li><li><a href="pristina.html">Pristina <span>Kosovo · 2026</span></a></li><li><a href="sarajevo-srebrenica.html">Sarajevo and Srebrenica <span>Bosnia and Herzegovina · 2024</span></a></li><li><a href="siviglia.html">Seville <span>Spain · 2023</span></a></li><li><a href="uzbekistan.html">Uzbekistan <span>Uzbekistan · 2026</span></a></li><li><a href="yerevan.html">Yerevan <span>Armenia · 2023</span></a></li><li><a href="lanzarote.html">Lanzarote <span>Spain · 2025</span></a></li><li><a href="corfu.html">Corfu <span>Greece · 2026</span></a></li><li><a href="malaga.html">Malaga <span>Spain · 2026</span></a></li><li><a href="londra.html">London <span>United Kingdom · 2022</span></a></li><li><a href="berlino.html">Berlin <span>Germany · 2022</span></a></li><li><a href="oman.html">Oman <span>Oman · 2019</span></a></li><li><a href="granada.html">Granada <span>Spain · 2018</span></a></li><li><a href="brescia.html">Brescia <span>Italy · 2022</span></a></li><li><a href="crespi.html">Crespi d&#x27;Adda and Trezzo sull&#x27;Adda <span>Italy · 2024</span></a></li><li><a href="pizzighettone.html">Pizzighettone <span>Italy · 2023</span></a></li><li><a href="milano.html">Milan <span>Italy · 2022</span></a></li><li><a href="bozzola.html">Bozzola <span>Italy · 2023</span></a></li></ul></section>
   </main>
   <script src="../lightbox.js" defer></script>

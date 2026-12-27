@@ -30,12 +30,15 @@
   <meta property="og:title" content="Lodi at night in photographs | LorFab Photos">
   <meta property="og:description" content="The town where I live, photographed at night.">
   <meta property="og:url" content="https://lorfabphotos.com/en/lodi.html">
-  <meta property="og:image" content="https://lorfabphotos.com/viaggi/lodi/IMG_3191.jpg">
+  <meta property="og:image" content="https://lorfabphotos.com/viaggi/lodi/IMG_3191-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Lodi">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Lodi at night in photographs | LorFab Photos">
   <meta name="twitter:description" content="The town where I live, photographed at night.">
-  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/lodi/IMG_3191.jpg">
+  <meta name="twitter:image" content="https://lorfabphotos.com/viaggi/lodi/IMG_3191-og.jpg">
   <meta name="twitter:image:alt" content="Lodi">
   <meta name="pinterest-rich-pin" content="true">
 <style data-toolbar-v52>html{scroll-padding-top:120px}section[id],main [id]{scroll-margin-top:120px}

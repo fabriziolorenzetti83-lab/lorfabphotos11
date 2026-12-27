@@ -24,7 +24,484 @@
   <link rel="stylesheet" href="../plugin.css?v=110">
   <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
     <link rel="stylesheet" href="../esperienza.css?v=110">
-    <meta property="og:type" content="article">
+  
+  <script type="application/ld+json" data-v113="imageobject">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4281.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Facade of Berlin Cathedral",
+      "caption": "Facade of Berlin Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4285.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Mosaic of Berlin Cathedral",
+      "caption": "Mosaic of Berlin Cathedral",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4296.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Fernsehturm, Berlin television tower",
+      "caption": "Fernsehturm, Berlin television tower",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4299.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "World clock at Alexanderplatz with the Fernsehturm",
+      "caption": "World clock at Alexanderplatz with the Fernsehturm",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4301.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Building with Stop Wars sign in Berlin",
+      "caption": "Building with Stop Wars sign in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4304.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Street art with gorilla in Berlin",
+      "caption": "Street art with gorilla in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4319.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "East Side Gallery mural in Berlin",
+      "caption": "East Side Gallery mural in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4323.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "East Side Gallery mural in Berlin",
+      "caption": "East Side Gallery mural in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4327.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "The kiss between Honecker and Brezhnev, East Side Gallery",
+      "caption": "The kiss between Honecker and Brezhnev, East Side Gallery",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4328.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "East Side Gallery mural in Berlin",
+      "caption": "East Side Gallery mural in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4340.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Nothing is permanent mural, East Side Gallery",
+      "caption": "Nothing is permanent mural, East Side Gallery",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4358.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Dome of the French Cathedral on Gendarmenmarkt",
+      "caption": "Dome of the French Cathedral on Gendarmenmarkt",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4363.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Checkpoint Charlie guard house in Berlin",
+      "caption": "Checkpoint Charlie guard house in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4365.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "US Army Checkpoint Charlie sign",
+      "caption": "US Army Checkpoint Charlie sign",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4380.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Holocaust Memorial in Berlin",
+      "caption": "Holocaust Memorial in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4381.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Sky among the stelae of the Holocaust Memorial",
+      "caption": "Sky among the stelae of the Holocaust Memorial",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4383.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Stelae of the Holocaust Memorial in Berlin",
+      "caption": "Stelae of the Holocaust Memorial in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4390.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Potsdamer Platz in the evening in Berlin",
+      "caption": "Potsdamer Platz in the evening in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4408.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Kaiser Wilhelm Memorial Church in Berlin",
+      "caption": "Kaiser Wilhelm Memorial Church in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4428.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Reichstag, seat of the German Parliament in Berlin",
+      "caption": "Reichstag, seat of the German Parliament in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4435.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Runway of the former Tempelhof airport in Berlin",
+      "caption": "Runway of the former Tempelhof airport in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4436.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Terminal of the former Tempelhof airport",
+      "caption": "Terminal of the former Tempelhof airport",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4438.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Tempelhof runway in Berlin",
+      "caption": "Tempelhof runway in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4447.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Fernsehturm and Berlin Cathedral at sunset",
+      "caption": "Fernsehturm and Berlin Cathedral at sunset",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4451.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Brandenburg Gate in Berlin",
+      "caption": "Brandenburg Gate in Berlin",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/berlino/IMG_4455.jpg",
+      "url": "https://lorfabphotos.com/en/berlino.html",
+      "name": "Holocaust Memorial in black and white",
+      "caption": "Holocaust Memorial in black and white",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2022 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    }
+  ]
+}
+  </script>
+  <meta property="og:type" content="article">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="it_IT">
   <meta property="og:site_name" content="LorFab Photos">
@@ -116,11 +593,13 @@
       <a class="share-pinterest" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Florfabphotos.com%2Fen%2Fberlino.html&amp;media=https%3A%2F%2Florfabphotos.com%2Fviaggi%2Fberlino%2FIMG_4281.jpg&amp;description=Berlin%2C%20Germany%20%E2%80%94%20photographs%20on%20LorFab%20Photos" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="#fff" d="M12.6 5.2c-2.9-.3-5.3 1.8-5.6 4.6-.2 1.8.6 3.4 2.1 4.3l.6-2.4c-.5-.4-.8-1.1-.7-1.8.2-1.7 1.6-2.9 3.4-2.7 1.5.2 2.5 1.3 2.3 2.9-.2 1.8-1.1 3.2-2.4 3-.6-.1-1-.6-.8-1.2l.6-2.1c.2-.6-.1-1.1-.7-1.1-.6-.1-1.1.4-1.2 1l-.2.8-1.5 6.2c-.1.6-.1 1.5.1 2.1l1.9-2.6c.3.4.9.8 1.5.8 2.1.2 3.9-1.6 4.2-4.1.3-2.4-1.2-4.4-3.6-4.7Z"/></svg><span class="share-text">Pinterest</span></a>
       <button type="button" class="share-copy" data-copy-link="https://lorfabphotos.com/en/berlino.html"><svg class="share-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span class="share-text">Copy link</span></button>
     </div>
+    <!-- v113:simili -->
     <section class="similar" aria-label="Similar destinations"><h2>Similar destinations</h2><div class="similar-grid">
         <a class="similar-card" href="cracovia.html"><img src="../viaggi/cracovia/_LFB1061.jpg" srcset="../viaggi/cracovia/webp/_LFB1061-800.webp 800w, ../viaggi/cracovia/webp/_LFB1061-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/cracovia/_LFB1061.jpg" alt="Krakow, Poland" loading="lazy" decoding="async"><div><strong>Krakow</strong><span>Poland · 2023</span></div></a>
         <a class="similar-card" href="sarajevo-srebrenica.html"><img src="../viaggi/sarajevo-srebrenica/20241006_100515.jpg" srcset="../viaggi/sarajevo-srebrenica/webp/20241006_100515-800.webp 800w, ../viaggi/sarajevo-srebrenica/webp/20241006_100515-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/sarajevo-srebrenica/20241006_100515.jpg" alt="Sarajevo and Srebrenica, Bosnia and Herzegovina" loading="lazy" decoding="async"><div><strong>Sarajevo and Srebrenica</strong><span>Bosnia and Herzegovina · 2024</span></div></a>
         <a class="similar-card" href="pristina.html"><img src="../viaggi/pristina/_LFB4187.jpg" srcset="../viaggi/pristina/webp/_LFB4187-800.webp 800w, ../viaggi/pristina/webp/_LFB4187-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/pristina/_LFB4187.jpg" alt="Pristina, Kosovo" loading="lazy" decoding="async"><div><strong>Pristina</strong><span>Kosovo · 2026</span></div></a>
       </div></section>
+    <!-- /v113:simili -->
     <section class="static-others"><h2>All destinations</h2><ul><li><a href="atene.html">Athens <span>Greece · 2024</span></a></li><li><a href="cracovia.html">Krakow <span>Poland · 2023</span></a></li><li><a href="giordania.html">Jordan <span>Jordan · 2024</span></a></li><li><a href="istanbul.html">Istanbul <span>Turkey · 2026</span></a></li><li><a href="praga.html">Prague <span>Czech Republic · 2025</span></a></li><li><a href="pristina.html">Pristina <span>Kosovo · 2026</span></a></li><li><a href="sarajevo-srebrenica.html">Sarajevo and Srebrenica <span>Bosnia and Herzegovina · 2024</span></a></li><li><a href="siviglia.html">Seville <span>Spain · 2023</span></a></li><li><a href="uzbekistan.html">Uzbekistan <span>Uzbekistan · 2026</span></a></li><li><a href="yerevan.html">Yerevan <span>Armenia · 2023</span></a></li><li><a href="lanzarote.html">Lanzarote <span>Spain · 2025</span></a></li><li><a href="corfu.html">Corfu <span>Greece · 2026</span></a></li><li><a href="malaga.html">Malaga <span>Spain · 2026</span></a></li><li><a href="londra.html">London <span>United Kingdom · 2022</span></a></li><li><a href="oman.html">Oman <span>Oman · 2019</span></a></li><li><a href="granada.html">Granada <span>Spain · 2018</span></a></li><li><a href="nosybe.html">Nosy Be <span>Madagascar · 2018</span></a></li><li><a href="brescia.html">Brescia <span>Italy · 2022</span></a></li><li><a href="crespi.html">Crespi d&#x27;Adda and Trezzo sull&#x27;Adda <span>Italy · 2024</span></a></li><li><a href="pizzighettone.html">Pizzighettone <span>Italy · 2023</span></a></li><li><a href="milano.html">Milan <span>Italy · 2022</span></a></li><li><a href="bozzola.html">Bozzola <span>Italy · 2023</span></a></li></ul></section>
   </main>
   <script src="../lightbox.js" defer></script>

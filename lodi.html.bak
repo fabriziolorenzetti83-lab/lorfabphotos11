@@ -72,6 +72,7 @@
   <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
+  <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <meta property="og:type" content="article">
   <meta property="og:locale" content="it_IT">
   <meta property="og:locale:alternate" content="en_GB">
@@ -80,6 +81,9 @@
   <meta property="og:description" content="La città in cui vivo, fotografata di notte.">
   <meta property="og:url" content="https://lorfabphotos.com/lodi.html">
   <meta property="og:image" content="https://lorfabphotos.com/viaggi/lodi/IMG_3191.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Lodi">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Lodi di notte in foto | LorFab Photos">

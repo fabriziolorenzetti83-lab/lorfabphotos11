@@ -24,7 +24,232 @@
   <link rel="stylesheet" href="../plugin.css?v=110">
   <script defer src="https://cloud.umami.is/script.js?v=110" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
     <link rel="stylesheet" href="../esperienza.css?v=110">
-    <meta property="og:type" content="article">
+  
+  <script type="application/ld+json" data-v113="imageobject">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/granada/IMG_1000.jpg",
+      "url": "https://lorfabphotos.com/en/granada.html",
+      "name": "Photograph 1 of 12 of Granada, Spain",
+      "caption": "Photograph 1 of 12 of Granada, Spain",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/granada/IMG_1387.jpg",
+      "url": "https://lorfabphotos.com/en/granada.html",
+      "name": "Photograph 2 of 12 of Granada, Spain",
+      "caption": "Photograph 2 of 12 of Granada, Spain",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/granada/IMG_1477.jpg",
+      "url": "https://lorfabphotos.com/en/granada.html",
+      "name": "Photograph 3 of 12 of Granada, Spain",
+      "caption": "Photograph 3 of 12 of Granada, Spain",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/granada/IMG_1479.jpg",
+      "url": "https://lorfabphotos.com/en/granada.html",
+      "name": "Photograph 4 of 12 of Granada, Spain",
+      "caption": "Photograph 4 of 12 of Granada, Spain",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/granada/IMG_1481.jpg",
+      "url": "https://lorfabphotos.com/en/granada.html",
+      "name": "Photograph 5 of 12 of Granada, Spain",
+      "caption": "Photograph 5 of 12 of Granada, Spain",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/granada/IMG_1507.jpg",
+      "url": "https://lorfabphotos.com/en/granada.html",
+      "name": "Photograph 6 of 12 of Granada, Spain",
+      "caption": "Photograph 6 of 12 of Granada, Spain",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/granada/IMG_1512.jpg",
+      "url": "https://lorfabphotos.com/en/granada.html",
+      "name": "Photograph 7 of 12 of Granada, Spain",
+      "caption": "Photograph 7 of 12 of Granada, Spain",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/granada/IMG_1545.jpg",
+      "url": "https://lorfabphotos.com/en/granada.html",
+      "name": "Photograph 8 of 12 of Granada, Spain",
+      "caption": "Photograph 8 of 12 of Granada, Spain",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/granada/IMG_1574.jpg",
+      "url": "https://lorfabphotos.com/en/granada.html",
+      "name": "Photograph 9 of 12 of Granada, Spain",
+      "caption": "Photograph 9 of 12 of Granada, Spain",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/granada/IMG_1608.jpg",
+      "url": "https://lorfabphotos.com/en/granada.html",
+      "name": "Photograph 10 of 12 of Granada, Spain",
+      "caption": "Photograph 10 of 12 of Granada, Spain",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/granada/IMG_1629.jpg",
+      "url": "https://lorfabphotos.com/en/granada.html",
+      "name": "Photograph 11 of 12 of Granada, Spain",
+      "caption": "Photograph 11 of 12 of Granada, Spain",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://lorfabphotos.com/viaggi/granada/IMG_1636.jpg",
+      "url": "https://lorfabphotos.com/en/granada.html",
+      "name": "Photograph 12 of 12 of Granada, Spain",
+      "caption": "Photograph 12 of 12 of Granada, Spain",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti",
+        "name": "Fabrizio Lorenzetti",
+        "url": "https://lorfabphotos.com/en/bio.html"
+      },
+      "creditText": "Fabrizio Lorenzetti",
+      "copyrightNotice": "© 2018 Fabrizio Lorenzetti",
+      "license": "https://lorfabphotos.com/en/bio.html",
+      "acquireLicensePage": "https://lorfabphotos.com/en/bio.html",
+      "encodingFormat": "image/jpeg"
+    }
+  ]
+}
+  </script>
+  <meta property="og:type" content="article">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="it_IT">
   <meta property="og:site_name" content="LorFab Photos">
@@ -102,11 +327,13 @@
       <a class="share-pinterest" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Florfabphotos.com%2Fen%2Fgranada.html&amp;media=https%3A%2F%2Florfabphotos.com%2Fviaggi%2Fgranada%2FIMG_1000.jpg&amp;description=Granada%2C%20Spain%20%E2%80%94%20photographs%20on%20LorFab%20Photos" target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="#fff" d="M12.6 5.2c-2.9-.3-5.3 1.8-5.6 4.6-.2 1.8.6 3.4 2.1 4.3l.6-2.4c-.5-.4-.8-1.1-.7-1.8.2-1.7 1.6-2.9 3.4-2.7 1.5.2 2.5 1.3 2.3 2.9-.2 1.8-1.1 3.2-2.4 3-.6-.1-1-.6-.8-1.2l.6-2.1c.2-.6-.1-1.1-.7-1.1-.6-.1-1.1.4-1.2 1l-.2.8-1.5 6.2c-.1.6-.1 1.5.1 2.1l1.9-2.6c.3.4.9.8 1.5.8 2.1.2 3.9-1.6 4.2-4.1.3-2.4-1.2-4.4-3.6-4.7Z"/></svg><span class="share-text">Pinterest</span></a>
       <button type="button" class="share-copy" data-copy-link="https://lorfabphotos.com/en/granada.html"><svg class="share-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span class="share-text">Copy link</span></button>
     </div>
+    <!-- v113:simili -->
     <section class="similar" aria-label="Similar destinations"><h2>Similar destinations</h2><div class="similar-grid">
-        <a class="similar-card" href="siviglia.html"><img src="../viaggi/siviglia/Alcazar/Alcazar (1).jpg" srcset="../viaggi/siviglia/Alcazar/webp/Alcazar (1)-800.webp 800w, ../viaggi/siviglia/Alcazar/webp/Alcazar (1)-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/siviglia/Alcazar/Alcazar (1).jpg" alt="Seville, Spain" loading="lazy" decoding="async"><div><strong>Seville</strong><span>Spain · 2023</span></div></a>
         <a class="similar-card" href="malaga.html"><img src="../viaggi/malaga/_LFB4467.jpg" srcset="../viaggi/malaga/webp/_LFB4467-800.webp 800w, ../viaggi/malaga/webp/_LFB4467-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/malaga/_LFB4467.jpg" alt="Malaga, Spain" loading="lazy" decoding="async"><div><strong>Malaga</strong><span>Spain · 2026</span></div></a>
-        <a class="similar-card" href="lanzarote.html"><img src="../viaggi/lanzarote/_LFB3039.jpg" srcset="../viaggi/lanzarote/webp/_LFB3039-800.webp 800w, ../viaggi/lanzarote/webp/_LFB3039-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/lanzarote/_LFB3039.jpg" alt="Lanzarote, Spain" loading="lazy" decoding="async"><div><strong>Lanzarote</strong><span>Spain · 2025</span></div></a>
+        <a class="similar-card" href="siviglia.html"><img src="../viaggi/siviglia/Alcazar/Alcazar (1).jpg" srcset="../viaggi/siviglia/Alcazar/webp/Alcazar (1)-800.webp 800w, ../viaggi/siviglia/Alcazar/webp/Alcazar (1)-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/siviglia/Alcazar/Alcazar (1).jpg" alt="Seville, Spain" loading="lazy" decoding="async"><div><strong>Seville</strong><span>Spain · 2023</span></div></a>
+        <a class="similar-card" href="maiorca.html"><img src="../viaggi/maiorca/_LFB1507.jpg" srcset="../viaggi/maiorca/webp/_LFB1507-800.webp 800w, ../viaggi/maiorca/webp/_LFB1507-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/maiorca/_LFB1507.jpg" alt="Majorca, Spain" loading="lazy" decoding="async"><div><strong>Majorca</strong><span>Spain · 2023</span></div></a>
       </div></section>
+    <!-- /v113:simili -->
     <section class="static-others"><h2>All destinations</h2><ul><li><a href="atene.html">Athens <span>Greece · 2024</span></a></li><li><a href="cracovia.html">Krakow <span>Poland · 2023</span></a></li><li><a href="giordania.html">Jordan <span>Jordan · 2024</span></a></li><li><a href="istanbul.html">Istanbul <span>Turkey · 2026</span></a></li><li><a href="praga.html">Prague <span>Czech Republic · 2025</span></a></li><li><a href="pristina.html">Pristina <span>Kosovo · 2026</span></a></li><li><a href="sarajevo-srebrenica.html">Sarajevo and Srebrenica <span>Bosnia and Herzegovina · 2024</span></a></li><li><a href="siviglia.html">Seville <span>Spain · 2023</span></a></li><li><a href="uzbekistan.html">Uzbekistan <span>Uzbekistan · 2026</span></a></li><li><a href="yerevan.html">Yerevan <span>Armenia · 2023</span></a></li><li><a href="lanzarote.html">Lanzarote <span>Spain · 2025</span></a></li><li><a href="corfu.html">Corfu <span>Greece · 2026</span></a></li><li><a href="malaga.html">Malaga <span>Spain · 2026</span></a></li><li><a href="londra.html">London <span>United Kingdom · 2022</span></a></li><li><a href="berlino.html">Berlin <span>Germany · 2022</span></a></li><li><a href="oman.html">Oman <span>Oman · 2019</span></a></li><li><a href="nosybe.html">Nosy Be <span>Madagascar · 2018</span></a></li><li><a href="brescia.html">Brescia <span>Italy · 2022</span></a></li><li><a href="crespi.html">Crespi d&#x27;Adda and Trezzo sull&#x27;Adda <span>Italy · 2024</span></a></li><li><a href="pizzighettone.html">Pizzighettone <span>Italy · 2023</span></a></li><li><a href="milano.html">Milan <span>Italy · 2022</span></a></li><li><a href="bozzola.html">Bozzola <span>Italy · 2023</span></a></li></ul></section>
   </main>
   <script src="../lightbox.js" defer></script>
