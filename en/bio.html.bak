@@ -41,8 +41,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=124">
-  <link rel="stylesheet" href="../plugin.css?v=124">
+  <link rel="stylesheet" href="../bundle.css?v=124">
   <script defer src="https://cloud.umami.is/script.js?v=122" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/bio.html">
@@ -82,7 +81,7 @@
   <!-- Minimal Header -->
   <header class="site-header">
     <div class="header-left">
-      <a href="./" class="brand-logo"><img class="brand-mark" src="../assets/logo-lorfab.webp" alt="" width="42" height="42" aria-hidden="true"><span class="brand-title">LORFAB</span>
+      <a href="./" class="brand-logo"><img class="brand-mark" src="../assets/logo-lorfab.webp" alt="" aria-hidden="true" width="256" height="256" loading="lazy" decoding="async"><span class="brand-title">LORFAB</span>
         <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
       </a>
     </div>
@@ -150,7 +149,7 @@
         <!-- Sidebar / Details Column -->
         <aside class="bio-aside">
           <div class="bio-portrait-card">
-            <img src="../assets/fabrizio.jpg" alt="Fabrizio Lorenzetti — Petra, Jordan" class="bio-portrait-img" />
+            <img src="../assets/fabrizio.jpg" alt="Fabrizio Lorenzetti — Petra, Jordan" class="bio-portrait-img" / width="921" height="1024" loading="lazy" decoding="async">
             <span class="bio-portrait-caption">Fabrizio Lorenzetti &mdash; Petra, Jordan</span>
           </div>
 
@@ -194,7 +193,7 @@
 
             <div class="bio-qr-wrapper">
               <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener noreferrer" title="Scan or click to open Instagram">
-                <img src="../assets/instagram-qr.png" alt="Instagram QR code @lorfab_photos" class="bio-qr-img" />
+                <img src="../assets/instagram-qr.png" alt="Instagram QR code @lorfab_photos" class="bio-qr-img" / width="891" height="1024" loading="lazy" decoding="async">
               </a>
               <span class="bio-qr-hint">SCAN OR CLICK THE QR CODE</span>
             </div>
