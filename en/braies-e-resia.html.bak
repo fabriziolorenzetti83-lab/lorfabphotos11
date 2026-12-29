@@ -20,7 +20,7 @@
   <meta name="apple-mobile-web-app-title" content="LorFab">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
-  <link rel="stylesheet" href="../bundle.css?v=129">
+  <link rel="stylesheet" href="../bundle.css?v=130">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <script type="application/ld+json">
 {
@@ -233,7 +233,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="../esperienza.css?v=129">
+  <link rel="stylesheet" href="../esperienza.css?v=130">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="it_IT">
@@ -283,10 +283,12 @@
     <nav class="static-breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="destinations.html">Destinations</a> · Braies and Resia</nav>
     <p class="static-kicker">Italy · 2020</p>
     <h1 class="static-title">Braies and Resia</h1>
-    <p class="static-subtitle">Photographs of Braies and Resia, Italy</p>
+    <p class="static-subtitle">Two distinct lakes in South Tyrol: Resia in Val Venosta and Braies in Alta Pusteria</p>
     <p class="static-meta">10 photographs · Fabrizio Lorenzetti</p>
     <img class="static-hero" src="../viaggi/braies-e-resia/IMG_2483.jpg" alt="The submerged bell tower of Curon Venosta, Lake Resia" decoding="async" width="1920" height="1280" loading="lazy">
-    <section class="static-story"><h2>About this place</h2><p>Photographs of Braies and Resia in Italy, looking for geometry, light and the traces of history.</p></section>
+    <section class="static-story">
+      <p>Two lakes, two atmospheres. At Lake Resia, in Val Venosta, the submerged bell tower of Curon Venosta rises from the water, recalling the village that disappeared beneath the artificial reservoir. At Lake Braies, in Alta Pusteria, emerald water, rowing boats and the Croda del Becco form one of the most recognisable Dolomite landscapes. Not a single place, but two South Tyrolean stops linked by water and mountains; on the road to the Tre Cime di Lavaredo, there was also an encounter with grazing cows.</p>
+    </section>
     <section class="static-gallery" aria-label="Photo gallery of Braies and Resia">
         <figure><img src="../viaggi/braies-e-resia/IMG_2483.jpg" srcset="../viaggi/braies-e-resia/webp/IMG_2483-800.webp 800w, ../viaggi/braies-e-resia/webp/IMG_2483-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/braies-e-resia/IMG_2483.jpg" alt="The submerged bell tower of Curon Venosta, Lake Resia" decoding="async" width="1920" height="1280" loading="lazy"><figcaption class="exif">Canon EOS 200D · EF-S18-55mm f/3.5-5.6 III · 33 mm · f/4.5 · 1/1000 s · ISO 100</figcaption></figure>
         <figure><img src="../viaggi/braies-e-resia/IMG_2484.jpg" srcset="../viaggi/braies-e-resia/webp/IMG_2484-800.webp 800w, ../viaggi/braies-e-resia/webp/IMG_2484-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" data-full="../viaggi/braies-e-resia/IMG_2484.jpg" alt="Curon Venosta bell tower between lake and mountains, Lake Resia" decoding="async" width="1920" height="1280" loading="lazy"><figcaption class="exif">Canon EOS 200D · EF-S18-55mm f/3.5-5.6 III · 18 mm · f/3.5 · 1/1250 s · ISO 100</figcaption></figure>
@@ -319,7 +321,7 @@
   </main>
   <script src="../lightbox.js" defer></script>
   <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="../assets/logo-lorfab.webp" alt="" aria-hidden="true" decoding="async" width="256" height="256" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Footer links"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="./#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
-  <script src="../plugin.js?v=129" defer></script>
+  <script src="../plugin.js?v=130" defer></script>
 <script data-toolbar-v52>(function(){
 var groups=[].slice.call(document.querySelectorAll('.tb-group'));
 function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
