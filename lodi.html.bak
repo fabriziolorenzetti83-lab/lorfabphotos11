@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lodi di notte in foto: la città in cui vivo | LORFAB</title>
-  <meta name="description" content="Fotografie di Lodi di Fabrizio Lorenzetti, la città in cui vive: Piazza della Vittoria, Duomo, Incoronata e portici fotografati di notte, tra luce e geometrie.">
+  <title>Lodi, Lombardia in fotografie | LorFab Photos</title>
+  <meta name="description" content="Lodi, Lombardia in fotografie: la citta&#x27; dove vive Fabrizio Lorenzetti, tra San Francesco, Castello Visconteo, Borgo Adda e il Ponte Napoleone Bonaparte sull&#x27;Adda, di notte e all&#x27;alba.">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Fabrizio Lorenzetti">
   <link rel="canonical" href="https://lorfabphotos.com/lodi.html">
@@ -181,7 +181,11 @@
 
 
     <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" aria-hidden="true" decoding="async" width="256" height="256" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="./#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
-  </main>
+  <!-- v125-lodi -->
+<section aria-label="Lodi, Lombardia" style="max-width:760px;margin:26px auto;padding:0 22px;line-height:1.7"><p>Lodi, in Lombardia, e' la citta' dove vivo: la fotografo soprattutto di notte e all'alba, tra San Francesco, il Castello Visconteo, Borgo Adda e il Ponte Napoleone Bonaparte sul fiume Adda. Non e' una destinazione di viaggio: e' casa, guardata con calma.</p></section>
+<script type="application/ld+json" data-v125-lodi>{"@context":"https://schema.org","@type":"Place","name":"Lodi, Lombardia","address":{"@type":"PostalAddress","addressLocality":"Lodi","addressRegion":"Lombardia","addressCountry":"IT"},"url":"https://lorfabphotos.com/lodi.html"}</script>
+<!-- /v125-lodi -->
+</main>
   <script src="lightbox.js" defer></script>
   <script src="plugin.js?v=124" defer></script>
   <script src="plugin.js?v=124" defer></script>

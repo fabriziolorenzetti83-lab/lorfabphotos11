@@ -82,7 +82,7 @@
   <!-- Minimal Header -->
   <header class="site-header">
     <div class="header-left">
-      <a href="./" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" aria-hidden="true" width="256" height="256" loading="lazy" decoding="async"><span class="brand-title">LORFAB</span>
+      <a href="./" class="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" aria-hidden="true" decoding="async" width="256" height="256" loading="lazy"><span class="brand-title">LORFAB</span>
         <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
       </a>
     </div>
@@ -150,7 +150,7 @@
         <!-- Sidebar / Details Column -->
         <aside class="bio-aside">
           <div class="bio-portrait-card">
-            <img src="assets/fabrizio.jpg" alt="Fabrizio Lorenzetti — Petra, Giordania" class="bio-portrait-img" / width="921" height="1024" loading="lazy" decoding="async">
+            <img src="assets/fabrizio.jpg" alt="Fabrizio Lorenzetti — Petra, Giordania" class="bio-portrait-img" / decoding="async" width="921" height="1024" loading="lazy">
             <span class="bio-portrait-caption">Fabrizio Lorenzetti &mdash; Petra, Giordania</span>
           </div>
 
@@ -194,7 +194,7 @@
 
             <div class="bio-qr-wrapper">
               <a href="https://www.instagram.com/lorfab_photos" target="_blank" rel="noopener noreferrer" title="Inquadra o clicca per aprire Instagram">
-                <img src="assets/instagram-qr.png" alt="QR Code Instagram @lorfab_photos" class="bio-qr-img" / width="891" height="1024" loading="lazy" decoding="async">
+                <img src="assets/instagram-qr.png" alt="QR Code Instagram @lorfab_photos" class="bio-qr-img" / decoding="async" width="891" height="1024" loading="lazy">
               </a>
               <span class="bio-qr-hint">INQUADRA O CLICCA IL QR CODE</span>
             </div>

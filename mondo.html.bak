@@ -132,7 +132,7 @@
   <!-- Minimal Editorial Header -->
   <header class="site-header" id="site-header">
     <div class="header-left">
-      <a href="./" class="brand-logo" id="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" aria-hidden="true" width="256" height="256" loading="lazy" decoding="async">
+      <a href="./" class="brand-logo" id="brand-logo"><img class="brand-mark" src="assets/logo-lorfab.webp" alt="" aria-hidden="true" decoding="async" width="256" height="256" loading="lazy">
         <span class="brand-title">LORFAB</span>
         <span class="brand-sub">PHOTOGRAPHIC ARCHIVE</span>
       </a>
