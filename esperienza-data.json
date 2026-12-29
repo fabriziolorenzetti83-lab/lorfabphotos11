@@ -73,6 +73,30 @@
       ]
     },
     {
+      "id": "braies-e-resia",
+      "name": "Braies e Resia",
+      "name_en": "Braies and Resia",
+      "country": "Italia",
+      "country_en": "Italy",
+      "year": 2020,
+      "lat": 46.81138375840062,
+      "lng": 10.535900994774089,
+      "photos": 10,
+      "cover": "viaggi/braies-e-resia/IMG_2483.jpg",
+      "story": "Braies e Resia si trova in Italia. La lettura fotografica di Braies e Resia cerca geometrie, luce e dettagli: facciate, prospettive e tracce di storia.",
+      "story_en": "Photographs of Braies and Resia in Italy, looking for geometry, light and the traces of history.",
+      "alt": "",
+      "alt_en": "Braies and Resia, Italy",
+      "palette": "blu-notte",
+      "swatches": [
+        "#313939",
+        "#596a78",
+        "#71858e",
+        "#829398",
+        "#a4a9b3"
+      ]
+    },
+    {
       "id": "berlino",
       "name": "Berlino",
       "name_en": "Berlin",

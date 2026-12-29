@@ -577,6 +577,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://lorfabphotos.com/braies-e-resia.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/braies-e-resia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/braies-e-resia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/braies-e-resia.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lorfabphotos.com/en/braies-e-resia.html</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/braies-e-resia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/braies-e-resia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lorfabphotos.com/braies-e-resia.html"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://lorfabphotos.com/esperienza.html</loc>
     <xhtml:link rel="alternate" hreflang="it" href="https://lorfabphotos.com/esperienza.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lorfabphotos.com/en/experience.html"/>

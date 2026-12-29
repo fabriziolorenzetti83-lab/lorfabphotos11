@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>My pins — LORFAB | Fabrizio Lorenzetti</title>
-  <meta name="description" content="My pins: the LORFAB cork board with a pin for every place photographed: 27 destinations, 15 countries and 1,427 travel and architecture photographs by Fabrizio Lorenzetti to explore pin by pin.">
+  <meta name="description" content="My pins: the LORFAB cork board with a pin for every place photographed: 28 destinations, 15 countries and 1,437 travel and architecture photographs by Fabrizio Lorenzetti to explore pin by pin.">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Fabrizio Lorenzetti">
   <link rel="canonical" href="https://lorfabphotos.com/en/mondo.html">
   <meta property="og:title" content="My pins — LORFAB">
-  <meta property="og:description" content="27 destinations, 15 countries, 1,427 photographs. Explore the world through the eyes of Fabrizio Lorenzetti.">
+  <meta property="og:description" content="28 destinations, 15 countries, 1,437 photographs. Explore the world through the eyes of Fabrizio Lorenzetti.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lorfabphotos.com/en/mondo.html">
   <meta property="og:image" content="https://lorfabphotos.com/hero/petra.jpg">
@@ -18,7 +18,7 @@
   <meta property="og:site_name" content="LORFAB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="My pins — LORFAB">
-  <meta name="twitter:description" content="27 destinations, 15 countries, 1,427 travel and architecture photographs by Fabrizio Lorenzetti.">
+  <meta name="twitter:description" content="28 destinations, 15 countries, 1,437 travel and architecture photographs by Fabrizio Lorenzetti.">
   <meta name="twitter:image" content="https://lorfabphotos.com/hero/petra.jpg">
   <script type="application/ld+json">
   {
@@ -45,7 +45,7 @@
         "@type": "ImageGallery",
         "@id": "https://lorfabphotos.com/#archivio",
         "name": "LORFAB photographic archive",
-        "description": "1,427 travel and architecture photographs across 27 destinations in 15 countries.",
+        "description": "1,437 travel and architecture photographs across 28 destinations in 15 countries.",
         "url": "https://lorfabphotos.com/",
         "inLanguage": "en-GB",
         "author": { "@id": "https://lorfabphotos.com/bio.html#fabrizio-lorenzetti" },
@@ -77,6 +77,7 @@
         {"@type":"ImageGallery","name":"Photographs of Rhodes","url":"https://lorfabphotos.com/en/rodi.html"},
         {"@type":"ImageGallery","name":"Photographs of Paros","url":"https://lorfabphotos.com/en/paros.html"},
         {"@type":"ImageGallery","name":"Photographs of Majorca","url":"https://lorfabphotos.com/en/maiorca.html"},
+        {"@type":"ImageGallery","name":"Photographs of Braies and Resia","url":"https://lorfabphotos.com/en/braies-e-resia.html"},
         {"@type":"ImageGallery","name":"Photographs of Lodi","url":"https://lorfabphotos.com/en/lodi.html"}
         ]
       }
@@ -148,7 +149,7 @@
 
   <!-- 3D WebGL Globe Container -->
   <main id="globe-view">
-    <h2 class="sr-only">LORFAB — travel and architecture photographic archive by Fabrizio Lorenzetti: 27 destinations, 15 countries, 1,427 photographs</h2>
+    <h2 class="sr-only">LORFAB — travel and architecture photographic archive by Fabrizio Lorenzetti: 28 destinations, 15 countries, 1,437 photographs</h2>
     <div id="globe-container"></div>
     
     <!-- Controls Hint Overlay (Fades out on interaction) -->
@@ -172,7 +173,7 @@
       <h2>Destinations</h2>
       <button type="button" class="card-close-btn destinations-close" id="destinations-close" aria-label="Close destinations list">✕</button>
     </div>
-    <p class="destinations-intro">27 destinations, 15 countries, 1,427 travel and architecture photographs — plus Lodi, home. Tap a place to open its gallery.</p>
+    <p class="destinations-intro">28 destinations, 15 countries, 1,437 travel and architecture photographs — plus Lodi, home. Tap a place to open its gallery.</p>
     <ul class="destinations-list">
         <li><a class="destination-card destination-card-casa" href="lodi.html" data-destination="lodi" data-cover="viaggi/lodi/IMG_3191.jpg" data-photo-count="33" aria-label="Lodi, Italy · home · 33 foto: apri la sezione dedicata"><span class="destination-thumb"><img data-src="viaggi/lodi/IMG_3191.jpg" alt="Campanile di San Rocco tra gli alberi spogli" loading="eager" decoding="async"><img class="destination-flag destination-flag-forma" data-src="../flags-forma/it.png" alt="Flag of Italy in the shape of the country" width="30" height="19" loading="eager" decoding="async"><img class="destination-bandiera" data-src="../assets/bandiera-lodi.svg" alt="Flag of Lodi" width="30" height="20" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Lodi</span><span class="destination-meta">Italy · home · 33 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
         <li><a class="destination-card" href="atene.html" data-destination="atene" aria-label="Athens, Greece · 2024 · 40 photos: open the gallery"><span class="destination-thumb"><img data-src="viaggi/atene/_LFB2467.jpg" alt="Arco di Adriano ad Atene" loading="eager" decoding="async"><img class="destination-flag" data-src="../flags/gr.png" alt="Flag of Greece" width="20" height="14" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Athens</span><span class="destination-meta">Greece · 2024 · 40 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
@@ -202,6 +203,7 @@
         <li><a class="destination-card" href="rodi.html" data-destination="rodi" aria-label="Rhodes, Greece · 2024 · 62 photos: open the gallery"><span class="destination-thumb"><img data-src="viaggi/rodi/Citt%C3%A0.jpg" alt="Mura e minareto della città vecchia di Rodi" loading="eager" decoding="async"><img class="destination-flag" data-src="../flags/gr.png" alt="Flag of Greece" width="20" height="14" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Rhodes</span><span class="destination-meta">Greece · 2024 · 62 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
         <li><a class="destination-card" href="paros.html" data-destination="paros" aria-label="Paros, Greece · 2022 · 44 photos: open the gallery"><span class="destination-thumb"><img data-src="viaggi/paros/IMG_4901.jpg" alt="Chiesa di Paraportiani a Mykonos, scalo verso Paros" loading="eager" decoding="async"><img class="destination-flag" data-src="../flags/gr.png" alt="Flag of Greece" width="20" height="14" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Paros</span><span class="destination-meta">Greece · 2022 · 44 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
         <li><a class="destination-card" href="maiorca.html" data-destination="maiorca" aria-label="Majorca, Spain · 2023 · 24 photos: open the gallery"><span class="destination-thumb"><img data-src="viaggi/maiorca/_LFB1507.jpg" alt="Mura e albero a Palma di Maiorca" loading="eager" decoding="async"><img class="destination-flag" data-src="../flags/es.png" alt="Flag of Spain" width="20" height="14" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Majorca</span><span class="destination-meta">Spain · 2023 · 24 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
+        <li><a class="destination-card" href="braies-e-resia.html" data-destination="braies-e-resia" aria-label="Braies and Resia, Italy · 2020 · 10 photos: open the gallery"><span class="destination-thumb"><img data-src="viaggi/braies-e-resia/IMG_2483.jpg" alt="Cover photograph: Braies and Resia, Italia, 2020" loading="eager" decoding="async"><img class="destination-flag destination-flag-forma" data-src="../flags-forma/it.png" alt="Flag of Italy in the shape of the country" width="30" height="19" loading="eager" decoding="async"></span><span class="destination-info"><span class="destination-name">Braies and Resia</span><span class="destination-meta">Italy · 2020 · 10 photos</span></span><span class="destination-chevron" aria-hidden="true">›</span></a></li>
     </ul>
   </section>
 
