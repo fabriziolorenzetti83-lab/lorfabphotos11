@@ -184,6 +184,10 @@
 
 
 
+
+
+
+
   <section id="icone" class="v7-hero" aria-label="I tre scatti più belli di Fabrizio Lorenzetti"><div class="v7-frames">
       <figure class="v7-frame"><a href="giordania.html" data-dest="giordania"><span class="v7-photo"><img src="hero/petra.jpg" alt="Tesoro di Petra scavato nella roccia rosa, colpito da un raggio di luce nel canyon" decoding="async" width="1920" height="1280" srcset="hero/petra-480.webp 480w, hero/petra-720.webp 720w, hero/petra-960.webp 960w, hero/petra-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 33vw" loading="eager" fetchpriority="high"></span><figcaption><strong>Petra</strong><span>Giordania</span></figcaption></a></figure>
       <figure class="v7-frame"><a href="uzbekistan.html" data-dest="uzbekistan"><span class="v7-photo"><img src="hero/samarcanda.jpg" alt="Piazza del Registan a Samarcanda con madrasse turchesi e visitatori al tramonto" decoding="async" width="1920" height="1280" srcset="hero/samarcanda-480.webp 480w, hero/samarcanda-720.webp 720w, hero/samarcanda-960.webp 960w, hero/samarcanda-1280.webp 1280w" sizes="(max-width: 760px) 46vw, 33vw" loading="eager"></span><figcaption><strong>Samarcanda</strong><span>Uzbekistan</span></figcaption></a></figure>
@@ -213,6 +217,10 @@
     </section></main>
 
   
+
+
+
+
 
 
 
