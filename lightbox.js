@@ -23,6 +23,8 @@
     '<button class="plb-btn plb-next" type="button" aria-label="Foto successiva">&#8250;</button>' +
     '<div class="plb-counter" aria-live="polite"></div>';
   document.body.appendChild(box);
+  /* v132-en-labels: etichette lightbox nella lingua della pagina */
+  if (document.documentElement.lang === 'en') { box.setAttribute('aria-label', 'Enlarged photograph'); box.querySelector('.plb-close').setAttribute('aria-label', 'Close'); box.querySelector('.plb-prev').setAttribute('aria-label', 'Previous photograph'); box.querySelector('.plb-next').setAttribute('aria-label', 'Next photograph'); }
 
   var imgEl = box.querySelector('.plb-img');
   var capEl = box.querySelector('.plb-caption');
@@ -78,7 +80,7 @@
     im.classList.add('plb-zoomable');
     im.setAttribute('tabindex', '0');
     im.setAttribute('role', 'button');
-    im.setAttribute('aria-label', 'Ingrandisci: ' + (im.alt || 'foto'));
+    im.setAttribute('aria-label', (document.documentElement.lang === 'en' ? 'Enlarge: ' : 'Ingrandisci: ') + (im.alt || (document.documentElement.lang === 'en' ? 'photo' : 'foto')));
     im.addEventListener('click', function () { open(i); });
     im.addEventListener('keydown', function (ev) {
       if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(i); }
@@ -88,7 +90,7 @@
     hero.classList.add('plb-zoomable');
     hero.setAttribute('tabindex', '0');
     hero.setAttribute('role', 'button');
-    hero.setAttribute('aria-label', 'Ingrandisci la foto di copertina');
+    hero.setAttribute('aria-label', document.documentElement.lang === 'en' ? 'Enlarge the cover photograph' : 'Ingrandisci la foto di copertina');
     hero.addEventListener('click', function () { open(0); });
     hero.addEventListener('keydown', function (ev) {
       if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(0); }
