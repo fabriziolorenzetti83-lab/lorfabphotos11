@@ -83,7 +83,7 @@
       "lng": 10.535900994774089,
       "photos": 10,
       "cover": "viaggi/braies-e-resia/IMG_2483.jpg",
-      "story": "Braies e Resia si trova in Italia. La lettura fotografica di Braies e Resia cerca geometrie, luce e dettagli: facciate, prospettive e tracce di storia.",
+      "story": "Due laghi, due atmosfere. Al Lago di Resia, in Val Venosta, il campanile sommerso di Curon Venosta emerge dall’acqua e racconta la storia del paese scomparso sotto il bacino artificiale. Al Lago di Braies, in Alta Pusteria, l’acqua smeraldo, le barche a remi e la Croda del Becco compongono uno dei paesaggi dolomitici più riconoscibili. Non un unico luogo, ma due tappe altoatesine unite dall’acqua e dalle montagne; lungo la strada per le Tre Cime di Lavaredo, anche un incontro con le mucche al pascolo.",
       "story_en": "Photographs of Braies and Resia in Italy, looking for geometry, light and the traces of history.",
       "alt": "",
       "alt_en": "Braies and Resia, Italy",
@@ -9258,62 +9258,62 @@
     {
       "dest": "braies-e-resia",
       "src": "viaggi/braies-e-resia/webp/IMG_2483-800.webp",
-      "alt": "",
-      "alt_en": ""
+      "alt": "Campanile sommerso di Curon Venosta, Lago di Resia",
+      "alt_en": "The submerged bell tower of Curon Venosta, Lake Resia"
     },
     {
       "dest": "braies-e-resia",
       "src": "viaggi/braies-e-resia/webp/IMG_2484-800.webp",
-      "alt": "",
-      "alt_en": ""
+      "alt": "Campanile di Curon Venosta tra lago e montagne, Lago di Resia",
+      "alt_en": "Curon Venosta bell tower between lake and mountains, Lake Resia"
     },
     {
       "dest": "braies-e-resia",
       "src": "viaggi/braies-e-resia/webp/IMG_2487-800.webp",
-      "alt": "",
-      "alt_en": ""
+      "alt": "Il campanile sommerso visto da vicino, Lago di Resia",
+      "alt_en": "The submerged bell tower seen up close, Lake Resia"
     },
     {
       "dest": "braies-e-resia",
       "src": "viaggi/braies-e-resia/webp/IMG_2514-800.webp",
-      "alt": "",
-      "alt_en": ""
+      "alt": "Lago di Braies incorniciato dagli alberi",
+      "alt_en": "Lake Braies framed by trees"
     },
     {
       "dest": "braies-e-resia",
       "src": "viaggi/braies-e-resia/webp/IMG_2518-800.webp",
-      "alt": "",
-      "alt_en": ""
+      "alt": "Barche e palafitta sul Lago di Braies",
+      "alt_en": "Boats and boathouse on Lake Braies"
     },
     {
       "dest": "braies-e-resia",
       "src": "viaggi/braies-e-resia/webp/IMG_2520-800.webp",
-      "alt": "",
-      "alt_en": ""
+      "alt": "Barca sull’acqua calma del Lago di Braies",
+      "alt_en": "A boat on the calm water of Lake Braies"
     },
     {
       "dest": "braies-e-resia",
       "src": "viaggi/braies-e-resia/webp/IMG_2522-800.webp",
-      "alt": "",
-      "alt_en": ""
+      "alt": "Barca a remi sul Lago di Braies",
+      "alt_en": "A rowing boat on Lake Braies"
     },
     {
       "dest": "braies-e-resia",
       "src": "viaggi/braies-e-resia/webp/IMG_2526-800.webp",
-      "alt": "",
-      "alt_en": ""
+      "alt": "Acqua smeraldo e riflessi sul Lago di Braies",
+      "alt_en": "Emerald water and reflections on Lake Braies"
     },
     {
       "dest": "braies-e-resia",
       "src": "viaggi/braies-e-resia/webp/IMG_2533-800.webp",
-      "alt": "",
-      "alt_en": ""
+      "alt": "Riflesso delle Dolomiti nel Lago di Braies",
+      "alt_en": "Dolomites reflected in Lake Braies"
     },
     {
       "dest": "braies-e-resia",
       "src": "viaggi/braies-e-resia/webp/IMG_2554-800.webp",
-      "alt": "",
-      "alt_en": ""
+      "alt": "Mucche al pascolo sulla strada per le Tre Cime di Lavaredo",
+      "alt_en": "Cows grazing on the road to the Tre Cime di Lavaredo"
     }
   ],
   "poll": [

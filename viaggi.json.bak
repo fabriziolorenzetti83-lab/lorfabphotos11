@@ -4072,5 +4072,26 @@
       "_LFB1567.jpg": "Carved portal of Palma Cathedral",
       "_LFB1578-Pano.jpg": "Palma Cathedral from the sea walls"
     }
+  },
+  {
+    "id": "braies-e-resia",
+    "titolo": "Braies e Resia",
+    "label": "BRAIES E RESIA",
+    "sottotitolo": "Geometrie, luce e storia a Braies e Resia",
+    "paese": "Italia",
+    "codice_paese": "it",
+    "stem_height": 20,
+    "lat": 46.81138375840062,
+    "lng": 10.535900994774089,
+    "anno": 2020,
+    "storia": "Braies e Resia si trova in Italia. La lettura fotografica di Braies e Resia cerca geometrie, luce e dettagli: facciate, prospettive e tracce di storia.",
+    "articolo": [
+      "Le immagini raccolte in questa pagina compongono un ritratto di Braies e Resia e del suo contesto in Italia: non una cartolina, ma una sequenza di dettagli, prospettive e luce."
+    ],
+    "peculiarita": [
+      "Braies e Resia, Italia",
+      "Geometrie urbane e dettagli",
+      "Luce e prospettive"
+    ]
   }
 ]

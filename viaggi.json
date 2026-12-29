@@ -4077,21 +4077,57 @@
     "id": "braies-e-resia",
     "titolo": "Braies e Resia",
     "label": "BRAIES E RESIA",
-    "sottotitolo": "Geometrie, luce e storia a Braies e Resia",
+    "sottotitolo": "Due laghi distinti dell’Alto Adige: Resia in Val Venosta e Braies in Alta Pusteria",
     "paese": "Italia",
     "codice_paese": "it",
     "stem_height": 20,
     "lat": 46.81138375840062,
     "lng": 10.535900994774089,
     "anno": 2020,
-    "storia": "Braies e Resia si trova in Italia. La lettura fotografica di Braies e Resia cerca geometrie, luce e dettagli: facciate, prospettive e tracce di storia.",
-    "articolo": [
-      "Le immagini raccolte in questa pagina compongono un ritratto di Braies e Resia e del suo contesto in Italia: non una cartolina, ma una sequenza di dettagli, prospettive e luce."
+    "storia": "Due laghi, due atmosfere. Al Lago di Resia, in Val Venosta, il campanile sommerso di Curon Venosta emerge dall’acqua e racconta la storia del paese scomparso sotto il bacino artificiale. Al Lago di Braies, in Alta Pusteria, l’acqua smeraldo, le barche a remi e la Croda del Becco compongono uno dei paesaggi dolomitici più riconoscibili. Non un unico luogo, ma due tappe altoatesine unite dall’acqua e dalle montagne; lungo la strada per le Tre Cime di Lavaredo, anche un incontro con le mucche al pascolo.",
+    "articolo": [],
+    "peculiarita": [],
+    "luoghi": [
+      "Lago di Resia",
+      "Campanile sommerso di Curon Venosta",
+      "Lago di Braies",
+      "Croda del Becco",
+      "Tre Cime di Lavaredo"
     ],
-    "peculiarita": [
-      "Braies e Resia, Italia",
-      "Geometrie urbane e dettagli",
-      "Luce e prospettive"
-    ]
+    "titolo_en": "Braies and Resia",
+    "paese_en": "Italy",
+    "sottotitolo_en": "Two distinct lakes in South Tyrol: Resia in Val Venosta and Braies in Alta Pusteria",
+    "storia_en": "Two lakes, two atmospheres. At Lake Resia, in Val Venosta, the submerged bell tower of Curon Venosta rises from the water, recalling the village that disappeared beneath the artificial reservoir. At Lake Braies, in Alta Pusteria, emerald water, rowing boats and the Croda del Becco form one of the most recognisable Dolomite landscapes. Not a single place, but two South Tyrolean stops linked by water and mountains; on the road to the Tre Cime di Lavaredo, there was also an encounter with grazing cows.",
+    "luoghi_en": [
+      "Lake Resia",
+      "Submerged bell tower of Curon Venosta",
+      "Lake Braies",
+      "Croda del Becco",
+      "Tre Cime di Lavaredo"
+    ],
+    "descrizioni_foto": {
+      "IMG_2483.jpg": "Campanile sommerso di Curon Venosta, Lago di Resia",
+      "IMG_2484.jpg": "Campanile di Curon Venosta tra lago e montagne, Lago di Resia",
+      "IMG_2487.jpg": "Il campanile sommerso visto da vicino, Lago di Resia",
+      "IMG_2514.jpg": "Lago di Braies incorniciato dagli alberi",
+      "IMG_2518.jpg": "Barche e palafitta sul Lago di Braies",
+      "IMG_2520.jpg": "Barca sull’acqua calma del Lago di Braies",
+      "IMG_2522.jpg": "Barca a remi sul Lago di Braies",
+      "IMG_2526.jpg": "Acqua smeraldo e riflessi sul Lago di Braies",
+      "IMG_2533.jpg": "Riflesso delle Dolomiti nel Lago di Braies",
+      "IMG_2554.jpg": "Mucche al pascolo sulla strada per le Tre Cime di Lavaredo"
+    },
+    "descrizioni_foto_en": {
+      "IMG_2483.jpg": "The submerged bell tower of Curon Venosta, Lake Resia",
+      "IMG_2484.jpg": "Curon Venosta bell tower between lake and mountains, Lake Resia",
+      "IMG_2487.jpg": "The submerged bell tower seen up close, Lake Resia",
+      "IMG_2514.jpg": "Lake Braies framed by trees",
+      "IMG_2518.jpg": "Boats and boathouse on Lake Braies",
+      "IMG_2520.jpg": "A boat on the calm water of Lake Braies",
+      "IMG_2522.jpg": "A rowing boat on Lake Braies",
+      "IMG_2526.jpg": "Emerald water and reflections on Lake Braies",
+      "IMG_2533.jpg": "Dolomites reflected in Lake Braies",
+      "IMG_2554.jpg": "Cows grazing on the road to the Tre Cime di Lavaredo"
+    }
   }
 ]
