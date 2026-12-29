@@ -74,7 +74,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="bundle.css?v=124">
+  <link rel="stylesheet" href="bundle.css?v=128">
   <script defer src="https://cloud.umami.is/script.js?v=122" data-website-id="db510650-a713-4e00-9344-acc815bd7aeb"></script>
   <!-- hreflang v38 -->
   <link rel="alternate" hreflang="it" href="https://lorfabphotos.com/">
@@ -188,6 +188,7 @@
 
 
 
+
   <section id="icone" class="v7-hero" aria-label="I tre scatti più belli di Fabrizio Lorenzetti"><div class="v7-frames">
       <figure class="v7-frame"><a href="giordania.html" data-dest="giordania"><span class="v7-photo"><img src="hero/petra.jpg" alt="Tesoro di Petra scavato nella roccia rosa, colpito da un raggio di luce nel canyon" decoding="async" width="1920" height="1280" srcset="hero/petra-480.webp 480w, hero/petra-720.webp 720w, hero/petra-960.webp 960w, hero/petra-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 33vw" loading="eager" fetchpriority="high"></span><figcaption><strong>Petra</strong><span>Giordania</span></figcaption></a></figure>
       <figure class="v7-frame"><a href="uzbekistan.html" data-dest="uzbekistan"><span class="v7-photo"><img src="hero/samarcanda.jpg" alt="Piazza del Registan a Samarcanda con madrasse turchesi e visitatori al tramonto" decoding="async" width="1920" height="1280" srcset="hero/samarcanda-480.webp 480w, hero/samarcanda-720.webp 720w, hero/samarcanda-960.webp 960w, hero/samarcanda-1280.webp 1280w" sizes="(max-width: 760px) 46vw, 33vw" loading="eager"></span><figcaption><strong>Samarcanda</strong><span>Uzbekistan</span></figcaption></a></figure>
@@ -199,7 +200,7 @@
     </div>
   <div class="cover-barcode-wrap"><span class="cover-barcode" aria-hidden="true"><i></i><b>LORFABPHOTOS.COM</b></span></div></section>
 
-  <!-- v119:esplora --><section class="start-v118" aria-label="Esplora il sito"><div class="start-box"><div><small>PRIMA VOLTA QUI?</small><h2>Non sai da dove iniziare?</h2><p>Parti da Esplora: ogni sezione è una porta diversa sullo stesso viaggio, con foto, storie, destinazioni e qualche gioco per restare ancora un po’.</p><a class="btn-v118" href="esplora.html">Esplora il sito →</a></div><ul><li><a href="storie.html">🎬 Storie narrate</a></li><li><a href="mondo.html">📌 Le mie puntine</a></li><li><a href="destinazioni.html">🌍 Destinazioni</a></li><li><a href="giochi.html">🎲 Giochi con le foto</a></li></ul></div></section><!-- /v119:esplora -->
+  <!-- v119:esplora --><section class="start-v118" aria-label="Esplora il sito"><div class="start-box"><div><small>PRIMA VOLTA QUI?</small><h2>Non sai da dove iniziare?</h2><p>Parti da Esplora: ogni sezione è una porta diversa sullo stesso viaggio, con foto, storie, destinazioni e qualche gioco per restare ancora un po’.</p><a class="btn-v118" href="esplora.html">Esplora il sito →</a></div><ul><li><a href="storie.html" title="Storie fotografiche narrate">🎬 Storie narrate</a></li><li><a href="mondo.html" title="Le mie puntine: mappa dei luoghi fotografati">📌 Le mie puntine</a></li><li><a href="destinazioni.html" title="Tutte le destinazioni fotografate">🌍 Destinazioni</a></li><li><a href="giochi.html" title="Giochi con le foto">🎲 Giochi con le foto</a></li></ul></div></section><!-- /v119:esplora -->
 <main class="v7-main" id="categorie"><!-- v119:temi --><section class="temi-v118"><h2>Tre modi di guardare</h2><p class="lead">Le icone restano nelle tre diapositive. Qui sotto, le tre anime dell’archivio.</p><div class="temi-grid-v118"><a class="temi-card-v118" id="memoria" href="storie.html"><img src="hero/srebrenica.jpg" alt="Lapidi bianche in fila al memoriale di Srebrenica" width="1600" height="1067" srcset="hero/srebrenica-480.webp 480w, hero/srebrenica-720.webp 720w, hero/srebrenica-960.webp 960w, hero/srebrenica-1280.webp 1280w" sizes="(max-width: 760px) 50vw, 33vw" loading="lazy" decoding="async"><div><span class="icon">✦</span><h3>Luoghi della memoria</h3><p>Sarajevo, Srebrenica, Auschwitz-Birkenau, Berlino. Luoghi che chiedono silenzio e attenzione.</p></div></a><a class="temi-card-v118" id="geometrie" href="esperienza.html"><img src="hero/samarcanda.jpg" alt="Piazza del Registan a Samarcanda con madrasse turchesi" width="1920" height="1280" srcset="hero/samarcanda-480.webp 480w, hero/samarcanda-720.webp 720w, hero/samarcanda-960.webp 960w, hero/samarcanda-1280.webp 1280w" sizes="(max-width: 760px) 50vw, 33vw" loading="lazy" decoding="async"><div><span class="icon">▦</span><h3>Geometrie</h3><p>Linee, cupole, stazioni e facciate: l’ordine nascosto dentro le città.</p></div></a><a class="temi-card-v118" id="decadentismo" href="esperienza.html"><img src="hero/pristina.jpg" alt="Biblioteca Nazionale del Kosovo a Pristina" width="1600" height="1067" srcset="hero/pristina-480.webp 480w, hero/pristina-720.webp 720w, hero/pristina-960.webp 960w, hero/pristina-1280.webp 1280w" sizes="(max-width: 760px) 50vw, 33vw" loading="lazy" decoding="async"><div><span class="icon">⬢</span><h3>Decadentismo</h3><p>Cemento, brutalismo e abbandono. Un’epoca che parla ancora.</p></div></a></div></section><!-- /v119:temi -->
 
     <section class="lodi-home" id="lodi" aria-label="Lodi, la città in cui vivo">
@@ -212,7 +213,7 @@
     </section>  
 <section class="newsletter" id="newsletter" aria-label="Per non perderti i prossimi scatti, resta collegato!">
       <h2 class="newsletter-title">Newsletter</h2><div class="newsletter-frame">
-        <iframe title="Iscrizione alla newsletter LorFab Photos" src="https://547128c5.sibforms.com/v2/serve/MUIFANdpuXsFAd65h0niGe2bklDMaHdBU3qgvLH9nwA4fWlr-mdpNwwon4AgHZeM7T6iJgqBErrUbYEzQSE6kSwVQQmbekqJYoN32AgEjq2Ii2R6ssR-WPnAUOzN_tomL5tG9DFdfGue5wfFpAy7VpoRNV2Mw64q7rEPjRfhUlRncp2S4CGcaJqZTc3otxo2kAxP-aMuVZVOPcCzuQ==" width="560" height="460" scrolling="no" loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <iframe title="Iscrizione alla newsletter LorFab Photos" src="https://547128c5.sibforms.com/v2/serve/MUIFANdpuXsFAd65h0niGe2bklDMaHdBU3qgvLH9nwA4fWlr-mdpNwwon4AgHZeM7T6iJgqBErrUbYEzQSE6kSwVQQmbekqJYoN32AgEjq2Ii2R6ssR-WPnAUOzN_tomL5tG9DFdfGue5wfFpAy7VpoRNV2Mw64q7rEPjRfhUlRncp2S4CGcaJqZTc3otxo2kAxP-aMuVZVOPcCzuQ==" width="560" height="460" scrolling="no" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
     </section></main>
 
@@ -226,9 +227,10 @@
 
 
 
+
 <!-- /v119:layout --></div></div>
 <footer class="site-footer v7-footer"><span class="footer-brand"><img class="footer-logo" src="assets/logo-lorfab.webp" alt="" aria-hidden="true" decoding="async" width="256" height="256" loading="lazy"><span class="footer-signature">Fabrizio Lorenzetti</span></span><nav aria-label="Collegamenti a piè di pagina"><a href="https://www.instagram.com/lorfab_photos/" target="_blank" rel="noopener">Instagram</a><a href="./#newsletter">Newsletter</a><a href="privacy.html">Privacy</a></nav><span class="footer-copy">© 2026 LorFab Photos</span></footer>
-  <script src="plugin.js?v=124" defer></script>
+  <script src="plugin.js?v=128" defer></script>
 <script data-natalizia-v110>(function(){var fine=new Date('2027-01-06T23:59:59+01:00');if(new Date()>fine){document.querySelectorAll('[data-natalizia-v110]').forEach(function(e){e.remove()});}})();</script><script data-toolbar-v52>(function(){
 var groups=[].slice.call(document.querySelectorAll('.tb-group'));
 function closeAll(except){groups.forEach(function(g){if(g!==except){g.classList.remove('open');var b=g.querySelector('.tb-group-btn');if(b)b.setAttribute('aria-expanded','false');}});}
