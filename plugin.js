@@ -1,4 +1,4 @@
-/* LORFAB-PLUGIN v131 */
+/* LORFAB-PLUGIN v132 */
 (function(){
 var overlay=null,input=null,results=null,index=null,lastFocus=null;
 var EN=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);
@@ -173,8 +173,8 @@ s.addEventListener('change',applica);});
 })();
 /* Diari di viaggio «Segui le mie tracce» v76: anteprima sfogliabile + scarica, IT/EN */
 (function(){
-var GUIDE=[['yerevan','Yerevan','am'],['sarajevo-srebrenica','Sarajevo e Srebrenica','ba'],['berlino','Berlino','de'],['giordania','Giordania','jo'],['atene','Atene','gr'],['corfu','Corfù','gr'],['naxos','Naxos','gr'],['paros','Paros','gr'],['rodi','Rodi','gr'],['bozzola','Bozzola','it'],['brescia','Brescia','it'],['crespi','Crespi d’Adda','it'],['lodi','Lodi','it'],['milano','Milano','it'],['pizzighettone','Pizzighettone','it'],['pristina','Pristina','xk'],['nosybe','Nosy Be','mg'],['oman','Oman','om'],['cracovia','Cracovia','pl'],['londra','Londra','gb'],['praga','Praga','cz'],['granada','Granada','es'],['lanzarote','Lanzarote','es'],['maiorca','Maiorca','es'],['malaga','Malaga','es'],['siviglia','Siviglia','es'],['istanbul','Istanbul','tr'],['uzbekistan','Uzbekistan','uz']];
-var GUIDE_EN={lodi:'Lodi',atene:'Athens',cracovia:'Krakow',giordania:'Jordan',istanbul:'Istanbul',praga:'Prague',pristina:'Pristina','sarajevo-srebrenica':'Sarajevo and Srebrenica',siviglia:'Seville',uzbekistan:'Uzbekistan',yerevan:'Yerevan',lanzarote:'Lanzarote',corfu:'Corfu',malaga:'Malaga',londra:'London',berlino:'Berlin',oman:'Oman',granada:'Granada',nosybe:'Nosy Be',brescia:'Brescia',crespi:'Crespi d’Adda',pizzighettone:'Pizzighettone',milano:'Milan',bozzola:'Bozzola',naxos:'Naxos',rodi:'Rhodes',paros:'Paros',maiorca:'Majorca'};
+var GUIDE=[['yerevan','Yerevan','am'],['sarajevo-srebrenica','Sarajevo e Srebrenica','ba'],['berlino','Berlino','de'],['giordania','Giordania','jo'],['atene','Atene','gr'],['corfu','Corfù','gr'],['naxos','Naxos','gr'],['paros','Paros','gr'],['rodi','Rodi','gr'],['bozzola','Bozzola','it'],['brescia','Brescia','it'],['crespi','Crespi d’Adda','it'],['lodi','Lodi','it'],['milano','Milano','it'],['pizzighettone','Pizzighettone','it'],['pristina','Pristina','xk'],['nosybe','Nosy Be','mg'],['oman','Oman','om'],['cracovia','Cracovia','pl'],['londra','Londra','gb'],['praga','Praga','cz'],['granada','Granada','es'],['lanzarote','Lanzarote','es'],['maiorca','Maiorca','es'],['malaga','Malaga','es'],['siviglia','Siviglia','es'],['istanbul','Istanbul','tr'],['uzbekistan','Uzbekistan','uz'],['braies-e-resia','Braies e Resia','it']];
+var GUIDE_EN={lodi:'Lodi',atene:'Athens',cracovia:'Krakow',giordania:'Jordan',istanbul:'Istanbul',praga:'Prague',pristina:'Pristina','sarajevo-srebrenica':'Sarajevo and Srebrenica',siviglia:'Seville',uzbekistan:'Uzbekistan',yerevan:'Yerevan',lanzarote:'Lanzarote',corfu:'Corfu',malaga:'Malaga',londra:'London',berlino:'Berlin',oman:'Oman',granada:'Granada',nosybe:'Nosy Be',brescia:'Brescia',crespi:'Crespi d’Adda',pizzighettone:'Pizzighettone',milano:'Milan',bozzola:'Bozzola',naxos:'Naxos',rodi:'Rhodes',paros:'Paros',maiorca:'Majorca','braies-e-resia':'Braies and Resia'};
 var EN=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);
 var path=location.pathname.replace(/\/+$/,'');
 var file=path.split('/').pop()||'index.html';

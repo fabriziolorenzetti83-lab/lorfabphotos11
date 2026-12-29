@@ -1,9 +1,9 @@
-/* LorFab Photos service worker v131: precache leggera.
+/* LorFab Photos service worker v132: precache leggera.
    HTML network-first; asset versionati, WebP e font cache-first;
    JS/CSS/JSON senza versione network-first.
    Mai in cache: Brevo, Behold, Umami e altri domini esterni. */
-const CACHE = 'lorfab-v131';
-const SHELL = ['/', '/en/', '/bundle.css?v=131', '/plugin.js?v=131',
+const CACHE = 'lorfab-v132';
+const SHELL = ['/', '/en/', '/bundle.css?v=132', '/plugin.js?v=132',
   '/manifest.webmanifest', '/assets/logo-lorfab.webp',
   '/hero/petra-720.webp', '/icons/icon-192.png',
   '/icons/icon-512.png', '/assets/bandiera-lodi.svg'];
