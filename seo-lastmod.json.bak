@@ -1,7 +1,7 @@
 {
  "/": {
-  "hash": "cf97a67cbf117e08",
-  "lastmod": "2026-12-29"
+  "hash": "2361152b85e46b92",
+  "lastmod": "2026-12-30"
  },
  "atene.html": {
   "hash": "5cda8505d6dc86f9",
@@ -12,8 +12,8 @@
   "lastmod": "2026-12-29"
  },
  "bio.html": {
-  "hash": "53501b4a2af0cb05",
-  "lastmod": "2026-12-29"
+  "hash": "369bf18b032258a9",
+  "lastmod": "2026-12-30"
  },
  "bozzola.html": {
   "hash": "da1816918509526a",
@@ -48,8 +48,8 @@
   "lastmod": "2026-12-29"
  },
  "en/": {
-  "hash": "40362a40f670161e",
-  "lastmod": "2026-12-29"
+  "hash": "cd8444950ac77abb",
+  "lastmod": "2026-12-30"
  },
  "en/atene.html": {
   "hash": "254a44dd4ca2a123",
@@ -60,8 +60,8 @@
   "lastmod": "2026-12-28"
  },
  "en/bio.html": {
-  "hash": "c45e344c4af60c00",
-  "lastmod": "2026-12-29"
+  "hash": "5dfe7a1e86349268",
+  "lastmod": "2026-12-30"
  },
  "en/bozzola.html": {
   "hash": "00b775cff0f35a64",
@@ -124,16 +124,16 @@
   "lastmod": "2026-12-28"
  },
  "en/lodi.html": {
-  "hash": "edb8540b46c1f60c",
-  "lastmod": "2026-12-28"
+  "hash": "0d1dd87ca210fdee",
+  "lastmod": "2026-12-30"
  },
  "en/londra.html": {
   "hash": "0e58f9b61c57c61e",
   "lastmod": "2026-12-28"
  },
  "en/maiorca.html": {
-  "hash": "85b5dfd05d48bb2c",
-  "lastmod": "2026-12-28"
+  "hash": "535804ef9b681c90",
+  "lastmod": "2026-12-30"
  },
  "en/malaga.html": {
   "hash": "fff72778c0256472",
@@ -180,8 +180,8 @@
   "lastmod": "2026-12-28"
  },
  "en/rodi.html": {
-  "hash": "4eac3bd76dba59f5",
-  "lastmod": "2026-12-28"
+  "hash": "58ab290c4cd8ef10",
+  "lastmod": "2026-12-30"
  },
  "en/sarajevo-srebrenica.html": {
   "hash": "e15a995883929c03",
