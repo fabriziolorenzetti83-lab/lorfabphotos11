@@ -1,4 +1,4 @@
-/* LORFAB-PLUGIN v139 */
+/* LORFAB-PLUGIN v142 */
 (function(){
 var overlay=null,input=null,results=null,index=null,lastFocus=null;
 var EN=document.documentElement.lang==='en'||/^\/en(\/|$)/.test(location.pathname);
@@ -249,7 +249,7 @@ var sec=document.createElement('section');
 sec.className='guide-pdf';sec.id='guide-pdf';
 sec.setAttribute('aria-label',T.aria);
 var cards=GUIDE.map(function(g){
-var flag=g[0]==='lodi'?'<img src="'+prefix+'assets/bandiera-lodi.svg" alt="" width="30" height="20" loading="lazy" style="border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25);vertical-align:-4px;margin-right:9px">':g[2]?'<img src="'+prefix+'flags/'+g[2]+'.png" alt="" width="30" height="20" loading="lazy" style="border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25);vertical-align:-4px;margin-right:9px">':'';
+var flag=g[0]==='lodi'?'<img src="'+prefix+'assets/bandiera-lodi.svg" alt="" width="30" height="20" loading="lazy" style="border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25);vertical-align:-4px;margin-right:9px">':g[2]?'<img src="'+prefix+'flags/'+g[2]+'.webp" alt="" width="30" height="20" loading="lazy" style="border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25);vertical-align:-4px;margin-right:9px">':'';
 return '<div class="guida-card"><span class="guida-card-nome">'+flag+name(g)+'</span>'+actions(g[0])+'</div>';
 }).join('');
 sec.innerHTML='<p class="guide-pdf-eyebrow">'+(EN?'Follow my traces':'Segui le mie tracce')+'</p>'+

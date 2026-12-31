@@ -266,7 +266,7 @@
         : `${place.anno || ''} · ${place.photoCount} ${IS_EN ? 'photos' : 'foto'}`;
       const badge = place.casa
         ? `<img class="cluster-place-bandiera" src="${BASE}assets/bandiera-lodi.svg" alt="${IS_EN ? 'Flag of Lodi' : 'Bandiera di Lodi'}" width="24" height="16" loading="lazy" decoding="async" />`
-        : (code ? `<img class="cluster-place-flag" src="${BASE}flags/${code}.png" alt="" loading="lazy" decoding="async" />` : '');
+        : (code ? `<img class="cluster-place-flag" src="${BASE}flags/${code}.webp" alt="" loading="lazy" decoding="async" />` : '');
       return `<li><button type="button" class="cluster-place" data-place="${place.id}" aria-label="${IS_EN ? 'Open the card for ' + titoloDi(place) : 'Apri la scheda di ' + place.titolo}">`
         + `<span class="cluster-place-thumb">${place.coverPhoto ? `<img src="${encodeURI(asset(place.coverPhoto))}" alt="${escAlt(place.alt_copertina || altFoto(place, place.coverPhoto))}" loading="lazy" decoding="async" />` : ''}${badge}</span>`
         + `<span class="cluster-place-info"><span class="cluster-place-name">${place.casa ? (IS_EN ? 'Lodi · home' : 'Lodi · casa') : titoloDi(place)}</span>`
@@ -804,7 +804,7 @@
       const code=(d.codice_paese||'').toLowerCase();
       const chip=document.createElement('button');
       chip.type='button'; chip.className='country-chip'; chip.dataset.id=d.id;
-      chip.innerHTML=(code?`<img src="${BASE}flags/${code}.png" alt="" loading="lazy" onerror="this.remove()">`:'')
+      chip.innerHTML=(code?`<img src="${BASE}flags/${code}.webp" alt="" loading="lazy" onerror="this.remove()">`:'')
         +`<span>${paeseDi(d)}</span>`;
       chip.addEventListener('click',()=>openCountry(d));
       list.appendChild(chip);
@@ -831,7 +831,7 @@
       ? `${paeseDi(d)}: ${d.places.length} places. Open the list`
       : `${d.paese}: ${d.places.length} luoghi. Apri l'elenco`);
     pin.innerHTML=code
-      ? `<img class="flat-flag-pin" src="${BASE}flags/${code}.png" alt="" loading="lazy" decoding="async" onerror="this.remove()">`
+      ? `<img class="flat-flag-pin" src="${BASE}flags/${code}.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()">`
       : '';
     pin.addEventListener('click',()=>openCountry(d));
     return pin;
@@ -1120,7 +1120,7 @@
 
     // Country Flag (per Lodi, casa, la bandiera di Lodi)
     const flagHtml = trip.casa
-      ? `<img src="${BASE}assets/bandiera-lodi.svg" class="card-bandiera" alt="${IS_EN ? 'Flag of Lodi' : 'Bandiera di Lodi'}" width="30" height="20" decoding="async" /><img src="${BASE}flags-forma/it.png" class="card-flag" alt="${IS_EN ? 'Flag of Italy' : 'Bandiera Italia'}" />`
+      ? `<img src="${BASE}assets/bandiera-lodi.svg" class="card-bandiera" alt="${IS_EN ? 'Flag of Lodi' : 'Bandiera di Lodi'}" width="30" height="20" decoding="async" /><img src="${BASE}flags-forma/it.webp" class="card-flag" alt="${IS_EN ? 'Flag of Italy' : 'Bandiera Italia'}" />`
       : (trip.codice_paese
         ? `<img src="${BASE}flags/${trip.codice_paese.toLowerCase()}.png" class="card-flag" alt="${paeseDi(trip)}" />`
         : '');
