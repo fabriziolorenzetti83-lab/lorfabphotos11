@@ -1,322 +1,330 @@
 {
  "/": {
-  "hash": "81a08810d86e718a",
+  "hash": "23f291b67768cdfc",
   "lastmod": "2026-12-31"
  },
  "atene.html": {
-  "hash": "5cda8505d6dc86f9",
-  "lastmod": "2026-12-29"
+  "hash": "bf457484f49eeaa1",
+  "lastmod": "2026-12-31"
+ },
+ "bandiere.html": {
+  "hash": "",
+  "lastmod": "2026-12-31"
  },
  "berlino.html": {
-  "hash": "3e2bee3d8f7964dc",
-  "lastmod": "2026-12-29"
+  "hash": "ac211cd97e7c4f4e",
+  "lastmod": "2026-12-31"
  },
  "bio.html": {
-  "hash": "369bf18b032258a9",
-  "lastmod": "2026-12-30"
+  "hash": "ab8d96b9352a9d20",
+  "lastmod": "2026-12-31"
  },
  "bozzola.html": {
-  "hash": "da1816918509526a",
-  "lastmod": "2026-12-29"
+  "hash": "915cef5dc459b335",
+  "lastmod": "2026-12-31"
  },
  "braies-e-resia.html": {
-  "hash": "132bfe1a8134c0f8",
-  "lastmod": "2026-12-29"
+  "hash": "7c2ea206dad04a7c",
+  "lastmod": "2026-12-31"
  },
  "brescia.html": {
-  "hash": "0585d46aea04e292",
-  "lastmod": "2026-12-29"
+  "hash": "667319a7580f3704",
+  "lastmod": "2026-12-31"
  },
  "corfu.html": {
-  "hash": "ffdd532fe085f408",
-  "lastmod": "2026-12-29"
+  "hash": "dfa3d9f6e872a1b1",
+  "lastmod": "2026-12-31"
  },
  "cracovia.html": {
-  "hash": "8c313c32d654a836",
-  "lastmod": "2026-12-29"
+  "hash": "661620efd7536853",
+  "lastmod": "2026-12-31"
  },
  "crespi.html": {
-  "hash": "a610aa1ea60e7053",
-  "lastmod": "2026-12-29"
+  "hash": "96ff5150bd23beed",
+  "lastmod": "2026-12-31"
  },
  "destinazioni.html": {
-  "hash": "5c49da3532c97f90",
-  "lastmod": "2026-12-29"
+  "hash": "a23968be7479f07b",
+  "lastmod": "2026-12-31"
  },
  "diari.html": {
-  "hash": "a9801d3dd05e1b0f",
-  "lastmod": "2026-12-29"
+  "hash": "fa1ff73edafad90a",
+  "lastmod": "2026-12-31"
  },
  "en/": {
-  "hash": "ddb00f3572246e49",
+  "hash": "bde883bb27caf295",
   "lastmod": "2026-12-31"
  },
  "en/atene.html": {
-  "hash": "254a44dd4ca2a123",
-  "lastmod": "2026-12-28"
+  "hash": "5d1ef0e6c793e38f",
+  "lastmod": "2026-12-31"
  },
  "en/berlino.html": {
-  "hash": "fafb4f4e2477507a",
-  "lastmod": "2026-12-28"
+  "hash": "9a18fd301c00b533",
+  "lastmod": "2026-12-31"
  },
  "en/bio.html": {
-  "hash": "5dfe7a1e86349268",
-  "lastmod": "2026-12-30"
+  "hash": "9f8088b7e6694013",
+  "lastmod": "2026-12-31"
  },
  "en/bozzola.html": {
-  "hash": "00b775cff0f35a64",
-  "lastmod": "2026-12-28"
+  "hash": "b7419ad086d68e49",
+  "lastmod": "2026-12-31"
  },
  "en/braies-e-resia.html": {
-  "hash": "1caa7ee9f64a3a13",
-  "lastmod": "2026-12-29"
+  "hash": "920c72a057b6cd92",
+  "lastmod": "2026-12-31"
  },
  "en/brescia.html": {
-  "hash": "6c201bd448c4afd2",
-  "lastmod": "2026-12-28"
+  "hash": "7f626f22d0ef8514",
+  "lastmod": "2026-12-31"
  },
  "en/corfu.html": {
-  "hash": "8b00ced03bd8f7a5",
-  "lastmod": "2026-12-28"
+  "hash": "d70fa3f0041d937c",
+  "lastmod": "2026-12-31"
  },
  "en/cracovia.html": {
-  "hash": "1f643144fea014a2",
-  "lastmod": "2026-12-28"
+  "hash": "c7bb2d98a89e5e56",
+  "lastmod": "2026-12-31"
  },
  "en/crespi.html": {
-  "hash": "1291d96b28e0b356",
-  "lastmod": "2026-12-28"
+  "hash": "348cae89347f0319",
+  "lastmod": "2026-12-31"
  },
  "en/destinations.html": {
-  "hash": "9451dd829cf42bfc",
-  "lastmod": "2026-12-29"
+  "hash": "a2b6d9950824d244",
+  "lastmod": "2026-12-31"
  },
  "en/experience.html": {
-  "hash": "95aa5fbbafef9181",
-  "lastmod": "2026-12-29"
+  "hash": "85ea5f9f1e1ebbb1",
+  "lastmod": "2026-12-31"
  },
  "en/explore.html": {
-  "hash": "183aae8a0dad4337",
-  "lastmod": "2026-12-29"
+  "hash": "327fc615e192d51c",
+  "lastmod": "2026-12-31"
+ },
+ "en/flags.html": {
+  "hash": "",
+  "lastmod": "2026-12-31"
  },
  "en/games.html": {
-  "hash": "cde8a7a0426c28dd",
-  "lastmod": "2026-12-29"
+  "hash": "9812299b1bf2a1e1",
+  "lastmod": "2026-12-31"
  },
  "en/giordania.html": {
-  "hash": "f95c8b152f78012d",
-  "lastmod": "2026-12-29"
+  "hash": "21a1511cc5d8a550",
+  "lastmod": "2026-12-31"
  },
  "en/granada.html": {
-  "hash": "f4cca00c897c7fbd",
-  "lastmod": "2026-12-28"
+  "hash": "7dcf83057d396e1d",
+  "lastmod": "2026-12-31"
  },
  "en/instagram.html": {
-  "hash": "5c66022bbb59813a",
-  "lastmod": "2026-12-28"
+  "hash": "087fb39049828bb8",
+  "lastmod": "2026-12-31"
  },
  "en/istanbul.html": {
-  "hash": "89589b0fdb31f3c9",
-  "lastmod": "2026-12-28"
+  "hash": "cfbc490aa8cc532d",
+  "lastmod": "2026-12-31"
  },
  "en/lanzarote.html": {
-  "hash": "95ab94758d26200e",
-  "lastmod": "2026-12-28"
+  "hash": "82f9cc4e44fbccc1",
+  "lastmod": "2026-12-31"
  },
  "en/lodi.html": {
-  "hash": "0d1dd87ca210fdee",
-  "lastmod": "2026-12-30"
+  "hash": "65c359c14b70f4d8",
+  "lastmod": "2026-12-31"
  },
  "en/londra.html": {
-  "hash": "0e58f9b61c57c61e",
-  "lastmod": "2026-12-28"
+  "hash": "25d02be52aef044d",
+  "lastmod": "2026-12-31"
  },
  "en/maiorca.html": {
-  "hash": "535804ef9b681c90",
-  "lastmod": "2026-12-30"
+  "hash": "f3498ba8bbf7662d",
+  "lastmod": "2026-12-31"
  },
  "en/malaga.html": {
-  "hash": "fff72778c0256472",
-  "lastmod": "2026-12-28"
+  "hash": "d93120b4c4ca34d7",
+  "lastmod": "2026-12-31"
  },
  "en/milano.html": {
-  "hash": "56da578054526a41",
-  "lastmod": "2026-12-28"
+  "hash": "72d288831ae6826d",
+  "lastmod": "2026-12-31"
  },
  "en/mondo.html": {
-  "hash": "3abba08480a27048",
-  "lastmod": "2026-12-29"
+  "hash": "7b08158808ddc7fc",
+  "lastmod": "2026-12-31"
  },
  "en/naxos.html": {
-  "hash": "9e8e321b1d70e873",
-  "lastmod": "2026-12-28"
+  "hash": "a3c05911a3a375d8",
+  "lastmod": "2026-12-31"
  },
  "en/nosybe.html": {
-  "hash": "ee7c53c35f8840d2",
-  "lastmod": "2026-12-28"
+  "hash": "ae500e11398ad6c1",
+  "lastmod": "2026-12-31"
  },
  "en/oman.html": {
-  "hash": "905959b431b38c0d",
-  "lastmod": "2026-12-28"
+  "hash": "30ba0a937a6c595c",
+  "lastmod": "2026-12-31"
  },
  "en/paros.html": {
-  "hash": "b5e2a3effa95d12c",
-  "lastmod": "2026-12-28"
+  "hash": "c1110f1dd50d1998",
+  "lastmod": "2026-12-31"
  },
  "en/pizzighettone.html": {
-  "hash": "2c6416eeb7404c94",
-  "lastmod": "2026-12-28"
+  "hash": "efa6427cedb02fbf",
+  "lastmod": "2026-12-31"
  },
  "en/praga.html": {
-  "hash": "28586bd599554aae",
-  "lastmod": "2026-12-28"
+  "hash": "4db754f1cc9aa231",
+  "lastmod": "2026-12-31"
  },
  "en/pristina.html": {
-  "hash": "4bc274fa724d09a5",
-  "lastmod": "2026-12-29"
+  "hash": "716a4581372a35ad",
+  "lastmod": "2026-12-31"
  },
  "en/privacy.html": {
-  "hash": "38ca5002d449dd52",
-  "lastmod": "2026-12-28"
+  "hash": "71a9d9314ab28f1b",
+  "lastmod": "2026-12-31"
  },
  "en/rodi.html": {
-  "hash": "58ab290c4cd8ef10",
-  "lastmod": "2026-12-30"
+  "hash": "612198725201f410",
+  "lastmod": "2026-12-31"
  },
  "en/sarajevo-srebrenica.html": {
-  "hash": "e15a995883929c03",
-  "lastmod": "2026-12-29"
+  "hash": "db1a42669a665c49",
+  "lastmod": "2026-12-31"
  },
  "en/siviglia.html": {
-  "hash": "b15bd38fa88287e4",
-  "lastmod": "2026-12-28"
+  "hash": "79ef00babadb91f7",
+  "lastmod": "2026-12-31"
  },
  "en/stories.html": {
-  "hash": "81881453ecbbda25",
-  "lastmod": "2026-12-29"
+  "hash": "1b36244590924994",
+  "lastmod": "2026-12-31"
  },
  "en/travel-diaries.html": {
-  "hash": "5ad870044af558c6",
-  "lastmod": "2026-12-29"
+  "hash": "ae13a3c3f4330f92",
+  "lastmod": "2026-12-31"
  },
  "en/uzbekistan.html": {
-  "hash": "a77434124cb7f3d1",
-  "lastmod": "2026-12-29"
+  "hash": "e7cbf3635ffa4550",
+  "lastmod": "2026-12-31"
  },
  "en/yerevan.html": {
-  "hash": "03680736f666dd53",
-  "lastmod": "2026-12-28"
+  "hash": "d46dff99efdc4507",
+  "lastmod": "2026-12-31"
  },
  "esperienza.html": {
-  "hash": "5030eeb1036616fa",
-  "lastmod": "2026-12-29"
+  "hash": "953b5d889cc9ce4f",
+  "lastmod": "2026-12-31"
  },
  "esplora.html": {
-  "hash": "5ffaeb1f9c5ae909",
-  "lastmod": "2026-12-29"
+  "hash": "59e09ecb618095d2",
+  "lastmod": "2026-12-31"
  },
  "giochi.html": {
-  "hash": "932dc502a1ca9bf0",
-  "lastmod": "2026-12-29"
+  "hash": "9b94ec88574e1c52",
+  "lastmod": "2026-12-31"
  },
  "giordania.html": {
-  "hash": "fd57194c718e1fca",
-  "lastmod": "2026-12-29"
+  "hash": "57cf7415480a0101",
+  "lastmod": "2026-12-31"
  },
  "granada.html": {
-  "hash": "fc2e575453a74e98",
-  "lastmod": "2026-12-29"
+  "hash": "8ca453809f111b5b",
+  "lastmod": "2026-12-31"
  },
  "instagram.html": {
-  "hash": "b5b14720db7ae7a1",
-  "lastmod": "2026-12-29"
+  "hash": "e0b608d103cd1d5e",
+  "lastmod": "2026-12-31"
  },
  "istanbul.html": {
-  "hash": "3bc732e91a0cb181",
-  "lastmod": "2026-12-29"
+  "hash": "37339a3b3bc42255",
+  "lastmod": "2026-12-31"
  },
  "lanzarote.html": {
-  "hash": "4b16b80b19b690a0",
-  "lastmod": "2026-12-29"
+  "hash": "55bd2fbbd611c1b2",
+  "lastmod": "2026-12-31"
  },
  "lodi.html": {
-  "hash": "7ee6a5eed994fe20",
-  "lastmod": "2026-12-29"
+  "hash": "04b7170fcc258b17",
+  "lastmod": "2026-12-31"
  },
  "londra.html": {
-  "hash": "3ac0d1bfea9362bf",
-  "lastmod": "2026-12-29"
+  "hash": "773ee811cb5ba6ba",
+  "lastmod": "2026-12-31"
  },
  "maiorca.html": {
-  "hash": "28db9cb54aba8d80",
-  "lastmod": "2026-12-29"
+  "hash": "bf13d9329d675022",
+  "lastmod": "2026-12-31"
  },
  "malaga.html": {
-  "hash": "3b6caba28ed306dd",
-  "lastmod": "2026-12-29"
+  "hash": "b963d51d2bf96f43",
+  "lastmod": "2026-12-31"
  },
  "milano.html": {
-  "hash": "7a85c6f5e49f4309",
-  "lastmod": "2026-12-29"
+  "hash": "7a9792d35b05346e",
+  "lastmod": "2026-12-31"
  },
  "mondo.html": {
-  "hash": "624922dbcfaf8ef9",
-  "lastmod": "2026-12-29"
+  "hash": "63d9a7cd3e481f2d",
+  "lastmod": "2026-12-31"
  },
  "naxos.html": {
-  "hash": "705afc6719a28ef2",
-  "lastmod": "2026-12-29"
+  "hash": "a321bdcc4cd087b6",
+  "lastmod": "2026-12-31"
  },
  "nosybe.html": {
-  "hash": "e9298c3a8c70b9e5",
-  "lastmod": "2026-12-29"
+  "hash": "778488aaf2957743",
+  "lastmod": "2026-12-31"
  },
  "oman.html": {
-  "hash": "7744ddf8e8a0afdb",
-  "lastmod": "2026-12-29"
+  "hash": "adedf0213397898b",
+  "lastmod": "2026-12-31"
  },
  "paros.html": {
-  "hash": "d1080427ae98ab14",
-  "lastmod": "2026-12-29"
+  "hash": "6da27c3537953ab0",
+  "lastmod": "2026-12-31"
  },
  "pizzighettone.html": {
-  "hash": "82c2a03be17eddfb",
-  "lastmod": "2026-12-29"
+  "hash": "5c21e6954e38b6a6",
+  "lastmod": "2026-12-31"
  },
  "praga.html": {
-  "hash": "8756406e9816de41",
-  "lastmod": "2026-12-29"
+  "hash": "1cb155e82597c0ca",
+  "lastmod": "2026-12-31"
  },
  "pristina.html": {
-  "hash": "6a5a78656b92d30b",
-  "lastmod": "2026-12-29"
+  "hash": "e2607bb5031a19e1",
+  "lastmod": "2026-12-31"
  },
  "privacy.html": {
-  "hash": "91b7164f5ca5689d",
-  "lastmod": "2026-12-29"
+  "hash": "4a285d7e212c8253",
+  "lastmod": "2026-12-31"
  },
  "rodi.html": {
-  "hash": "400ecb933deea587",
-  "lastmod": "2026-12-29"
+  "hash": "e278928d94280fef",
+  "lastmod": "2026-12-31"
  },
  "sarajevo-srebrenica.html": {
-  "hash": "7ab21772557fa02d",
-  "lastmod": "2026-12-29"
+  "hash": "d515a16d5e11db85",
+  "lastmod": "2026-12-31"
  },
  "siviglia.html": {
-  "hash": "dc0816f4d050f5bf",
-  "lastmod": "2026-12-29"
+  "hash": "a0d9faf2f0175398",
+  "lastmod": "2026-12-31"
  },
  "storie.html": {
-  "hash": "d53e044f9649c593",
-  "lastmod": "2026-12-29"
+  "hash": "6c339bdb306a6b2f",
+  "lastmod": "2026-12-31"
  },
  "uzbekistan.html": {
-  "hash": "efc5c5e5fee3b80f",
-  "lastmod": "2026-12-29"
+  "hash": "b09fff71e27fa785",
+  "lastmod": "2026-12-31"
  },
  "yerevan.html": {
-  "hash": "80c9beb85f15cb59",
-  "lastmod": "2026-12-29"
+  "hash": "cadd04cd97c47e2d",
+  "lastmod": "2026-12-31"
  }
 }
