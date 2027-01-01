@@ -2,8 +2,8 @@
    HTML network-first; asset versionati, WebP e font cache-first;
    JS/CSS/JSON senza versione network-first.
    Mai in cache: Brevo, Behold, Umami e altri domini esterni. */
-const CACHE = 'lorfab-v146';
-const SHELL = ['/', '/en/', '/bundle.css?v=146', '/plugin.js?v=146',
+const CACHE = 'lorfab-v148';
+const SHELL = ['/', '/en/', '/bundle.css?v=148', '/plugin.js?v=148',
   '/manifest.webmanifest', '/assets/logo-lorfab.webp',
   '/hero/petra-720.webp', '/icons/icon-192.png',
   '/icons/icon-512.png', '/assets/bandiera-lodi.svg'];

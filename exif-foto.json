@@ -6539,6 +6539,38 @@
    "apertura": 22.0,
    "tempo_s": 0.01,
    "iso": 320
+  },
+  "_LFB4573.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 1250
+  },
+  "_LFB4574.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 24.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 1250
+  },
+  "_LFB4576.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 47.0,
+   "apertura": 4.0,
+   "tempo_s": 0.004,
+   "iso": 1250
+  },
+  "_LFB4579.jpg": {
+   "fotocamera": "SONY ILCE-7M2",
+   "obiettivo": "FE 24-70mm F4 ZA OSS",
+   "focale_mm": 36.0,
+   "apertura": 5.0,
+   "tempo_s": 0.004,
+   "iso": 2000
   }
  },
  "naxos": {
